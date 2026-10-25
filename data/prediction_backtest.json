@@ -67,6 +67,73 @@
     "top1_odds": 4.1
   },
   {
+    "race_id": "202604040207",
+    "race_date": "2026-10-18",
+    "venue": "02",
+    "race_number": 7,
+    "race_name": "3歳以上1勝クラス",
+    "grade": "",
+    "surface": "芝",
+    "distance": 1200,
+    "weather": "",
+    "track_cond": "",
+    "head_count": 18,
+    "prob": 76.7,
+    "upset_level": "高",
+    "horses": [
+      {
+        "num": 7,
+        "post": 4,
+        "name": "ベランジェール",
+        "jockey": "Ｍデム",
+        "popularity": 1,
+        "odds": 4.9,
+        "role": "anchor"
+      },
+      {
+        "num": 4,
+        "post": 2,
+        "name": "セクシーマージュ",
+        "jockey": "川須",
+        "popularity": 2,
+        "odds": 5.7,
+        "role": "anchor"
+      },
+      {
+        "num": 14,
+        "post": 7,
+        "name": "ロードクラシコ",
+        "jockey": "横山琉",
+        "popularity": 6,
+        "odds": 10.8,
+        "role": "upset"
+      },
+      {
+        "num": 2,
+        "post": 1,
+        "name": "グランフィエルテ",
+        "jockey": "△柴田裕",
+        "popularity": 7,
+        "odds": 12.3,
+        "role": "upset"
+      },
+      {
+        "num": 15,
+        "post": 7,
+        "name": "サムハラ",
+        "jockey": "△石田",
+        "popularity": 8,
+        "odds": 14.4,
+        "role": "upset"
+      }
+    ],
+    "buy_str": "軸7・4 ／ 穴14・2・15",
+    "buy_points": 3,
+    "bet_amount": 900,
+    "hyakuman_flag": false,
+    "top1_odds": 4.9
+  },
+  {
     "race_id": "202610010311",
     "race_date": "2026-01-31",
     "venue": "03",
@@ -333,6 +400,73 @@
     "bet_amount": 900,
     "hyakuman_flag": false,
     "top1_odds": 4.3
+  },
+  {
+    "race_id": "202604040111",
+    "race_date": "2026-10-17",
+    "venue": "01",
+    "race_number": 11,
+    "race_name": "北陸S",
+    "grade": "",
+    "surface": "芝",
+    "distance": 1200,
+    "weather": "",
+    "track_cond": "",
+    "head_count": 18,
+    "prob": 74.3,
+    "upset_level": "高",
+    "horses": [
+      {
+        "num": 15,
+        "post": 7,
+        "name": "サトノワーグナー",
+        "jockey": "斎藤",
+        "popularity": 1,
+        "odds": 4.2,
+        "role": "anchor"
+      },
+      {
+        "num": 8,
+        "post": 4,
+        "name": "ハッピーエンジェル",
+        "jockey": "丹内",
+        "popularity": 2,
+        "odds": 4.6,
+        "role": "anchor"
+      },
+      {
+        "num": 12,
+        "post": 6,
+        "name": "シカゴスティング",
+        "jockey": "吉田隼",
+        "popularity": 6,
+        "odds": 11.4,
+        "role": "upset"
+      },
+      {
+        "num": 3,
+        "post": 2,
+        "name": "ミルテンベルク",
+        "jockey": "小沢",
+        "popularity": 7,
+        "odds": 16.2,
+        "role": "upset"
+      },
+      {
+        "num": 2,
+        "post": 1,
+        "name": "ロードマイライフ",
+        "jockey": "長岡",
+        "popularity": 8,
+        "odds": 23.1,
+        "role": "upset"
+      }
+    ],
+    "buy_str": "軸15・8 ／ 穴12・3・2",
+    "buy_points": 3,
+    "bet_amount": 900,
+    "hyakuman_flag": false,
+    "top1_odds": 4.2
   },
   {
     "race_id": "202609030510",
@@ -869,139 +1003,5 @@
     "bet_amount": 900,
     "hyakuman_flag": false,
     "top1_odds": 4.9
-  },
-  {
-    "race_id": "202609030409",
-    "race_date": "2026-06-14",
-    "venue": "04",
-    "race_number": 9,
-    "race_name": "武庫川特別",
-    "grade": "",
-    "surface": "芝",
-    "distance": 1200,
-    "weather": "",
-    "track_cond": "",
-    "head_count": 14,
-    "prob": 70.4,
-    "upset_level": "高",
-    "horses": [
-      {
-        "num": 7,
-        "post": 5,
-        "name": "マキシマムドライブ",
-        "jockey": "横山典",
-        "popularity": 1,
-        "odds": 3.3,
-        "role": "anchor"
-      },
-      {
-        "num": 14,
-        "post": 8,
-        "name": "マーゴットミスト",
-        "jockey": "吉村",
-        "popularity": 2,
-        "odds": 3.6,
-        "role": "anchor"
-      },
-      {
-        "num": 4,
-        "post": 3,
-        "name": "カリーシ",
-        "jockey": "丹内",
-        "popularity": 6,
-        "odds": 11.3,
-        "role": "upset"
-      },
-      {
-        "num": 10,
-        "post": 6,
-        "name": "バシレウスシチー",
-        "jockey": "菱田",
-        "popularity": 7,
-        "odds": 13.4,
-        "role": "upset"
-      },
-      {
-        "num": 5,
-        "post": 4,
-        "name": "ヤマニンレセディ",
-        "jockey": "松若",
-        "popularity": 8,
-        "odds": 14.1,
-        "role": "upset"
-      }
-    ],
-    "buy_str": "軸7・14 ／ 穴4・10・5",
-    "buy_points": 3,
-    "bet_amount": 900,
-    "hyakuman_flag": false,
-    "top1_odds": 3.3
-  },
-  {
-    "race_id": "202608031111",
-    "race_date": "2026-05-30",
-    "venue": "11",
-    "race_number": 11,
-    "race_name": "葵S",
-    "grade": "",
-    "surface": "芝",
-    "distance": 1200,
-    "weather": "",
-    "track_cond": "",
-    "head_count": 16,
-    "prob": 70.3,
-    "upset_level": "高",
-    "horses": [
-      {
-        "num": 11,
-        "post": 6,
-        "name": "タガノアラリア",
-        "jockey": "鮫島駿",
-        "popularity": 1,
-        "odds": 3.8,
-        "role": "anchor"
-      },
-      {
-        "num": 5,
-        "post": 3,
-        "name": "エイシンディード",
-        "jockey": "川又",
-        "popularity": 2,
-        "odds": 4.7,
-        "role": "anchor"
-      },
-      {
-        "num": 12,
-        "post": 6,
-        "name": "ヒシアイラ",
-        "jockey": "荻野極",
-        "popularity": 6,
-        "odds": 8.8,
-        "role": "upset"
-      },
-      {
-        "num": 9,
-        "post": 5,
-        "name": "アンジュプロミス",
-        "jockey": "古川奈",
-        "popularity": 7,
-        "odds": 16.7,
-        "role": "upset"
-      },
-      {
-        "num": 7,
-        "post": 4,
-        "name": "メランコリニスタ",
-        "jockey": "団野",
-        "popularity": 8,
-        "odds": 21.8,
-        "role": "upset"
-      }
-    ],
-    "buy_str": "軸11・5 ／ 穴12・9・7",
-    "buy_points": 3,
-    "bet_amount": 900,
-    "hyakuman_flag": false,
-    "top1_odds": 3.8
   }
 ]
