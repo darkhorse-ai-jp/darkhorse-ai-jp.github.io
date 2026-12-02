@@ -256,6 +256,9 @@
     <!-- データ状態バナー（JSで制御） -->
     <div id="js-data-banner" style="display:none;"></div>
 
+    <!-- 全レースを載せていない理由（build_static_pages.py が prediction_meta.json から焼き込む。JS は触らない） -->
+    <div id="js-coverage"><!--S:js-coverage--><div style="background:#f8fafc;border:1px solid #cbd5e1;padding:12px 16px;border-radius:10px;margin-bottom:18px;font-size:.85rem;line-height:1.8;color:#334155;"><strong>すべてのレースを載せていない理由</strong><p>このページには対象日のJRAの全レースではなく、次のレースを除いたものを載せています。</p><ul style="margin:4px 0 0 1.2em;"><li>新馬戦・障害レース：AIの学習と成績の検証に使っていないレースのため、予測を出していません。</li><li>波乱確率が30%未満のレース：AIが「三連複の万馬券が出にくい」と判定したレースです。「過去の成績」の回収率も、波乱確率30%以上のレースだけを買った場合で計算しています。</li></ul></div><!--/S:js-coverage--></div>
+
     <!-- フィルター -->
     <div class="filter-section">
       <div class="filter-row">
