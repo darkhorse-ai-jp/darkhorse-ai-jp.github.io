@@ -42,12 +42,7 @@
       "name": "DarkHorse AI",
       "url": "https://darkhorse-ai-jp.github.io/",
       "logo": "https://darkhorse-ai-jp.github.io/images/ogp.webp",
-      "description": "AIと競馬歴40年の経験を組み合わせて三連複万馬券を狙う競馬予測サービス",
-      "founder": {
-        "@type": "Person",
-        "name": "AIおやじ（丸山源三）",
-        "description": "競馬歴40年・AIと組んで万馬券を狙う昭和生まれのおやじ"
-      }
+      "description": "過去のレースデータと機械学習で三連複万馬券が出やすいレースを予測する競馬データサービス"
     },
     {
       "@context": "https://schema.org",
@@ -137,9 +132,6 @@
         <a href="about.html" class="btn-outline">ロジックを確認する</a>
       </div>
     </div>
-    <div class="hero-illust" aria-hidden="true">
-      <img src="images/character/standing-normal.png" alt="AIおやじ" style="max-height:260px;width:auto;filter:drop-shadow(0 4px 16px rgba(0,0,0,.3));">
-    </div>
   </div>
 </section>
 
@@ -163,63 +155,12 @@
     <div class="update-banner fade-in" id="js-update-banner">
       <div class="update-dot"></div>
       <div>
-        <strong id="js-banner-title"><!--S:js-banner-title-->先週末の波乱予測 15レースを表示中<!--/S:js-banner-title--></strong>
+        <strong id="js-banner-title"><!--S:js-banner-title-->参考データ表示中（過去の検証データ）<!--/S:js-banner-title--></strong>
         <span style="color:var(--muted);font-size:.82rem;margin-left:8px;" id="js-update-date"><!--S:js-update-date-->最終更新: 2026-10-26<!--/S:js-update-date--></span>
       </div>
       <a href="prediction.html" style="margin-left:auto;color:var(--primary);font-size:.85rem;white-space:nowrap;font-weight:bold;">
         予測を見る →
       </a>
-    </div>
-
-    <!-- AIおやじのひとこと -->
-    <div class="oyaji-comment fade-in" style="display:flex;align-items:flex-end;gap:12px;margin-bottom:24px;">
-      <img src="images/character/icon-normal.png" alt="AIおやじ" id="oyaji-icon-btn"
-           style="width:64px;height:64px;border-radius:50%;border:3px solid var(--accent);flex-shrink:0;object-fit:cover;cursor:pointer;"
-           title="AIおやじって何者？タップして自己紹介を見る">
-      <div style="position:relative;background:#fff;border:2px solid var(--accent);border-radius:16px 16px 16px 4px;padding:12px 16px;box-shadow:0 2px 8px rgba(0,0,0,.07);max-width:480px;">
-        <div style="display:flex;align-items:center;gap:8px;margin-bottom:4px;">
-          <span style="font-size:.72rem;color:var(--accent);font-weight:bold;">AIおやじ のひとこと</span>
-          <a href="columns/column-33.html" style="font-size:.68rem;color:var(--muted);text-decoration:none;border:1px solid var(--border);border-radius:8px;padding:1px 6px;">AIおやじとは？</a>
-        </div>
-        <p id="js-oyaji-comment" style="margin:0;font-size:.88rem;line-height:1.7;color:var(--text);"><!--S:js-oyaji-comment-->先週は15レース全部はずれて回収率0%じゃ…悔しいにもほどがあるわ。万馬券は18件も出とったのに、ワシの勘はどこ行ったんや。ほな今週こそ見返したるぞ。AIにおんぶに抱っこも考えもんや、ワシも自分の勘を信じて出馬表にらむぞ！<!--/S:js-oyaji-comment--></p>
-        <div id="js-oyaji-date" style="font-size:.7rem;color:var(--muted);margin-top:6px;"></div>
-      </div>
-    </div>
-
-    <!-- AIおやじ自己紹介ポップアップ -->
-    <div id="oyaji-modal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:9999;align-items:center;justify-content:center;padding:20px;">
-      <div style="background:#fff;border-radius:16px;max-width:440px;width:100%;padding:28px 24px;box-shadow:0 8px 32px rgba(0,0,0,.2);position:relative;max-height:80vh;overflow-y:auto;">
-        <button onclick="document.getElementById('oyaji-modal').style.display='none'"
-                style="position:absolute;top:12px;right:12px;background:none;border:none;font-size:1.4rem;cursor:pointer;color:var(--muted);">✕</button>
-        <div style="display:flex;align-items:center;gap:16px;margin-bottom:20px;">
-          <img src="images/character/icon-normal.png" alt="AIおやじ" style="width:72px;height:72px;border-radius:50%;border:3px solid var(--accent);object-fit:cover;">
-          <div>
-            <div style="font-weight:bold;font-size:1.1rem;">AIおやじ</div>
-            <div style="font-size:.8rem;color:var(--muted);">競馬歴40年・万馬券ハンター</div>
-          </div>
-        </div>
-        <p style="font-size:.9rem;line-height:1.8;color:var(--text);">
-          はじめまして。競馬歴40年のおっさんじゃ。<br>
-          AIと組んで万馬券を狙う挑戦を続けとる。<br>
-          むずかしいことはわからんが、<strong>「データは嘘をつかんらしい」</strong>という言葉を信じてやっとる。
-        </p>
-        <p style="font-size:.9rem;line-height:1.8;color:var(--text);">
-          毎週金曜日に波乱確率の高いレースを公開中。<br>
-          勝った話も負けた話も、正直に書いていくつもりじゃ。
-        </p>
-        <p style="font-size:.8rem;line-height:1.7;color:var(--muted);background:#f6f8fa;border-radius:8px;padding:12px 14px;margin-top:14px;">
-          ※「AIおやじ」は本サイトのイメージキャラクター（架空の人物）です。実在の人物ではありません。
-          コメントは予測結果をもとにAIが生成しており、実際の馬券購入体験や収支にもとづくものではありません。
-          予測ロジックそのものは
-          <a href="about.html" style="color:var(--primary);">予測ロジック解説</a>
-          で公開しています。
-        </p>
-        <div style="margin-top:16px;text-align:center;">
-          <a href="columns/column-33.html" style="display:inline-block;background:var(--primary);color:#fff;padding:10px 24px;border-radius:8px;text-decoration:none;font-size:.9rem;font-weight:bold;">
-            自己紹介コラムを読む →
-          </a>
-        </div>
-      </div>
     </div>
 
     <!-- ダッシュボード：クイックナビ -->
@@ -245,7 +186,7 @@
       <a href="column.html" style="text-decoration:none;">
         <div style="background:#e8a020;color:#fff;border-radius:14px;padding:20px;display:flex;align-items:center;gap:14px;transition:opacity .2s;" class="nav-card-inner">
           <div style="font-size:2rem;">📝</div>
-          <div><div style="font-weight:bold;font-size:.95rem;">コラム記事</div><div style="font-size:.75rem;opacity:.75;margin-top:2px;">競馬×AI 解説<span id="js-column-count"><!--S:js-column-count-->26<!--/S:js-column-count--></span>本</div></div>
+          <div><div style="font-weight:bold;font-size:.95rem;">コラム記事</div><div style="font-size:.75rem;opacity:.75;margin-top:2px;">競馬×AI 解説<span id="js-column-count"><!--S:js-column-count-->24<!--/S:js-column-count--></span>本</div></div>
         </div>
       </a>
     </div>
@@ -358,20 +299,24 @@
       <div class="section-title">最新コラム</div>
       <ul class="article-list">
         <li>
-          <span class="date">2026年4月</span>
+          <span class="date">2026年10月</span>
+          <a href="columns/column-44.html">夏競馬はなぜ荒れる？函館・福島・小倉を検証</a>
         </li>
         <li>
-          <span class="date">2026年3月</span>
+          <span class="date">2026年10月</span>
+          <a href="columns/column-43.html">春G1の穴馬傾向をデータで考える馬券戦略</a>
         </li>
         <li>
-          <span class="date">2026年2月</span>
+          <span class="date">2026年9月</span>
+          <a href="columns/column-42.html">特徴量エンジニアリング入門：競馬AIが見る指標</a>
         </li>
         <li>
-          <span class="date">2026年1月</span>
+          <span class="date">2026年9月</span>
+          <a href="columns/column-41.html">ジャパンカップの波乱と外国馬の謎</a>
+        </li>
+        <li>
+          <span class="date">2026年5月</span>
           <a href="columns/column-28.html">2026年の競馬AI予測：最新AI技術と競馬データ分析の融合可能性</a>
-        </li>
-        <li>
-          <span class="date">2025年12月</span>
         </li>
       </ul>
       <div style="text-align:right;margin-top:12px;">
@@ -623,30 +568,6 @@
         btn.setAttribute('aria-expanded', 'false');
         document.body.classList.remove('menu-open');
       });
-    });
-  })();
-
-  // ④ AIおやじのひとこと（oyaji_comment.json から読み込み）
-  fetch('data/oyaji_comment.json')
-    .then(r => r.json())
-    .then(d => {
-      const el = document.getElementById('js-oyaji-comment');
-      const dt = document.getElementById('js-oyaji-date');
-      if (el && d.comment) el.textContent = d.comment;
-      if (dt && d.updated_at) dt.textContent = d.updated_at + ' 更新';
-    })
-    .catch(() => {});
-
-  // ⑤ AIおやじアイコンタップでポップアップ
-  (function() {
-    const btn = document.getElementById('oyaji-icon-btn');
-    const modal = document.getElementById('oyaji-modal');
-    if (!btn || !modal) return;
-    btn.addEventListener('click', () => {
-      modal.style.display = 'flex';
-    });
-    modal.addEventListener('click', e => {
-      if (e.target === modal) modal.style.display = 'none';
     });
   })();
 
