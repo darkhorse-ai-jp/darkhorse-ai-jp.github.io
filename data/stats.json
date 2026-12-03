@@ -22,5 +22,18 @@
   "updated_at": "2026-12-03",
   "threshold_decided_on": "2026-12-03",
   "all_period_roi": 70.9,
-  "all_period_races": 14518
+  "all_period_races": 14518,
+  "roi_ci90": [
+    55.6,
+    124.6
+  ],
+  "roi_without_top": 82.0,
+  "since_decision": {
+    "decided_on": "2026-12-03",
+    "n_races": 0,
+    "n_hit": 0,
+    "total_bet": 0,
+    "total_payout": 0,
+    "roi": null
+  }
 }
