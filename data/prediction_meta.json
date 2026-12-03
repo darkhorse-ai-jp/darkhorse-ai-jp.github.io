@@ -1,0 +1,26 @@
+{
+  "generated_at": "2026-12-03 20:30",
+  "target_dates": [
+    "2026-12-05"
+  ],
+  "threshold": 0.5,
+  "by_date": {
+    "2026-12-05": {
+      "total": 36,
+      "excluded": 4,
+      "below_threshold": 0,
+      "listed": 0,
+      "pending": 32,
+      "failed": 0,
+      "cut_by_top": 0,
+      "generated_at": "2026-12-03 20:30"
+    }
+  },
+  "total": 36,
+  "excluded": 4,
+  "below_threshold": 0,
+  "listed": 0,
+  "pending": 32,
+  "failed": 0,
+  "cut_by_top": 0
+}
