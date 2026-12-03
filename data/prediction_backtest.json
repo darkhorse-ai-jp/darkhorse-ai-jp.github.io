@@ -2,7 +2,7 @@
   {
     "race_id": "202610010810",
     "race_date": "2026-02-15",
-    "venue": "08",
+    "venue": "10",
     "race_number": 10,
     "race_name": "大濠特別",
     "grade": "",
@@ -69,7 +69,7 @@
   {
     "race_id": "202604040207",
     "race_date": "2026-10-18",
-    "venue": "02",
+    "venue": "04",
     "race_number": 7,
     "race_name": "3歳以上1勝クラス",
     "grade": "",
@@ -136,7 +136,7 @@
   {
     "race_id": "202610010311",
     "race_date": "2026-01-31",
-    "venue": "03",
+    "venue": "10",
     "race_number": 11,
     "race_name": "巌流島S",
     "grade": "",
@@ -203,7 +203,7 @@
   {
     "race_id": "202505050411",
     "race_date": "2025-11-16",
-    "venue": "04",
+    "venue": "05",
     "race_number": 11,
     "race_name": "オーロC",
     "grade": "",
@@ -270,7 +270,7 @@
   {
     "race_id": "202503030211",
     "race_date": "2025-11-09",
-    "venue": "02",
+    "venue": "03",
     "race_number": 11,
     "race_name": "みちのくS",
     "grade": "",
@@ -337,7 +337,7 @@
   {
     "race_id": "202602010411",
     "race_date": "2026-06-21",
-    "venue": "04",
+    "venue": "02",
     "race_number": 11,
     "race_name": "UHB杯",
     "grade": "",
@@ -404,7 +404,7 @@
   {
     "race_id": "202604040111",
     "race_date": "2026-10-17",
-    "venue": "01",
+    "venue": "04",
     "race_number": 11,
     "race_name": "北陸S",
     "grade": "",
@@ -538,7 +538,7 @@
   {
     "race_id": "202603030209",
     "race_date": "2026-11-08",
-    "venue": "02",
+    "venue": "03",
     "race_number": 9,
     "race_name": "二本松特別",
     "grade": "",
@@ -605,7 +605,7 @@
   {
     "race_id": "202609030510",
     "race_date": "2026-06-20",
-    "venue": "05",
+    "venue": "09",
     "race_number": 10,
     "race_name": "ストークS",
     "grade": "",
@@ -672,7 +672,7 @@
   {
     "race_id": "202603030211",
     "race_date": "2026-11-08",
-    "venue": "02",
+    "venue": "03",
     "race_number": 11,
     "race_name": "みちのくS",
     "grade": "",
@@ -806,7 +806,7 @@
   {
     "race_id": "202604020207",
     "race_date": "2026-07-26",
-    "venue": "02",
+    "venue": "04",
     "race_number": 7,
     "race_name": "関屋記念",
     "grade": "",
@@ -873,7 +873,7 @@
   {
     "race_id": "202610010507",
     "race_date": "2026-02-07",
-    "venue": "05",
+    "venue": "10",
     "race_number": 7,
     "race_name": "4歳以上1勝クラス",
     "grade": "",
@@ -940,7 +940,7 @@
   {
     "race_id": "202503030110",
     "race_date": "2025-11-08",
-    "venue": "01",
+    "venue": "03",
     "race_number": 10,
     "race_name": "飯坂温泉特別",
     "grade": "",
