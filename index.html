@@ -101,7 +101,7 @@
     <div class="item"><span>📊</span><span><strong id="tb-races"><!--S:tb-races-->14,518+<!--/S:tb-races--></strong> レース分析済み</span></div>
     <div class="item"><span>🎯</span><span>AUC-ROC <strong id="tb-auc"><!--S:tb-auc-->0.716<!--/S:tb-auc--></strong></span></div>
     <div class="item"><span>🆓</span><span><strong>完全無料</strong>・会員登録不要</span></div>
-    <div class="item"><span>🔄</span><span>毎週<strong>金曜</strong>更新</span></div>
+    <div class="item"><span>🔄</span><span><strong>木曜夜</strong>から公開・土日は随時更新</span></div>
   </div>
 </div>
 
@@ -110,7 +110,7 @@
     <div class="hero-text">
       <div class="hero-badge">🏇 AI競馬予測 — 毎週無料公開中</div>
       <h1>今週<span>万馬券</span>を<br>狙うなら<br>この馬を買え</h1>
-      <p>AIが<span id="js-hero-race-count"><!--S:js-hero-race-count-->14,000件以上<!--/S:js-hero-race-count--></span>のJRAデータを分析し、<strong>三連複万馬券（10,000円以上）が出やすいレース</strong>を毎週金曜日に無料公開。</p>
+      <p>AIが<span id="js-hero-race-count"><!--S:js-hero-race-count-->14,000件以上<!--/S:js-hero-race-count--></span>のJRAデータを分析し、<strong>三連複万馬券（10,000円以上）が出やすいレース</strong>を毎週末、無料公開（土曜分は木曜の夜・日曜分は金曜の夕方から）。</p>
       <div class="hero-stats" style="justify-content:flex-start;">
         <div class="hero-stat">
           <span class="num" id="hs-races"><!--S:hs-races-->14,518件<!--/S:hs-races--></span>
@@ -270,7 +270,7 @@
           <div style="font-size:1.6rem;margin-bottom:8px;">📊</div>
           <strong style="color:var(--primary);">データドリブン</strong>
           <p style="font-size:.85rem;margin-top:8px;color:var(--muted);line-height:1.6;">
-            JRAの過去レースデータ<span id="js-data-count"><!--S:js-data-count-->14,000件以上<!--/S:js-data-count--></span>を学習。出走頭数・オッズ分布・馬場状態など13種類の指標を活用。
+            JRAの過去レースデータ<span id="js-data-count"><!--S:js-data-count-->14,000件以上<!--/S:js-data-count--></span>を学習。出走頭数・オッズ分布・騎手や調教師の成績などの指標を活用。
           </p>
         </div>
         <div style="padding:18px;background:#f0f4f8;border-radius:var(--radius);border-top:3px solid var(--primary);">
@@ -343,11 +343,11 @@
       <div id="faq-list">
         <div class="faq-item">
           <button class="faq-q" onclick="toggleFaq(this)">予測データはいつ更新されますか？</button>
-          <div class="faq-a">毎週金曜日に翌週末（土日）のレース予測を更新します。予測データはトップページの「今週の予測」からご確認いただけます。</div>
+          <div class="faq-a">土曜のレースは木曜の夜、日曜のレースは金曜の夕方に公開し、土日は当日の朝と1時間おきに最新の情報で作り直します。予測データはトップページの「今週の予測」からご確認いただけます。</div>
         </div>
         <div class="faq-item">
           <button class="faq-q" onclick="toggleFaq(this)">波乱確率とは何ですか？</button>
-          <div class="faq-a">AIが「このレースで三連複万馬券（10,000円以上）が出る」と判断した確率です。過去データのパターンと現在のレース条件（頭数・オッズ・馬場など）を照合して算出します。確率50%以上のレースを参加目安としています。</div>
+          <div class="faq-a">AIが「このレースで三連複万馬券（10,000円以上）が出る」と判断した確率です。過去データのパターンと現在のレース条件（頭数・オッズなど）を照合して算出します。波乱確率30%以上のレースを掲載しています。</div>
         </div>
         <div class="faq-item">
           <button class="faq-q" onclick="toggleFaq(this)">三連複ボックスとはどういう買い方ですか？</button>
@@ -371,7 +371,7 @@
 <div class="container" style="padding-bottom:32px;">
   <div class="sns-follow-block">
     <p>最新の波乱予測を見逃さない</p>
-    <p style="font-size:.82rem;opacity:.75;margin-bottom:14px;">毎週金曜日に更新 — X(Twitter)でフォローして最新情報をチェック</p>
+    <p style="font-size:.82rem;opacity:.75;margin-bottom:14px;">毎週末更新 — X(Twitter)でフォローして最新情報をチェック</p>
     <!-- X公式アカウント開設後に href を更新してください -->
     <a class="sns-btn-x-follow"
        href="https://x.com/intent/tweet?text=DarkHorse%20AI%20-%20AIが万馬券が出やすいレースを毎週予測！%20https://darkhorse-ai-jp.github.io/"
@@ -459,12 +459,12 @@
       if (diffDays > 10) {
         // 想定外の状態。過去の検証データを「今週の予測」として見せない。
         if (bannerTitle) bannerTitle.textContent = '参考データ表示中（過去の検証データ）';
-        if (statusEl)  { statusEl.style.display = ''; statusEl.innerHTML = '📋 <strong>参考データを表示中</strong>（' + latestStr + '前後）— 今週末の予測ではありません。予測は毎週金曜の夜に更新されます'; }
+        if (statusEl)  { statusEl.style.display = ''; statusEl.innerHTML = '📋 <strong>参考データを表示中</strong>（' + latestStr + '前後）— 今週末の予測ではありません。予測は木曜の夜（土曜分）から公開します'; }
         if (subtitleEl) subtitleEl.textContent = '参考：過去の検証データ（' + latestStr + '前後）';
       } else if (diffDays > 0) {
-        // 開催が終わった直後。次の金曜までは先週末の予測がそのまま残る。
+        // 開催が終わった直後。次の木曜までは先週末の予測がそのまま残る。
         if (bannerTitle) bannerTitle.textContent = '先週末の予測を表示中';
-        if (statusEl)  { statusEl.style.display = ''; statusEl.innerHTML = '🕒 <strong>先週末（' + latestStr + 'まで）の予測</strong>です。今週末分は金曜の夜に更新されます'; statusEl.style.background = '#fff8e1'; statusEl.style.borderColor = '#f0ad4e'; }
+        if (statusEl)  { statusEl.style.display = ''; statusEl.innerHTML = '🕒 <strong>先週末（' + latestStr + 'まで）の予測</strong>です。今週末分は木曜の夜（土曜分）から公開します'; statusEl.style.background = '#fff8e1'; statusEl.style.borderColor = '#f0ad4e'; }
         if (subtitleEl) subtitleEl.textContent = '先週末（' + latestStr + 'まで）の予測（上位3件）';
       } else {
         if (bannerTitle) bannerTitle.textContent = '最新予測データ公開中';
@@ -498,7 +498,7 @@
                🎫 <strong>${r.buy_str || '—'}</strong>　三連複 軸＋穴流し ${r.buy_points || 3}点・${(r.bet_amount || 900).toLocaleString()}円
              </div>`
           : `<div style="background:#fff8e1;border:1px dashed #f0a500;border-radius:6px;padding:8px 12px;font-size:.82rem;color:#b7770d;">
-               ⚠️ <strong>出走確定前</strong>　馬番・買い目は金曜夜以降に確定します
+               ⚠️ <strong>出走確定前</strong>　馬番・買い目は馬番の確定後に表示します
              </div>`;
         html += `
         <div style="background:#fff;border:1px solid var(--border);border-left:4px solid ${levelColor};border-radius:10px;padding:16px;margin-bottom:12px;">
@@ -531,7 +531,7 @@
     })
     .catch(() => {
       document.getElementById('js-preview-table').innerHTML =
-        '<p style="color:#999;text-align:center;padding:30px;">予測データは毎週金曜日に更新されます。しばらくお待ちください。</p>';
+        '<p style="color:#999;text-align:center;padding:30px;">土曜のレースは木曜の夜、日曜のレースは金曜の夕方に公開します。</p>';
     });
 </script>
 
