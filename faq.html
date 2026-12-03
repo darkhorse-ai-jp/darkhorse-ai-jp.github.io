@@ -181,7 +181,7 @@
       <div id="faq-prediction">
         <div class="faq-item">
           <button class="faq-q" onclick="toggleFaq(this)">波乱確率とは何ですか？</button>
-          <div class="faq-a">AIが「このレースで三連複万馬券（10,000円以上）が出る」と判断した確率（0〜100%）です。過去データのパターンと現在のレース条件（頭数・オッズ分布など）を比較して算出します。<br><br>波乱確率60%以上を「高」、45〜59%を「中」、45%未満を「低」と分類しています。バックテストは波乱確率30%以上のレースを参加対象としています。</div>
+          <div class="faq-a">AIが「このレースで三連複万馬券（10,000円以上）が出る」と判断した確率（0〜100%）です。過去データのパターンと現在のレース条件（頭数・オッズ分布など）を比較して算出します。<br><br>波乱確率60%以上を「高」、45〜59%を「中」、45%未満を「低」と分類しています。バックテストは波乱確率<span id="js-pub-threshold"><!--S:js-pub-threshold-->50%<!--/S:js-pub-threshold--></span>以上のレースを参加対象としています。</div>
         </div>
         <div class="faq-item">
           <button class="faq-q" onclick="toggleFaq(this)">波乱確率が高いレースは必ず万馬券になりますか？</button>
@@ -229,7 +229,7 @@
         </div>
         <div class="faq-item">
           <button class="faq-q" onclick="toggleFaq(this)">競馬AIの回収率が100%を超えることは本当に可能ですか？</button>
-          <div class="faq-a">理論上は可能ですが、非常に難しいです。JRAの馬券控除率は約25%のため、何も考えずに買い続けると平均回収率は75%程度になります。<br><br>DarkHorse AIのバックテスト（学習に使っていない期間）では、<span id="js-roi-verdict"><!--S:js-roi-verdict-->回収率74.9%は100%を下回っており、赤字です（買った額より払戻が少ない）<!--/S:js-roi-verdict--></span>。これは過去データでの検証であり、将来の成績を保証するものではありません。<br><br>条件を絞ると良く見える組み合わせは見つかりますが、参加レースが少なく偶然の影響が大きいため、<strong>長期間の検証</strong>が欠かせません。詳しくは<a href="results.html">バックテスト成績</a>をご覧ください。</div>
+          <div class="faq-a">理論上は可能ですが、非常に難しいです。JRAの馬券控除率は約25%のため、何も考えずに買い続けると平均回収率は75%程度になります。<br><br>DarkHorse AIのバックテスト（学習に使っていない期間）では、<span id="js-roi-verdict"><!--S:js-roi-verdict-->回収率94.3%は100%を下回っており、赤字です（買った額より払戻が少ない）<!--/S:js-roi-verdict--></span>。これは過去データでの検証であり、将来の成績を保証するものではありません。<br><br>条件を絞ると良く見える組み合わせは見つかりますが、参加レースが少なく偶然の影響が大きいため、<strong>長期間の検証</strong>が欠かせません。詳しくは<a href="results.html">バックテスト成績</a>をご覧ください。</div>
         </div>
         <div class="faq-item">
           <button class="faq-q" onclick="toggleFaq(this)">三連複の軸+穴流しとボックスはどちらが良いですか？</button>
