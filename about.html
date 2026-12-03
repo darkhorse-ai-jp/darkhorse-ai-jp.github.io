@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>LightGBM×競馬AI予測の仕組みと精度を解説 | DarkHorse AI</title>
-  <meta name="description" content="DarkHorse AIがLightGBM（機械学習）で三連複万馬券レースを予測する仕組みを完全公開。特徴量エンジニアリング・データリーク防止・AUC-ROC 0.75の精度を初心者向けにわかりやすく解説します。">
+  <meta name="description" content="DarkHorse AIがLightGBM（機械学習）で三連複万馬券レースを予測する仕組みを完全公開。「荒れそうなレース」と「買う馬」を選ぶ2つのAIの仕組み・成績の測り方を、図で初心者向けに解説します。">
   <meta property="og:title" content="LightGBM×競馬AI予測の仕組みと精度を解説 | DarkHorse AI">
   <meta property="og:description" content="LightGBMを使った競馬AI予測の特徴量・学習方法・バックテストの仕組みを完全公開。波乱確率の計算方法とデータリーク防止の取り組みを解説。">
   <meta property="og:type" content="article">
@@ -12,7 +12,7 @@
   <meta property="og:site_name" content="DarkHorse AI">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="LightGBM×競馬AI予測の仕組みと精度を解説 | DarkHorse AI">
-  <meta name="twitter:description" content="LightGBMで競馬三連複万馬券レースを予測する仕組みを完全公開。特徴量・データリーク防止・AUC-ROC 0.75の精度を解説。">
+  <meta name="twitter:description" content="LightGBMで競馬三連複万馬券レースを予測する仕組みを完全公開。2つのAIの仕組みと成績の測り方を図で解説。">
   <link rel="canonical" href="https://darkhorse-ai-jp.github.io/about.html">
   <link rel="stylesheet" href="css/style.css">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4265350416312017"
@@ -48,101 +48,57 @@
 
 <main>
   <div class="container">
-    <div style="padding:24px 0 16px;">
+<div style="padding:24px 0 16px;">
       <h1 style="font-size:1.6rem;color:var(--primary);">予測ロジック解説</h1>
-      <p style="color:var(--muted);font-size:.9rem;">DarkHorse AIの仕組みを透明性高く公開します</p>
+      <p style="color:var(--muted);font-size:.9rem;">DarkHorse AIが「どのレースを」「どの馬で」買うかを、図で説明します</p>
     </div>
 
     <div class="card">
       <div class="section-title">全体の流れ</div>
-      <div style="background:#f0f4f8;border-radius:8px;padding:20px;font-family:monospace;font-size:.9rem;line-height:2;">
-        JRAレースデータ収集（<span id="js-data-range"><!--S:js-data-range-->2022年01月〜2026年11月<!--/S:js-data-range--></span>。新馬戦・障害レースは除外）<br>
-        　↓<br>
-        特徴量エンジニアリング（約13種類の指標を計算）<br>
-        　↓<br>
-        LightGBM で学習（時系列分割・データリーク防止）<br>
-        　↓<br>
-        各レースの「波乱確率」を予測<br>
-        　↓<br>
-        閾値以上のレースのみ参加 → 三連複ボックスで馬券購入
-      </div>
+      <p style="font-size:.9rem;margin-bottom:12px;">AIは2つあります。1つめが<strong>荒れそうなレース</strong>を選び、2つめが<strong>買う馬</strong>を選びます。</p>
+      <div id="js-flow-diagram"><!--S:js-flow-diagram--><svg viewBox="0 0 360 556" width="100%" style="max-width:560px;display:block;margin:0 auto;" role="img" aria-label="予測の流れ。①過去の結果と今週のオッズを集める。②AIが波乱確率を出し、50%以上のレースだけ載せる。③AIが出走馬ごとに勝つ確率を出し、上位2頭を軸、6番人気以下で上位3頭を穴にする。④軸2頭と穴1頭の三連複を3点、1点300円で買う。" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans','Noto Sans JP',sans-serif"><rect x="10" y="2" width="340" height="62" rx="10" fill="#f0f4f8" stroke="#cbd5e1"/><text x="24" y="27" font-size="15" font-weight="bold" fill="#1a3a5c">① データを集める</text><text x="24" y="49" font-size="12.5" fill="#475569">過去のレース結果 ＋ 今週の出馬表・オッズ</text><line x1="180" y1="64" x2="180" y2="79" stroke="#475569" stroke-width="2"/><path d="M173 78 L180 86 L187 78 Z" fill="#475569"/><rect x="10" y="86" width="340" height="118" rx="10" fill="#fff" stroke="#1a3a5c" stroke-width="1.5"/><text x="24" y="112" font-size="15" font-weight="bold" fill="#1a3a5c">② 荒れそうなレースを選ぶ</text><text x="24" y="134" font-size="12.5" fill="#475569">AIが「波乱確率」（三連複が1万円以上に</text><text x="24" y="152" font-size="12.5" fill="#475569">なる確率）を出し、50%以上のレースだけ載せる</text><rect x="24" y="166" width="26" height="24" rx="4" fill="#e2e8f0"/><rect x="56" y="166" width="26" height="24" rx="4" fill="#e2e8f0"/><rect x="88" y="166" width="26" height="24" rx="4" fill="#e2e8f0"/><rect x="120" y="166" width="26" height="24" rx="4" fill="#e8a020"/><text x="133" y="183" font-size="11" text-anchor="middle" fill="#fff" font-weight="bold">載</text><rect x="152" y="166" width="26" height="24" rx="4" fill="#e2e8f0"/><rect x="184" y="166" width="26" height="24" rx="4" fill="#e2e8f0"/><rect x="216" y="166" width="26" height="24" rx="4" fill="#e2e8f0"/><rect x="248" y="166" width="26" height="24" rx="4" fill="#e8a020"/><text x="261" y="183" font-size="11" text-anchor="middle" fill="#fff" font-weight="bold">載</text><rect x="280" y="166" width="26" height="24" rx="4" fill="#e2e8f0"/><rect x="312" y="166" width="26" height="24" rx="4" fill="#e2e8f0"/><line x1="180" y1="204" x2="180" y2="219" stroke="#475569" stroke-width="2"/><path d="M173 218 L180 226 L187 218 Z" fill="#475569"/><rect x="10" y="226" width="340" height="172" rx="10" fill="#fff" stroke="#1a3a5c" stroke-width="1.5"/><text x="24" y="252" font-size="15" font-weight="bold" fill="#1a3a5c">③ 買う馬を選ぶ</text><text x="24" y="274" font-size="12.5" fill="#475569">AIが出走馬ごとに「勝つ確率」を出す</text><circle cx="37" cy="306" r="13" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1.5"/><text x="37" y="310.5" font-size="12" text-anchor="middle" fill="#fff" font-weight="bold">1</text><circle cx="69" cy="306" r="13" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1.5"/><text x="69" y="310.5" font-size="12" text-anchor="middle" fill="#fff" font-weight="bold">2</text><circle cx="101" cy="306" r="13" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/><text x="101" y="310.5" font-size="12" text-anchor="middle" fill="#475569" font-weight="bold">3</text><circle cx="133" cy="306" r="13" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/><text x="133" y="310.5" font-size="12" text-anchor="middle" fill="#475569" font-weight="bold">4</text><circle cx="165" cy="306" r="13" fill="#fff" stroke="#cbd5e1" stroke-width="1.5"/><text x="165" y="310.5" font-size="12" text-anchor="middle" fill="#475569" font-weight="bold">5</text><circle cx="197" cy="306" r="13" fill="#e8a020" stroke="#e8a020" stroke-width="1.5"/><text x="197" y="310.5" font-size="12" text-anchor="middle" fill="#fff" font-weight="bold">6</text><circle cx="229" cy="306" r="13" fill="#fff" stroke="#e8a020" stroke-width="1.5"/><text x="229" y="310.5" font-size="12" text-anchor="middle" fill="#475569" font-weight="bold">7</text><circle cx="261" cy="306" r="13" fill="#e8a020" stroke="#e8a020" stroke-width="1.5"/><text x="261" y="310.5" font-size="12" text-anchor="middle" fill="#fff" font-weight="bold">8</text><circle cx="293" cy="306" r="13" fill="#e8a020" stroke="#e8a020" stroke-width="1.5"/><text x="293" y="310.5" font-size="12" text-anchor="middle" fill="#fff" font-weight="bold">9</text><circle cx="325" cy="306" r="13" fill="#fff" stroke="#e8a020" stroke-width="1.5"/><text x="325" y="310.5" font-size="12" text-anchor="middle" fill="#475569" font-weight="bold">10</text><line x1="184" y1="328" x2="338" y2="328" stroke="#e8a020" stroke-width="1.5"/><text x="261" y="344" font-size="11.5" text-anchor="middle" fill="#475569">6番人気以下</text><text x="24" y="344" font-size="11.5" fill="#475569">数字＝人気</text><circle cx="30" cy="364" r="6" fill="#1d4ed8"/><text x="42" y="368.5" font-size="12.5" fill="#2d2d2d">軸＝勝つ確率の上位2頭</text><circle cx="30" cy="386" r="6" fill="#e8a020"/><text x="42" y="390.5" font-size="12.5" fill="#2d2d2d">穴＝6番人気以下で勝つ確率の上位3頭</text><line x1="180" y1="398" x2="180" y2="413" stroke="#475569" stroke-width="2"/><path d="M173 412 L180 420 L187 412 Z" fill="#475569"/><rect x="10" y="420" width="340" height="132" rx="10" fill="#fff7ed" stroke="#e8a020" stroke-width="1.5"/><text x="24" y="446" font-size="15" font-weight="bold" fill="#1a3a5c">④ 三連複を3点買う</text><text x="34" y="470" font-size="13.5" fill="#2d2d2d"><tspan fill="#1d4ed8" font-weight="bold">軸A</tspan> ― <tspan fill="#1d4ed8" font-weight="bold">軸B</tspan> ― <tspan fill="#b45309" font-weight="bold">穴1</tspan></text><text x="34" y="494" font-size="13.5" fill="#2d2d2d"><tspan fill="#1d4ed8" font-weight="bold">軸A</tspan> ― <tspan fill="#1d4ed8" font-weight="bold">軸B</tspan> ― <tspan fill="#b45309" font-weight="bold">穴2</tspan></text><text x="34" y="518" font-size="13.5" fill="#2d2d2d"><tspan fill="#1d4ed8" font-weight="bold">軸A</tspan> ― <tspan fill="#1d4ed8" font-weight="bold">軸B</tspan> ― <tspan fill="#b45309" font-weight="bold">穴3</tspan></text><text x="200" y="494" font-size="12.5" fill="#475569">1〜3着に3頭が</text><text x="200" y="512" font-size="12.5" fill="#475569">入れば的中</text><text x="24" y="540" font-size="13" font-weight="bold" fill="#1a3a5c">1点300円 × 3点 ＝ 1レース900円</text></svg><!--/S:js-flow-diagram--></div>
+      <p style="font-size:.85rem;color:var(--muted);margin-top:12px;"><span id="js-share-text"><!--S:js-share-text-->成績を測る期間の3,385レースのうち、載せたのは412レース（約12%）です。<!--/S:js-share-text--></span></p>
     </div>
 
     <div class="card">
-      <div class="section-title">使用している特徴量（指標）</div>
-
-      <p style="margin-bottom:16px;font-size:.9rem;">
-        以下の3レイヤーの指標を組み合わせて「波乱が起きやすいか」を判断します。
-      </p>
-
-      <h3 style="margin-bottom:8px;color:var(--primary);">Layer 1：レース条件</h3>
-      <div class="table-wrap" style="margin-bottom:20px;">
-        <table style="font-size:.9rem;">
-          <thead><tr><th>指標</th><th>説明</th></tr></thead>
-          <tbody>
-            <tr><td>出走頭数</td><td>頭数が多いほど波乱が起きやすい傾向</td></tr>
-            <tr><td>コース（芝/ダート）</td><td>芝とダートで波乱傾向が異なる</td></tr>
-            <tr><td>距離</td><td>距離によって得意な馬が変わる</td></tr>
-            <tr><td>馬場状態</td><td>学習には入れているが、ほとんど効いていない。重・不良は良よりわずかに（数ポイント）荒れやすいだけで、入れても精度は上がらなかった（2026年12月に検証）</td></tr>
-            <tr><td>開催月</td><td>季節による傾向の違い</td></tr>
-          </tbody>
-        </table>
-      </div>
-
-      <h3 style="margin-bottom:8px;color:var(--primary);">Layer 2：出走馬の実績</h3>
-      <div class="table-wrap" style="margin-bottom:20px;">
-        <table style="font-size:.9rem;">
-          <thead><tr><th>指標</th><th>説明</th></tr></thead>
-          <tbody>
-            <tr><td>騎手の累積勝率</td><td>そのレース時点までの累積値（未来データ不使用）</td></tr>
-            <tr><td>調教師の累積勝率</td><td>同上</td></tr>
-            <tr><td>馬の直近3走平均着順</td><td>近況の調子を数値化</td></tr>
-          </tbody>
-        </table>
-      </div>
-
-      <h3 style="margin-bottom:8px;color:var(--primary);">Layer 3：波乱度指標</h3>
-      <div class="table-wrap">
-        <table style="font-size:.9rem;">
-          <thead><tr><th>指標</th><th>説明</th></tr></thead>
-          <tbody>
-            <tr><td>1番人気の単勝オッズ</td><td>オッズが高い＝信頼度が低い＝波乱が起きやすい</td></tr>
-            <tr><td>オッズの分散</td><td>各馬のオッズのばらつきが大きい＝実力差が不明確</td></tr>
-            <tr><td>上位3頭のオッズ差</td><td>混戦かどうかの指標</td></tr>
-          </tbody>
-        </table>
-      </div>
+      <div class="section-title">AI①「荒れそうか」が見ているもの</div>
+      <p style="font-size:.9rem;margin-bottom:10px;">レースごとに、三連複が1万円以上（万馬券）になる確率＝<strong>波乱確率</strong>を出します。
+      棒の長さは、そのデータが予測にどれだけ効いているか（合計100%）です。</p>
+      <div id="js-upset-importance"><!--S:js-upset-importance--><div style="margin:6px 0;"><div style="display:flex;justify-content:space-between;font-size:.82rem;"><span>出走頭数</span><span style="color:#475569;">29.0%</span></div><div style="background:#e2e8f0;border-radius:4px;height:8px;"><div style="width:100.0%;background:#1a3a5c;height:8px;border-radius:4px;"></div></div></div><div style="margin:6px 0;"><div style="display:flex;justify-content:space-between;font-size:.82rem;"><span>1番人気の単勝オッズ</span><span style="color:#475569;">17.8%</span></div><div style="background:#e2e8f0;border-radius:4px;height:8px;"><div style="width:61.4%;background:#1a3a5c;height:8px;border-radius:4px;"></div></div></div><div style="margin:6px 0;"><div style="display:flex;justify-content:space-between;font-size:.82rem;"><span>オッズのばらつき</span><span style="color:#475569;">15.1%</span></div><div style="background:#e2e8f0;border-radius:4px;height:8px;"><div style="width:52.1%;background:#1a3a5c;height:8px;border-radius:4px;"></div></div></div><div style="margin:6px 0;"><div style="display:flex;justify-content:space-between;font-size:.82rem;"><span>1番人気と3番人気のオッズの差</span><span style="color:#475569;">8.8%</span></div><div style="background:#e2e8f0;border-radius:4px;height:8px;"><div style="width:30.3%;background:#1a3a5c;height:8px;border-radius:4px;"></div></div></div><div style="margin:6px 0;"><div style="display:flex;justify-content:space-between;font-size:.82rem;"><span>調教師の過去の勝率（出走馬の平均）</span><span style="color:#475569;">7.8%</span></div><div style="background:#e2e8f0;border-radius:4px;height:8px;"><div style="width:26.9%;background:#1a3a5c;height:8px;border-radius:4px;"></div></div></div><div style="margin:6px 0;"><div style="display:flex;justify-content:space-between;font-size:.82rem;"><span>出走馬の近走の着順（平均）</span><span style="color:#475569;">6.2%</span></div><div style="background:#e2e8f0;border-radius:4px;height:8px;"><div style="width:21.4%;background:#1a3a5c;height:8px;border-radius:4px;"></div></div></div><div style="margin:6px 0;"><div style="display:flex;justify-content:space-between;font-size:.82rem;"><span>騎手の過去の勝率（出走馬の平均）</span><span style="color:#475569;">5.5%</span></div><div style="background:#e2e8f0;border-radius:4px;height:8px;"><div style="width:19.0%;background:#1a3a5c;height:8px;border-radius:4px;"></div></div></div><div style="margin:6px 0;"><div style="display:flex;justify-content:space-between;font-size:.82rem;"><span>1番人気の馬の近走の着順</span><span style="color:#475569;">4.4%</span></div><div style="background:#e2e8f0;border-radius:4px;height:8px;"><div style="width:15.2%;background:#1a3a5c;height:8px;border-radius:4px;"></div></div></div><div style="margin:6px 0;"><div style="display:flex;justify-content:space-between;font-size:.82rem;"><span>距離</span><span style="color:#475569;">2.4%</span></div><div style="background:#e2e8f0;border-radius:4px;height:8px;"><div style="width:8.3%;background:#1a3a5c;height:8px;border-radius:4px;"></div></div></div><div style="margin:6px 0;"><div style="display:flex;justify-content:space-between;font-size:.82rem;"><span>開催月</span><span style="color:#475569;">2.3%</span></div><div style="background:#e2e8f0;border-radius:4px;height:8px;"><div style="width:7.9%;background:#1a3a5c;height:8px;border-radius:4px;"></div></div></div><div style="margin:6px 0;"><div style="display:flex;justify-content:space-between;font-size:.82rem;"><span>芝／ダート</span><span style="color:#475569;">0.4%</span></div><div style="background:#e2e8f0;border-radius:4px;height:8px;"><div style="width:1.4%;background:#1a3a5c;height:8px;border-radius:4px;"></div></div></div><div style="margin:6px 0;"><div style="display:flex;justify-content:space-between;font-size:.82rem;"><span>右回り／左回り</span><span style="color:#475569;">0.3%</span></div><div style="background:#e2e8f0;border-radius:4px;height:8px;"><div style="width:1.0%;background:#1a3a5c;height:8px;border-radius:4px;"></div></div></div><div style="margin:6px 0;"><div style="display:flex;justify-content:space-between;font-size:.82rem;"><span>馬場状態</span><span style="color:#475569;">0.0%</span></div><div style="background:#e2e8f0;border-radius:4px;height:8px;"><div style="width:0.5%;background:#1a3a5c;height:8px;border-radius:4px;"></div></div></div><!--/S:js-upset-importance--></div>
+      <p style="font-size:.82rem;color:var(--muted);margin-top:10px;">頭数が多く、1番人気のオッズが高く、オッズが横並びのレースほど荒れやすい、と学んでいます。
+      馬場状態はほとんど効いていません（入れても精度が上がらなかったため、予測には使っていない扱いです）。</p>
     </div>
 
     <div class="card">
-      <div class="section-title">データリーク防止の取り組み</div>
-      <p style="margin-bottom:12px;font-size:.9rem;">
-        機械学習における「データリーク」とは、予測時点では知り得ない未来の情報を
-        学習に使ってしまう問題です。これが起きると、バックテストで良い結果が出ても
-        実際には全く機能しません。
-      </p>
-      <p style="font-size:.9rem;">DarkHorse AIでは以下の対策を徹底しています：</p>
-      <ul style="font-size:.9rem;margin:12px 0 0 20px;line-height:2;">
-        <li>学習・検証データは<strong>時系列で分割</strong>（ランダム分割は禁止）</li>
-        <li>騎手・調教師の成績は<strong>そのレース以前のデータのみ</strong>で計算</li>
-        <li>確定オッズのみ使用（レース後に確定する情報は不使用）</li>
-      </ul>
+      <div class="section-title">AI②「どの馬か」が見ているもの</div>
+      <p style="font-size:.9rem;margin-bottom:10px;">出走馬1頭ずつの<strong>勝つ確率</strong>を出し、上位2頭を軸、6番人気以下で上位3頭を穴にします。</p>
+      <div id="js-horse-importance"><!--S:js-horse-importance--><div style="margin:6px 0;"><div style="display:flex;justify-content:space-between;font-size:.82rem;"><span>単勝オッズ・人気（市場の見立て）</span><span style="color:#475569;">90.6%</span></div><div style="background:#e2e8f0;border-radius:4px;height:8px;"><div style="width:100.0%;background:#e8a020;height:8px;border-radius:4px;"></div></div></div><div style="margin:6px 0;"><div style="display:flex;justify-content:space-between;font-size:.82rem;"><span>馬・騎手・調教師の過去の成績</span><span style="color:#475569;">5.0%</span></div><div style="background:#e2e8f0;border-radius:4px;height:8px;"><div style="width:5.5%;background:#e8a020;height:8px;border-radius:4px;"></div></div></div><div style="margin:6px 0;"><div style="display:flex;justify-content:space-between;font-size:.82rem;"><span>前走（着順・人気・休養・距離の変化）</span><span style="color:#475569;">3.4%</span></div><div style="background:#e2e8f0;border-radius:4px;height:8px;"><div style="width:3.8%;background:#e8a020;height:8px;border-radius:4px;"></div></div></div><div style="margin:6px 0;"><div style="display:flex;justify-content:space-between;font-size:.82rem;"><span>レースの条件（頭数・距離・芝ダート・馬番）</span><span style="color:#475569;">1.0%</span></div><div style="background:#e2e8f0;border-radius:4px;height:8px;"><div style="width:1.1%;background:#e8a020;height:8px;border-radius:4px;"></div></div></div><!--/S:js-horse-importance--></div>
+      <p style="font-size:.82rem;color:var(--muted);margin-top:10px;">正直にお伝えすると、いちばん効いているのは単勝オッズ（ファンの見立て）で、
+      AIの勝つ確率はオッズとほぼ同じです。人気順で選ぶより回収率は数ポイント高くなりましたが、オッズより大きく賢いわけではありません。</p>
     </div>
 
     <div class="card">
-      <div class="section-title">モデルについて</div>
-      <p style="font-size:.9rem;margin-bottom:12px;">
-        <strong>LightGBM</strong>（Light Gradient Boosting Machine）は、
-        構造化データの予測において世界的に実績のある機械学習アルゴリズムです。
-        Kaggle等のデータ分析コンテストでも広く使われており、
-        競馬のような構造化データの予測に特に向いています。
-      </p>
-      <p style="font-size:.9rem;">
-        「三連複万馬券が出るか否か」を<strong>二値分類問題</strong>として解き、
-        各レースの波乱確率（0〜100%）を出力します。
-      </p>
+      <div class="section-title">成績の測り方（ずるをしない仕組み）</div>
+      <div id="js-timeline-diagram"><!--S:js-timeline-diagram--><svg viewBox="0 0 360 150" width="100%" style="max-width:560px;display:block;margin:0 auto;" role="img" aria-label="過去のデータを時間順に分け、2022年01月〜2025年10月で学習し、2025年10月〜2026年11月の成績で確かめる。" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans','Noto Sans JP',sans-serif"><text x="10" y="18" font-size="12" fill="#475569">古い</text><text x="350" y="18" font-size="12" fill="#475569" text-anchor="end">新しい</text><rect x="10" y="26" width="262" height="34" rx="6" fill="#1a3a5c"/><rect x="276" y="26" width="74" height="34" rx="6" fill="#e8a020"/><text x="141" y="48" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">学習に使う</text><text x="313" y="48" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">成績を測る</text><text x="10" y="80" font-size="12" fill="#475569">2022年01月〜2025年10月</text><text x="350" y="80" font-size="12" fill="#475569" text-anchor="end">2025年10月〜2026年11月</text><text x="10" y="108" font-size="12.5" fill="#2d2d2d">・成績は、AIが一度も見ていない右側の期間だけで計算</text><text x="10" y="130" font-size="12.5" fill="#2d2d2d">・騎手や馬の成績は、そのレースの日より前の結果だけ</text></svg><!--/S:js-timeline-diagram--></div>
+      <p style="font-size:.85rem;margin-top:12px;">過去のデータで「当たった」と言うのは簡単です。答えを見てから予想すれば当たるからです（データリーク）。
+      そこで、AIが学習に使っていない期間だけで成績を測り、騎手や馬の成績もそのレースの日より前の結果だけで数えています。</p>
+      <p style="font-size:.82rem;color:var(--muted);margin-top:8px;">※成績は締め切り時点のオッズ（確定オッズ）で計算しています。このサイトの予測は発売前や直前のオッズで作るため、実際の成績はこれより下がることがあります。</p>
     </div>
 
+    <div class="card">
+      <div class="section-title">結果はどうだったか</div>
+      <p style="font-size:.9rem;"><strong><span id="js-about-roi"><!--S:js-about-roi-->回収率 89.1%（ばらつきの範囲 55.6〜124.6%）。100%を下回っており赤字です。<!--/S:js-about-roi--></span></strong></p>
+      <p style="font-size:.9rem;margin-top:8px;"><span id="js-hit-median"><!--S:js-hit-median-->当たったときの三連複の配当は、100円あたり中央値6,190円でした。<!--/S:js-hit-median--></span>
+      軸に人気馬が入るため、当たっても万馬券にならないことが多い買い方です。</p>
+      <p style="font-size:.85rem;margin-top:8px;"><a href="results.html">→ 月ごとの成績・直近の週末の検証を見る</a></p>
+    </div>
+
+    <div class="card">
+      <div class="section-title">使っている道具</div>
+      <p style="font-size:.9rem;">どちらのAIも <strong>LightGBM</strong>（表の形のデータの予測に強い機械学習の手法）で作っています。
+      AI①の精度の目安（AUC）は <span id="js-model-auc"><!--S:js-model-auc-->0.716<!--/S:js-model-auc--></span>です（0.5＝当てずっぽう、1.0＝完全に当たる）。
+      データは <span id="js-data-range"><!--S:js-data-range-->2022年01月〜2026年11月<!--/S:js-data-range--></span> のJRAのレース（新馬戦・障害は除く）です。</p>
+    </div>
   </div>
 </main>
 
