@@ -51,7 +51,7 @@
       "applicationCategory": "SportApplication",
       "operatingSystem": "Web",
       "url": "https://darkhorse-ai-jp.github.io/",
-      "description": "LightGBMで13,909レースを学習した競馬万馬券予測AI。AUC-ROC 0.711、未学習期間のバックテスト回収率106.2%。",
+      "description": "LightGBMで過去のレースを学習し、三連複の万馬券が出やすいレースを予測する競馬AI。成績は学習に使っていない期間だけで検証して公開しています。",
       "offers": {
         "@type": "Offer",
         "price": "0",
@@ -156,7 +156,7 @@
       <div class="update-dot"></div>
       <div>
         <strong id="js-banner-title"><!--S:js-banner-title-->参考データ表示中（過去の検証データ）<!--/S:js-banner-title--></strong>
-        <span style="color:var(--muted);font-size:.82rem;margin-left:8px;" id="js-update-date"><!--S:js-update-date-->最終更新: 2026-12-02<!--/S:js-update-date--></span>
+        <span style="color:var(--muted);font-size:.82rem;margin-left:8px;" id="js-update-date"><!--S:js-update-date-->最終更新: 2026-12-03<!--/S:js-update-date--></span>
       </div>
       <a href="prediction.html" style="margin-left:auto;color:var(--primary);font-size:.85rem;white-space:nowrap;font-weight:bold;">
         予測を見る →
@@ -207,7 +207,7 @@
       </div>
       <div class="stat-card-v2 fade-in fade-in-delay-2">
         <div class="stat-icon-wrap" style="background:#e9f7ef;">📉</div>
-        <div><div class="stat-value" id="js-backtest-roi"><!--S:js-backtest-roi-->101.6%<!--/S:js-backtest-roi--></div><div class="stat-label">バックテスト回収率<br><span style="font-size:.72rem;color:#aaa;" id="js-roi-caption">学習に使っていない期間での検証値</span></div></div>
+        <div><div class="stat-value" id="js-backtest-roi"><!--S:js-backtest-roi-->74.9%<!--/S:js-backtest-roi--></div><div class="stat-label">バックテスト回収率<br><span style="font-size:.72rem;color:#aaa;" id="js-roi-caption">学習に使っていない期間での検証値</span><br><span style="font-size:.72rem;color:#b45309;"><span id="js-roi-verdict"><!--S:js-roi-verdict-->回収率74.9%は100%を下回っており、赤字です（買った額より払戻が少ない）<!--/S:js-roi-verdict--></span></span></div></div>
       </div>
     </div>
 
