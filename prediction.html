@@ -303,7 +303,7 @@
     <a class="logo" href="index.html">🐴 DarkHorse <span>AI</span></a>
     <nav>
       <a href="prediction.html">今週の予測</a>
-      <a href="results.html">過去の成績</a>
+      <a href="results.html">AIの成績</a>
       <a href="about.html">予測ロジック</a>
       <a href="column.html">コラム</a>
       <a href="faq.html">FAQ</a>
@@ -315,7 +315,7 @@
   <div class="mobile-nav" id="mobile-nav">
     <a href="index.html">トップ</a>
     <a href="prediction.html">今週の予測</a>
-    <a href="results.html">過去の成績</a>
+    <a href="results.html">AIの成績</a>
     <a href="about.html">予測ロジック</a>
     <a href="column.html">コラム</a>
     <a href="faq.html">FAQ</a>
@@ -340,7 +340,7 @@
       <button type="button" class="info-link" data-sheet="sheet-coverage">ⓘ 買い目の決まり</button>
       <button type="button" class="info-link" data-sheet="sheet-howto">ⓘ 仕組み</button>
     </div>
-    <p class="pred-disclaimer">※参考情報です。馬券購入の推奨ではありません。成績は<a href="results.html">過去の成績</a>で公開しています。</p>
+    <p class="pred-disclaimer">※参考情報です。馬券購入の推奨ではありません。成績は<a href="results.html">AIの成績</a>で公開しています。</p>
 
     <div class="day-tabs" id="js-day-tabs" role="tablist" aria-label="開催日"></div>
     <div class="filter-bar">
@@ -387,7 +387,7 @@
     <div class="footer-links">
       <a href="index.html">トップ</a>
       <a href="prediction.html">今週の予測</a>
-      <a href="results.html">過去の成績</a>
+      <a href="results.html">AIの成績</a>
       <a href="about.html">予測ロジック</a>
       <a href="column.html">コラム</a>
       <a href="faq.html">FAQ</a>
@@ -862,7 +862,7 @@ fetch('data/prediction_latest.json')
 <div id="sheet-coverage" class="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="sheet-coverage-title">
   <div class="sheet-box">
     <div class="sheet-head"><strong id="sheet-coverage-title">載せているレースと買い目の決まり</strong><button type="button" class="sheet-close" aria-label="閉じる">✕</button></div>
-    <div id="js-coverage"><!--S:js-coverage--><div style="background:#f8fafc;border:1px solid #cbd5e1;padding:12px 16px;border-radius:10px;margin-bottom:18px;font-size:.85rem;line-height:1.8;color:#334155;"><strong>載せているレースと買い目</strong><p>対象日（12/5・12/6）のJRAの72レースを、すべて載せています。買い目を出しているのは、波乱確率が50%以上の<strong>20レース</strong>だけです。</p><ul style="margin:4px 0 0 1.2em;"><li>波乱確率が50%未満のレース <strong>42レース</strong>：確率は出しますが、買い目は出しません。「過去の成績」の回収率も、波乱確率50%以上のレースだけを買った場合で計算しています。</li><li>新馬戦・障害レース <strong>10レース</strong>：「対象外」と表示しています。AIの学習と成績の検証に使っていないため、波乱確率も買い目も出していません。</li></ul><p style="margin-top:6px;">買い目のうち6レースは馬番が決まる前の予想オッズで予測しています（買い目は馬名で表示）。</p></div><!--/S:js-coverage--></div>
+    <div id="js-coverage"><!--S:js-coverage--><div style="background:#f8fafc;border:1px solid #cbd5e1;padding:12px 16px;border-radius:10px;margin-bottom:18px;font-size:.85rem;line-height:1.8;color:#334155;"><strong>載せているレースと買い目</strong><p>対象日（12/5・12/6）のJRAの72レースを、すべて載せています。買い目を出しているのは、波乱確率が50%以上の<strong>20レース</strong>だけです。</p><ul style="margin:4px 0 0 1.2em;"><li>波乱確率が50%未満のレース <strong>42レース</strong>：確率は出しますが、買い目は出しません。「AIの成績」の回収率も、波乱確率50%以上のレースだけを買った場合で計算しています。</li><li>新馬戦・障害レース <strong>10レース</strong>：「対象外」と表示しています。AIの学習と成績の検証に使っていないため、波乱確率も買い目も出していません。</li></ul><p style="margin-top:6px;">買い目のうち6レースは馬番が決まる前の予想オッズで予測しています（買い目は馬名で表示）。</p></div><!--/S:js-coverage--></div>
   </div>
 </div>
 <div id="sheet-howto" class="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="sheet-howto-title">

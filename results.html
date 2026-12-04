@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AI競馬予測バックテスト成績・月次回収率を公開 | DarkHorse AI</title>
+  <title>AIの成績（検証と公開した予測の実績） | DarkHorse AI</title>
   <meta name="description" content="DarkHorse AI（LightGBM競馬AI）のバックテスト成績を完全公開。三連複軸+穴流し戦略の月次回収率・的中率・最大ドローダウンを透明性高く掲載。学習に使っていない期間だけで集計しています。">
   <meta property="og:title" content="AI競馬予測バックテスト成績・月次回収率を公開 | DarkHorse AI">
   <meta property="og:description" content="LightGBM競馬AIのバックテスト成績を完全公開。三連複軸+穴流し戦略の月次回収率・的中率・最大ドローダウンをデータで公開。">
@@ -26,7 +26,7 @@
     <a class="logo" href="index.html">🐴 DarkHorse <span>AI</span></a>
     <nav>
       <a href="prediction.html">今週の予測</a>
-      <a href="results.html">過去の成績</a>
+      <a href="results.html">AIの成績</a>
       <a href="about.html">予測ロジック</a>
       <a href="column.html">コラム</a>
       <a href="faq.html">FAQ</a>
@@ -38,7 +38,7 @@
   <div class="mobile-nav" id="mobile-nav">
     <a href="index.html">トップ</a>
     <a href="prediction.html">今週の予測</a>
-    <a href="results.html">過去の成績</a>
+    <a href="results.html">AIの成績</a>
     <a href="about.html">予測ロジック</a>
     <a href="column.html">コラム</a>
     <a href="faq.html">FAQ</a>
@@ -47,57 +47,75 @@
 </header>
 
 <main>
-  <div class="container">
-    <div style="padding:24px 0 8px;">
-      <h1 style="font-size:1.6rem;color:var(--primary);">過去の成績・バックテスト結果</h1>
-      <p style="color:var(--muted);font-size:.9rem;">予測精度を透明性高く公開しています</p>
+  <div class="container results-page">
+    <div class="page-head">
+      <h1>AIの成績</h1>
+      <p class="lead">このページには、意味の違う<strong>2つの成績</strong>があります。どちらも買い方は同じ（三連複6点・1点300円）です。</p>
     </div>
 
-    <!-- いちばん大事な数字（回収率・赤字・ばらつき・件数）を最初に。長い説明はシートへ（2026-12-04 作り替え） -->
-    <div class="roi-summary">
+    <!-- 2つの成績（検証／実績）。src/results_page.render_two_kinds -->
+    <div id="js-two-kinds"><!--S:js-two-kinds--><div class="kind-cards"><a class="kind-card kind-test" href="#backtest"><div class="kind-icon"><svg class="ico" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3.5" width="14" height="17" rx="1.5"/><path d="M8 8h8M8 12h5"/><path d="m11 16.5 1.8 1.8 3.7-3.8"/></svg></div><div class="kind-body"><div class="kind-name">検証<span>（バックテスト）</span></div><div class="kind-desc">過去のレースのうち、<strong>AIが勉強に使っていないレース</strong>で、後からAIを試した成績</div><div class="kind-num">102.6%<small>375レース</small></div></div></a><a class="kind-card kind-real" href="#record"><div class="kind-icon"><svg class="ico" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 21V4"/><path d="M6 4.5h11l-2.5 3.5L17 11.5H6"/></svg></div><div class="kind-body"><div class="kind-name">実績<span>（公開した予測）</span></div><div class="kind-desc">このサイトで<strong>レースの前に公開した予測</strong>を、レースの後に結果と突き合わせた成績</div><div class="kind-num">記録中<small>0レース</small></div></div></a></div><!--/S:js-two-kinds--></div>
+
+    <!-- ① 使っているデータ -->
+    <section class="card rp-sec" id="data">
+      <h2 class="rp-h"><span class="rp-no">1</span>使っているデータ</h2>
+      <div id="js-data-overview"><!--S:js-data-overview--><div class="data-tiles"><div class="data-tile"><svg class="ico" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#1a3a5c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.8"/><path d="M4.5 5.5v13c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8v-13"/><path d="M4.5 12c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8"/></svg><div class="data-num">14,518<small>レース</small></div><div class="data-label">JRAのレース（新馬戦・障害は除く）</div></div><div class="data-tile"><svg class="ico" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#1a3a5c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><div class="data-num"><span class="data-period">2022年1月<br>〜2026年11月</span></div><div class="data-label">レース結果・オッズ・払戻のある期間</div></div><div class="data-tile"><svg class="ico" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#e8a020" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 21 19.5H3z"/><path d="M12 10v4.5M12 17v.5"/></svg><div class="data-num">2<small>か月</small></div><div class="data-label">集められていない月：2023年8月・2023年9月</div></div></div><!--/S:js-data-overview--></div>
+      <p class="note">データはnetkeibaに載っているJRAのレース結果です。新馬戦（過去の走りが無い）と障害レースは、予測も成績も対象外です。</p>
+    </section>
+
+    <!-- ② データの分け方 -->
+    <section class="card rp-sec" id="split">
+      <h2 class="rp-h"><span class="rp-no">2</span>データの分け方（学習・検証・実績）</h2>
+      <p>AIの実力を正しく測るため、データを<strong>時間の順に</strong>分けて使っています。テストの答えを先に見て勉強したら満点が取れてしまうのと同じで、AIが勉強に使ったレースで成績を測っても意味がないからです。</p>
+      <div id="js-steps"><!--S:js-steps--><div class="steps"><div class="step" style="--c:#1a3a5c"><div class="step-icon"><svg class="ico" viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5c2.5-1.3 5.5-1.3 8 0v14c-2.5-1.3-5.5-1.3-8 0z"/><path d="M12 5.5c2.5-1.3 5.5-1.3 8 0v14c-2.5-1.3-5.5-1.3-8 0z"/></svg></div><div class="step-name">学習</div><div class="step-analogy">教科書で勉強</div><div class="step-desc">古いレースの結果を見て、AIが「荒れるレース」「来る馬」の傾向を覚える</div></div><div class="step-arrow" aria-hidden="true">▶</div><div class="step" style="--c:#e8a020"><div class="step-icon"><svg class="ico" viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3.5" width="14" height="17" rx="1.5"/><path d="M8 8h8M8 12h5"/><path d="m11 16.5 1.8 1.8 3.7-3.8"/></svg></div><div class="step-name">検証</div><div class="step-analogy">見たことのない問題で模試</div><div class="step-desc">AIが見ていない新しめのレースで試し、どれだけ当たるかを測る（バックテスト）</div></div><div class="step-arrow" aria-hidden="true">▶</div><div class="step" style="--c:#0f766e"><div class="step-icon"><svg class="ico" viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 21V4"/><path d="M6 4.5h11l-2.5 3.5L17 11.5H6"/></svg></div><div class="step-name">実績</div><div class="step-analogy">本番</div><div class="step-desc">これから走るレースの予測を公開し、レースの後に答え合わせをする</div></div></div><!--/S:js-steps--></div>
+      <div id="js-split-diagram"><!--S:js-split-diagram--><svg class="split-svg" viewBox="0 0 360 200" width="100%" role="img" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans','Noto Sans JP',sans-serif" aria-label="データの分け方。2022-01-05から2025-10-18の11,133レースで学習し、その後の3,385レースで検証（前半で作り方を選び、後半で確かめる）。公開した予測の実績は0レース。"><text x="8" y="14" font-size="11" fill="#475569">古い</text><text x="352" y="14" font-size="11" fill="#475569" text-anchor="end">新しい →</text><line x1="8" y1="21" x2="352" y2="21" stroke="#e2e8f0" stroke-width="2"/><rect x="8" y="28" width="150" height="58" rx="7" fill="#1a3a5c"/><text x="83.0" y="50" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="bold">学習</text><text x="83.0" y="70" font-size="11" fill="#fff" text-anchor="middle">11,133レース</text><text x="83.0" y="104" font-size="10.5" fill="#1a3a5c" text-anchor="middle" font-weight="bold">AIが勉強</text><text x="83.0" y="120" font-size="9.5" fill="#475569" text-anchor="middle">2022年1月〜</text><text x="83.0" y="133" font-size="9.5" fill="#475569" text-anchor="middle">2025年10月18日</text><rect x="162" y="28" width="64" height="58" rx="7" fill="#e8a020"/><text x="194.0" y="50" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="bold">検証</text><text x="194.0" y="66" font-size="11" fill="#fff" text-anchor="middle">前半</text><text x="194.0" y="80" font-size="11" fill="#fff" text-anchor="middle">1,607</text><text x="194.0" y="104" font-size="10.5" fill="#e8a020" text-anchor="middle" font-weight="bold">作り方を選ぶ</text><text x="194.0" y="120" font-size="9.5" fill="#475569" text-anchor="middle">2025年10月〜</text><text x="194.0" y="133" font-size="9.5" fill="#475569" text-anchor="middle">2026年4月</text><rect x="230" y="28" width="64" height="58" rx="7" fill="#c2410c"/><text x="262.0" y="50" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="bold">検証</text><text x="262.0" y="66" font-size="11" fill="#fff" text-anchor="middle">後半</text><text x="262.0" y="80" font-size="11" fill="#fff" text-anchor="middle">1,778</text><text x="262.0" y="104" font-size="10.5" fill="#c2410c" text-anchor="middle" font-weight="bold">確かめる</text><text x="262.0" y="120" font-size="9.5" fill="#475569" text-anchor="middle">2026年5月〜</text><text x="262.0" y="133" font-size="9.5" fill="#475569" text-anchor="middle">2026年11月</text><rect x="298" y="28" width="54" height="58" rx="7" fill="#0f766e"/><text x="325.0" y="50" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="bold">実績</text><text x="325.0" y="70" font-size="11" fill="#fff" text-anchor="middle">0</text><text x="325.0" y="104" font-size="10.5" fill="#0f766e" text-anchor="middle" font-weight="bold">公開した予測</text><text x="325.0" y="120" font-size="9.5" fill="#475569" text-anchor="middle">2026年12月〜</text><text x="325.0" y="133" font-size="9.5" fill="#475569" text-anchor="middle">記録中</text><path d="M162 146 h132" stroke="#e8a020" stroke-width="2"/><path d="M162 141 v10 M294 141 v10" stroke="#e8a020" stroke-width="2"/><text x="228" y="166" font-size="11" fill="#475569" text-anchor="middle">AIはこのレースの結果を</text><text x="228" y="181" font-size="11" fill="#475569" text-anchor="middle">一度も見ていない</text><text x="82" y="166" font-size="11" fill="#475569" text-anchor="middle">結果を見て勉強した</text><text x="82" y="181" font-size="11" fill="#475569" text-anchor="middle">レース（成績には入れない）</text></svg><!--/S:js-split-diagram--></div>
+      <ul class="rp-list">
+        <li><strong>学習</strong>：この期間のレース結果から、AIが傾向を覚えます。ここで成績は測りません。</li>
+        <li><strong>検証 前半</strong>：買い方や掲載の基準（波乱確率50%以上など）を、この期間の成績を見て選びました。</li>
+        <li><strong>検証 後半</strong>：前半で選んだやり方が、別の期間でも通用するかを確かめた期間です。</li>
+        <li><strong>実績</strong>：サイトで公開した予測そのものの答え合わせです。いちばん信用できる数字ですが、まだ記録が少ないです。</li>
+      </ul>
+    </section>
+
+    <!-- ③ 検証の結果（バックテスト） -->
+    <section class="card rp-sec roi-summary" id="backtest">
+      <h2 class="rp-h"><span class="rp-no">3</span>検証の結果（バックテスト）</h2>
+      <p class="roi-scope"><span id="js-eval-scope"><!--S:js-eval-scope-->学習に使っていない期間（2025-10-18以降）の3,385レースで集計。2023-08・2023-09 は未収集のため含みません<!--/S:js-eval-scope--></span></p>
       <div class="roi-head">
         <div class="stat-value" id="js-roi"><!--S:js-roi-->102.6%<!--/S:js-roi--></div>
-        <div class="roi-head-label">バックテスト回収率</div>
+        <div class="roi-head-label">回収率<br><small>（払戻 ÷ 買った額）</small></div>
       </div>
       <p class="roi-verdict"><span id="js-roi-verdict"><!--S:js-roi-verdict-->回収率102.6%は100%以上です（買った額以上の払戻）<!--/S:js-roi-verdict--></span></p>
+      <div id="js-roi-gauge"><!--S:js-roi-gauge--><svg class="gauge-svg" viewBox="0 0 360 150" width="100%" role="img" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans','Noto Sans JP',sans-serif" aria-label="回収率のものさし。100%が損得なし。検証の回収率は102.6%、ばらつきの範囲は73.8〜134.0%、前半92.2%、後半113.0%。"><rect x="20" y="34" width="320" height="14" rx="7" fill="#e2e8f0"/><rect x="233.33333333333334" y="34" width="106.66666666666666" height="14" rx="0" fill="#dcfce7"/><rect x="20" y="34" width="213.33333333333334" height="14" fill="#fee2e2"/><rect x="177.44" y="30" width="128.42666666666668" height="22" rx="4" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="4 3"/><text x="241.65333333333334" y="66" font-size="10" fill="#475569" text-anchor="middle">ばらつきの範囲 74〜134%</text><line x1="233.33333333333334" y1="24" x2="233.33333333333334" y2="56" stroke="#1a3a5c" stroke-width="2"/><text x="233.33333333333334" y="18" font-size="10.5" fill="#1a3a5c" text-anchor="middle" font-weight="bold">100%＝損得なし</text><text x="20.0" y="86" font-size="10" fill="#475569" text-anchor="middle">0%</text><text x="126.66666666666667" y="86" font-size="10" fill="#475569" text-anchor="middle">50%</text><text x="340.0" y="86" font-size="10" fill="#475569" text-anchor="middle">150%</text><text x="24" y="45" font-size="9" fill="#b91c1c">赤字</text><text x="336" y="45" font-size="9" fill="#15803d" text-anchor="end">黒字</text><path d="M238.88 52 l-6 -10 h12 z" fill="#e8a020" transform="translate(0,-14)"/><text x="20" y="112" font-size="10.5" fill="#475569">前半</text><rect x="54" y="103" width="162.69333333333333" height="11" rx="3" fill="#e8a020"/><text x="220.69333333333333" y="112" font-size="10.5" fill="#1a3a5c" font-weight="bold">92.2%</text><text x="20" y="136" font-size="10.5" fill="#475569">後半</text><rect x="54" y="127" width="207.06666666666666" height="11" rx="3" fill="#c2410c"/><text x="265.06666666666666" y="136" font-size="10.5" fill="#1a3a5c" font-weight="bold">113.0%</text><line x1="233.33333333333334" y1="96" x2="233.33333333333334" y2="140" stroke="#1a3a5c" stroke-width="1" stroke-dasharray="3 3"/></svg><!--/S:js-roi-gauge--></div>
       <p class="roi-facts" id="js-roi-summary"><!--S:js-roi-summary-->ばらつきの範囲 <strong>73.8〜134.0%</strong>・375レースに参加・的中34回<br>前半（2025-10〜2026-04・作りを選んだ期間）<strong>92.2%</strong>／後半（2026-05〜2026-11・確かめた期間）<strong>113.0%</strong><!--/S:js-roi-summary--></p>
-      <p class="roi-scope"><span id="js-eval-scope"><!--S:js-eval-scope-->学習に使っていない期間（2025-10-18以降）の3,385レースで集計。2023-08・2023-09 は未収集のため含みません<!--/S:js-eval-scope--></span> <span id="js-data-gap" style="display:none;color:#b45309;"></span><br>過去データでの検証で、将来の成績を保証するものではありません。</p>
+      <div id="js-backtest-tiles"><!--S:js-backtest-tiles--><div class="bt-tiles"><div class="bt-tile"><svg class="ico" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#1a3a5c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 21V4"/><path d="M6 4.5h11l-2.5 3.5L17 11.5H6"/></svg><div class="bt-num">375</div><div class="bt-label">参加したレース</div><div class="bt-sub">波乱確率50%以上</div></div><div class="bt-tile"><svg class="ico" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#1a3a5c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1"/></svg><div class="bt-num">34回</div><div class="bt-label">的中</div><div class="bt-sub">的中率 9.1%</div></div><div class="bt-tile"><svg class="ico" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#1a3a5c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M9.5 9.5h4a1.8 1.8 0 0 1 0 3.5h-3a1.8 1.8 0 0 0 0 3.5h4M12 7.5v1.8M12 16.5v1.8"/></svg><div class="bt-num">67万円</div><div class="bt-label">買った額（合計）</div><div class="bt-sub">払戻 69万円</div></div><div class="bt-tile"><svg class="ico" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#1a3a5c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 6.5 9.5 13l3.5-3.5 7.5 8"/><path d="M15.5 17.5h5v-5"/></svg><div class="bt-num">13.7%</div><div class="bt-label">途中でいちばん減った割合</div><div class="bt-sub">最大ドローダウン</div></div></div><!--/S:js-backtest-tiles--></div>
       <div class="info-links">
         <button type="button" class="info-link" data-sheet="sheet-roi">ⓘ この数字の読み方</button>
         <button type="button" class="info-link" data-sheet="sheet-correction">訂正（2026年12月3日）</button>
       </div>
-    </div>
-    <div class="mini-stats">
-      <div><div class="mini-label">的中率</div><div class="stat-value" id="js-hit-rate"><!--S:js-hit-rate-->9.1%<!--/S:js-hit-rate--></div></div>
-      <div><div class="mini-label">最大ドローダウン</div><div class="stat-value" id="js-drawdown"><!--S:js-drawdown-->13.7%<!--/S:js-drawdown--></div></div>
-      <div><div class="mini-label">AIの精度（AUC）</div><div class="stat-value" id="js-auc"><!--S:js-auc-->0.718<!--/S:js-auc--></div></div>
-    </div>
-
-    <!-- 直近の週末の検証（src/latest_weekend.py → build_static_pages.render_latest_weekend） -->
-    <div class="card">
-      <div class="section-title">直近の週末の検証</div>
-      <div id="js-latest-weekend"><!--S:js-latest-weekend--><p style="background:#fff7ed;border-left:4px solid #ea580c;padding:10px 14px;border-radius:4px;font-size:.82rem;line-height:1.8;margin-bottom:12px;"><strong>結果が出たあとに確定オッズで計算した検証です。</strong>予測ページに当日出した予測そのものではありません（当日のページは発売前・直前のオッズで穴馬を選ぶため、買い目が違うことがあります）。買い目の作り方と1点の金額は、上の回収率と同じです。</p><p style="margin-bottom:10px;line-height:1.9;">11/28（土）〜11/30（月）の46レース（新馬戦・障害を除く）のうち、波乱確率50%以上の<strong>2レース</strong>に参加。<br>的中 <strong>0件</strong> ／ 投資 3,600円 ／ 払戻 0円 ／ 回収率 <strong class="miss">0.0%</strong>（赤字）<br><span style="font-size:.78rem;color:#64748b;">1点300円・三連複・軸1頭 × 中穴2頭 × 穴3頭の6点</span></p><details><summary style="cursor:pointer;font-size:.88rem;color:#2563eb;">レースごとの買い目と結果を見る（2レース）</summary><div class="table-wrap" style="margin-top:8px;"><table><thead><tr><th>レース</th><th>波乱確率</th><th>買い目</th><th>結果（三連複）</th></tr></thead><tbody><tr><td>11/28（土）<br>京都 12R<br><span style="font-size:.75rem;color:#64748b;">3歳以上2勝クラス</span></td><td>53.5%</td><td>6点<br><span style="font-size:.75rem;color:#64748b;">2-9-16<br>2-16-18<br>2-8-16<br>2-9-10<br>2-10-18<br>2-8-10</span></td><td>2-5-13<br><span style="font-size:.75rem;color:#64748b;">2,340円</span><br><span class="miss">はずれ</span></td></tr><tr><td>11/29（日）<br>京都 12R<br><span style="font-size:.75rem;color:#64748b;">京阪杯</span></td><td>51.9%</td><td>6点<br><span style="font-size:.75rem;color:#64748b;">7-14-18<br>7-11-18<br>7-12-18<br>3-7-14<br>3-7-11<br>3-7-12</span></td><td>3-5-7<br><span style="font-size:.75rem;color:#64748b;">3,540円</span><br><span class="miss">はずれ</span></td></tr></tbody></table></div></details><!--/S:js-latest-weekend--></div>
-    </div>
-
-    <!-- 月次成績 -->
-    <div class="card">
-      <div class="section-title">月次回収率</div>
-      <div class="table-wrap" id="js-monthly-table"><!--S:js-monthly-table--><p style="font-size:.82rem;color:#64748b;margin-bottom:10px;">※ 掲載しているのは、モデルが学習に使っていない期間（2025-10-18以降）の成績です。</p><table><thead><tr><th>年月</th><th>参加レース数</th><th>的中数</th><th class="col-money">投資額</th><th class="col-money">払戻額</th><th>回収率</th></tr></thead><tbody><tr><td>2026-11</td><td>39件</td><td>3件</td><td class="col-money">70,200円</td><td class="col-money">69,930円</td><td class="miss">99.6%</td></tr><tr><td>2026-10</td><td>26件</td><td>1件</td><td class="col-money">46,800円</td><td class="col-money">18,810円</td><td class="miss">40.2%</td></tr><tr><td>2026-09</td><td>27件</td><td>5件</td><td class="col-money">48,600円</td><td class="col-money">80,160円</td><td class="hit">164.9%</td></tr><tr><td>2026-08</td><td>25件</td><td>2件</td><td class="col-money">45,000円</td><td class="col-money">71,220円</td><td class="hit">158.3%</td></tr><tr><td>2026-07</td><td>25件</td><td>2件</td><td class="col-money">45,000円</td><td class="col-money">48,390円</td><td class="hit">107.5%</td></tr><tr><td>2026-06</td><td>21件</td><td>1件</td><td class="col-money">37,800円</td><td class="col-money">22,050円</td><td class="miss">58.3%</td></tr><tr><td>2026-05</td><td>25件</td><td>4件</td><td class="col-money">45,000円</td><td class="col-money">71,670円</td><td class="hit">159.3%</td></tr><tr><td>2026-04</td><td>28件</td><td>3件</td><td class="col-money">50,400円</td><td class="col-money">62,310円</td><td class="hit">123.6%</td></tr><tr><td>2026-03</td><td>27件</td><td>1件</td><td class="col-money">48,600円</td><td class="col-money">22,410円</td><td class="miss">46.1%</td></tr><tr><td>2026-02</td><td>39件</td><td>3件</td><td class="col-money">70,200円</td><td class="col-money">67,320円</td><td class="miss">95.9%</td></tr><tr><td>2026-01</td><td>29件</td><td>3件</td><td class="col-money">52,200円</td><td class="col-money">41,130円</td><td class="miss">78.8%</td></tr><tr><td>2025-12</td><td>20件</td><td>2件</td><td class="col-money">36,000円</td><td class="col-money">37,080円</td><td class="hit">103.0%</td></tr><tr><td>2025-11</td><td>33件</td><td>2件</td><td class="col-money">59,400円</td><td class="col-money">47,520円</td><td class="miss">80.0%</td></tr><tr><td>2025-10</td><td>11件</td><td>2件</td><td class="col-money">19,800円</td><td class="col-money">32,640円</td><td class="hit">164.8%</td></tr></tbody></table><!--/S:js-monthly-table--></div>
-    </div>
+      <p class="note">検証は「もしこのやり方で買っていたら」を後から計算したもので、実際に買った記録ではありません。オッズもレース後に確定したものを使っています。</p>
+    </section>
 
     <details class="card fold">
-      <summary class="section-title">月次回収率（参考・学習期間を含む全期間）</summary>
-      <p style="font-size:.82rem;color:#64748b;margin-bottom:10px;">
-        こちらは<strong>モデルが学習に使った期間も含めた</strong>全期間の推移です。
-        学習済みのレースに対する予測が混ざるため、上の表より成績の読み方に注意が必要です。
-        長期の傾向を見る参考としてのみ掲載しています。
-      </p>
-      <div class="table-wrap" id="js-monthly-all-table"><!--S:js-monthly-all-table--><p style="font-size:.82rem;color:#64748b;margin-bottom:10px;">※ 学習に使った期間を含む参考値です（学習済みのレースへの予測が混ざります）。</p><table><thead><tr><th>年月</th><th>参加レース数</th><th>的中数</th><th class="col-money">投資額</th><th class="col-money">払戻額</th><th>回収率</th></tr></thead><tbody><tr><td>2026-11</td><td>39件</td><td>3件</td><td class="col-money">70,200円</td><td class="col-money">69,930円</td><td class="miss">99.6%</td></tr><tr><td>2026-10</td><td>26件</td><td>1件</td><td class="col-money">46,800円</td><td class="col-money">18,810円</td><td class="miss">40.2%</td></tr><tr><td>2026-09</td><td>27件</td><td>5件</td><td class="col-money">48,600円</td><td class="col-money">80,160円</td><td class="hit">164.9%</td></tr><tr><td>2026-08</td><td>25件</td><td>2件</td><td class="col-money">45,000円</td><td class="col-money">71,220円</td><td class="hit">158.3%</td></tr><tr><td>2026-07</td><td>25件</td><td>2件</td><td class="col-money">45,000円</td><td class="col-money">48,390円</td><td class="hit">107.5%</td></tr><tr><td>2026-06</td><td>21件</td><td>1件</td><td class="col-money">37,800円</td><td class="col-money">22,050円</td><td class="miss">58.3%</td></tr><tr><td>2026-05</td><td>25件</td><td>4件</td><td class="col-money">45,000円</td><td class="col-money">71,670円</td><td class="hit">159.3%</td></tr><tr><td>2026-04</td><td>28件</td><td>3件</td><td class="col-money">50,400円</td><td class="col-money">62,310円</td><td class="hit">123.6%</td></tr><tr><td>2026-03</td><td>27件</td><td>1件</td><td class="col-money">48,600円</td><td class="col-money">22,410円</td><td class="miss">46.1%</td></tr><tr><td>2026-02</td><td>39件</td><td>3件</td><td class="col-money">70,200円</td><td class="col-money">67,320円</td><td class="miss">95.9%</td></tr><tr><td>2026-01</td><td>29件</td><td>3件</td><td class="col-money">52,200円</td><td class="col-money">41,130円</td><td class="miss">78.8%</td></tr><tr><td>2025-12</td><td>20件</td><td>2件</td><td class="col-money">36,000円</td><td class="col-money">37,080円</td><td class="hit">103.0%</td></tr><tr><td>2025-11</td><td>33件</td><td>2件</td><td class="col-money">59,400円</td><td class="col-money">47,520円</td><td class="miss">80.0%</td></tr><tr><td>2025-10</td><td>27件</td><td>4件</td><td class="col-money">48,600円</td><td class="col-money">74,310円</td><td class="hit">152.9%</td></tr><tr><td>2025-09</td><td>10件</td><td>0件</td><td class="col-money">18,000円</td><td class="col-money">0円</td><td class="miss">0.0%</td></tr><tr><td>2025-08</td><td>18件</td><td>3件</td><td class="col-money">32,400円</td><td class="col-money">50,820円</td><td class="hit">156.9%</td></tr><tr><td>2025-07</td><td>20件</td><td>4件</td><td class="col-money">36,000円</td><td class="col-money">76,350円</td><td class="hit">212.1%</td></tr><tr><td>2025-06</td><td>23件</td><td>3件</td><td class="col-money">41,400円</td><td class="col-money">55,800円</td><td class="hit">134.8%</td></tr><tr><td>2025-05</td><td>39件</td><td>3件</td><td class="col-money">70,200円</td><td class="col-money">79,290円</td><td class="hit">112.9%</td></tr><tr><td>2025-04</td><td>23件</td><td>1件</td><td class="col-money">41,400円</td><td class="col-money">25,860円</td><td class="miss">62.5%</td></tr><tr><td>2025-03</td><td>33件</td><td>0件</td><td class="col-money">59,400円</td><td class="col-money">0円</td><td class="miss">0.0%</td></tr><tr><td>2025-02</td><td>29件</td><td>3件</td><td class="col-money">52,200円</td><td class="col-money">128,730円</td><td class="hit">246.6%</td></tr><tr><td>2025-01</td><td>31件</td><td>2件</td><td class="col-money">55,800円</td><td class="col-money">21,930円</td><td class="miss">39.3%</td></tr><tr><td>2024-12</td><td>24件</td><td>2件</td><td class="col-money">43,200円</td><td class="col-money">58,380円</td><td class="hit">135.1%</td></tr><tr><td>2024-11</td><td>36件</td><td>2件</td><td class="col-money">64,800円</td><td class="col-money">22,650円</td><td class="miss">35.0%</td></tr><tr><td>2024-10</td><td>25件</td><td>1件</td><td class="col-money">45,000円</td><td class="col-money">12,510円</td><td class="miss">27.8%</td></tr><tr><td>2024-09</td><td>24件</td><td>3件</td><td class="col-money">43,200円</td><td class="col-money">41,130円</td><td class="miss">95.2%</td></tr><tr><td>2024-08</td><td>17件</td><td>2件</td><td class="col-money">30,600円</td><td class="col-money">56,940円</td><td class="hit">186.1%</td></tr><tr><td>2024-07</td><td>27件</td><td>1件</td><td class="col-money">48,600円</td><td class="col-money">20,910円</td><td class="miss">43.0%</td></tr><tr><td>2024-06</td><td>27件</td><td>1件</td><td class="col-money">48,600円</td><td class="col-money">18,570円</td><td class="miss">38.2%</td></tr><tr><td>2024-05</td><td>30件</td><td>3件</td><td class="col-money">54,000円</td><td class="col-money">68,460円</td><td class="hit">126.8%</td></tr><tr><td>2024-04</td><td>19件</td><td>1件</td><td class="col-money">34,200円</td><td class="col-money">43,650円</td><td class="hit">127.6%</td></tr><tr><td>2024-03</td><td>20件</td><td>2件</td><td class="col-money">36,000円</td><td class="col-money">38,550円</td><td class="hit">107.1%</td></tr><tr><td>2024-02</td><td>19件</td><td>1件</td><td class="col-money">34,200円</td><td class="col-money">17,550円</td><td class="miss">51.3%</td></tr><tr><td>2024-01</td><td>24件</td><td>1件</td><td class="col-money">43,200円</td><td class="col-money">23,730円</td><td class="miss">54.9%</td></tr><tr><td>2023-12</td><td>22件</td><td>0件</td><td class="col-money">39,600円</td><td class="col-money">0円</td><td class="miss">0.0%</td></tr><tr><td>2023-11</td><td>25件</td><td>2件</td><td class="col-money">45,000円</td><td class="col-money">32,370円</td><td class="miss">71.9%</td></tr><tr><td>2023-10</td><td>31件</td><td>1件</td><td class="col-money">55,800円</td><td class="col-money">19,050円</td><td class="miss">34.1%</td></tr><tr><td>2023-07</td><td>23件</td><td>4件</td><td class="col-money">41,400円</td><td class="col-money">103,620円</td><td class="hit">250.3%</td></tr><tr><td>2023-06</td><td>25件</td><td>1件</td><td class="col-money">45,000円</td><td class="col-money">39,870円</td><td class="miss">88.6%</td></tr><tr><td>2023-05</td><td>21件</td><td>1件</td><td class="col-money">37,800円</td><td class="col-money">15,690円</td><td class="miss">41.5%</td></tr><tr><td>2023-04</td><td>31件</td><td>2件</td><td class="col-money">55,800円</td><td class="col-money">40,410円</td><td class="miss">72.4%</td></tr><tr><td>2023-03</td><td>30件</td><td>3件</td><td class="col-money">54,000円</td><td class="col-money">70,980円</td><td class="hit">131.4%</td></tr><tr><td>2023-02</td><td>31件</td><td>1件</td><td class="col-money">55,800円</td><td class="col-money">20,010円</td><td class="miss">35.9%</td></tr><tr><td>2023-01</td><td>30件</td><td>2件</td><td class="col-money">54,000円</td><td class="col-money">41,730円</td><td class="miss">77.3%</td></tr><tr><td>2022-12</td><td>19件</td><td>0件</td><td class="col-money">34,200円</td><td class="col-money">0円</td><td class="miss">0.0%</td></tr><tr><td>2022-11</td><td>30件</td><td>0件</td><td class="col-money">54,000円</td><td class="col-money">0円</td><td class="miss">0.0%</td></tr><tr><td>2022-10</td><td>30件</td><td>2件</td><td class="col-money">54,000円</td><td class="col-money">52,500円</td><td class="miss">97.2%</td></tr><tr><td>2022-09</td><td>29件</td><td>0件</td><td class="col-money">52,200円</td><td class="col-money">0円</td><td class="miss">0.0%</td></tr><tr><td>2022-08</td><td>23件</td><td>2件</td><td class="col-money">41,400円</td><td class="col-money">39,390円</td><td class="miss">95.1%</td></tr><tr><td>2022-07</td><td>22件</td><td>2件</td><td class="col-money">39,600円</td><td class="col-money">61,110円</td><td class="hit">154.3%</td></tr><tr><td>2022-06</td><td>25件</td><td>0件</td><td class="col-money">45,000円</td><td class="col-money">0円</td><td class="miss">0.0%</td></tr><tr><td>2022-05</td><td>30件</td><td>3件</td><td class="col-money">54,000円</td><td class="col-money">92,880円</td><td class="hit">172.0%</td></tr><tr><td>2022-04</td><td>31件</td><td>1件</td><td class="col-money">55,800円</td><td class="col-money">11,160円</td><td class="miss">20.0%</td></tr><tr><td>2022-03</td><td>20件</td><td>0件</td><td class="col-money">36,000円</td><td class="col-money">0円</td><td class="miss">0.0%</td></tr><tr><td>2022-02</td><td>31件</td><td>3件</td><td class="col-money">55,800円</td><td class="col-money">74,910円</td><td class="hit">134.2%</td></tr><tr><td>2022-01</td><td>26件</td><td>1件</td><td class="col-money">46,800円</td><td class="col-money">12,510円</td><td class="miss">26.7%</td></tr></tbody></table><!--/S:js-monthly-all-table--></div>
+      <summary class="section-title">検証の月ごとの成績</summary>
+      <div class="table-wrap" id="js-monthly-table"><!--S:js-monthly-table--><p style="font-size:.82rem;color:#64748b;margin-bottom:10px;">※ 掲載しているのは、モデルが学習に使っていない期間（2025-10-18以降）の成績です。</p><table><thead><tr><th>年月</th><th>参加レース数</th><th>的中数</th><th class="col-money">投資額</th><th class="col-money">払戻額</th><th>回収率</th></tr></thead><tbody><tr><td>2026-11</td><td>39件</td><td>3件</td><td class="col-money">70,200円</td><td class="col-money">69,930円</td><td><span class="mbar"><span class="mbar-track"><i style="width:33%;background:#f87171;"></i><b style="left:33.3%;"></b></span><span class="miss">99.6%</span></span></td></tr><tr><td>2026-10</td><td>26件</td><td>1件</td><td class="col-money">46,800円</td><td class="col-money">18,810円</td><td><span class="mbar"><span class="mbar-track"><i style="width:13%;background:#f87171;"></i><b style="left:33.3%;"></b></span><span class="miss">40.2%</span></span></td></tr><tr><td>2026-09</td><td>27件</td><td>5件</td><td class="col-money">48,600円</td><td class="col-money">80,160円</td><td><span class="mbar"><span class="mbar-track"><i style="width:55%;background:#16a34a;"></i><b style="left:33.3%;"></b></span><span class="hit">164.9%</span></span></td></tr><tr><td>2026-08</td><td>25件</td><td>2件</td><td class="col-money">45,000円</td><td class="col-money">71,220円</td><td><span class="mbar"><span class="mbar-track"><i style="width:53%;background:#16a34a;"></i><b style="left:33.3%;"></b></span><span class="hit">158.3%</span></span></td></tr><tr><td>2026-07</td><td>25件</td><td>2件</td><td class="col-money">45,000円</td><td class="col-money">48,390円</td><td><span class="mbar"><span class="mbar-track"><i style="width:36%;background:#16a34a;"></i><b style="left:33.3%;"></b></span><span class="hit">107.5%</span></span></td></tr><tr><td>2026-06</td><td>21件</td><td>1件</td><td class="col-money">37,800円</td><td class="col-money">22,050円</td><td><span class="mbar"><span class="mbar-track"><i style="width:19%;background:#f87171;"></i><b style="left:33.3%;"></b></span><span class="miss">58.3%</span></span></td></tr><tr><td>2026-05</td><td>25件</td><td>4件</td><td class="col-money">45,000円</td><td class="col-money">71,670円</td><td><span class="mbar"><span class="mbar-track"><i style="width:53%;background:#16a34a;"></i><b style="left:33.3%;"></b></span><span class="hit">159.3%</span></span></td></tr><tr><td>2026-04</td><td>28件</td><td>3件</td><td class="col-money">50,400円</td><td class="col-money">62,310円</td><td><span class="mbar"><span class="mbar-track"><i style="width:41%;background:#16a34a;"></i><b style="left:33.3%;"></b></span><span class="hit">123.6%</span></span></td></tr><tr><td>2026-03</td><td>27件</td><td>1件</td><td class="col-money">48,600円</td><td class="col-money">22,410円</td><td><span class="mbar"><span class="mbar-track"><i style="width:15%;background:#f87171;"></i><b style="left:33.3%;"></b></span><span class="miss">46.1%</span></span></td></tr><tr><td>2026-02</td><td>39件</td><td>3件</td><td class="col-money">70,200円</td><td class="col-money">67,320円</td><td><span class="mbar"><span class="mbar-track"><i style="width:32%;background:#f87171;"></i><b style="left:33.3%;"></b></span><span class="miss">95.9%</span></span></td></tr><tr><td>2026-01</td><td>29件</td><td>3件</td><td class="col-money">52,200円</td><td class="col-money">41,130円</td><td><span class="mbar"><span class="mbar-track"><i style="width:26%;background:#f87171;"></i><b style="left:33.3%;"></b></span><span class="miss">78.8%</span></span></td></tr><tr><td>2025-12</td><td>20件</td><td>2件</td><td class="col-money">36,000円</td><td class="col-money">37,080円</td><td><span class="mbar"><span class="mbar-track"><i style="width:34%;background:#16a34a;"></i><b style="left:33.3%;"></b></span><span class="hit">103.0%</span></span></td></tr><tr><td>2025-11</td><td>33件</td><td>2件</td><td class="col-money">59,400円</td><td class="col-money">47,520円</td><td><span class="mbar"><span class="mbar-track"><i style="width:27%;background:#f87171;"></i><b style="left:33.3%;"></b></span><span class="miss">80.0%</span></span></td></tr><tr><td>2025-10</td><td>11件</td><td>2件</td><td class="col-money">19,800円</td><td class="col-money">32,640円</td><td><span class="mbar"><span class="mbar-track"><i style="width:55%;background:#16a34a;"></i><b style="left:33.3%;"></b></span><span class="hit">164.8%</span></span></td></tr></tbody></table><!--/S:js-monthly-table--></div>
     </details>
+
+    <details class="card fold">
+      <summary class="section-title">検証：直近の週末</summary>
+      <div id="js-latest-weekend"><!--S:js-latest-weekend--><p style="background:#fff7ed;border-left:4px solid #ea580c;padding:10px 14px;border-radius:4px;font-size:.82rem;line-height:1.8;margin-bottom:12px;"><strong>結果が出たあとに確定オッズで計算した検証です。</strong>予測ページに当日出した予測そのものではありません（当日のページは発売前・直前のオッズで穴馬を選ぶため、買い目が違うことがあります）。買い目の作り方と1点の金額は、上の回収率と同じです。</p><p style="margin-bottom:10px;line-height:1.9;">11/28（土）〜11/30（月）の46レース（新馬戦・障害を除く）のうち、波乱確率50%以上の<strong>2レース</strong>に参加。<br>的中 <strong>0件</strong> ／ 投資 3,600円 ／ 払戻 0円 ／ 回収率 <strong class="miss">0.0%</strong>（赤字）<br><span style="font-size:.78rem;color:#64748b;">1点300円・三連複・軸1頭 × 中穴2頭 × 穴3頭の6点</span></p><details><summary style="cursor:pointer;font-size:.88rem;color:#2563eb;">レースごとの買い目と結果を見る（2レース）</summary><div class="table-wrap" style="margin-top:8px;"><table><thead><tr><th>レース</th><th>波乱確率</th><th>買い目</th><th>結果（三連複）</th></tr></thead><tbody><tr><td>11/28（土）<br>京都 12R<br><span style="font-size:.75rem;color:#64748b;">3歳以上2勝クラス</span></td><td>53.5%</td><td>6点<br><span style="font-size:.75rem;color:#64748b;">2-9-16<br>2-16-18<br>2-8-16<br>2-9-10<br>2-10-18<br>2-8-10</span></td><td>2-5-13<br><span style="font-size:.75rem;color:#64748b;">2,340円</span><br><span class="miss">はずれ</span></td></tr><tr><td>11/29（日）<br>京都 12R<br><span style="font-size:.75rem;color:#64748b;">京阪杯</span></td><td>51.9%</td><td>6点<br><span style="font-size:.75rem;color:#64748b;">7-14-18<br>7-11-18<br>7-12-18<br>3-7-14<br>3-7-11<br>3-7-12</span></td><td>3-5-7<br><span style="font-size:.75rem;color:#64748b;">3,540円</span><br><span class="miss">はずれ</span></td></tr></tbody></table></div></details><!--/S:js-latest-weekend--></div>
+    </details>
+
+    <!-- ④ 実績（公開した予測） src/track_record.py → src/results_page.render_track_record -->
+    <section class="card rp-sec" id="record">
+      <h2 class="rp-h"><span class="rp-no rp-no-real">4</span>実績（公開した予測の答え合わせ）</h2>
+      <p>予測ページに<strong>レースの前に公開していた最後の買い目</strong>を残しておき、レースの後に払戻と突き合わせた成績です。後から買い目を直すことはできません（発走後のレースは書き換えない仕組みです）。毎週月曜の朝に更新します。</p>
+      <div id="js-track-record"><!--S:js-track-record--><div class="empty-state"><div class="empty-icon"><svg class="ico" viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="#0f766e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 21V4"/><path d="M6 4.5h11l-2.5 3.5L17 11.5H6"/></svg></div><p><strong>まだ記録はありません。</strong></p><p>2026年12月5日のレースから、予測ページに公開していた最後の買い目（発走前のもの）を残し、レースの結果が出たら突き合わせてここに載せます。</p></div><div class="progress"><div class="progress-head"><svg class="ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#0f766e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><span>記録した週末 <strong>0</strong> / 13週（約3か月）</span></div><div class="progress-bar"><div style="width:0%"></div></div><p class="note">実際にお金を賭けるかどうかは、この記録が3か月たまってから考えます（それまでは買わずに記録だけ）。</p></div><!--/S:js-track-record--></div>
+    </section>
 
     <!-- 関連ページへの誘導 -->
     <div style="margin-bottom:24px;padding:20px;background:linear-gradient(135deg,#f0f4ff,#f8f9fc);border-radius:12px;border:1px solid var(--border);">
-      <div style="font-size:.85rem;font-weight:bold;color:var(--primary);margin-bottom:12px;">バックテスト成績を見たら次はこちら</div>
+      <div style="font-size:.85rem;font-weight:bold;color:var(--primary);margin-bottom:12px;">成績を見たら次はこちら</div>
       <div style="display:flex;gap:12px;flex-wrap:wrap;">
         <a href="prediction.html" style="flex:1;min-width:180px;display:block;background:#fff;border:2px solid var(--primary);border-radius:8px;padding:12px 16px;text-decoration:none;color:inherit;">
           <div style="font-size:.75rem;color:var(--primary);font-weight:bold;margin-bottom:3px;">木曜夜から公開</div>
@@ -114,7 +132,7 @@
 
     <!-- バックテスト条件 -->
     <details class="card fold">
-      <summary class="section-title">バックテスト条件（買い方・期間・基準）</summary>
+      <summary class="section-title">買い方と条件（検証・実績で共通）</summary>
       <table style="font-size:.9rem;" id="js-conditions-table">
         <tbody>
           <tr><td><strong>対象レース</strong></td><td>JRAレース全般（新馬戦・障害除く）</td></tr>
@@ -157,86 +175,7 @@
 <script src="js/sheet.js"></script>
 <button id="back-to-top" aria-label="ページトップへ">&#8679;</button>
 
-<script>
-fetch('data/stats.json')
-  .then(r => r.json())
-  .then(d => {
-    document.getElementById('js-roi').textContent      = d.backtest_roi.toFixed(1) + '%';
-    document.getElementById('js-auc').textContent      = d.model_auc.toFixed(3);
-    document.getElementById('js-hit-rate').textContent = d.hit_rate.toFixed(1) + '%';
-    document.getElementById('js-drawdown').textContent = d.max_drawdown.toFixed(1) + '%';
-    document.getElementById('js-threshold').textContent= '波乱確率 ' + Math.round(d.best_threshold * 100) + '% 以上のレースのみ参加';
-    document.getElementById('js-data-range').textContent   = d.data_range   || '—';
-    document.getElementById('js-train-period').textContent = d.train_period || '—';
-    document.getElementById('js-test-period').textContent  = d.test_period  || '—';
-    // 成績の集計範囲と、収集できていない月を明示する
-    const scope = document.getElementById('js-eval-scope');
-    if (scope) {
-      scope.textContent = `学習に使っていない期間（${d.train_end_date}以降）の${(d.eval_races || 0).toLocaleString()}レースで集計`;
-    }
-    const gap = document.getElementById('js-data-gap');
-    if (gap && d.missing_months && d.missing_months.length) {
-      gap.style.display = '';
-      gap.textContent = `※ ${d.missing_months.join('・')} は未収集のため集計に含まれていません。`;
-    }
-    window.__trainEnd = d.train_end_date;
-  })
-  .catch(() => {});
 
-fetch('data/monthly_results.json')
-  .then(r => r.json())
-  .then(data => {
-    const trainEnd = window.__trainEnd || '';
-    let notice = '';
-    if (data.length > 0) {
-      notice = `<p style="font-size:.82rem;color:#64748b;margin-bottom:10px;">
-        ※ 掲載しているのは、モデルが学習に使っていない期間${trainEnd ? `（${trainEnd}以降）` : ''}の成績です。
-      </p>`;
-    }
-    let html = notice + '<table><thead><tr>'
-      + '<th>年月</th><th>参加レース数</th><th>的中数</th><th class="col-money">投資額</th><th class="col-money">払戻額</th><th>回収率</th>'
-      + '</tr></thead><tbody>';
-    [...data].reverse().forEach(r => {
-      const roiPct = (r.roi * 100).toFixed(1);
-      const roiClass = r.roi >= 1 ? 'hit' : 'miss';
-      const nHit = r.n_hit != null ? r.n_hit + '件' : '—';
-      html += `<tr>
-        <td>${r.year_month}</td>
-        <td>${r.n_races}件</td>
-        <td>${nHit}</td>
-        <td class="col-money">${r.total_bet.toLocaleString()}円</td>
-        <td class="col-money">${r.total_payout.toLocaleString()}円</td>
-        <td class="${roiClass}">${roiPct}%</td>
-      </tr>`;
-    });
-    html += '</tbody></table>';
-    document.getElementById('js-monthly-table').innerHTML = html;
-  })
-  .catch(() => {});
-
-fetch('data/monthly_results_all.json')
-  .then(r => r.json())
-  .then(data => {
-    if (!data.length) return;
-    let html = '<table><thead><tr>'
-      + '<th>年月</th><th>参加レース数</th><th>的中数</th><th class="col-money">投資額</th><th class="col-money">払戻額</th><th>回収率</th>'
-      + '</tr></thead><tbody>';
-    [...data].reverse().forEach(r => {
-      const roiPct = (r.roi * 100).toFixed(1);
-      const roiClass = r.roi >= 1 ? 'hit' : 'miss';
-      const nHit = r.n_hit != null ? r.n_hit + '件' : '—';
-      html += `<tr><td>${r.year_month}</td><td>${r.n_races}件</td><td>${nHit}</td>`
-        + `<td class="col-money">${r.total_bet.toLocaleString()}円</td><td class="col-money">${r.total_payout.toLocaleString()}円</td>`
-        + `<td class="${roiClass}">${roiPct}%</td></tr>`;
-    });
-    html += '</tbody></table>';
-    document.getElementById('js-monthly-all-table').innerHTML = html;
-  })
-  .catch(() => {
-    document.getElementById('js-monthly-all-table').innerHTML =
-      '<p style="text-align:center;color:#999;padding:20px;">バックテスト実施後に公開予定です。</p>';
-  });
-</script>
 
 
 <script>
