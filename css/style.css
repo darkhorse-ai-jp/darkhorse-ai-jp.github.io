@@ -1394,3 +1394,26 @@ main:has(> .home-hero) { padding-top: 0; margin-top: 0; }
 .chips-names { flex-direction: column; align-items: flex-start; gap: 3px; }
 .chip-row { display: flex; flex-wrap: wrap; align-items: center; gap: 3px; }
 .chip-lb { font-size: .64rem; color: var(--sub); width: 24px; flex: none; }
+.hh-board-label { font-size: .8rem; font-weight: bold; color: #e2e8f0; margin: 14px 0 6px; letter-spacing: .02em; }
+.br-sp { display: none; } @media (max-width: 520px) { .br-sp { display: inline; } }
+
+/* ===== ブランド（2026-12-05：ロゴのマーク・ヘッダーの地・トップの背景） ===== */
+header { background: #0b1f36; box-shadow: none; border-bottom: 1px solid rgba(125, 211, 252, .14); }
+.logo { display: inline-flex; align-items: center; gap: 8px; }
+.logo-mark { width: 32px; height: 32px; flex: none; }
+/* 背景の絵は見出しの範囲だけ（表の手前で無地の濃紺へ溶かす）。文字のある左は濃紺を重ねて読みやすく */
+.home-hero { position: relative; background: #0b1f36 url(../images/brand/hero1b_800.webp) no-repeat right top / 100% auto; }
+.home-hero::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 420px; pointer-events: none;
+  background: linear-gradient(180deg, rgba(11,31,54,.55) 0%, rgba(11,31,54,.8) 45%, #0b1f36 100%); }
+.home-hero > .container { position: relative; }
+@media (min-width: 900px) {
+  .home-hero { background-image: url(../images/brand/hero1b.webp); background-size: 1100px auto; }
+  .home-hero::before { height: 640px; background: linear-gradient(90deg, rgba(11,31,54,.92) 0%, rgba(11,31,54,.7) 45%, rgba(11,31,54,.35) 75%, rgba(11,31,54,.6) 100%),
+    linear-gradient(180deg, transparent 55%, #0b1f36 100%); }
+}
+.hh-honest { font-size: .74rem; color: #94a3b8; margin-top: 6px; line-height: 1.6; border-left: 2px solid rgba(125,211,252,.5); padding-left: 8px; }
+.logo { gap: 0; }
+.logo-mark { margin-right: 9px; }
+.logo span { margin-left: .28em; }
+.chip-row { position: relative; padding-left: 28px; }
+.chip-lb { position: absolute; left: 0; top: 4px; }
