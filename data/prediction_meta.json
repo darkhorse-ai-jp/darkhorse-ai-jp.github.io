@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04 18:30",
+  "generated_at": "2026-12-04 19:35",
   "target_dates": [
     "2026-12-05",
     "2026-12-06"
@@ -9,29 +9,32 @@
     "2026-12-05": {
       "total": 36,
       "excluded": 4,
-      "below_threshold": 24,
-      "listed": 8,
+      "below_threshold": 26,
+      "listed": 6,
       "pending": 0,
       "failed": 0,
       "cut_by_top": 0,
-      "generated_at": "2026-12-04 18:30"
+      "listed_before_numbers": 0,
+      "generated_at": "2026-12-04 19:35"
     },
     "2026-12-06": {
       "total": 36,
       "excluded": 6,
-      "below_threshold": 1,
-      "listed": 0,
-      "pending": 29,
+      "below_threshold": 23,
+      "listed": 7,
+      "pending": 0,
       "failed": 0,
       "cut_by_top": 0,
-      "generated_at": "2026-12-04 18:30"
+      "listed_before_numbers": 7,
+      "generated_at": "2026-12-04 19:35"
     }
   },
   "total": 72,
   "excluded": 10,
-  "below_threshold": 25,
-  "listed": 8,
-  "pending": 29,
+  "below_threshold": 49,
+  "listed": 13,
+  "pending": 0,
   "failed": 0,
-  "cut_by_top": 0
+  "cut_by_top": 0,
+  "listed_before_numbers": 7
 }

@@ -11,7 +11,7 @@
   "n_no_ticket": 0,
   "n_participated": 3,
   "n_hit": 0,
-  "total_bet": 2700,
+  "total_bet": 5400,
   "total_payout": 0,
   "roi": 0.0,
   "races": [
@@ -22,14 +22,17 @@
       "race_number": 11,
       "race_name": "キャピタルS",
       "prob": 51.0,
-      "n_points": 3,
+      "n_points": 6,
       "tickets": [
-        "4-10-15",
-        "4-14-15",
-        "4-5-15"
+        "4-7-16",
+        "4-10-16",
+        "2-4-16",
+        "3-4-7",
+        "3-4-10",
+        "2-3-4"
       ],
       "hit": false,
-      "bet": 900,
+      "bet": 1800,
       "payout": 0,
       "result": [
         {
@@ -45,14 +48,17 @@
       "race_number": 12,
       "race_name": "京阪杯",
       "prob": 60.8,
-      "n_points": 3,
+      "n_points": 6,
       "tickets": [
-        "5-7-14",
-        "5-7-11",
-        "5-7-15"
+        "7-14-18",
+        "7-12-18",
+        "7-11-18",
+        "3-7-14",
+        "3-7-12",
+        "3-7-11"
       ],
       "hit": false,
-      "bet": 900,
+      "bet": 1800,
       "payout": 0,
       "result": [
         {
@@ -68,14 +74,17 @@
       "race_number": 7,
       "race_name": "3歳以上1勝クラス",
       "prob": 53.2,
-      "n_points": 3,
+      "n_points": 6,
       "tickets": [
-        "4-11-14",
-        "9-11-14",
-        "3-11-14"
+        "4-6-14",
+        "6-9-14",
+        "3-6-14",
+        "4-5-14",
+        "5-9-14",
+        "3-5-14"
       ],
       "hit": false,
-      "bet": 900,
+      "bet": 1800,
       "payout": 0,
       "result": [
         {
