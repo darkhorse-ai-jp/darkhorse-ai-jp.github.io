@@ -1,114 +1,114 @@
 [
   {
     "year_month": "2025-10",
-    "total_bet": 18000,
-    "total_payout": 49620,
-    "n_races": 10,
-    "n_hit": 3,
-    "roi": 2.756666666666667
+    "total_bet": 19800,
+    "total_payout": 32640,
+    "n_races": 11,
+    "n_hit": 2,
+    "roi": 1.6484848484848484
   },
   {
     "year_month": "2025-11",
-    "total_bet": 66600,
+    "total_bet": 59400,
     "total_payout": 31080,
-    "n_races": 37,
+    "n_races": 33,
     "n_hit": 1,
-    "roi": 0.4666666666666667
+    "roi": 0.5232323232323233
   },
   {
     "year_month": "2025-12",
-    "total_bet": 30600,
+    "total_bet": 36000,
     "total_payout": 37080,
-    "n_races": 17,
+    "n_races": 20,
     "n_hit": 2,
-    "roi": 1.2117647058823529
+    "roi": 1.03
   },
   {
     "year_month": "2026-01",
-    "total_bet": 59400,
-    "total_payout": 27060,
-    "n_races": 33,
-    "n_hit": 2,
-    "roi": 0.45555555555555555
+    "total_bet": 52200,
+    "total_payout": 41130,
+    "n_races": 29,
+    "n_hit": 3,
+    "roi": 0.7879310344827586
   },
   {
     "year_month": "2026-02",
-    "total_bet": 72000,
-    "total_payout": 110220,
-    "n_races": 40,
+    "total_bet": 70200,
+    "total_payout": 117210,
+    "n_races": 39,
     "n_hit": 4,
-    "roi": 1.5308333333333333
+    "roi": 1.6696581196581197
   },
   {
     "year_month": "2026-03",
-    "total_bet": 55800,
-    "total_payout": 59880,
-    "n_races": 31,
-    "n_hit": 3,
-    "roi": 1.0731182795698924
+    "total_bet": 48600,
+    "total_payout": 51090,
+    "n_races": 27,
+    "n_hit": 2,
+    "roi": 1.0512345679012345
   },
   {
     "year_month": "2026-04",
-    "total_bet": 55800,
-    "total_payout": 54330,
-    "n_races": 31,
-    "n_hit": 2,
-    "roi": 0.9736559139784946
+    "total_bet": 50400,
+    "total_payout": 94620,
+    "n_races": 28,
+    "n_hit": 4,
+    "roi": 1.8773809523809524
   },
   {
     "year_month": "2026-05",
-    "total_bet": 48600,
-    "total_payout": 97290,
-    "n_races": 27,
-    "n_hit": 5,
-    "roi": 2.001851851851852
+    "total_bet": 45000,
+    "total_payout": 71670,
+    "n_races": 25,
+    "n_hit": 4,
+    "roi": 1.5926666666666667
   },
   {
     "year_month": "2026-06",
-    "total_bet": 41400,
-    "total_payout": 0,
-    "n_races": 23,
-    "n_hit": 0,
-    "roi": 0.0
+    "total_bet": 37800,
+    "total_payout": 22050,
+    "n_races": 21,
+    "n_hit": 1,
+    "roi": 0.5833333333333334
   },
   {
     "year_month": "2026-07",
-    "total_bet": 41400,
+    "total_bet": 45000,
     "total_payout": 48390,
-    "n_races": 23,
+    "n_races": 25,
     "n_hit": 2,
-    "roi": 1.1688405797101449
+    "roi": 1.0753333333333333
   },
   {
     "year_month": "2026-08",
-    "total_bet": 50400,
+    "total_bet": 45000,
     "total_payout": 30060,
-    "n_races": 28,
+    "n_races": 25,
     "n_hit": 1,
-    "roi": 0.5964285714285714
+    "roi": 0.668
   },
   {
     "year_month": "2026-09",
-    "total_bet": 57600,
-    "total_payout": 55890,
-    "n_races": 32,
-    "n_hit": 3,
-    "roi": 0.9703125
+    "total_bet": 48600,
+    "total_payout": 55860,
+    "n_races": 27,
+    "n_hit": 4,
+    "roi": 1.1493827160493828
   },
   {
     "year_month": "2026-10",
-    "total_bet": 66600,
-    "total_payout": 47190,
-    "n_races": 37,
-    "n_hit": 2,
-    "roi": 0.7085585585585585
+    "total_bet": 46800,
+    "total_payout": 18630,
+    "n_races": 26,
+    "n_hit": 1,
+    "roi": 0.39807692307692305
   },
   {
     "year_month": "2026-11",
-    "total_bet": 77400,
-    "total_payout": 70890,
-    "n_races": 43,
-    "n_hit": 3,
-    "roi": 0.915891472868217
+    "total_bet": 70200,
+    "total_payout": 55860,
+    "n_races": 39,
+    "n_hit": 2,
+    "roi": 0.7957264957264957
   }
 ]

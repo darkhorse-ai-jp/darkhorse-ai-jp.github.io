@@ -3,15 +3,15 @@
   "upset_rate": 31.8,
   "eval_races": 3385,
   "train_end_date": "2025-10-18",
-  "model_auc": 0.7155,
-  "backtest_roi": 96.9,
-  "hit_rate": 8.0,
-  "max_drawdown": 14.9,
+  "model_auc": 0.7175,
+  "backtest_roi": 104.8,
+  "hit_rate": 8.8,
+  "max_drawdown": 13.1,
   "best_threshold": 0.5,
-  "participated_races": 412,
+  "participated_races": 375,
   "n_hit": 33,
-  "total_bet": 741600,
-  "total_payout": 718980,
+  "total_bet": 675000,
+  "total_payout": 707370,
   "train_period": "2022年01月〜2025年10月",
   "test_period": "2025年10月〜2026年11月",
   "data_range": "2022年01月〜2026年11月",
@@ -21,60 +21,64 @@
   ],
   "updated_at": "2026-12-04",
   "threshold_decided_on": "2026-12-03",
-  "all_period_roi": 87.9,
+  "all_period_roi": 87.2,
   "all_period_races": 14518,
   "feature_importance_upset": [
     [
       "head_count",
-      29.0
-    ],
-    [
-      "top1_win_odds",
-      17.8
+      30.2
     ],
     [
       "odds_variance",
-      15.1
+      14.7
+    ],
+    [
+      "top1_win_odds",
+      14.1
+    ],
+    [
+      "avg_last3_margin",
+      7.3
     ],
     [
       "top3_odds_gap",
-      8.8
+      6.8
     ],
     [
       "avg_trainer_win_rate",
-      7.8
-    ],
-    [
-      "avg_horse_recent_avg",
-      6.2
+      6.6
     ],
     [
       "avg_jockey_win_rate",
-      5.5
+      5.4
     ],
     [
-      "fav_consistency",
-      4.4
+      "fav1_last_margin",
+      5.4
+    ],
+    [
+      "fav2_last_margin",
+      4.9
     ],
     [
       "distance",
-      2.4
+      1.9
     ],
     [
       "race_month",
-      2.3
+      1.8
     ],
     [
       "surface_enc",
-      0.4
-    ],
-    [
-      "direction_enc",
       0.3
     ],
     [
       "track_cond_enc",
-      0.0
+      0.3
+    ],
+    [
+      "direction_enc",
+      0.2
     ]
   ],
   "feature_importance_horse": [
@@ -99,12 +103,12 @@
       0.8
     ]
   ],
-  "hit_payout_median_per100": 7160,
+  "hit_payout_median_per100": 6710,
   "roi_ci90": [
-    70.2,
-    126.3
+    74.0,
+    135.4
   ],
-  "roi_without_top": 91.7,
+  "roi_without_top": 99.0,
   "since_decision": {
     "decided_on": "2026-12-03",
     "n_races": 0,
@@ -112,5 +116,23 @@
     "total_bet": 0,
     "total_payout": 0,
     "roi": null
-  }
+  },
+  "roi_halves": [
+    {
+      "label": "前半",
+      "from": "2025-10-19",
+      "to": "2026-04-26",
+      "n": 187,
+      "hits": 18,
+      "roi": 120.3
+    },
+    {
+      "label": "後半",
+      "from": "2026-05-02",
+      "to": "2026-11-29",
+      "n": 188,
+      "hits": 15,
+      "roi": 89.4
+    }
+  ]
 }
