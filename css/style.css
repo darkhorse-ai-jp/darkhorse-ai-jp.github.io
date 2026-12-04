@@ -1141,3 +1141,43 @@ body.menu-open { overflow: hidden; }
 @media (max-width: 600px) {
   #js-conditions-table td { padding: 9px 8px; }
 }
+/* ===== シート（下から出るポップアップ）。予測・成績のページで使う（2026-12-04） ===== */
+[hidden] { display: none !important; }
+.sheet { position: fixed; inset: 0; background: rgba(15,23,42,.55); z-index: 1000; display: flex; align-items: flex-end; justify-content: center; }
+.sheet-box { background: #fff; width: 100%; max-width: 760px; max-height: 85vh; overflow-y: auto; border-radius: 14px 14px 0 0; padding: 14px 14px 20px; }
+@media (min-width: 700px) { .sheet { align-items: center; } .sheet-box { border-radius: 14px; } }
+.sheet-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; position: sticky; top: -14px; background: #fff; padding: 4px 0 8px; z-index: 1; }
+.sheet-head .sheet-close { border: 0; background: #f1f5f9; border-radius: 50%; width: 32px; height: 32px; font-size: 1rem; cursor: pointer; flex-shrink: 0; }
+.sheet-note { font-size: .8rem; color: #475569; line-height: 1.8; margin: 4px 0 10px; }
+.sheet-actions { display: flex; gap: 10px; justify-content: flex-end; margin-top: 14px; }
+.sheet-reset { background: #fff; border: 1px solid #cbd5e1; color: #475569; border-radius: 18px; padding: 8px 14px; cursor: pointer; }
+.sheet-done { background: var(--primary); color: #fff; border: 0; border-radius: 18px; padding: 8px 16px; font-weight: bold; cursor: pointer; }
+body.sheet-open { overflow: hidden; }
+
+.info-links { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 6px; }
+.info-link { background: #f0f4f8; border: 1px solid #dbe4ee; color: var(--primary); border-radius: 14px; padding: 4px 10px; font-size: .78rem; cursor: pointer; }
+
+/* ===== 成績ページの最初の箱（2026-12-04 作り替え） ===== */
+.roi-summary { background: #fff; border: 2px solid var(--primary); border-radius: 12px; padding: 16px 18px; margin-bottom: 12px; }
+.roi-head { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.roi-head .stat-value { font-size: 2.2rem; font-weight: bold; color: var(--primary); line-height: 1.1; }
+.roi-head-label { font-size: .85rem; color: var(--muted); }
+.roi-verdict { color: #b45309; font-weight: bold; font-size: .9rem; margin: 6px 0; }
+.roi-facts { font-size: .88rem; margin: 4px 0; }
+.roi-scope { font-size: .76rem; color: var(--muted); margin: 6px 0 10px; line-height: 1.7; }
+.mini-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 20px; }
+.mini-stats > div { background: #f8fafc; border: 1px solid var(--border); border-radius: 10px; padding: 8px 10px; text-align: center; }
+.mini-stats .stat-value { font-size: 1.15rem; font-weight: bold; color: var(--text); }
+.mini-label { font-size: .7rem; color: var(--muted); }
+/* 折りたたむカード（参考の表・条件） */
+details.fold > summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; margin-bottom: 0; }
+details.fold > summary::-webkit-details-marker { display: none; }
+details.fold > summary::after { content: "▸ 開く"; font-size: .78rem; color: var(--muted); font-weight: normal; white-space: nowrap; flex-shrink: 0; margin-left: 8px; }
+details.fold[open] > summary::after { content: "▾ 閉じる"; }
+details.fold[open] > summary { margin-bottom: 12px; }
+
+/* ===== トップ（2026-12-04 作り替え） ===== */
+.hero-roi-note { font-size: .8rem; color: #fcd9a8; margin: 6px 0 4px; }
+.hero-roi-note a { color: #fff; text-decoration: underline; margin-left: 4px; }
+.quick-links { display: flex; flex-wrap: wrap; gap: 8px 16px; justify-content: center; margin: 14px 0 4px; font-size: .88rem; }
+.quick-links a { color: var(--primary); font-weight: bold; text-decoration: none; }

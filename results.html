@@ -53,43 +53,24 @@
       <p style="color:var(--muted);font-size:.9rem;">予測精度を透明性高く公開しています</p>
     </div>
 
-    <!-- 訂正（2026-12-03） -->
-    <div class="correction-notice" style="background:#fff7ed;border-left:4px solid #ea580c;padding:12px 16px;border-radius:4px;margin-bottom:20px;font-size:.85rem;line-height:1.8;">
-      <strong>訂正（2026年12月3日）</strong><br>
-      以前このページに載せていた回収率（100%を超える値）は、バックテストの計算の誤りで実際より高く出ていました。買っていない組み合わせ（軸1頭と穴2頭で決まった場合など）も的中に数えていたこと、払戻を1点300円の金額に合わせていなかったことが原因です。今は実際の買い目（今の買い方なら「軸-中穴-穴」の6点）どおりに計算し直した値を載せています。
-    </div>
-
-    <!-- バックテスト サマリー -->
-    <div class="card-grid">
-      <div class="stat-card">
+    <!-- いちばん大事な数字（回収率・赤字・ばらつき・件数）を最初に。長い説明はシートへ（2026-12-04 作り替え） -->
+    <div class="roi-summary">
+      <div class="roi-head">
         <div class="stat-value" id="js-roi"><!--S:js-roi-->96.9%<!--/S:js-roi--></div>
-        <div class="stat-label">バックテスト回収率<br><span style="font-size:.72rem;color:#b45309;"><span id="js-roi-verdict"><!--S:js-roi-verdict-->回収率96.9%は100%を下回っており、赤字です（買った額より払戻が少ない）<!--/S:js-roi-verdict--></span></span></div>
+        <div class="roi-head-label">バックテスト回収率</div>
       </div>
-      <div class="stat-card">
-        <div class="stat-value" id="js-auc"><!--S:js-auc-->0.716<!--/S:js-auc--></div>
-        <div class="stat-label">モデル精度（AUC-ROC）</div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-value" id="js-hit-rate"><!--S:js-hit-rate-->8.0%<!--/S:js-hit-rate--></div>
-        <div class="stat-label">的中率</div>
-      </div>
-      <div class="stat-card">
-        <div class="stat-value" id="js-drawdown"><!--S:js-drawdown-->14.9%<!--/S:js-drawdown--></div>
-        <div class="stat-label">最大ドローダウン</div>
+      <p class="roi-verdict"><span id="js-roi-verdict"><!--S:js-roi-verdict-->回収率96.9%は100%を下回っており、赤字です（買った額より払戻が少ない）<!--/S:js-roi-verdict--></span></p>
+      <p class="roi-facts" id="js-roi-summary"><!--S:js-roi-summary-->ばらつきの範囲 <strong>70.2〜126.3%</strong>・412レースに参加・的中33回<!--/S:js-roi-summary--></p>
+      <p class="roi-scope"><span id="js-eval-scope"><!--S:js-eval-scope-->学習に使っていない期間（2025-10-18以降）の3,385レースで集計。2023-08・2023-09 は未収集のため含みません<!--/S:js-eval-scope--></span> <span id="js-data-gap" style="display:none;color:#b45309;"></span><br>過去データでの検証で、将来の成績を保証するものではありません。</p>
+      <div class="info-links">
+        <button type="button" class="info-link" data-sheet="sheet-roi">ⓘ この数字の読み方</button>
+        <button type="button" class="info-link" data-sheet="sheet-correction">訂正（2026年12月3日）</button>
       </div>
     </div>
-
-    <!-- 回収率の読み方（src/build_static_pages.render_roi_detail） -->
-    <div style="background:#f8fafc;border:1px solid #cbd5e1;border-radius:10px;padding:14px 18px;margin-bottom:20px;font-size:.85rem;">
-      <div style="font-weight:bold;margin-bottom:6px;">この回収率の読み方</div>
-      <div id="js-roi-detail"><!--S:js-roi-detail--><ul style="margin:0 0 0 18px;line-height:1.9;"><li><strong>ばらつきの範囲（90%）：70.2〜126.3%</strong>。参加したレースを選び直して計算し直すと、回収率はこの範囲で揺れます。的中が少ないため、範囲が広くなっています。</li><li><strong>いちばん大きい払戻1件を除くと：91.7%</strong>。1回の大当たりにどれだけ頼っているかの目安です。</li><li><strong>比べる目安：約75%</strong>。JRAの三連複は売上の約25%を差し引いて払い戻すので、何も考えずに買ったときの平均の回収率はこのくらいです。</li><li><strong>基準を決めた後の成績：</strong>まだありません（2026年12月3日より後のレースの結果が入りしだい載せます）。新しく1,000レースたまったら、そのレースだけで基準を見直します（いま 0 / 1,000）。</li></ul><!--/S:js-roi-detail--></div>
-    </div>
-
-    <!-- 注意書き -->
-    <div style="background:#e8f4fd;border-left:4px solid #2980b9;padding:12px 16px;border-radius:4px;margin-bottom:24px;font-size:.85rem;">
-      📌 バックテストは過去データによる検証結果です。将来の成績を保証するものではありません。<br>
-      <span id="js-eval-scope"><!--S:js-eval-scope-->学習に使っていない期間（2025-10-18以降）の3,385レースで集計。2023-08・2023-09 は未収集のため含みません<!--/S:js-eval-scope--></span>
-      <span id="js-data-gap" style="display:none;color:#b45309;"></span>
+    <div class="mini-stats">
+      <div><div class="mini-label">的中率</div><div class="stat-value" id="js-hit-rate"><!--S:js-hit-rate-->8.0%<!--/S:js-hit-rate--></div></div>
+      <div><div class="mini-label">最大ドローダウン</div><div class="stat-value" id="js-drawdown"><!--S:js-drawdown-->14.9%<!--/S:js-drawdown--></div></div>
+      <div><div class="mini-label">AIの精度（AUC）</div><div class="stat-value" id="js-auc"><!--S:js-auc-->0.716<!--/S:js-auc--></div></div>
     </div>
 
     <!-- 直近の週末の検証（src/latest_weekend.py → build_static_pages.render_latest_weekend） -->
@@ -104,15 +85,15 @@
       <div class="table-wrap" id="js-monthly-table"><!--S:js-monthly-table--><p style="font-size:.82rem;color:#64748b;margin-bottom:10px;">※ 掲載しているのは、モデルが学習に使っていない期間（2025-10-18以降）の成績です。</p><table><thead><tr><th>年月</th><th>参加レース数</th><th>的中数</th><th class="col-money">投資額</th><th class="col-money">払戻額</th><th>回収率</th></tr></thead><tbody><tr><td>2026-11</td><td>43件</td><td>3件</td><td class="col-money">77,400円</td><td class="col-money">70,890円</td><td class="miss">91.6%</td></tr><tr><td>2026-10</td><td>37件</td><td>2件</td><td class="col-money">66,600円</td><td class="col-money">47,190円</td><td class="miss">70.9%</td></tr><tr><td>2026-09</td><td>32件</td><td>3件</td><td class="col-money">57,600円</td><td class="col-money">55,890円</td><td class="miss">97.0%</td></tr><tr><td>2026-08</td><td>28件</td><td>1件</td><td class="col-money">50,400円</td><td class="col-money">30,060円</td><td class="miss">59.6%</td></tr><tr><td>2026-07</td><td>23件</td><td>2件</td><td class="col-money">41,400円</td><td class="col-money">48,390円</td><td class="hit">116.9%</td></tr><tr><td>2026-06</td><td>23件</td><td>0件</td><td class="col-money">41,400円</td><td class="col-money">0円</td><td class="miss">0.0%</td></tr><tr><td>2026-05</td><td>27件</td><td>5件</td><td class="col-money">48,600円</td><td class="col-money">97,290円</td><td class="hit">200.2%</td></tr><tr><td>2026-04</td><td>31件</td><td>2件</td><td class="col-money">55,800円</td><td class="col-money">54,330円</td><td class="miss">97.4%</td></tr><tr><td>2026-03</td><td>31件</td><td>3件</td><td class="col-money">55,800円</td><td class="col-money">59,880円</td><td class="hit">107.3%</td></tr><tr><td>2026-02</td><td>40件</td><td>4件</td><td class="col-money">72,000円</td><td class="col-money">110,220円</td><td class="hit">153.1%</td></tr><tr><td>2026-01</td><td>33件</td><td>2件</td><td class="col-money">59,400円</td><td class="col-money">27,060円</td><td class="miss">45.6%</td></tr><tr><td>2025-12</td><td>17件</td><td>2件</td><td class="col-money">30,600円</td><td class="col-money">37,080円</td><td class="hit">121.2%</td></tr><tr><td>2025-11</td><td>37件</td><td>1件</td><td class="col-money">66,600円</td><td class="col-money">31,080円</td><td class="miss">46.7%</td></tr><tr><td>2025-10</td><td>10件</td><td>3件</td><td class="col-money">18,000円</td><td class="col-money">49,620円</td><td class="hit">275.7%</td></tr></tbody></table><!--/S:js-monthly-table--></div>
     </div>
 
-    <div class="card">
-      <div class="section-title">月次回収率（参考・学習期間を含む全期間）</div>
+    <details class="card fold">
+      <summary class="section-title">月次回収率（参考・学習期間を含む全期間）</summary>
       <p style="font-size:.82rem;color:#64748b;margin-bottom:10px;">
         こちらは<strong>モデルが学習に使った期間も含めた</strong>全期間の推移です。
         学習済みのレースに対する予測が混ざるため、上の表より成績の読み方に注意が必要です。
         長期の傾向を見る参考としてのみ掲載しています。
       </p>
       <div class="table-wrap" id="js-monthly-all-table"><!--S:js-monthly-all-table--><p style="font-size:.82rem;color:#64748b;margin-bottom:10px;">※ 学習に使った期間を含む参考値です（学習済みのレースへの予測が混ざります）。</p><table><thead><tr><th>年月</th><th>参加レース数</th><th>的中数</th><th class="col-money">投資額</th><th class="col-money">払戻額</th><th>回収率</th></tr></thead><tbody><tr><td>2026-11</td><td>43件</td><td>3件</td><td class="col-money">77,400円</td><td class="col-money">70,890円</td><td class="miss">91.6%</td></tr><tr><td>2026-10</td><td>37件</td><td>2件</td><td class="col-money">66,600円</td><td class="col-money">47,190円</td><td class="miss">70.9%</td></tr><tr><td>2026-09</td><td>32件</td><td>3件</td><td class="col-money">57,600円</td><td class="col-money">55,890円</td><td class="miss">97.0%</td></tr><tr><td>2026-08</td><td>28件</td><td>1件</td><td class="col-money">50,400円</td><td class="col-money">30,060円</td><td class="miss">59.6%</td></tr><tr><td>2026-07</td><td>23件</td><td>2件</td><td class="col-money">41,400円</td><td class="col-money">48,390円</td><td class="hit">116.9%</td></tr><tr><td>2026-06</td><td>23件</td><td>0件</td><td class="col-money">41,400円</td><td class="col-money">0円</td><td class="miss">0.0%</td></tr><tr><td>2026-05</td><td>27件</td><td>5件</td><td class="col-money">48,600円</td><td class="col-money">97,290円</td><td class="hit">200.2%</td></tr><tr><td>2026-04</td><td>31件</td><td>2件</td><td class="col-money">55,800円</td><td class="col-money">54,330円</td><td class="miss">97.4%</td></tr><tr><td>2026-03</td><td>31件</td><td>3件</td><td class="col-money">55,800円</td><td class="col-money">59,880円</td><td class="hit">107.3%</td></tr><tr><td>2026-02</td><td>40件</td><td>4件</td><td class="col-money">72,000円</td><td class="col-money">110,220円</td><td class="hit">153.1%</td></tr><tr><td>2026-01</td><td>33件</td><td>2件</td><td class="col-money">59,400円</td><td class="col-money">27,060円</td><td class="miss">45.6%</td></tr><tr><td>2025-12</td><td>17件</td><td>2件</td><td class="col-money">30,600円</td><td class="col-money">37,080円</td><td class="hit">121.2%</td></tr><tr><td>2025-11</td><td>37件</td><td>1件</td><td class="col-money">66,600円</td><td class="col-money">31,080円</td><td class="miss">46.7%</td></tr><tr><td>2025-10</td><td>27件</td><td>4件</td><td class="col-money">48,600円</td><td class="col-money">72,000円</td><td class="hit">148.1%</td></tr><tr><td>2025-09</td><td>17件</td><td>0件</td><td class="col-money">30,600円</td><td class="col-money">0円</td><td class="miss">0.0%</td></tr><tr><td>2025-08</td><td>29件</td><td>2件</td><td class="col-money">52,200円</td><td class="col-money">23,700円</td><td class="miss">45.4%</td></tr><tr><td>2025-07</td><td>28件</td><td>5件</td><td class="col-money">50,400円</td><td class="col-money">106,860円</td><td class="hit">212.0%</td></tr><tr><td>2025-06</td><td>31件</td><td>3件</td><td class="col-money">55,800円</td><td class="col-money">63,720円</td><td class="hit">114.2%</td></tr><tr><td>2025-05</td><td>44件</td><td>3件</td><td class="col-money">79,200円</td><td class="col-money">95,550円</td><td class="hit">120.6%</td></tr><tr><td>2025-04</td><td>29件</td><td>0件</td><td class="col-money">52,200円</td><td class="col-money">0円</td><td class="miss">0.0%</td></tr><tr><td>2025-03</td><td>42件</td><td>1件</td><td class="col-money">75,600円</td><td class="col-money">17,460円</td><td class="miss">23.1%</td></tr><tr><td>2025-02</td><td>33件</td><td>4件</td><td class="col-money">59,400円</td><td class="col-money">146,100円</td><td class="hit">246.0%</td></tr><tr><td>2025-01</td><td>35件</td><td>2件</td><td class="col-money">63,000円</td><td class="col-money">21,930円</td><td class="miss">34.8%</td></tr><tr><td>2024-12</td><td>23件</td><td>2件</td><td class="col-money">41,400円</td><td class="col-money">58,380円</td><td class="hit">141.0%</td></tr><tr><td>2024-11</td><td>36件</td><td>4件</td><td class="col-money">64,800円</td><td class="col-money">73,020円</td><td class="hit">112.7%</td></tr><tr><td>2024-10</td><td>29件</td><td>1件</td><td class="col-money">52,200円</td><td class="col-money">21,060円</td><td class="miss">40.3%</td></tr><tr><td>2024-09</td><td>25件</td><td>3件</td><td class="col-money">45,000円</td><td class="col-money">41,130円</td><td class="miss">91.4%</td></tr><tr><td>2024-08</td><td>25件</td><td>5件</td><td class="col-money">45,000円</td><td class="col-money">132,690円</td><td class="hit">294.9%</td></tr><tr><td>2024-07</td><td>29件</td><td>1件</td><td class="col-money">52,200円</td><td class="col-money">36,660円</td><td class="miss">70.2%</td></tr><tr><td>2024-06</td><td>33件</td><td>2件</td><td class="col-money">59,400円</td><td class="col-money">34,740円</td><td class="miss">58.5%</td></tr><tr><td>2024-05</td><td>35件</td><td>2件</td><td class="col-money">63,000円</td><td class="col-money">56,280円</td><td class="miss">89.3%</td></tr><tr><td>2024-04</td><td>28件</td><td>1件</td><td class="col-money">50,400円</td><td class="col-money">43,650円</td><td class="miss">86.6%</td></tr><tr><td>2024-03</td><td>21件</td><td>2件</td><td class="col-money">37,800円</td><td class="col-money">38,550円</td><td class="hit">102.0%</td></tr><tr><td>2024-02</td><td>25件</td><td>1件</td><td class="col-money">45,000円</td><td class="col-money">14,640円</td><td class="miss">32.5%</td></tr><tr><td>2024-01</td><td>26件</td><td>0件</td><td class="col-money">46,800円</td><td class="col-money">0円</td><td class="miss">0.0%</td></tr><tr><td>2023-12</td><td>30件</td><td>2件</td><td class="col-money">54,000円</td><td class="col-money">43,290円</td><td class="miss">80.2%</td></tr><tr><td>2023-11</td><td>24件</td><td>2件</td><td class="col-money">43,200円</td><td class="col-money">32,370円</td><td class="miss">74.9%</td></tr><tr><td>2023-10</td><td>28件</td><td>1件</td><td class="col-money">50,400円</td><td class="col-money">19,050円</td><td class="miss">37.8%</td></tr><tr><td>2023-07</td><td>29件</td><td>4件</td><td class="col-money">52,200円</td><td class="col-money">101,670円</td><td class="hit">194.8%</td></tr><tr><td>2023-06</td><td>25件</td><td>1件</td><td class="col-money">45,000円</td><td class="col-money">39,870円</td><td class="miss">88.6%</td></tr><tr><td>2023-05</td><td>20件</td><td>1件</td><td class="col-money">36,000円</td><td class="col-money">15,690円</td><td class="miss">43.6%</td></tr><tr><td>2023-04</td><td>31件</td><td>3件</td><td class="col-money">55,800円</td><td class="col-money">62,100円</td><td class="hit">111.3%</td></tr><tr><td>2023-03</td><td>33件</td><td>1件</td><td class="col-money">59,400円</td><td class="col-money">33,270円</td><td class="miss">56.0%</td></tr><tr><td>2023-02</td><td>30件</td><td>0件</td><td class="col-money">54,000円</td><td class="col-money">0円</td><td class="miss">0.0%</td></tr><tr><td>2023-01</td><td>38件</td><td>4件</td><td class="col-money">68,400円</td><td class="col-money">62,070円</td><td class="miss">90.7%</td></tr><tr><td>2022-12</td><td>26件</td><td>1件</td><td class="col-money">46,800円</td><td class="col-money">16,500円</td><td class="miss">35.3%</td></tr><tr><td>2022-11</td><td>33件</td><td>1件</td><td class="col-money">59,400円</td><td class="col-money">14,670円</td><td class="miss">24.7%</td></tr><tr><td>2022-10</td><td>29件</td><td>2件</td><td class="col-money">52,200円</td><td class="col-money">52,500円</td><td class="hit">100.6%</td></tr><tr><td>2022-09</td><td>35件</td><td>2件</td><td class="col-money">63,000円</td><td class="col-money">38,220円</td><td class="miss">60.7%</td></tr><tr><td>2022-08</td><td>31件</td><td>3件</td><td class="col-money">55,800円</td><td class="col-money">42,750円</td><td class="miss">76.6%</td></tr><tr><td>2022-07</td><td>28件</td><td>3件</td><td class="col-money">50,400円</td><td class="col-money">82,650円</td><td class="hit">164.0%</td></tr><tr><td>2022-06</td><td>29件</td><td>0件</td><td class="col-money">52,200円</td><td class="col-money">0円</td><td class="miss">0.0%</td></tr><tr><td>2022-05</td><td>42件</td><td>4件</td><td class="col-money">75,600円</td><td class="col-money">126,120円</td><td class="hit">166.8%</td></tr><tr><td>2022-04</td><td>36件</td><td>1件</td><td class="col-money">64,800円</td><td class="col-money">11,160円</td><td class="miss">17.2%</td></tr><tr><td>2022-03</td><td>28件</td><td>1件</td><td class="col-money">50,400円</td><td class="col-money">20,370円</td><td class="miss">40.4%</td></tr><tr><td>2022-02</td><td>29件</td><td>3件</td><td class="col-money">52,200円</td><td class="col-money">74,910円</td><td class="hit">143.5%</td></tr><tr><td>2022-01</td><td>26件</td><td>3件</td><td class="col-money">46,800円</td><td class="col-money">50,820円</td><td class="hit">108.6%</td></tr></tbody></table><!--/S:js-monthly-all-table--></div>
-    </div>
+    </details>
 
     <!-- 関連ページへの誘導 -->
     <div style="margin-bottom:24px;padding:20px;background:linear-gradient(135deg,#f0f4ff,#f8f9fc);border-radius:12px;border:1px solid var(--border);">
@@ -132,8 +113,8 @@
     </div>
 
     <!-- バックテスト条件 -->
-    <div class="card">
-      <div class="section-title">バックテスト条件</div>
+    <details class="card fold">
+      <summary class="section-title">バックテスト条件（買い方・期間・基準）</summary>
       <table style="font-size:.9rem;" id="js-conditions-table">
         <tbody>
           <tr><td><strong>対象レース</strong></td><td>JRAレース全般（新馬戦・障害除く）</td></tr>
@@ -146,7 +127,7 @@
           <tr><td><strong>検証データ</strong></td><td id="js-test-period"><!--S:js-test-period-->2025年10月〜2026年11月<!--/S:js-test-period--></td></tr>
         </tbody>
       </table>
-    </div>
+    </details>
 
   </div>
 </main>
@@ -160,6 +141,20 @@
   </div>
   <p>&copy; 2026 DarkHorse AI. All rights reserved.</p>
 </footer>
+<div id="sheet-roi" class="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="sheet-roi-title">
+  <div class="sheet-box">
+    <div class="sheet-head"><strong id="sheet-roi-title">この回収率の読み方</strong><button type="button" class="sheet-close" aria-label="閉じる">✕</button></div>
+    <div id="js-roi-detail"><!--S:js-roi-detail--><ul style="margin:0 0 0 18px;line-height:1.9;"><li><strong>ばらつきの範囲（90%）：70.2〜126.3%</strong>。参加したレースを選び直して計算し直すと、回収率はこの範囲で揺れます。的中が少ないため、範囲が広くなっています。</li><li><strong>いちばん大きい払戻1件を除くと：91.7%</strong>。1回の大当たりにどれだけ頼っているかの目安です。</li><li><strong>比べる目安：約75%</strong>。JRAの三連複は売上の約25%を差し引いて払い戻すので、何も考えずに買ったときの平均の回収率はこのくらいです。</li><li><strong>基準を決めた後の成績：</strong>まだありません（2026年12月3日より後のレースの結果が入りしだい載せます）。新しく1,000レースたまったら、そのレースだけで基準を見直します（いま 0 / 1,000）。</li></ul><!--/S:js-roi-detail--></div>
+    <p class="sheet-note">AUC は、荒れるレースと荒れないレースをどれだけ正しく並べられたかの目安です（0.5 でたらめ、1 完璧）。最大ドローダウンは、途中でいちばん大きく減ったときの割合です。</p>
+  </div>
+</div>
+<div id="sheet-correction" class="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="sheet-correction-title">
+  <div class="sheet-box">
+    <div class="sheet-head"><strong id="sheet-correction-title">訂正（2026年12月3日）</strong><button type="button" class="sheet-close" aria-label="閉じる">✕</button></div>
+    <p class="sheet-note">以前このページに載せていた回収率（100%を超える値）は、バックテストの計算の誤りで実際より高く出ていました。買っていない組み合わせ（軸1頭と穴2頭で決まった場合など）も的中に数えていたこと、払戻を1点300円の金額に合わせていなかったことが原因です。今は実際の買い目（今の買い方なら「軸-中穴-穴」の6点）どおりに計算し直した値を載せています。</p>
+  </div>
+</div>
+<script src="js/sheet.js"></script>
 <button id="back-to-top" aria-label="ページトップへ">&#8679;</button>
 
 <script>
