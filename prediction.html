@@ -88,7 +88,38 @@
 
     /* ─── 詳細アコーディオン ─── */
     .detail-row td { padding: 0 !important; background: #fafbfe; }
+    [hidden] { display: none !important; }
     .race-detail-inner { padding: 16px 20px; border-top: 2px dashed #e0e8f0; }
+    .upset-excluded { background: #f1f5f9; color: #64748b; border: 1px solid #cbd5e1; }
+    .buy-mark { font-size: .66rem; background: #fee2e2; color: #b91c1c; padding: 1px 6px; border-radius: 8px; margin-left: 4px; font-weight: bold; white-space: nowrap; }
+    .row-listed .r-num { font-weight: bold; }
+    .detail-excluded, .detail-below { background: #f1f5f9; border: 1px solid #cbd5e1; color: #475569; padding: 10px 14px; border-radius: 8px; font-size: .84rem; margin: 6px 0 10px; }
+    .runners { margin-top: 14px; }
+    .runners-title { font-weight: bold; font-size: .9rem; color: var(--primary); margin-bottom: 6px; }
+    .runners-title span { font-weight: normal; font-size: .76rem; color: var(--muted); }
+    .runners-loading, .runners-note { font-size: .78rem; color: var(--muted); margin: 2px 0 6px; }
+    .runner { border-top: 1px solid #e2e8f0; padding: 8px 0; }
+    .runner-head { display: flex; align-items: center; gap: 6px; width: 100%; background: none; border: 0; padding: 0; text-align: left; cursor: pointer; font: inherit; color: inherit; }
+    .runner-head:disabled { cursor: default; }
+    .runner-num { min-width: 24px; height: 24px; border-radius: 50%; background: #e2e8f0; color: #334155; font-size: .76rem; font-weight: bold; display: inline-flex; align-items: center; justify-content: center; }
+    .runner-name { font-weight: bold; font-size: .9rem; color: var(--primary); text-decoration: underline; text-underline-offset: 2px; }
+    .runner-head:disabled .runner-name { color: var(--text); text-decoration: none; }
+    .runner-tag { font-size: .7rem; padding: 1px 7px; border-radius: 8px; font-weight: bold; }
+    .runner-more { margin-left: auto; font-size: .74rem; color: var(--primary); white-space: nowrap; }
+    .runner-meta { font-size: .74rem; color: var(--muted); margin: 2px 0 4px 30px; }
+    .past-wrap { overflow-x: auto; }
+    .past-table { border-collapse: collapse; font-size: .74rem; width: 100%; }
+    .past-table th { background: #f1f5f9; color: #475569; font-weight: normal; padding: 3px 4px; text-align: left; white-space: nowrap; }
+    .past-table td { padding: 3px 4px; border-bottom: 1px solid #f1f5f9; white-space: nowrap; }
+    .past-top3 { font-weight: bold; color: #b91c1c; }
+    .past-yy { color: #94a3b8; font-size: .66rem; margin-right: 2px; }
+    .past-full td.past-race { white-space: normal; min-width: 7em; }
+    .horse-modal { position: fixed; inset: 0; background: rgba(15,23,42,.55); z-index: 1000; display: flex; align-items: flex-end; justify-content: center; }
+    .horse-modal-box { background: #fff; width: 100%; max-width: 760px; max-height: 85vh; overflow-y: auto; border-radius: 14px 14px 0 0; padding: 14px 14px 20px; }
+    @media (min-width: 700px) { .horse-modal { align-items: center; } .horse-modal-box { border-radius: 14px; } }
+    .horse-modal-head { display: flex; justify-content: space-between; align-items: center; gap: 10px; position: sticky; top: -14px; background: #fff; padding: 4px 0 6px; }
+    #horse-modal-close { border: 0; background: #f1f5f9; border-radius: 50%; width: 32px; height: 32px; font-size: 1rem; cursor: pointer; }
+    .horse-modal-note { font-size: .74rem; color: var(--muted); margin-bottom: 8px; }
     /* 一覧の表がスマホの幅より広いとき、開いた詳細は画面の幅に収めて左に留める（右が切れて見えなかった。2026-12-04） */
     .schedule-table-wrap .race-detail-inner {
       position: sticky; left: 0; box-sizing: border-box;
@@ -259,20 +290,25 @@
   <div class="container">
     <div style="padding:28px 0 8px;display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:8px;">
       <h1 style="font-size:1.6rem;color:var(--primary);">今週の予測</h1>
-      <p style="color:var(--muted);font-size:.85rem;" id="js-update-date"><!--S:js-update-date-->対象: 2026-12-06 までの今週末のレース／最終更新 12/4 19:35<!--/S:js-update-date--></p>
+      <p style="color:var(--muted);font-size:.85rem;" id="js-update-date"><!--S:js-update-date-->対象: 2026-12-06 までの今週末のレース／最終更新 12/4 19:54<!--/S:js-update-date--></p>
     </div>
 
     <!-- データ状態バナー（JSで制御） -->
     <div id="js-data-banner" style="display:none;"></div>
 
     <!-- 予測の更新タイミング（build_static_pages.py が src/update_schedule.py から焼き込む。JS は触らない） -->
-    <div id="js-update-schedule"><!--S:js-update-schedule--><div style="background:#f0f9ff;border:1px solid #7dd3fc;padding:12px 16px;border-radius:10px;margin-bottom:18px;font-size:.85rem;line-height:1.8;color:#0c4a6e;"><strong>予測の更新タイミング</strong><p>予測は一度出して終わりではなく、<strong>最新の情報をもとに作り直しています</strong>。作り直しに使うのは、単勝オッズ（人気の順番も）・出走取消・騎手の乗り替わりです。当日の馬場と天候の発表も表示します。見た時刻によって、波乱確率や買い目が変わることがあります。各レースの「最終更新」が、そのレースを最後に作り直した時刻です。</p><details style="margin-top:4px;"><summary style="cursor:pointer;font-weight:bold;">予測を作る・作り直す時刻を見る（最初の公開は木曜 20:30）</summary><table style="margin:6px 0;border-collapse:collapse;font-size:.84rem;"><tr><td style="white-space:nowrap;padding:2px 12px 2px 0;vertical-align:top;"><strong>木曜 20:30</strong></td><td style="padding:2px 0;">土曜のレースを公開（馬番が決まったあと）</td></tr><tr><td style="white-space:nowrap;padding:2px 12px 2px 0;vertical-align:top;"><strong>金曜 18:30</strong></td><td style="padding:2px 0;">日曜のレースを公開し、土曜のレースも最新のオッズで作り直す</td></tr><tr><td style="white-space:nowrap;padding:2px 12px 2px 0;vertical-align:top;"><strong>土曜 8:30</strong></td><td style="padding:2px 0;">当日の出走取消・オッズを反映して作り直す（馬場・天候の発表も表示）</td></tr><tr><td style="white-space:nowrap;padding:2px 12px 2px 0;vertical-align:top;"><strong>土曜 10時〜15時（1時間おき）</strong></td><td style="padding:2px 0;">オッズの動きを反映して、発走前のレースを作り直す</td></tr><tr><td style="white-space:nowrap;padding:2px 12px 2px 0;vertical-align:top;"><strong>日曜 8:30</strong></td><td style="padding:2px 0;">当日の出走取消・オッズを反映して作り直す（馬場・天候の発表も表示）</td></tr><tr><td style="white-space:nowrap;padding:2px 12px 2px 0;vertical-align:top;"><strong>日曜 10時〜15時（1時間おき）</strong></td><td style="padding:2px 0;">オッズの動きを反映して、発走前のレースを作り直す</td></tr></table></details><p style="font-size:.8rem;color:#475569;">※発走時刻を過ぎたレースは書き換えません（結果を見てから直したことにならないように）。※木曜・金曜のオッズは発売前の予想オッズで、当日のオッズとは大きく違うことがあります。※馬場・天候は表示のためで、波乱確率の計算には使っていません（使っても精度が上がらなかったため）。</p></div><!--/S:js-update-schedule--></div>
+    <div id="js-update-schedule"><!--S:js-update-schedule--><div style="background:#f0f9ff;border:1px solid #7dd3fc;padding:12px 16px;border-radius:10px;margin-bottom:18px;font-size:.85rem;line-height:1.8;color:#0c4a6e;"><strong>予測の更新タイミング</strong><p>予測は一度出して終わりではなく、<strong>最新の情報をもとに作り直しています</strong>。作り直しに使うのは、単勝オッズ（人気の順番も）・出走取消・騎手の乗り替わりです。当日の馬場と天候の発表も表示します。見た時刻によって、波乱確率や買い目が変わることがあります。各レースの「最終更新」が、そのレースを最後に作り直した時刻です。</p><details style="margin-top:4px;"><summary style="cursor:pointer;font-weight:bold;">予測を作る・作り直す時刻を見る（最初の公開は木曜 20:30）</summary><table style="margin:6px 0;border-collapse:collapse;font-size:.84rem;"><tr><td style="white-space:nowrap;padding:2px 12px 2px 0;vertical-align:top;"><strong>木曜 20:30</strong></td><td style="padding:2px 0;">土曜のレースを公開（予想オッズが出ていれば予測する。馬番が決まる前は買い目を馬名で表示）</td></tr><tr><td style="white-space:nowrap;padding:2px 12px 2px 0;vertical-align:top;"><strong>金曜 18:30</strong></td><td style="padding:2px 0;">日曜のレースを公開し、土曜のレースも最新のオッズで作り直す</td></tr><tr><td style="white-space:nowrap;padding:2px 12px 2px 0;vertical-align:top;"><strong>土曜 8:30</strong></td><td style="padding:2px 0;">当日の出走取消・オッズを反映して作り直す（馬場・天候の発表も表示）</td></tr><tr><td style="white-space:nowrap;padding:2px 12px 2px 0;vertical-align:top;"><strong>土曜 10時〜15時（1時間おき）</strong></td><td style="padding:2px 0;">オッズの動きを反映して、発走前のレースを作り直す</td></tr><tr><td style="white-space:nowrap;padding:2px 12px 2px 0;vertical-align:top;"><strong>日曜 8:30</strong></td><td style="padding:2px 0;">当日の出走取消・オッズを反映して作り直す（馬場・天候の発表も表示）</td></tr><tr><td style="white-space:nowrap;padding:2px 12px 2px 0;vertical-align:top;"><strong>日曜 10時〜15時（1時間おき）</strong></td><td style="padding:2px 0;">オッズの動きを反映して、発走前のレースを作り直す</td></tr></table></details><p style="font-size:.8rem;color:#475569;">※発走時刻を過ぎたレースは書き換えません（結果を見てから直したことにならないように）。※木曜・金曜のオッズは発売前の予想オッズで、当日のオッズとは大きく違うことがあります。※馬場・天候は表示のためで、波乱確率の計算には使っていません（使っても精度が上がらなかったため）。</p></div><!--/S:js-update-schedule--></div>
 
     <!-- 全レースを載せていない理由（build_static_pages.py が prediction_meta.json から焼き込む。JS は触らない） -->
-    <div id="js-coverage"><!--S:js-coverage--><div style="background:#f8fafc;border:1px solid #cbd5e1;padding:12px 16px;border-radius:10px;margin-bottom:18px;font-size:.85rem;line-height:1.8;color:#334155;"><strong>すべてのレースを載せていない理由</strong><p>対象日（12/5・12/6）のJRAの72レースのうち、<strong>13レース</strong>を載せています。次のレースは載せていません。</p><ul style="margin:4px 0 0 1.2em;"><li>新馬戦・障害レース <strong>10レース</strong>：AIの学習と成績の検証に使っていないレースのため、予測を出していません。</li><li>波乱確率が50%未満のレース <strong>49レース</strong>：AIが「三連複の万馬券が出にくい」と判定したレースです。「過去の成績」の回収率も、波乱確率50%以上のレースだけを買った場合で計算しています。</li></ul><p style="margin-top:6px;">7レースは馬番が決まる前の予想オッズで予測しています（買い目は馬名で表示）。</p></div><!--/S:js-coverage--></div>
+    <div id="js-coverage"><!--S:js-coverage--><div style="background:#f8fafc;border:1px solid #cbd5e1;padding:12px 16px;border-radius:10px;margin-bottom:18px;font-size:.85rem;line-height:1.8;color:#334155;"><strong>載せているレースと買い目</strong><p>対象日（12/5・12/6）のJRAの72レースを、すべて載せています。買い目を出しているのは、波乱確率が50%以上の<strong>11レース</strong>だけです。</p><ul style="margin:4px 0 0 1.2em;"><li>波乱確率が50%未満のレース <strong>51レース</strong>：確率は出しますが、買い目は出しません。「過去の成績」の回収率も、波乱確率50%以上のレースだけを買った場合で計算しています。</li><li>新馬戦・障害レース <strong>10レース</strong>：「対象外」と表示しています。AIの学習と成績の検証に使っていないため、波乱確率も買い目も出していません。</li></ul><p style="margin-top:6px;">買い目のうち7レースは馬番が決まる前の予想オッズで予測しています（買い目は馬名で表示）。</p></div><!--/S:js-coverage--></div>
 
     <!-- フィルター -->
     <div class="filter-section">
+      <div class="filter-row">
+        <span class="filter-label">買い目：</span>
+        <button class="filter-btn active" onclick="setFilter('buy','all',this)">全レース</button>
+        <button class="filter-btn" onclick="setFilter('buy','listed',this)">買い目のあるレースだけ</button>
+      </div>
       <div class="filter-row">
         <span class="filter-label">競馬場：</span>
         <button class="filter-btn active" onclick="setFilter('venue','all',this)">すべて</button>
@@ -289,7 +325,7 @@
         <button class="filter-btn active" onclick="setFilter('level','all',this)">すべて</button>
         <button class="filter-btn" onclick="setFilter('level','高',this)">高（60%+）</button>
         <button class="filter-btn" onclick="setFilter('level','中',this)">中（45〜59%）</button>
-        <button class="filter-btn" onclick="setFilter('level','低',this)">低（30〜44%）</button>
+        <button class="filter-btn" onclick="setFilter('level','低',this)">低（45%未満）</button>
       </div>
       <div class="filter-row">
         <span class="filter-label">特別：</span>
@@ -325,20 +361,19 @@
     </details>
 
     <!-- レースカード一覧 -->
-    <div id="js-picks"><!--S:js-picks--><p style="font-size:.88rem;color:#64748b;margin-bottom:14px;">AIが波乱確率50%以上と判定した<strong>13レース</strong>です（対象: 2026-12-06 まで）。軸（1・2番人気のうちAIの3着以内の確率が高いほう1頭）× 中穴（3〜5番人気の上位2頭）× 穴（6番人気以下の上位3頭）の三連複6点です。</p>
-<section style="margin-bottom:22px;padding-bottom:18px;border-bottom:1px solid #e2e8f0;"><h3 style="font-size:1rem;margin-bottom:4px;">阪神 11R りんくうS</h3><p style="font-size:.82rem;color:#64748b;margin-bottom:4px;">ダート1200m / 16頭／波乱確率 76.4%（高）</p><p style="font-size:.78rem;color:#94a3b8;margin-bottom:8px;">最終更新 12/4 19:35・発走 15:10・馬場 未発表</p><p style="font-size:.85rem;margin-bottom:8px;">買い目: 軸 メイショウホウレン ／ 中穴 マニバドラ・カルプスペルシュ ／ 穴 ショウナンアビアス・ジョーメッドヴィン・エンヤラヴフェイス</p><p style="font-size:.78rem;color:#b45309;margin-bottom:8px;">馬番が決まる前の予想オッズでの予測です。買い目は馬名で書いています（馬番は決まり次第、次の更新で入ります）。</p><table><thead><tr><th>区分</th><th>馬番</th><th>馬名</th><th>騎手</th><th>人気</th><th>オッズ</th><th>AIの3着以内の確率</th><th>参考（過去の成績など）</th></tr></thead><tbody><tr><td>軸</td><td></td><td>メイショウホウレン</td><td>浜中</td><td>1番人気</td><td>4.6倍</td><td>44.2%</td><td></td></tr><tr><td>中穴</td><td></td><td>マニバドラ</td><td>松若</td><td>3番人気</td><td>6.8倍</td><td>31.7%</td><td>上昇トレンド</td></tr><tr><td>中穴</td><td></td><td>カルプスペルシュ</td><td>富田</td><td>5番人気</td><td>9.8倍</td><td>22.5%</td><td></td></tr><tr><td>穴</td><td></td><td>ショウナンアビアス</td><td>北村友</td><td>6番人気</td><td>12.2倍</td><td>24.2%</td><td>最適間隔(64日)</td></tr><tr><td>穴</td><td></td><td>ジョーメッドヴィン</td><td>吉村</td><td>7番人気</td><td>14.3倍</td><td>21.9%</td><td>近走3.0人気上回り・上昇トレンド・前走激走(+5)</td></tr><tr><td>穴</td><td></td><td>エンヤラヴフェイス</td><td>川須</td><td>8番人気</td><td>16.6倍</td><td>19.8%</td><td>近走3.7人気上回り・馬場適性○・最適間隔(63日)</td></tr></tbody></table></section>
-<section style="margin-bottom:22px;padding-bottom:18px;border-bottom:1px solid #e2e8f0;"><h3 style="font-size:1rem;margin-bottom:4px;">中京 3R 3歳以上1勝クラス</h3><p style="font-size:.82rem;color:#64748b;margin-bottom:4px;">ダート1400m / 16頭／波乱確率 70.9%（高）</p><p style="font-size:.78rem;color:#94a3b8;margin-bottom:8px;">最終更新 12/4 19:35・発走 10:40・馬場 稍重（発表済み）</p><p style="font-size:.85rem;margin-bottom:8px;">買い目: 軸2 ／ 中穴11・1 ／ 穴10・16・8</p><table><thead><tr><th>区分</th><th>馬番</th><th>馬名</th><th>騎手</th><th>人気</th><th>オッズ</th><th>AIの3着以内の確率</th><th>参考（過去の成績など）</th></tr></thead><tbody><tr><td>軸</td><td>2</td><td>メティエダール</td><td>小崎</td><td>1番人気</td><td>4.0倍</td><td>58.0%</td><td>上昇トレンド</td></tr><tr><td>中穴</td><td>11</td><td>トワイライトビュー</td><td>原</td><td>4番人気</td><td>7.5倍</td><td>38.0%</td><td>近走2.7人気上回り</td></tr><tr><td>中穴</td><td>1</td><td>ザングウィル</td><td>斎藤</td><td>3番人気</td><td>6.9倍</td><td>37.1%</td><td>騎手強化(斎藤)・最適間隔(54日)</td></tr><tr><td>穴</td><td>10</td><td>インディゴ</td><td>高杉</td><td>6番人気</td><td>13.3倍</td><td>23.3%</td><td>上昇トレンド・最適間隔(41日)</td></tr><tr><td>穴</td><td>16</td><td>ホールドミーワンス</td><td>国分恭</td><td>7番人気</td><td>13.3倍</td><td>22.2%</td><td>最適間隔(76日)</td></tr><tr><td>穴</td><td>8</td><td>タイキプレジール</td><td>◇小林美</td><td>8番人気</td><td>14.4倍</td><td>21.6%</td><td>上昇トレンド・騎手強化(◇小林美)・最適間隔(55日)・前走激走(+3)</td></tr></tbody></table></section>
-<section style="margin-bottom:22px;padding-bottom:18px;border-bottom:1px solid #e2e8f0;"><h3 style="font-size:1rem;margin-bottom:4px;">中京 9R 栄特別</h3><p style="font-size:.82rem;color:#64748b;margin-bottom:4px;">芝2200m / 18頭／波乱確率 66.8%（高）</p><p style="font-size:.78rem;color:#94a3b8;margin-bottom:8px;">最終更新 12/4 19:35・発走 14:20・馬場 未発表</p><p style="font-size:.85rem;margin-bottom:8px;">買い目: 軸 エイシンイグニース ／ 中穴 ゴールドアクセス・オプレントジュエル ／ 穴 レッドレグルス・ギオンバヤシ・テンダーワーズ</p><p style="font-size:.78rem;color:#b45309;margin-bottom:8px;">馬番が決まる前の予想オッズでの予測です。買い目は馬名で書いています（馬番は決まり次第、次の更新で入ります）。</p><table><thead><tr><th>区分</th><th>馬番</th><th>馬名</th><th>騎手</th><th>人気</th><th>オッズ</th><th>AIの3着以内の確率</th><th>参考（過去の成績など）</th></tr></thead><tbody><tr><td>軸</td><td></td><td>エイシンイグニース</td><td>岩田望</td><td>1番人気</td><td>3.4倍</td><td>52.5%</td><td>上昇トレンド・騎手強化(岩田望)</td></tr><tr><td>中穴</td><td></td><td>ゴールドアクセス</td><td>武豊</td><td>3番人気</td><td>8.7倍</td><td>30.3%</td><td>上昇トレンド・騎手強化(武豊)</td></tr><tr><td>中穴</td><td></td><td>オプレントジュエル</td><td>三浦</td><td>4番人気</td><td>9.1倍</td><td>30.2%</td><td>上昇トレンド・最適間隔(36日)・前走激走(+4)</td></tr><tr><td>穴</td><td></td><td>レッドレグルス</td><td>横山和</td><td>6番人気</td><td>10.3倍</td><td>26.0%</td><td>近走3.7人気上回り・騎手強化(横山和)・前走激走(+7)</td></tr><tr><td>穴</td><td></td><td>ギオンバヤシ</td><td>石川</td><td>7番人気</td><td>17.8倍</td><td>21.0%</td><td>上昇トレンド・騎手強化(石川)</td></tr><tr><td>穴</td><td></td><td>テンダーワーズ</td><td>田山</td><td>8番人気</td><td>24.5倍</td><td>12.7%</td><td>最適間隔(85日)</td></tr></tbody></table></section>
-<section style="margin-bottom:22px;padding-bottom:18px;border-bottom:1px solid #e2e8f0;"><h3 style="font-size:1rem;margin-bottom:4px;">阪神 3R 2歳未勝利</h3><p style="font-size:.82rem;color:#64748b;margin-bottom:4px;">芝1400m / 16頭／波乱確率 64.6%（高）</p><p style="font-size:.78rem;color:#94a3b8;margin-bottom:8px;">最終更新 12/4 19:35・発走 10:40・馬場 未発表</p><p style="font-size:.85rem;margin-bottom:8px;">買い目: 軸 アルジャンレオ ／ 中穴 シュプレヒコール・リムリックアイル ／ 穴 コジアン・タントスペランツァ・サンデー</p><p style="font-size:.78rem;color:#b45309;margin-bottom:8px;">馬番が決まる前の予想オッズでの予測です。買い目は馬名で書いています（馬番は決まり次第、次の更新で入ります）。</p><table><thead><tr><th>区分</th><th>馬番</th><th>馬名</th><th>騎手</th><th>人気</th><th>オッズ</th><th>AIの3着以内の確率</th><th>参考（過去の成績など）</th></tr></thead><tbody><tr><td>軸</td><td></td><td>アルジャンレオ</td><td>富田</td><td>1番人気</td><td>4.2倍</td><td>45.4%</td><td></td></tr><tr><td>中穴</td><td></td><td>シュプレヒコール</td><td>吉村</td><td>3番人気</td><td>6.5倍</td><td>39.3%</td><td>上昇トレンド</td></tr><tr><td>中穴</td><td></td><td>リムリックアイル</td><td>Ｍデムーロ</td><td>4番人気</td><td>9.6倍</td><td>29.1%</td><td></td></tr><tr><td>穴</td><td></td><td>コジアン</td><td>菱田</td><td>6番人気</td><td>10.0倍</td><td>28.1%</td><td>近走2.7人気上回り・上昇トレンド・前走激走(+6)</td></tr><tr><td>穴</td><td></td><td>タントスペランツァ</td><td>鮫島駿</td><td>7番人気</td><td>12.6倍</td><td>22.2%</td><td>近走5.0人気上回り・前走激走(+5)</td></tr><tr><td>穴</td><td></td><td>サンデー</td><td>幸</td><td>8番人気</td><td>13.2倍</td><td>22.0%</td><td>最適間隔(63日)</td></tr></tbody></table></section>
-<section style="margin-bottom:22px;padding-bottom:18px;border-bottom:1px solid #e2e8f0;"><h3 style="font-size:1rem;margin-bottom:4px;">中山 3R 2歳未勝利</h3><p style="font-size:.82rem;color:#64748b;margin-bottom:4px;">芝1600m / 16頭／波乱確率 64.3%（高）</p><p style="font-size:.78rem;color:#94a3b8;margin-bottom:8px;">最終更新 12/4 19:35・発走 11:00・馬場 良（発表済み）</p><p style="font-size:.85rem;margin-bottom:8px;">買い目: 軸3 ／ 中穴10・6 ／ 穴16・14・9</p><table><thead><tr><th>区分</th><th>馬番</th><th>馬名</th><th>騎手</th><th>人気</th><th>オッズ</th><th>AIの3着以内の確率</th><th>参考（過去の成績など）</th></tr></thead><tbody><tr><td>軸</td><td>3</td><td>ソウカイファンキー</td><td>横山武</td><td>2番人気</td><td>7.1倍</td><td>36.5%</td><td>騎手強化(横山武)・最適間隔(55日)</td></tr><tr><td>中穴</td><td>10</td><td>フォンターナドーロ</td><td>菊沢</td><td>3番人気</td><td>8.6倍</td><td>38.1%</td><td>近走2.7人気上回り・上昇トレンド・前走激走(+3)</td></tr><tr><td>中穴</td><td>6</td><td>コスモティタノ</td><td>プーシャン</td><td>5番人気</td><td>9.6倍</td><td>27.9%</td><td>近走2.7人気上回り</td></tr><tr><td>穴</td><td>16</td><td>トーセンマライカ</td><td>丹内</td><td>6番人気</td><td>9.6倍</td><td>28.4%</td><td></td></tr><tr><td>穴</td><td>14</td><td>テリオスブギ</td><td>戸崎圭</td><td>8番人気</td><td>10.9倍</td><td>26.9%</td><td></td></tr><tr><td>穴</td><td>9</td><td>スターマイン</td><td>ムーア</td><td>7番人気</td><td>10.9倍</td><td>26.6%</td><td>騎手強化(ムーア)</td></tr></tbody></table></section>
-<section style="margin-bottom:22px;padding-bottom:18px;border-bottom:1px solid #e2e8f0;"><h3 style="font-size:1rem;margin-bottom:4px;">中山 7R 3歳以上1勝クラス</h3><p style="font-size:.82rem;color:#64748b;margin-bottom:4px;">ダート1200m / 16頭／波乱確率 58.5%（中）</p><p style="font-size:.78rem;color:#94a3b8;margin-bottom:8px;">最終更新 12/4 19:35・発走 13:20・馬場 良（発表済み）</p><p style="font-size:.85rem;margin-bottom:8px;">買い目: 軸8 ／ 中穴10・3 ／ 穴7・13・15</p><table><thead><tr><th>区分</th><th>馬番</th><th>馬名</th><th>騎手</th><th>人気</th><th>オッズ</th><th>AIの3着以内の確率</th><th>参考（過去の成績など）</th></tr></thead><tbody><tr><td>軸</td><td>8</td><td>シェリアドレ</td><td>荻野極</td><td>1番人気</td><td>3.3倍</td><td>54.4%</td><td>近走1.7人気上回り・距離適性○(2.6着改善)・馬場適性○・前走激走(+4)</td></tr><tr><td>中穴</td><td>10</td><td>バルジール</td><td>田辺</td><td>3番人気</td><td>7.9倍</td><td>35.1%</td><td>近走1.7人気上回り・前走激走(+5)</td></tr><tr><td>中穴</td><td>3</td><td>ケイツープラ</td><td>▲佐藤</td><td>5番人気</td><td>9.4倍</td><td>28.3%</td><td>最適間隔(34日)</td></tr><tr><td>穴</td><td>7</td><td>ブーケドリス</td><td>三浦</td><td>6番人気</td><td>10.1倍</td><td>24.9%</td><td>上昇トレンド</td></tr><tr><td>穴</td><td>13</td><td>ミッキーサウザンド</td><td>横山武</td><td>7番人気</td><td>11.8倍</td><td>20.5%</td><td>上昇トレンド・距離適性○(1.8着改善)・最適間隔(84日)</td></tr><tr><td>穴</td><td>15</td><td>トニケンサンバ</td><td>木幡巧</td><td>12番人気</td><td>23.7倍</td><td>17.6%</td><td></td></tr></tbody></table></section>
-<section style="margin-bottom:22px;padding-bottom:18px;border-bottom:1px solid #e2e8f0;"><h3 style="font-size:1rem;margin-bottom:4px;">中山 8R 3歳以上2勝クラス</h3><p style="font-size:.82rem;color:#64748b;margin-bottom:4px;">ダート1200m / 16頭／波乱確率 57.3%（中）</p><p style="font-size:.78rem;color:#94a3b8;margin-bottom:8px;">最終更新 12/4 19:35・発走 13:40・馬場 未発表</p><p style="font-size:.85rem;margin-bottom:8px;">買い目: 軸 エリカマユーリ ／ 中穴 ルイステソーロ・クラシオン ／ 穴 パープルナイト・キョウエイカンフ・ルーフオブヘヴン</p><p style="font-size:.78rem;color:#b45309;margin-bottom:8px;">馬番が決まる前の予想オッズでの予測です。買い目は馬名で書いています（馬番は決まり次第、次の更新で入ります）。</p><table><thead><tr><th>区分</th><th>馬番</th><th>馬名</th><th>騎手</th><th>人気</th><th>オッズ</th><th>AIの3着以内の確率</th><th>参考（過去の成績など）</th></tr></thead><tbody><tr><td>軸</td><td></td><td>エリカマユーリ</td><td>ムーア</td><td>1番人気</td><td>2.9倍</td><td>58.0%</td><td></td></tr><tr><td>中穴</td><td></td><td>ルイステソーロ</td><td>丹内</td><td>3番人気</td><td>7.1倍</td><td>36.6%</td><td>騎手強化(丹内)</td></tr><tr><td>中穴</td><td></td><td>クラシオン</td><td>菊沢</td><td>4番人気</td><td>10.7倍</td><td>29.5%</td><td>近走2.7人気上回り・上昇トレンド・最適間隔(84日)・前走激走(+4)</td></tr><tr><td>穴</td><td></td><td>パープルナイト</td><td>マーカンド</td><td>6番人気</td><td>12.7倍</td><td>22.3%</td><td>近走3.7人気上回り・上昇トレンド・最適間隔(36日)・前走激走(+4)</td></tr><tr><td>穴</td><td></td><td>キョウエイカンフ</td><td>吉田豊</td><td>7番人気</td><td>17.5倍</td><td>21.2%</td><td>上昇トレンド・最適間隔(56日)</td></tr><tr><td>穴</td><td></td><td>ルーフオブヘヴン</td><td>佐々木</td><td>8番人気</td><td>17.6倍</td><td>19.5%</td><td>最適間隔(71日)</td></tr></tbody></table></section>
-<section style="margin-bottom:22px;padding-bottom:18px;border-bottom:1px solid #e2e8f0;"><h3 style="font-size:1rem;margin-bottom:4px;">阪神 12R 3歳以上2勝クラス</h3><p style="font-size:.82rem;color:#64748b;margin-bottom:4px;">芝1400m / 18頭／波乱確率 56.8%（中）</p><p style="font-size:.78rem;color:#94a3b8;margin-bottom:8px;">最終更新 12/4 19:35・発走 16:00・馬場 未発表</p><p style="font-size:.85rem;margin-bottom:8px;">買い目: 軸 マーゴットラヴミー ／ 中穴 チムグクル・アムールリーベ ／ 穴 サディーク・ワインクーラー・アジュマン</p><p style="font-size:.78rem;color:#b45309;margin-bottom:8px;">馬番が決まる前の予想オッズでの予測です。買い目は馬名で書いています（馬番は決まり次第、次の更新で入ります）。</p><table><thead><tr><th>区分</th><th>馬番</th><th>馬名</th><th>騎手</th><th>人気</th><th>オッズ</th><th>AIの3着以内の確率</th><th>参考（過去の成績など）</th></tr></thead><tbody><tr><td>軸</td><td></td><td>マーゴットラヴミー</td><td>北村友</td><td>1番人気</td><td>3.3倍</td><td>54.8%</td><td>上昇トレンド・最適間隔(57日)</td></tr><tr><td>中穴</td><td></td><td>チムグクル</td><td>小崎</td><td>3番人気</td><td>8.5倍</td><td>32.8%</td><td></td></tr><tr><td>中穴</td><td></td><td>アムールリーベ</td><td>荻野琢</td><td>5番人気</td><td>12.7倍</td><td>25.0%</td><td>近走1.7人気上回り・上昇トレンド</td></tr><tr><td>穴</td><td></td><td>サディーク</td><td>松若</td><td>6番人気</td><td>14.1倍</td><td>23.7%</td><td>最適間隔(42日)</td></tr><tr><td>穴</td><td></td><td>ワインクーラー</td><td>富田</td><td>7番人気</td><td>14.4倍</td><td>23.0%</td><td>近走2.0人気上回り・上昇トレンド・騎手強化(富田)・前走激走(+8)</td></tr><tr><td>穴</td><td></td><td>アジュマン</td><td>菱田</td><td>8番人気</td><td>18.4倍</td><td>19.8%</td><td>上昇トレンド・最適間隔(43日)</td></tr></tbody></table></section>
-<section style="margin-bottom:22px;padding-bottom:18px;border-bottom:1px solid #e2e8f0;"><h3 style="font-size:1rem;margin-bottom:4px;">中京 7R 3歳以上1勝クラス</h3><p style="font-size:.82rem;color:#64748b;margin-bottom:4px;">ダート1200m / 14頭／波乱確率 54.9%（中）</p><p style="font-size:.78rem;color:#94a3b8;margin-bottom:8px;">最終更新 12/4 19:35・発走 13:00・馬場 稍重（発表済み）</p><p style="font-size:.85rem;margin-bottom:8px;">買い目: 軸6 ／ 中穴13・9 ／ 穴14・7・2</p><table><thead><tr><th>区分</th><th>馬番</th><th>馬名</th><th>騎手</th><th>人気</th><th>オッズ</th><th>AIの3着以内の確率</th><th>参考（過去の成績など）</th></tr></thead><tbody><tr><td>軸</td><td>6</td><td>スリーコーズ</td><td>△石神道</td><td>1番人気</td><td>4.8倍</td><td>47.8%</td><td></td></tr><tr><td>中穴</td><td>13</td><td>ペイシャクロス</td><td>◇永島</td><td>3番人気</td><td>7.1倍</td><td>38.5%</td><td>近走2.3人気上回り</td></tr><tr><td>中穴</td><td>9</td><td>クリスタルタワー</td><td>◇今村</td><td>4番人気</td><td>7.7倍</td><td>28.7%</td><td>上昇トレンド</td></tr><tr><td>穴</td><td>14</td><td>ゼンノフォトン</td><td>◇小林美</td><td>7番人気</td><td>10.7倍</td><td>25.2%</td><td>上昇トレンド・前走激走(+3)</td></tr><tr><td>穴</td><td>7</td><td>ディヴァインスカイ</td><td>松本</td><td>8番人気</td><td>13.8倍</td><td>24.9%</td><td>上昇トレンド</td></tr><tr><td>穴</td><td>2</td><td>ワンウェイトゥヘル</td><td>佐々木</td><td>6番人気</td><td>9.6倍</td><td>22.5%</td><td>騎手強化(佐々木)・最適間隔(83日)</td></tr></tbody></table></section>
-<section style="margin-bottom:22px;padding-bottom:18px;border-bottom:1px solid #e2e8f0;"><h3 style="font-size:1rem;margin-bottom:4px;">中山 11R ラピスラズリS</h3><p style="font-size:.82rem;color:#64748b;margin-bottom:4px;">芝1200m / 16頭／波乱確率 52.5%（中）</p><p style="font-size:.78rem;color:#94a3b8;margin-bottom:8px;">最終更新 12/4 19:35・発走 15:20・馬場 未発表</p><p style="font-size:.85rem;margin-bottom:8px;">買い目: 軸 ヒシアイラ ／ 中穴 レッドエヴァンス・ロードフォアエース ／ 穴 カウスリップ・メイショウヨゾラ・カンシン</p><p style="font-size:.78rem;color:#b45309;margin-bottom:8px;">馬番が決まる前の予想オッズでの予測です。買い目は馬名で書いています（馬番は決まり次第、次の更新で入ります）。</p><table><thead><tr><th>区分</th><th>馬番</th><th>馬名</th><th>騎手</th><th>人気</th><th>オッズ</th><th>AIの3着以内の確率</th><th>参考（過去の成績など）</th></tr></thead><tbody><tr><td>軸</td><td></td><td>ヒシアイラ</td><td>プーシャン</td><td>1番人気</td><td>3.6倍</td><td>48.0%</td><td>最適間隔(64日)</td></tr><tr><td>中穴</td><td></td><td>レッドエヴァンス</td><td>ムーア</td><td>3番人気</td><td>4.5倍</td><td>46.9%</td><td>近走3.0人気上回り・騎手強化(ムーア)・最適間隔(64日)・前走激走(+4)</td></tr><tr><td>中穴</td><td></td><td>ロードフォアエース</td><td>マーカンド</td><td>5番人気</td><td>11.0倍</td><td>26.7%</td><td>近走1.3人気上回り・前走激走(+7)</td></tr><tr><td>穴</td><td></td><td>カウスリップ</td><td>津村</td><td>6番人気</td><td>17.4倍</td><td>19.7%</td><td>近走1.7人気上回り・最適間隔(42日)</td></tr><tr><td>穴</td><td></td><td>メイショウヨゾラ</td><td>田辺</td><td>7番人気</td><td>21.3倍</td><td>16.8%</td><td>騎手強化(田辺)・最適間隔(64日)</td></tr><tr><td>穴</td><td></td><td>カンシン</td><td>菅原明</td><td>9番人気</td><td>22.6倍</td><td>16.6%</td><td></td></tr></tbody></table></section>
-<section style="margin-bottom:22px;padding-bottom:18px;border-bottom:1px solid #e2e8f0;"><h3 style="font-size:1rem;margin-bottom:4px;">中山 12R 3歳以上2勝クラス</h3><p style="font-size:.82rem;color:#64748b;margin-bottom:4px;">芝1200m / 16頭／波乱確率 52.3%（中）</p><p style="font-size:.78rem;color:#94a3b8;margin-bottom:8px;">最終更新 12/4 19:35・発走 16:20・馬場 良（発表済み）</p><p style="font-size:.85rem;margin-bottom:8px;">買い目: 軸3 ／ 中穴16・15 ／ 穴2・14・7</p><table><thead><tr><th>区分</th><th>馬番</th><th>馬名</th><th>騎手</th><th>人気</th><th>オッズ</th><th>AIの3着以内の確率</th><th>参考（過去の成績など）</th></tr></thead><tbody><tr><td>軸</td><td>3</td><td>ラミアメンテ</td><td>ムーア</td><td>1番人気</td><td>2.3倍</td><td>64.4%</td><td>近走1.7人気上回り・騎手強化(ムーア)</td></tr><tr><td>中穴</td><td>16</td><td>ウィングブルー</td><td>戸崎圭</td><td>3番人気</td><td>8.8倍</td><td>29.8%</td><td>騎手強化(戸崎圭)・最適間隔(70日)・前走激走(+3)</td></tr><tr><td>中穴</td><td>15</td><td>ビービーエフォート</td><td>横山武</td><td>4番人気</td><td>14.8倍</td><td>18.9%</td><td>騎手強化(横山武)・最適間隔(70日)</td></tr><tr><td>穴</td><td>2</td><td>マキシマムドライブ</td><td>菅原明</td><td>6番人気</td><td>17.6倍</td><td>19.6%</td><td></td></tr><tr><td>穴</td><td>14</td><td>トラスコンガーデン</td><td>江田照</td><td>10番人気</td><td>21.7倍</td><td>16.5%</td><td>最適間隔(70日)・前走激走(+3)</td></tr><tr><td>穴</td><td>7</td><td>イゾラフェリーチェ</td><td>プーシャン</td><td>8番人気</td><td>18.8倍</td><td>16.4%</td><td>近走1.3人気上回り・最適間隔(70日)</td></tr></tbody></table></section>
-<section style="margin-bottom:22px;padding-bottom:18px;border-bottom:1px solid #e2e8f0;"><h3 style="font-size:1rem;margin-bottom:4px;">中京 7R 3歳以上1勝クラス</h3><p style="font-size:.82rem;color:#64748b;margin-bottom:4px;">芝1600m / 16頭／波乱確率 51.4%（中）</p><p style="font-size:.78rem;color:#94a3b8;margin-bottom:8px;">最終更新 12/4 19:35・発走 13:20・馬場 未発表</p><p style="font-size:.85rem;margin-bottom:8px;">買い目: 軸 サンプレクス ／ 中穴 ブルースカイブルー・ムーンライトダイヤ ／ 穴 グローブアマランス・ダーリンダーリン・コウギョク</p><p style="font-size:.78rem;color:#b45309;margin-bottom:8px;">馬番が決まる前の予想オッズでの予測です。買い目は馬名で書いています（馬番は決まり次第、次の更新で入ります）。</p><table><thead><tr><th>区分</th><th>馬番</th><th>馬名</th><th>騎手</th><th>人気</th><th>オッズ</th><th>AIの3着以内の確率</th><th>参考（過去の成績など）</th></tr></thead><tbody><tr><td>軸</td><td></td><td>サンプレクス</td><td>ルメール</td><td>1番人気</td><td>3.3倍</td><td>53.5%</td><td></td></tr><tr><td>中穴</td><td></td><td>ブルースカイブルー</td><td>斎藤</td><td>3番人気</td><td>8.5倍</td><td>33.5%</td><td>上昇トレンド・騎手強化(斎藤)・最適間隔(50日)</td></tr><tr><td>中穴</td><td></td><td>ムーンライトダイヤ</td><td>秋山稔</td><td>4番人気</td><td>8.9倍</td><td>28.5%</td><td>近走3.0人気上回り・最適間隔(50日)</td></tr><tr><td>穴</td><td></td><td>グローブアマランス</td><td>武豊</td><td>6番人気</td><td>10.7倍</td><td>25.3%</td><td>騎手強化(武豊)</td></tr><tr><td>穴</td><td></td><td>ダーリンダーリン</td><td>◇今村</td><td>7番人気</td><td>11.7倍</td><td>25.1%</td><td>最適間隔(50日)</td></tr><tr><td>穴</td><td></td><td>コウギョク</td><td>横山和</td><td>8番人気</td><td>15.1倍</td><td>20.8%</td><td>距離適性○(1.7着改善)・騎手強化(横山和)・最適間隔(42日)</td></tr></tbody></table></section>
-<section style="margin-bottom:22px;padding-bottom:18px;border-bottom:1px solid #e2e8f0;"><h3 style="font-size:1rem;margin-bottom:4px;">中京 2R 3歳以上1勝クラス</h3><p style="font-size:.82rem;color:#64748b;margin-bottom:4px;">ダート1800m / 14頭／波乱確率 51.2%（中）</p><p style="font-size:.78rem;color:#94a3b8;margin-bottom:8px;">最終更新 12/4 19:35・発走 10:10・馬場 稍重（発表済み）</p><p style="font-size:.85rem;margin-bottom:8px;">買い目: 軸12 ／ 中穴13・2 ／ 穴4・8・5</p><table><thead><tr><th>区分</th><th>馬番</th><th>馬名</th><th>騎手</th><th>人気</th><th>オッズ</th><th>AIの3着以内の確率</th><th>参考（過去の成績など）</th></tr></thead><tbody><tr><td>軸</td><td>12</td><td>タガノランパート</td><td>田口</td><td>1番人気</td><td>3.1倍</td><td>55.7%</td><td>近走2.3人気上回り・上昇トレンド・最適間隔(83日)</td></tr><tr><td>中穴</td><td>13</td><td>ケイアイアマゾン</td><td>藤懸</td><td>5番人気</td><td>8.1倍</td><td>37.3%</td><td>上昇トレンド</td></tr><tr><td>中穴</td><td>2</td><td>フランキーバローズ</td><td>小沢</td><td>4番人気</td><td>7.3倍</td><td>36.2%</td><td></td></tr><tr><td>穴</td><td>4</td><td>ソングコレクター</td><td>富田</td><td>7番人気</td><td>12.9倍</td><td>24.8%</td><td></td></tr><tr><td>穴</td><td>8</td><td>ガムラスタン</td><td>斎藤</td><td>6番人気</td><td>9.7倍</td><td>24.4%</td><td>騎手強化(斎藤)</td></tr><tr><td>穴</td><td>5</td><td>パーシャングレー</td><td>北村友</td><td>8番人気</td><td>15.5倍</td><td>18.4%</td><td>騎手強化(北村友)・最適間隔(48日)</td></tr></tbody></table></section>
+    <div id="js-picks"><!--S:js-picks--><p style="font-size:.88rem;color:#64748b;margin-bottom:14px;">AIが波乱確率50%以上と判定した<strong>11レース</strong>です（対象: 2026-12-06 まで）。軸（1・2番人気のうちAIの3着以内の確率が高いほう1頭）× 中穴（3〜5番人気の上位2頭）× 穴（6番人気以下の上位3頭）の三連複6点です。</p>
+<section style="margin-bottom:22px;padding-bottom:18px;border-bottom:1px solid #e2e8f0;"><h3 style="font-size:1rem;margin-bottom:4px;">阪神 11R りんくうS</h3><p style="font-size:.82rem;color:#64748b;margin-bottom:4px;">ダート1200m / 16頭／波乱確率 76.4%（高）</p><p style="font-size:.78rem;color:#94a3b8;margin-bottom:8px;">最終更新 12/4 19:54・発走 15:10・馬場 未発表</p><p style="font-size:.85rem;margin-bottom:8px;">買い目: 軸 メイショウホウレン ／ 中穴 マニバドラ・カルプスペルシュ ／ 穴 ショウナンアビアス・ジョーメッドヴィン・エンヤラヴフェイス</p><p style="font-size:.78rem;color:#b45309;margin-bottom:8px;">馬番が決まる前の予想オッズでの予測です。買い目は馬名で書いています（馬番は決まり次第、次の更新で入ります）。</p><table><thead><tr><th>区分</th><th>馬番</th><th>馬名</th><th>騎手</th><th>人気</th><th>オッズ</th><th>AIの3着以内の確率</th><th>参考（過去の成績など）</th></tr></thead><tbody><tr><td>軸</td><td></td><td>メイショウホウレン</td><td>浜中</td><td>1番人気</td><td>4.6倍</td><td>44.2%</td><td></td></tr><tr><td>中穴</td><td></td><td>マニバドラ</td><td>松若</td><td>3番人気</td><td>6.8倍</td><td>31.7%</td><td>上昇トレンド</td></tr><tr><td>中穴</td><td></td><td>カルプスペルシュ</td><td>富田</td><td>5番人気</td><td>9.8倍</td><td>22.5%</td><td></td></tr><tr><td>穴</td><td></td><td>ショウナンアビアス</td><td>北村友</td><td>6番人気</td><td>12.2倍</td><td>24.2%</td><td>最適間隔(64日)</td></tr><tr><td>穴</td><td></td><td>ジョーメッドヴィン</td><td>吉村</td><td>7番人気</td><td>14.3倍</td><td>21.9%</td><td>近走3.0人気上回り・上昇トレンド・前走激走(+5)</td></tr><tr><td>穴</td><td></td><td>エンヤラヴフェイス</td><td>川須</td><td>8番人気</td><td>16.6倍</td><td>19.8%</td><td>近走3.7人気上回り・馬場適性○・最適間隔(63日)</td></tr></tbody></table></section>
+<section style="margin-bottom:22px;padding-bottom:18px;border-bottom:1px solid #e2e8f0;"><h3 style="font-size:1rem;margin-bottom:4px;">中京 9R 栄特別</h3><p style="font-size:.82rem;color:#64748b;margin-bottom:4px;">芝2200m / 18頭／波乱確率 66.8%（高）</p><p style="font-size:.78rem;color:#94a3b8;margin-bottom:8px;">最終更新 12/4 19:54・発走 14:20・馬場 未発表</p><p style="font-size:.85rem;margin-bottom:8px;">買い目: 軸 エイシンイグニース ／ 中穴 ゴールドアクセス・オプレントジュエル ／ 穴 レッドレグルス・ギオンバヤシ・テンダーワーズ</p><p style="font-size:.78rem;color:#b45309;margin-bottom:8px;">馬番が決まる前の予想オッズでの予測です。買い目は馬名で書いています（馬番は決まり次第、次の更新で入ります）。</p><table><thead><tr><th>区分</th><th>馬番</th><th>馬名</th><th>騎手</th><th>人気</th><th>オッズ</th><th>AIの3着以内の確率</th><th>参考（過去の成績など）</th></tr></thead><tbody><tr><td>軸</td><td></td><td>エイシンイグニース</td><td>岩田望</td><td>1番人気</td><td>3.4倍</td><td>52.5%</td><td>上昇トレンド・騎手強化(岩田望)</td></tr><tr><td>中穴</td><td></td><td>ゴールドアクセス</td><td>武豊</td><td>3番人気</td><td>8.7倍</td><td>30.3%</td><td>上昇トレンド・騎手強化(武豊)</td></tr><tr><td>中穴</td><td></td><td>オプレントジュエル</td><td>三浦</td><td>4番人気</td><td>9.1倍</td><td>30.2%</td><td>上昇トレンド・最適間隔(36日)・前走激走(+4)</td></tr><tr><td>穴</td><td></td><td>レッドレグルス</td><td>横山和</td><td>6番人気</td><td>10.3倍</td><td>26.0%</td><td>近走3.7人気上回り・騎手強化(横山和)・前走激走(+7)</td></tr><tr><td>穴</td><td></td><td>ギオンバヤシ</td><td>石川</td><td>7番人気</td><td>17.8倍</td><td>21.0%</td><td>上昇トレンド・騎手強化(石川)</td></tr><tr><td>穴</td><td></td><td>テンダーワーズ</td><td>田山</td><td>8番人気</td><td>24.5倍</td><td>12.7%</td><td>最適間隔(85日)</td></tr></tbody></table></section>
+<section style="margin-bottom:22px;padding-bottom:18px;border-bottom:1px solid #e2e8f0;"><h3 style="font-size:1rem;margin-bottom:4px;">阪神 3R 2歳未勝利</h3><p style="font-size:.82rem;color:#64748b;margin-bottom:4px;">芝1400m / 16頭／波乱確率 64.6%（高）</p><p style="font-size:.78rem;color:#94a3b8;margin-bottom:8px;">最終更新 12/4 19:54・発走 10:40・馬場 未発表</p><p style="font-size:.85rem;margin-bottom:8px;">買い目: 軸 アルジャンレオ ／ 中穴 シュプレヒコール・リムリックアイル ／ 穴 コジアン・タントスペランツァ・サンデー</p><p style="font-size:.78rem;color:#b45309;margin-bottom:8px;">馬番が決まる前の予想オッズでの予測です。買い目は馬名で書いています（馬番は決まり次第、次の更新で入ります）。</p><table><thead><tr><th>区分</th><th>馬番</th><th>馬名</th><th>騎手</th><th>人気</th><th>オッズ</th><th>AIの3着以内の確率</th><th>参考（過去の成績など）</th></tr></thead><tbody><tr><td>軸</td><td></td><td>アルジャンレオ</td><td>富田</td><td>1番人気</td><td>4.2倍</td><td>45.4%</td><td></td></tr><tr><td>中穴</td><td></td><td>シュプレヒコール</td><td>吉村</td><td>3番人気</td><td>6.5倍</td><td>39.3%</td><td>上昇トレンド</td></tr><tr><td>中穴</td><td></td><td>リムリックアイル</td><td>Ｍデムーロ</td><td>4番人気</td><td>9.6倍</td><td>29.1%</td><td></td></tr><tr><td>穴</td><td></td><td>コジアン</td><td>菱田</td><td>6番人気</td><td>10.0倍</td><td>28.1%</td><td>近走2.7人気上回り・上昇トレンド・前走激走(+6)</td></tr><tr><td>穴</td><td></td><td>タントスペランツァ</td><td>鮫島駿</td><td>7番人気</td><td>12.6倍</td><td>22.2%</td><td>近走5.0人気上回り・前走激走(+5)</td></tr><tr><td>穴</td><td></td><td>サンデー</td><td>幸</td><td>8番人気</td><td>13.2倍</td><td>22.0%</td><td>最適間隔(63日)</td></tr></tbody></table></section>
+<section style="margin-bottom:22px;padding-bottom:18px;border-bottom:1px solid #e2e8f0;"><h3 style="font-size:1rem;margin-bottom:4px;">中京 3R 3歳以上1勝クラス</h3><p style="font-size:.82rem;color:#64748b;margin-bottom:4px;">ダート1400m / 16頭／波乱確率 62.3%（高）</p><p style="font-size:.78rem;color:#94a3b8;margin-bottom:8px;">最終更新 12/4 19:54・発走 10:40・馬場 稍重（発表済み）</p><p style="font-size:.85rem;margin-bottom:8px;">買い目: 軸6 ／ 中穴14・11 ／ 穴8・10・16</p><table><thead><tr><th>区分</th><th>馬番</th><th>馬名</th><th>騎手</th><th>人気</th><th>オッズ</th><th>AIの3着以内の確率</th><th>参考（過去の成績など）</th></tr></thead><tbody><tr><td>軸</td><td>6</td><td>マテンロウミラクル</td><td>富田</td><td>1番人気</td><td>2.7倍</td><td>63.3%</td><td>近走3.3人気上回り・最適間隔(56日)</td></tr><tr><td>中穴</td><td>14</td><td>メイショウサトノヒ</td><td>▲河原田</td><td>3番人気</td><td>7.0倍</td><td>36.6%</td><td>近走3.7人気上回り・最適間隔(75日)・前走激走(+3)</td></tr><tr><td>中穴</td><td>11</td><td>トワイライトビュー</td><td>原</td><td>5番人気</td><td>8.7倍</td><td>32.8%</td><td>近走2.7人気上回り</td></tr><tr><td>穴</td><td>8</td><td>タイキプレジール</td><td>◇小林美</td><td>6番人気</td><td>17.9倍</td><td>21.0%</td><td>上昇トレンド・騎手強化(◇小林美)・最適間隔(55日)・前走激走(+3)</td></tr><tr><td>穴</td><td>10</td><td>インディゴ</td><td>高杉</td><td>7番人気</td><td>20.5倍</td><td>20.0%</td><td>上昇トレンド・最適間隔(41日)</td></tr><tr><td>穴</td><td>16</td><td>ホールドミーワンス</td><td>国分恭</td><td>9番人気</td><td>20.5倍</td><td>18.2%</td><td>最適間隔(76日)</td></tr></tbody></table></section>
+<section style="margin-bottom:22px;padding-bottom:18px;border-bottom:1px solid #e2e8f0;"><h3 style="font-size:1rem;margin-bottom:4px;">中山 7R 3歳以上1勝クラス</h3><p style="font-size:.82rem;color:#64748b;margin-bottom:4px;">ダート1200m / 16頭／波乱確率 59.3%（中）</p><p style="font-size:.78rem;color:#94a3b8;margin-bottom:8px;">最終更新 12/4 19:54・発走 13:20・馬場 良（発表済み）</p><p style="font-size:.85rem;margin-bottom:8px;">買い目: 軸10 ／ 中穴4・7 ／ 穴6・15・13</p><table><thead><tr><th>区分</th><th>馬番</th><th>馬名</th><th>騎手</th><th>人気</th><th>オッズ</th><th>AIの3着以内の確率</th><th>参考（過去の成績など）</th></tr></thead><tbody><tr><td>軸</td><td>10</td><td>バルジール</td><td>田辺</td><td>1番人気</td><td>2.6倍</td><td>62.2%</td><td>近走1.7人気上回り・前走激走(+5)</td></tr><tr><td>中穴</td><td>4</td><td>トモジャシーマ</td><td>津村</td><td>3番人気</td><td>7.7倍</td><td>31.3%</td><td>近走1.3人気上回り・最適間隔(70日)</td></tr><tr><td>中穴</td><td>7</td><td>ブーケドリス</td><td>三浦</td><td>4番人気</td><td>7.9倍</td><td>28.3%</td><td>上昇トレンド</td></tr><tr><td>穴</td><td>6</td><td>チケットトゥヘブン</td><td>横山琉</td><td>6番人気</td><td>16.3倍</td><td>22.4%</td><td>近走2.0人気上回り・距離適性○(3.3着改善)・馬場適性○・最適間隔(48日)</td></tr><tr><td>穴</td><td>15</td><td>トニケンサンバ</td><td>木幡巧</td><td>8番人気</td><td>18.4倍</td><td>22.2%</td><td></td></tr><tr><td>穴</td><td>13</td><td>ミッキーサウザンド</td><td>横山武</td><td>7番人気</td><td>17.3倍</td><td>17.8%</td><td>上昇トレンド・距離適性○(1.8着改善)・最適間隔(84日)</td></tr></tbody></table></section>
+<section style="margin-bottom:22px;padding-bottom:18px;border-bottom:1px solid #e2e8f0;"><h3 style="font-size:1rem;margin-bottom:4px;">中山 12R 3歳以上2勝クラス</h3><p style="font-size:.82rem;color:#64748b;margin-bottom:4px;">芝1200m / 16頭／波乱確率 58.5%（中）</p><p style="font-size:.78rem;color:#94a3b8;margin-bottom:8px;">最終更新 12/4 19:54・発走 16:20・馬場 良（発表済み）</p><p style="font-size:.85rem;margin-bottom:8px;">買い目: 軸3 ／ 中穴16・14 ／ 穴7・9・8</p><table><thead><tr><th>区分</th><th>馬番</th><th>馬名</th><th>騎手</th><th>人気</th><th>オッズ</th><th>AIの3着以内の確率</th><th>参考（過去の成績など）</th></tr></thead><tbody><tr><td>軸</td><td>3</td><td>ラミアメンテ</td><td>ムーア</td><td>1番人気</td><td>2.6倍</td><td>61.5%</td><td>近走1.7人気上回り・騎手強化(ムーア)</td></tr><tr><td>中穴</td><td>16</td><td>ウィングブルー</td><td>戸崎圭</td><td>3番人気</td><td>9.3倍</td><td>29.9%</td><td>騎手強化(戸崎圭)・最適間隔(70日)・前走激走(+3)</td></tr><tr><td>中穴</td><td>14</td><td>トラスコンガーデン</td><td>江田照</td><td>4番人気</td><td>12.5倍</td><td>28.0%</td><td>最適間隔(70日)・前走激走(+3)</td></tr><tr><td>穴</td><td>7</td><td>イゾラフェリーチェ</td><td>プーシャン</td><td>8番人気</td><td>19.1倍</td><td>16.3%</td><td>近走1.3人気上回り・最適間隔(70日)</td></tr><tr><td>穴</td><td>9</td><td>スターウェーブ</td><td>三浦</td><td>6番人気</td><td>17.1倍</td><td>16.3%</td><td>最適間隔(70日)</td></tr><tr><td>穴</td><td>8</td><td>ホワイトドラゴン</td><td>横山和</td><td>10番人気</td><td>25.0倍</td><td>15.1%</td><td>近走1.3人気上回り・前走激走(+3)</td></tr></tbody></table></section>
+<section style="margin-bottom:22px;padding-bottom:18px;border-bottom:1px solid #e2e8f0;"><h3 style="font-size:1rem;margin-bottom:4px;">中山 8R 3歳以上2勝クラス</h3><p style="font-size:.82rem;color:#64748b;margin-bottom:4px;">ダート1200m / 16頭／波乱確率 57.3%（中）</p><p style="font-size:.78rem;color:#94a3b8;margin-bottom:8px;">最終更新 12/4 19:54・発走 13:40・馬場 未発表</p><p style="font-size:.85rem;margin-bottom:8px;">買い目: 軸 エリカマユーリ ／ 中穴 ルイステソーロ・クラシオン ／ 穴 パープルナイト・キョウエイカンフ・ルーフオブヘヴン</p><p style="font-size:.78rem;color:#b45309;margin-bottom:8px;">馬番が決まる前の予想オッズでの予測です。買い目は馬名で書いています（馬番は決まり次第、次の更新で入ります）。</p><table><thead><tr><th>区分</th><th>馬番</th><th>馬名</th><th>騎手</th><th>人気</th><th>オッズ</th><th>AIの3着以内の確率</th><th>参考（過去の成績など）</th></tr></thead><tbody><tr><td>軸</td><td></td><td>エリカマユーリ</td><td>ムーア</td><td>1番人気</td><td>2.9倍</td><td>58.0%</td><td></td></tr><tr><td>中穴</td><td></td><td>ルイステソーロ</td><td>丹内</td><td>3番人気</td><td>7.1倍</td><td>36.6%</td><td>騎手強化(丹内)</td></tr><tr><td>中穴</td><td></td><td>クラシオン</td><td>菊沢</td><td>4番人気</td><td>10.7倍</td><td>29.5%</td><td>近走2.7人気上回り・上昇トレンド・最適間隔(84日)・前走激走(+4)</td></tr><tr><td>穴</td><td></td><td>パープルナイト</td><td>マーカンド</td><td>6番人気</td><td>12.7倍</td><td>22.3%</td><td>近走3.7人気上回り・上昇トレンド・最適間隔(36日)・前走激走(+4)</td></tr><tr><td>穴</td><td></td><td>キョウエイカンフ</td><td>吉田豊</td><td>7番人気</td><td>17.5倍</td><td>21.2%</td><td>上昇トレンド・最適間隔(56日)</td></tr><tr><td>穴</td><td></td><td>ルーフオブヘヴン</td><td>佐々木</td><td>8番人気</td><td>17.6倍</td><td>19.5%</td><td>最適間隔(71日)</td></tr></tbody></table></section>
+<section style="margin-bottom:22px;padding-bottom:18px;border-bottom:1px solid #e2e8f0;"><h3 style="font-size:1rem;margin-bottom:4px;">阪神 12R 3歳以上2勝クラス</h3><p style="font-size:.82rem;color:#64748b;margin-bottom:4px;">芝1400m / 18頭／波乱確率 56.8%（中）</p><p style="font-size:.78rem;color:#94a3b8;margin-bottom:8px;">最終更新 12/4 19:54・発走 16:00・馬場 未発表</p><p style="font-size:.85rem;margin-bottom:8px;">買い目: 軸 マーゴットラヴミー ／ 中穴 チムグクル・アムールリーベ ／ 穴 サディーク・ワインクーラー・アジュマン</p><p style="font-size:.78rem;color:#b45309;margin-bottom:8px;">馬番が決まる前の予想オッズでの予測です。買い目は馬名で書いています（馬番は決まり次第、次の更新で入ります）。</p><table><thead><tr><th>区分</th><th>馬番</th><th>馬名</th><th>騎手</th><th>人気</th><th>オッズ</th><th>AIの3着以内の確率</th><th>参考（過去の成績など）</th></tr></thead><tbody><tr><td>軸</td><td></td><td>マーゴットラヴミー</td><td>北村友</td><td>1番人気</td><td>3.3倍</td><td>54.8%</td><td>上昇トレンド・最適間隔(57日)</td></tr><tr><td>中穴</td><td></td><td>チムグクル</td><td>小崎</td><td>3番人気</td><td>8.5倍</td><td>32.8%</td><td></td></tr><tr><td>中穴</td><td></td><td>アムールリーベ</td><td>荻野琢</td><td>5番人気</td><td>12.7倍</td><td>25.0%</td><td>近走1.7人気上回り・上昇トレンド</td></tr><tr><td>穴</td><td></td><td>サディーク</td><td>松若</td><td>6番人気</td><td>14.1倍</td><td>23.7%</td><td>最適間隔(42日)</td></tr><tr><td>穴</td><td></td><td>ワインクーラー</td><td>富田</td><td>7番人気</td><td>14.4倍</td><td>23.0%</td><td>近走2.0人気上回り・上昇トレンド・騎手強化(富田)・前走激走(+8)</td></tr><tr><td>穴</td><td></td><td>アジュマン</td><td>菱田</td><td>8番人気</td><td>18.4倍</td><td>19.8%</td><td>上昇トレンド・最適間隔(43日)</td></tr></tbody></table></section>
+<section style="margin-bottom:22px;padding-bottom:18px;border-bottom:1px solid #e2e8f0;"><h3 style="font-size:1rem;margin-bottom:4px;">中京 7R 3歳以上1勝クラス</h3><p style="font-size:.82rem;color:#64748b;margin-bottom:4px;">ダート1200m / 14頭／波乱確率 53.4%（中）</p><p style="font-size:.78rem;color:#94a3b8;margin-bottom:8px;">最終更新 12/4 19:54・発走 13:00・馬場 稍重（発表済み）</p><p style="font-size:.85rem;margin-bottom:8px;">買い目: 軸6 ／ 中穴13・9 ／ 穴14・2・7</p><table><thead><tr><th>区分</th><th>馬番</th><th>馬名</th><th>騎手</th><th>人気</th><th>オッズ</th><th>AIの3着以内の確率</th><th>参考（過去の成績など）</th></tr></thead><tbody><tr><td>軸</td><td>6</td><td>スリーコーズ</td><td>△石神道</td><td>1番人気</td><td>3.0倍</td><td>60.9%</td><td></td></tr><tr><td>中穴</td><td>13</td><td>ペイシャクロス</td><td>◇永島</td><td>3番人気</td><td>6.5倍</td><td>39.2%</td><td>近走2.3人気上回り</td></tr><tr><td>中穴</td><td>9</td><td>クリスタルタワー</td><td>◇今村</td><td>4番人気</td><td>7.2倍</td><td>31.5%</td><td>上昇トレンド</td></tr><tr><td>穴</td><td>14</td><td>ゼンノフォトン</td><td>◇小林美</td><td>6番人気</td><td>11.0倍</td><td>25.7%</td><td>上昇トレンド・前走激走(+3)</td></tr><tr><td>穴</td><td>2</td><td>ワンウェイトゥヘル</td><td>佐々木</td><td>7番人気</td><td>13.1倍</td><td>21.4%</td><td>騎手強化(佐々木)・最適間隔(83日)</td></tr><tr><td>穴</td><td>7</td><td>ディヴァインスカイ</td><td>松本</td><td>9番人気</td><td>18.4倍</td><td>19.9%</td><td>上昇トレンド</td></tr></tbody></table></section>
+<section style="margin-bottom:22px;padding-bottom:18px;border-bottom:1px solid #e2e8f0;"><h3 style="font-size:1rem;margin-bottom:4px;">中山 11R ラピスラズリS</h3><p style="font-size:.82rem;color:#64748b;margin-bottom:4px;">芝1200m / 16頭／波乱確率 52.5%（中）</p><p style="font-size:.78rem;color:#94a3b8;margin-bottom:8px;">最終更新 12/4 19:54・発走 15:20・馬場 未発表</p><p style="font-size:.85rem;margin-bottom:8px;">買い目: 軸 ヒシアイラ ／ 中穴 レッドエヴァンス・ロードフォアエース ／ 穴 カウスリップ・メイショウヨゾラ・カンシン</p><p style="font-size:.78rem;color:#b45309;margin-bottom:8px;">馬番が決まる前の予想オッズでの予測です。買い目は馬名で書いています（馬番は決まり次第、次の更新で入ります）。</p><table><thead><tr><th>区分</th><th>馬番</th><th>馬名</th><th>騎手</th><th>人気</th><th>オッズ</th><th>AIの3着以内の確率</th><th>参考（過去の成績など）</th></tr></thead><tbody><tr><td>軸</td><td></td><td>ヒシアイラ</td><td>プーシャン</td><td>1番人気</td><td>3.6倍</td><td>48.0%</td><td>最適間隔(64日)</td></tr><tr><td>中穴</td><td></td><td>レッドエヴァンス</td><td>ムーア</td><td>3番人気</td><td>4.5倍</td><td>46.9%</td><td>近走3.0人気上回り・騎手強化(ムーア)・最適間隔(64日)・前走激走(+4)</td></tr><tr><td>中穴</td><td></td><td>ロードフォアエース</td><td>マーカンド</td><td>5番人気</td><td>11.0倍</td><td>26.7%</td><td>近走1.3人気上回り・前走激走(+7)</td></tr><tr><td>穴</td><td></td><td>カウスリップ</td><td>津村</td><td>6番人気</td><td>17.4倍</td><td>19.7%</td><td>近走1.7人気上回り・最適間隔(42日)</td></tr><tr><td>穴</td><td></td><td>メイショウヨゾラ</td><td>田辺</td><td>7番人気</td><td>21.3倍</td><td>16.8%</td><td>騎手強化(田辺)・最適間隔(64日)</td></tr><tr><td>穴</td><td></td><td>カンシン</td><td>菅原明</td><td>9番人気</td><td>22.6倍</td><td>16.6%</td><td></td></tr></tbody></table></section>
+<section style="margin-bottom:22px;padding-bottom:18px;border-bottom:1px solid #e2e8f0;"><h3 style="font-size:1rem;margin-bottom:4px;">中京 7R 3歳以上1勝クラス</h3><p style="font-size:.82rem;color:#64748b;margin-bottom:4px;">芝1600m / 16頭／波乱確率 51.4%（中）</p><p style="font-size:.78rem;color:#94a3b8;margin-bottom:8px;">最終更新 12/4 19:54・発走 13:20・馬場 未発表</p><p style="font-size:.85rem;margin-bottom:8px;">買い目: 軸 サンプレクス ／ 中穴 ブルースカイブルー・ムーンライトダイヤ ／ 穴 グローブアマランス・ダーリンダーリン・コウギョク</p><p style="font-size:.78rem;color:#b45309;margin-bottom:8px;">馬番が決まる前の予想オッズでの予測です。買い目は馬名で書いています（馬番は決まり次第、次の更新で入ります）。</p><table><thead><tr><th>区分</th><th>馬番</th><th>馬名</th><th>騎手</th><th>人気</th><th>オッズ</th><th>AIの3着以内の確率</th><th>参考（過去の成績など）</th></tr></thead><tbody><tr><td>軸</td><td></td><td>サンプレクス</td><td>ルメール</td><td>1番人気</td><td>3.3倍</td><td>53.5%</td><td></td></tr><tr><td>中穴</td><td></td><td>ブルースカイブルー</td><td>斎藤</td><td>3番人気</td><td>8.5倍</td><td>33.5%</td><td>上昇トレンド・騎手強化(斎藤)・最適間隔(50日)</td></tr><tr><td>中穴</td><td></td><td>ムーンライトダイヤ</td><td>秋山稔</td><td>4番人気</td><td>8.9倍</td><td>28.5%</td><td>近走3.0人気上回り・最適間隔(50日)</td></tr><tr><td>穴</td><td></td><td>グローブアマランス</td><td>武豊</td><td>6番人気</td><td>10.7倍</td><td>25.3%</td><td>騎手強化(武豊)</td></tr><tr><td>穴</td><td></td><td>ダーリンダーリン</td><td>◇今村</td><td>7番人気</td><td>11.7倍</td><td>25.1%</td><td>最適間隔(50日)</td></tr><tr><td>穴</td><td></td><td>コウギョク</td><td>横山和</td><td>8番人気</td><td>15.1倍</td><td>20.8%</td><td>距離適性○(1.7着改善)・騎手強化(横山和)・最適間隔(42日)</td></tr></tbody></table></section>
+<h3 style="font-size:1rem;margin:18px 0 6px;">そのほかのレース（買い目なし）</h3><ul style="font-size:.85rem;line-height:1.9;margin-left:1.2em;"><li>12/5 中山 1R 2歳未勝利 — 波乱確率 18.9%（基準50%未満のため買い目なし）</li><li>12/5 中山 2R 2歳未勝利 — 波乱確率 22.5%（基準50%未満のため買い目なし）</li><li>12/5 中山 3R 2歳未勝利 — 波乱確率 38.5%（基準50%未満のため買い目なし）</li><li>12/5 中山 4R 2歳未勝利 — 波乱確率 18.9%（基準50%未満のため買い目なし）</li><li>12/5 中山 5R 2歳新馬 — 対象外（新馬戦・障害はAIが学習していないため予測なし）</li><li>12/5 中山 6R 2歳新馬 — 対象外（新馬戦・障害はAIが学習していないため予測なし）</li><li>12/5 中山 8R イルミネーションJS — 波乱確率 24.2%（基準50%未満のため買い目なし）</li><li>12/5 中山 9R 葉牡丹賞 — 波乱確率 17.9%（基準50%未満のため買い目なし）</li><li>12/5 中山 10R 鹿島特別 — 波乱確率 21.5%（基準50%未満のため買い目なし）</li><li>12/5 中山 11R ステイヤーズS — 波乱確率 36.1%（基準50%未満のため買い目なし）</li><li>12/5 中京 1R 2歳未勝利 — 波乱確率 42.1%（基準50%未満のため買い目なし）</li><li>12/5 中京 2R 3歳以上1勝クラス — 波乱確率 45.2%（基準50%未満のため買い目なし）</li><li>12/5 中京 4R 2歳未勝利 — 波乱確率 46.7%（基準50%未満のため買い目なし）</li><li>12/5 中京 5R 2歳未勝利 — 波乱確率 47.0%（基準50%未満のため買い目なし）</li><li>12/5 中京 6R 3歳以上1勝クラス — 波乱確率 35.2%（基準50%未満のため買い目なし）</li><li>12/5 中京 8R 3歳以上1勝クラス — 波乱確率 42.5%（基準50%未満のため買い目なし）</li><li>12/5 中京 9R こうやまき賞 — 波乱確率 9.3%（基準50%未満のため買い目なし）</li><li>12/5 中京 10R 中京日経賞 — 波乱確率 36.7%（基準50%未満のため買い目なし）</li><li>12/5 中京 11R 飛騨S — 波乱確率 46.7%（基準50%未満のため買い目なし）</li><li>12/5 中京 12R 3歳以上1勝クラス — 波乱確率 42.7%（基準50%未満のため買い目なし）</li><li>12/5 阪神 1R 2歳未勝利 — 波乱確率 15.8%（基準50%未満のため買い目なし）</li><li>12/5 阪神 2R 2歳未勝利 — 波乱確率 40.3%（基準50%未満のため買い目なし）</li><li>12/5 阪神 3R 2歳未勝利 — 波乱確率 13.9%（基準50%未満のため買い目なし）</li><li>12/5 阪神 4R 2歳未勝利 — 波乱確率 8.9%（基準50%未満のため買い目なし）</li><li>12/5 阪神 5R 2歳新馬 — 対象外（新馬戦・障害はAIが学習していないため予測なし）</li><li>12/5 阪神 6R 2歳新馬 — 対象外（新馬戦・障害はAIが学習していないため予測なし）</li><li>12/5 阪神 7R 3歳以上1勝クラス — 波乱確率 27.9%（基準50%未満のため買い目なし）</li><li>12/5 阪神 8R さざんか賞 — 波乱確率 6.6%（基準50%未満のため買い目なし）</li><li>12/5 阪神 9R 3歳以上2勝クラス — 波乱確率 29.1%（基準50%未満のため買い目なし）</li><li>12/5 阪神 10R 妙見山S — 波乱確率 33.8%（基準50%未満のため買い目なし）</li><li>12/5 阪神 11R 鳴尾記念 — 波乱確率 49.6%（基準50%未満のため買い目なし）</li><li>12/5 阪神 12R 3歳以上1勝クラス — 波乱確率 27.5%（基準50%未満のため買い目なし）</li><li>12/6 中山 1R 2歳未勝利 — 波乱確率 48.6%（基準50%未満のため買い目なし）</li><li>12/6 中山 2R 2歳未勝利 — 波乱確率 36.1%（基準50%未満のため買い目なし）</li><li>12/6 中山 3R 2歳未勝利 — 波乱確率 34.8%（基準50%未満のため買い目なし）</li><li>12/6 中山 4R 3歳以上障害未勝利 — 対象外（新馬戦・障害はAIが学習していないため予測なし）</li><li>12/6 中山 5R 2歳新馬 — 対象外（新馬戦・障害はAIが学習していないため予測なし）</li><li>12/6 中山 6R 2歳新馬 — 対象外（新馬戦・障害はAIが学習していないため予測なし）</li><li>12/6 中山 7R 3歳以上2勝クラス — 波乱確率 11.5%（基準50%未満のため買い目なし）</li><li>12/6 中山 9R 南総S — 波乱確率 41.0%（基準50%未満のため買い目なし）</li><li>12/6 中山 10R 市川S — 波乱確率 36.7%（基準50%未満のため買い目なし）</li><li>12/6 中山 12R 3歳以上1勝クラス — 波乱確率 47.5%（基準50%未満のため買い目なし）</li><li>12/6 中京 1R 2歳未勝利 — 波乱確率 24.0%（基準50%未満のため買い目なし）</li><li>12/6 中京 2R 3歳以上1勝クラス — 波乱確率 23.4%（基準50%未満のため買い目なし）</li><li>12/6 中京 3R 3歳以上1勝クラス — 波乱確率 34.5%（基準50%未満のため買い目なし）</li><li>12/6 中京 4R 2歳未勝利 — 波乱確率 44.9%（基準50%未満のため買い目なし）</li><li>12/6 中京 5R 2歳新馬 — 対象外（新馬戦・障害はAIが学習していないため予測なし）</li><li>12/6 中京 6R 3歳以上1勝クラス — 波乱確率 30.7%（基準50%未満のため買い目なし）</li><li>12/6 中京 8R 3歳以上1勝クラス — 波乱確率 21.1%（基準50%未満のため買い目なし）</li><li>12/6 中京 10R 志摩特別 — 波乱確率 35.1%（基準50%未満のため買い目なし）</li><li>12/6 中京 11R チャンピオンズC — 波乱確率 41.2%（基準50%未満のため買い目なし）</li><li>12/6 中京 12R 鳴海特別 — 波乱確率 42.9%（基準50%未満のため買い目なし）</li><li>12/6 阪神 1R 2歳未勝利 — 波乱確率 21.9%（基準50%未満のため買い目なし）</li><li>12/6 阪神 2R 2歳未勝利 — 波乱確率 38.7%（基準50%未満のため買い目なし）</li><li>12/6 阪神 4R 2歳未勝利 — 波乱確率 30.5%（基準50%未満のため買い目なし）</li><li>12/6 阪神 5R 2歳新馬 — 対象外（新馬戦・障害はAIが学習していないため予測なし）</li><li>12/6 阪神 6R 2歳新馬 — 対象外（新馬戦・障害はAIが学習していないため予測なし）</li><li>12/6 阪神 7R 2歳1勝クラス — 波乱確率 8.9%（基準50%未満のため買い目なし）</li><li>12/6 阪神 8R 3歳以上2勝クラス — 波乱確率 33.6%（基準50%未満のため買い目なし）</li><li>12/6 阪神 9R 豊中特別 — 波乱確率 9.6%（基準50%未満のため買い目なし）</li><li>12/6 阪神 10R 元町S — 波乱確率 13.4%（基準50%未満のため買い目なし）</li></ul>
 <p style="font-size:.8rem;color:#94a3b8;margin-top:10px;">※本ページの情報は参考目的であり、馬券購入を推奨するものではありません。</p><!--/S:js-picks--></div>
 
     <!-- 予測リスト直下の免責注記 -->
@@ -384,7 +419,8 @@ function toggleMenu() {
   btn.setAttribute('aria-expanded', nav.classList.contains('open'));
 }
 
-const filters = { venue: 'all', surface: 'all', level: 'all', hyakuman: 'all' };
+const THRESHOLD_PCT = 50;   // src/site_config.PUBLISH_THRESHOLD（build_static_pages が焼き直す）
+const filters = { buy: 'all', venue: 'all', surface: 'all', level: 'all', hyakuman: 'all' };
 
 function setFilter(key, val, btn) {
   filters[key] = val;
@@ -400,7 +436,8 @@ function applyFilters() {
     const s = filters.surface  === 'all' || row.dataset.surface  === filters.surface;
     const l = filters.level    === 'all' || row.dataset.level    === filters.level;
     const h = filters.hyakuman === 'all' || row.dataset.hyakuman === filters.hyakuman;
-    const show = v && s && l && h;
+    const bu = filters.buy === 'all' || row.dataset.status === 'listed';
+    const show = v && s && l && h && bu;
     row.style.display = show ? '' : 'none';
     const detailRow = document.getElementById('detail-' + row.dataset.id);
     if (detailRow && !show) detailRow.style.display = 'none';
@@ -422,7 +459,117 @@ function toggleRow(raceId) {
   const isOpen = detailRow.style.display !== 'none';
   detailRow.style.display = isOpen ? 'none' : '';
   if (scheduleRow) scheduleRow.classList.toggle('row-open', !isOpen);
+  if (!isOpen) fillRunners(raceId);
 }
+
+// ─── 出走馬の近5走と全出走（data/horse_history.json。2022年以降のJRAの記録だけ） ───
+let historyPromise = null;
+function loadHistory() {
+  if (!historyPromise) {
+    historyPromise = fetch('data/horse_history.json')
+      .then(res => { if (!res.ok) throw new Error(res.status); return res.json(); })
+      .then(d => {
+        const idx = {};
+        d.fields.forEach((f, i) => idx[f] = i);
+        return { idx, horses: d.horses || {} };
+      })
+      .catch(() => null);
+  }
+  return historyPromise;
+}
+function esc(v) {
+  return String(v == null ? '' : v).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+function fmtMargin(m, pos) {
+  if (m == null) return '—';
+  // タイムは0.1秒単位なので、ハナ・クビ差の勝ちは 0.0 になる（同着とは限らない）
+  if (pos === 1) return `${Math.abs(m).toFixed(1)}差勝`;
+  return `${m.toFixed(1)}秒`;
+}
+function pastRow(x, H, full) {
+  const pos = x[H.finish_pos], hc = x[H.head_count];
+  const posCls = pos != null && pos <= 3 ? ' class="past-top3"' : '';
+  const d = x[H.date] || '';
+  const date = full ? d : (d ? parseInt(d.substring(5, 7), 10) + '/' + parseInt(d.substring(8, 10), 10) : '');
+  const yy = full ? '' : (d ? `<span class="past-yy">${d.substring(2, 4)}</span>` : '');
+  const venue = VENUE_MAP[x[H.venue]] || x[H.venue] || '';
+  const cells = [
+    `<td>${yy}${esc(date)}</td>`,
+    `<td>${esc(venue)}</td>`,
+    full ? `<td class="past-race">${esc(x[H.race_name])}</td>` : '',
+    `<td>${esc(x[H.surface])}${x[H.distance] || ''}</td>`,
+    `<td${posCls}>${pos != null ? pos : '—'}${hc ? '/' + hc : ''}</td>`,
+    `<td>${x[H.popularity] != null ? x[H.popularity] + '人' : '—'}</td>`,
+    full ? `<td>${x[H.win_odds] != null ? x[H.win_odds] : '—'}</td>` : '',
+    `<td>${fmtMargin(x[H.margin_sec], pos)}</td>`,
+    full ? `<td>${esc(x[H.jockey])}</td>` : '',
+  ];
+  return `<tr>${cells.join('')}</tr>`;
+}
+const ROLE_TAG = {
+  anchor: ['軸', 'background:#dbeafe;color:#1d4ed8;'],
+  mid: ['中穴', 'background:#ccfbf1;color:#0f766e;'],
+  upset: ['穴', 'background:#fff3cd;color:#b7770d;'],
+};
+function fillRunners(raceId) {
+  const box = document.getElementById('runners-' + raceId);
+  if (!box || box.dataset.filled) return;
+  const r = allData.find(x => x.race_id === raceId);
+  const runners = (r && r.runners) || [];
+  if (!runners.length) { box.innerHTML = ''; box.dataset.filled = '1'; return; }
+  box.innerHTML = '<p class="runners-loading">出走馬の過去の成績を読み込み中…</p>';
+  loadHistory().then(h => {
+    box.dataset.filled = '1';
+    let html = `<div class="runners-title">出走馬と近5走 <span>（馬名を押すと過去の全出走）</span></div>`;
+    if (!h) html += '<p class="runners-note">過去の成績を読み込めませんでした。時間をおいて開き直してください。</p>';
+    runners.forEach(rn => {
+      const past = h ? (h.horses[rn.horse_id] || []) : [];
+      const tag = ROLE_TAG[rn.role];
+      const meta = [rn.jockey, rn.popularity != null ? rn.popularity + '番人気' : '', rn.odds ? rn.odds + '倍' : '',
+                    rn.top3_pct != null ? 'AIの3着以内 ' + rn.top3_pct + '%' : ''].filter(Boolean).join('・');
+      html += `<div class="runner">
+        <button type="button" class="runner-head" data-hid="${esc(rn.horse_id)}" data-name="${esc(rn.name)}" ${past.length ? '' : 'disabled'}>
+          <span class="runner-num">${rn.num != null ? rn.num : '—'}</span>
+          <span class="runner-name">${esc(rn.name)}</span>
+          ${tag ? `<span class="runner-tag" style="${tag[1]}">${tag[0]}</span>` : ''}
+          ${past.length ? `<span class="runner-more">全${past.length}走 ›</span>` : ''}
+        </button>
+        <div class="runner-meta">${esc(meta)}</div>`;
+      if (h) {
+        html += past.length
+          ? `<div class="past-wrap"><table class="past-table"><thead><tr><th>日付</th><th>場</th><th>距離</th><th>着/頭</th><th>人気</th><th>1着との差</th></tr></thead>
+             <tbody>${past.slice(0, 5).map(x => pastRow(x, h.idx, false)).join('')}</tbody></table></div>`
+          : '<p class="runners-note">2022年以降のJRAの出走記録がありません（初出走・地方から移籍など）。</p>';
+      }
+      html += '</div>';
+    });
+    box.innerHTML = html;
+  });
+}
+function openHorse(hid, name) {
+  loadHistory().then(h => {
+    if (!h) return;
+    const past = h.horses[hid] || [];
+    const m = document.getElementById('horse-modal');
+    document.getElementById('horse-modal-title').textContent = `${name}（全${past.length}走）`;
+    document.getElementById('horse-modal-body').innerHTML =
+      `<table class="past-table past-full"><thead><tr><th>日付</th><th>場</th><th>レース</th><th>距離</th><th>着/頭</th><th>人気</th><th>単勝</th><th>1着との差</th><th>騎手</th></tr></thead>
+       <tbody>${past.map(x => pastRow(x, h.idx, true)).join('')}</tbody></table>`;
+    m.hidden = false;
+    document.body.classList.add('menu-open');
+    document.getElementById('horse-modal-close').focus();
+  });
+}
+function closeHorse() {
+  document.getElementById('horse-modal').hidden = true;
+  document.body.classList.remove('menu-open');
+}
+document.addEventListener('click', e => {
+  const head = e.target.closest('.runner-head');
+  if (head && !head.disabled) { e.stopPropagation(); openHorse(head.dataset.hid, head.dataset.name); return; }
+  if (e.target.id === 'horse-modal' || e.target.closest('#horse-modal-close')) closeHorse();
+});
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeHorse(); });
 
 let allData = [];
 
@@ -460,8 +607,12 @@ function buildRaceDetail(r) {
   const levelColor = level === '高' ? '#e74c3c' : level === '中' ? '#e8a020' : '#27ae60';
   const isConfirmed = (r.horses || []).some(h => h.popularity != null || h.odds != null);
 
+  const runnersBox = `<div class="runners" id="runners-${r.race_id}"></div>`;
+  if (r.status === 'excluded') {
+    return raceStatusLine(r) + `<div class="detail-excluded">対象外：新馬戦・障害レースはAIが学習していないため、波乱確率と買い目を出していません。</div>` + runnersBox;
+  }
   if (isPending) {
-    return raceStatusLine(r) + `<div class="detail-pending">🕐 出走馬・馬番が決まったあとに波乱確率を予測します（土曜分は木曜の夜、日曜分は金曜の夕方）。</div>`;
+    return raceStatusLine(r) + `<div class="detail-pending">🕐 出走馬と予想オッズが出たあとに波乱確率を予測します（土曜分は木曜の夜、日曜分は金曜の夕方）。</div>` + runnersBox;
   }
 
   let html = raceStatusLine(r) + `
@@ -488,6 +639,10 @@ function buildRaceDetail(r) {
         </ul>
       </div>
     </div>`;
+  }
+
+  if (r.status === 'below') {
+    return html + `<div class="detail-below">波乱確率が${THRESHOLD_PCT}%未満のため、買い目は出していません（「過去の成績」でも買っていない扱いです）。</div>` + runnersBox;
   }
 
   if (!isConfirmed) {
@@ -549,6 +704,7 @@ function buildRaceDetail(r) {
        </div>`
     : `<div class="buy-box buy-box-unconfirmed"><span class="buy-label">三連複 軸 × 中穴 × 穴 買い目</span><span class="buy-nums-unconfirmed">⚠️ ${isConfirmed ? '中穴・穴になる馬がいないため買いません' : '出走馬・予想オッズの確定前'}</span><span class="buy-cost-note">${isConfirmed ? '' : '確定後に表示'}</span></div>`;
 
+  html += runnersBox;
   return html;
 }
 
@@ -598,12 +754,17 @@ function buildVenueGroups(data) {
       const dist = r.distance ? `${r.distance}m` : '';
       const gradeBadge = r.grade ? `<span class="grade-badge-sm">${r.grade}</span>` : '';
       const hyakumanBadge = r.hyakuman_flag ? `<span class="hyakuman-badge">💰 100万馬券候補</span>` : '';
-      const probHtml = isPending
+      const status = r.status || (isPending ? 'pending' : 'listed');
+      const probHtml = status === 'excluded'
+        ? `<span class="upset-badge-sm upset-excluded">対象外</span>`
+        : isPending
         ? `<span class="upset-badge-sm upset-pending">出走確認待ち</span>`
-        : `<div class="prob-bar-inline"><div class="prob-bar-fill" style="width:${Math.min(prob,100)}%;background:${levelColor};"></div></div><span class="prob-pct" style="color:${levelColor}">${prob}%</span>`;
+        : status === 'below'
+        ? `<div class="prob-bar-inline"><div class="prob-bar-fill" style="width:${Math.min(prob,100)}%;background:#cbd5e1;"></div></div><span class="prob-pct" style="color:#94a3b8">${prob}%</span>`
+        : `<div class="prob-bar-inline"><div class="prob-bar-fill" style="width:${Math.min(prob,100)}%;background:${levelColor};"></div></div><span class="prob-pct" style="color:${levelColor}">${prob}%</span><span class="buy-mark">買い目</span>`;
 
       html += `
-        <tr class="schedule-row" data-id="${r.race_id}" data-venue="${venueName}" data-surface="${r.surface || ''}" data-level="${level}" data-hyakuman="${r.hyakuman_flag ? 'true' : 'false'}" onclick="toggleRow('${r.race_id}')">
+        <tr class="schedule-row${status === 'listed' ? ' row-listed' : ''}" data-id="${r.race_id}" data-status="${status}" data-venue="${venueName}" data-surface="${r.surface || ''}" data-level="${level}" data-hyakuman="${r.hyakuman_flag ? 'true' : 'false'}" onclick="toggleRow('${r.race_id}')">
           <td class="r-num">${r.race_number}R</td>
           <td class="r-name">${raceName}${gradeBadge}${hyakumanBadge} <span class="expand-icon">▼</span></td>
           <td class="r-dist">${r.surface || ''} ${dist}</td>
@@ -676,6 +837,15 @@ fetch('data/prediction_latest.json')
   });
 </script>
 
+
+<div id="horse-modal" class="horse-modal" hidden role="dialog" aria-modal="true" aria-labelledby="horse-modal-title">
+  <div class="horse-modal-box">
+    <div class="horse-modal-head"><strong id="horse-modal-title"></strong>
+      <button type="button" id="horse-modal-close" aria-label="閉じる">✕</button></div>
+    <p class="horse-modal-note">2022年以降のJRAのレースだけです（地方・海外・それより前のレースは入っていません）。1着との差は秒（1着の馬は2着につけた差）。</p>
+    <div id="horse-modal-body" class="past-wrap"></div>
+  </div>
+</div>
 
 <script>
   // ① 現在ページのナビリンクをアクティブ表示
