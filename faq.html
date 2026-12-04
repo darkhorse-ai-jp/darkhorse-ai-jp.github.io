@@ -4,15 +4,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>よくある質問（FAQ） | DarkHorse AI – AI競馬予測</title>
-  <meta name="description" content="DarkHorse AIのよくある質問。波乱確率の見方・三連複ボックスの買い方・LightGBMとは何か・バックテスト結果の解釈など、初心者の疑問に答えます。">
+  <meta name="description" content="DarkHorse AIのよくある質問。波乱確率の見方・買い目（軸・中穴・穴）の見方・LightGBMとは何か・バックテスト結果の解釈など、初心者の疑問に答えます。">
   <meta property="og:title" content="よくある質問（FAQ） | DarkHorse AI – AI競馬予測">
-  <meta property="og:description" content="DarkHorse AIのよくある質問。波乱確率の見方・三連複ボックスの買い方・LightGBMとは何か・バックテスト結果の解釈・万馬券の出やすい条件など、初心者の疑問に答えます。">
+  <meta property="og:description" content="DarkHorse AIのよくある質問。波乱確率の見方・買い目（軸・中穴・穴）の見方・LightGBMとは何か・バックテスト結果の解釈・万馬券の出やすい条件など、初心者の疑問に答えます。">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://darkhorse-ai-jp.github.io/faq.html">
   <meta property="og:site_name" content="DarkHorse AI">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="よくある質問（FAQ） | DarkHorse AI – AI競馬予測">
-  <meta name="twitter:description" content="波乱確率の見方・三連複ボックスの買い方・LightGBMとは・バックテスト結果の解釈・万馬券が出やすい条件など、初心者の疑問に答えるFAQ。">
+  <meta name="twitter:description" content="波乱確率の見方・買い目（軸・中穴・穴）の見方・LightGBMとは・バックテスト結果の解釈・万馬券が出やすい条件など、初心者の疑問に答えるFAQ。">
 
   <!-- FAQ構造化データ（Googleリッチリザルト狙い） -->
   <script type="application/ld+json">
@@ -38,10 +38,10 @@
       },
       {
         "@type": "Question",
-        "name": "三連複ボックスとはどういう買い方ですか？",
+        "name": "買い目はどういう買い方ですか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "指定した頭数の馬を選び、その馬たちが1〜3着を独占する全ての組み合わせを購入する方法です。ただしDarkHorse AIが実際に使っているのはボックスではなく「軸1頭 × 中穴2頭 × 穴3頭」の組み合わせで、三連複6点・1,800円が基本です。"
+          "text": "三連複の「軸1頭 × 中穴2頭 × 穴3頭」の6点です（1点300円・1レース1,800円）。軸は1番人気と2番人気のうちAIの3着以内の確率が高いほう、中穴は3〜5番人気から2頭、穴は6番人気以下から3頭を、確率の高い順に選びます。1〜3着が軸・中穴・穴1頭ずつなら的中です。"
         }
       },
       {
@@ -188,8 +188,8 @@
           <div class="faq-a">なりません。波乱確率70%でも30%は万馬券にならないことを意味します。あくまで「過去データから見た統計的な傾向」であり、絶対的な予測ではありません。馬券の購入は必ず自己判断・自己責任でお願いします。</div>
         </div>
         <div class="faq-item">
-          <button class="faq-q" onclick="toggleFaq(this)">三連複ボックスとはどういう買い方ですか？</button>
-          <div class="faq-a">指定した頭数の馬を選び、その馬たちが1〜3着を独占する全ての組み合わせを購入する方法です。DarkHorse AIが実際に使っているのはボックスではなく「軸1頭 × 中穴2頭 × 穴3頭」の組み合わせです。軸に1番人気と2番人気のうちAIの3着以内の確率が高いほう、中穴に3〜5番人気、穴に6番人気以下から確率が高い馬を選び、三連複6点・1レースあたり1,800円（1点300円）を基本としています。<br><br>詳しくは<a href="columns/column-02.html">「三連複ボックスで万馬券を狙う戦略」</a>をご覧ください。</div>
+          <button class="faq-q" onclick="toggleFaq(this)">買い目はどういう買い方ですか？</button>
+          <div class="faq-a">三連複の「軸1頭 × 中穴2頭 × 穴3頭」の6点です（1点300円・1レース1,800円）。軸は1番人気と2番人気のうちAIの3着以内の確率が高いほう、中穴は3〜5番人気から2頭、穴は6番人気以下から3頭を、確率の高い順に選びます。1〜3着が軸・中穴・穴1頭ずつなら的中です。</div>
         </div>
       </div>
 
@@ -229,7 +229,7 @@
         </div>
         <div class="faq-item">
           <button class="faq-q" onclick="toggleFaq(this)">競馬AIの回収率が100%を超えることは本当に可能ですか？</button>
-          <div class="faq-a">理論上は可能ですが、非常に難しいです。JRAの馬券控除率は約25%のため、何も考えずに買い続けると平均回収率は75%程度になります。<br><br>DarkHorse AIのバックテスト（学習に使っていない期間）では、<span id="js-roi-verdict"><!--S:js-roi-verdict-->回収率102.6%は100%以上です（買った額以上の払戻）<!--/S:js-roi-verdict--></span>。これは過去データでの検証であり、将来の成績を保証するものではありません。<br><br>条件を絞ると良く見える組み合わせは見つかりますが、参加レースが少なく偶然の影響が大きいため、<strong>長期間の検証</strong>が欠かせません。詳しくは<a href="results.html">バックテスト成績</a>をご覧ください。</div>
+          <div class="faq-a">理論上は可能ですが、非常に難しいです。JRAの馬券控除率は約25%のため、何も考えずに買い続けると平均回収率は75%程度になります。<br><br>DarkHorse AIのバックテスト（学習に使っていない期間）では、<span id="js-roi-verdict"><!--S:js-roi-verdict-->検証では払戻が買った額を少し上回りました（回収率102.6%）。ただし、ぶれの幅が100%をまたぐので、勝てるとは言い切れません<!--/S:js-roi-verdict--></span>。これは過去データでの検証であり、将来の成績を保証するものではありません。<br><br>条件を絞ると良く見える組み合わせは見つかりますが、参加レースが少なく偶然の影響が大きいため、<strong>長期間の検証</strong>が欠かせません。詳しくは<a href="results.html">バックテスト成績</a>をご覧ください。</div>
         </div>
         <div class="faq-item">
           <button class="faq-q" onclick="toggleFaq(this)">三連複の軸+穴流しとボックスはどちらが良いですか？</button>
