@@ -4,14 +4,14 @@
   "eval_races": 3385,
   "train_end_date": "2025-10-18",
   "model_auc": 0.7155,
-  "backtest_roi": 89.1,
-  "hit_rate": 4.6,
-  "max_drawdown": 21.3,
+  "backtest_roi": 96.9,
+  "hit_rate": 8.0,
+  "max_drawdown": 14.9,
   "best_threshold": 0.5,
   "participated_races": 412,
-  "n_hit": 19,
-  "total_bet": 370800,
-  "total_payout": 330510,
+  "n_hit": 33,
+  "total_bet": 741600,
+  "total_payout": 718980,
   "train_period": "2022年01月〜2025年10月",
   "test_period": "2025年10月〜2026年11月",
   "data_range": "2022年01月〜2026年11月",
@@ -19,9 +19,9 @@
     "2023-08",
     "2023-09"
   ],
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "threshold_decided_on": "2026-12-03",
-  "all_period_roi": 70.9,
+  "all_period_roi": 87.9,
   "all_period_races": 14518,
   "feature_importance_upset": [
     [
@@ -80,27 +80,31 @@
   "feature_importance_horse": [
     [
       "単勝オッズ・人気（市場の見立て）",
-      90.6
+      93.1
     ],
     [
       "馬・騎手・調教師の過去の成績",
-      5.0
+      2.5
     ],
     [
-      "前走（着順・人気・休養・距離の変化）",
-      3.4
+      "前走の着差（1着とのタイム差）",
+      1.7
     ],
     [
-      "レースの条件（頭数・距離・芝ダート・馬番）",
-      1.0
+      "前走の着順・人気・休養・距離の変化",
+      1.9
+    ],
+    [
+      "レースの条件（頭数・距離・芝ダート）",
+      0.8
     ]
   ],
-  "hit_payout_median_per100": 6190,
+  "hit_payout_median_per100": 7160,
   "roi_ci90": [
-    55.6,
-    124.6
+    70.2,
+    126.3
   ],
-  "roi_without_top": 82.0,
+  "roi_without_top": 91.7,
   "since_decision": {
     "decided_on": "2026-12-03",
     "n_races": 0,
