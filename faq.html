@@ -229,7 +229,7 @@
         </div>
         <div class="faq-item">
           <button class="faq-q" onclick="toggleFaq(this)">競馬AIの回収率が100%を超えることは本当に可能ですか？</button>
-          <div class="faq-a">理論上は可能ですが、非常に難しいです。JRAの馬券控除率は約25%のため、何も考えずに買い続けると平均回収率は75%程度になります。<br><br>DarkHorse AIのバックテスト（学習に使っていない期間）では、<span id="js-roi-verdict"><!--S:js-roi-verdict-->回収率104.8%は100%以上です（買った額以上の払戻）<!--/S:js-roi-verdict--></span>。これは過去データでの検証であり、将来の成績を保証するものではありません。<br><br>条件を絞ると良く見える組み合わせは見つかりますが、参加レースが少なく偶然の影響が大きいため、<strong>長期間の検証</strong>が欠かせません。詳しくは<a href="results.html">バックテスト成績</a>をご覧ください。</div>
+          <div class="faq-a">理論上は可能ですが、非常に難しいです。JRAの馬券控除率は約25%のため、何も考えずに買い続けると平均回収率は75%程度になります。<br><br>DarkHorse AIのバックテスト（学習に使っていない期間）では、<span id="js-roi-verdict"><!--S:js-roi-verdict-->回収率102.6%は100%以上です（買った額以上の払戻）<!--/S:js-roi-verdict--></span>。これは過去データでの検証であり、将来の成績を保証するものではありません。<br><br>条件を絞ると良く見える組み合わせは見つかりますが、参加レースが少なく偶然の影響が大きいため、<strong>長期間の検証</strong>が欠かせません。詳しくは<a href="results.html">バックテスト成績</a>をご覧ください。</div>
         </div>
         <div class="faq-item">
           <button class="faq-q" onclick="toggleFaq(this)">三連複の軸+穴流しとボックスはどちらが良いですか？</button>
@@ -254,7 +254,7 @@
           <button class="faq-q" onclick="toggleFaq(this)">穴馬（6番人気以下）を三連複に絡めるコツは？</button>
           <div class="faq-a">DarkHorse AIは、出走馬ごとに「3着以内に来る確率」を出し、<strong>6番人気以下</strong>のうち確率が高い3頭を穴、3〜5番人気のうち確率が高い2頭を中穴にしています（2026年12月4日に変更）。確率に使っている情報は次のとおりです。<br><br>
             <ul style="margin:8px 0 0 20px;line-height:2;">
-              <li><strong>単勝オッズ・人気：</strong>いちばん強く効いています（市場の見立て）</li>
+              <li><strong>単勝オッズ：</strong>まずオッズだけで確率を出し、それを出発点にします（大勢の買い手の見立て）。下の情報は、そこから「オッズが見落としている分」を足し引きするのに使います</li>
               <li><strong>過去の成績：</strong>馬・騎手・調教師の3着内率と勝率（そのレースより前の結果だけ）</li>
               <li><strong>前走の着差：</strong>1着とのタイム差（前走・近3走・近5走の最良と、調子の上がり下がり）</li>
               <li><strong>前走：</strong>着順・人気・距離の変化・休養の長さ</li>
