@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="250 230 520 560" role="img" aria-label="DarkHorse AI">
+  <!-- 生成AI（Gemini）の案1「点と線の馬の頭」を、小さくても読めるよう点を減らし線を太くして描き直した（2026-12-05） -->
+  <rect x="250" y="230" width="520" height="560" rx="96" fill="#0b1f36"/>
+  <path d="M585 262 L627 290 L610 356 L660 414 L738 540 L730 598 L676 612 L600 560 L520 534 L590 760 L384 672 L300 636 L288 522 L345 410 L402 350 L462 318 L536 322 Z"
+        fill="#12304f" stroke="#ffffff" stroke-width="20" stroke-linejoin="round"/>
+  <g stroke="#7dd3fc" stroke-width="16" stroke-linecap="round" fill="none">
+    <path d="M536 322 L495 444 L402 350 M495 444 L610 437 L660 414 M610 437 L520 534 L495 444 M495 444 L368 545 L288 522 M368 545 L520 534 M368 545 L384 672 M520 534 L480 640 L384 672"/>
+  </g>
+  <g fill="#7dd3fc">
+    <circle cx="495" cy="444" r="20"/><circle cx="610" cy="437" r="24"/><circle cx="520" cy="534" r="20"/>
+    <circle cx="368" cy="545" r="20"/><circle cx="480" cy="640" r="18"/>
+  </g>
+</svg>
