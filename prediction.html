@@ -248,6 +248,8 @@
 
     @media (max-width: 600px) {
       .r-dist, .r-heads { display: none; }
+      /* 中身と一緒に見出しも隠す（見出しだけ残り、「距離」の下に波乱確率が出ていた。2026-12-04） */
+      .schedule-table thead th:nth-child(3), .schedule-table thead th:nth-child(4) { display: none; }
       .prob-bar-inline { width: 50px; }
       .horse-table thead { display: none; }
       .horse-table tbody td { display: block; padding: 4px 10px; }
