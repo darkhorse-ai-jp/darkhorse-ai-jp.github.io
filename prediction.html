@@ -59,11 +59,27 @@
     .schedule-row:hover { background: #f8fafc; }
     .schedule-row.row-open { background: #f0f4fb; }
     .schedule-row td { padding: 11px 12px; vertical-align: middle; }
-    .r-num { font-weight: bold; color: var(--primary); width: 44px; white-space: nowrap; }
-    .r-name { min-width: 140px; font-weight: bold; color: var(--text); }
+    .r-post { width: 52px; text-align: center; white-space: nowrap; }
+    .rp-time { display: block; font-weight: bold; color: var(--ink); font-size: .9rem; }
+    .rp-time.done { color: #94a3b8; }
+    .rp-lock { display: inline-flex; align-items: center; gap: 2px; font-size: .62rem; color: #fff; background: #475569; border-radius: 4px; padding: 0 4px; margin-top: 2px; }
+    .r-name { min-width: 140px; color: var(--text); }
+    .rn-top { display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; font-weight: bold; }
+    .rn-no { color: var(--ink); }
+    .rn-title { font-size: .88rem; }
+    .rn-meta { font-size: .7rem; color: var(--muted); margin: 1px 0 4px; }
+    .rn-nobuy { font-size: .7rem; color: #94a3b8; }
+    .r-name .c { min-width: 22px; height: 22px; font-size: .74rem; }
+    .c-text { border-radius: 6px; font-size: .66rem !important; padding: 0 5px; }
+    .r-go { width: 14px; color: #94a3b8; font-size: 1.1rem; padding-left: 0 !important; }
+    .pcell { display: flex; flex-direction: column; align-items: flex-end; gap: 4px; }
+    .ppct { font-weight: bold; font-size: 1.02rem; color: var(--ink); }
+    .ppct.off { color: #94a3b8; font-size: .86rem; }
+    .pcell .pbar { width: 72px; }
+    .row-started { opacity: .72; }
     .r-dist { font-size: .8rem; color: var(--muted); white-space: nowrap; }
     .r-heads { font-size: .8rem; color: var(--muted); white-space: nowrap; }
-    .r-prob { min-width: 150px; }
+    .r-prob { width: 84px; }
     .grade-badge-sm {
       font-size: .65rem; font-weight: bold; padding: 1px 5px; border-radius: 4px;
       background: #f1c40f; color: #333; margin-left: 4px; vertical-align: middle;
@@ -84,7 +100,7 @@
     .upset-badge-sm.upset-low     { background: #e9f7ef; color: #27ae60; border-color: #27ae60; }
     .upset-badge-sm.upset-pending { background: #f0f4f8; color: #888; border-color: #ccc; }
     /* 展開インジケーター */
-    .schedule-row .expand-icon { float: right; font-size: .75rem; color: var(--muted); margin-left: 6px; }
+
 
     /* ─── 詳細アコーディオン ─── */
     .detail-row td { padding: 0 !important; background: #fafbfe; }
@@ -96,14 +112,15 @@
     .detail-excluded, .detail-below { background: #f1f5f9; border: 1px solid #cbd5e1; color: #475569; padding: 10px 14px; border-radius: 8px; font-size: .84rem; margin: 6px 0 10px; }
     /* ===== 出馬表（2026-12-04） ===== */
     .rc { border-top: 2px solid var(--primary); }
-    .rc-row { display: grid; grid-template-columns: 22px 26px 18px 1fr auto 42px; grid-template-areas: "w n m main odds ai" "past past past past past past"; align-items: center; gap: 2px 6px; padding: 7px 0; border-bottom: 1px solid #e2e8f0; }
+    .rc-row { display: grid; grid-template-columns: 22px 26px 24px 1fr auto 42px; grid-template-areas: "w n m main odds ai" "past past past past past past"; align-items: center; gap: 2px 6px; padding: 7px 0; border-bottom: 1px solid #e2e8f0; }
     .rc-picked { background: #fffbeb; }
     .rc-waku { grid-area: w; width: 22px; height: 22px; display: inline-flex; align-items: center; justify-content: center; font-size: .74rem; font-weight: bold; border-radius: 3px; border: 1px solid #94a3b8; }
     .w1 { background: #fff; color: #222; } .w2 { background: #222; color: #fff; border-color: #222; } .w3 { background: #e53935; color: #fff; border-color: #e53935; } .w4 { background: #1e63c6; color: #fff; border-color: #1e63c6; }
     .w5 { background: #f5c400; color: #222; border-color: #d4a900; } .w6 { background: #2e7d32; color: #fff; border-color: #2e7d32; } .w7 { background: #f57c00; color: #fff; border-color: #f57c00; } .w8 { background: #f06292; color: #fff; border-color: #f06292; }
     .w0 { background: #e2e8f0; color: #64748b; border-color: #e2e8f0; }
     .rc-num { grid-area: n; font-weight: bold; text-align: center; font-size: .95rem; }
-    .rc-mark { grid-area: m; font-weight: bold; text-align: center; font-size: 1.05rem; }
+    .rc-mark { grid-area: m; justify-self: center; }
+    .rc-mark.c { min-width: 22px; height: 20px; font-size: .64rem; padding: 0 3px; border-radius: 5px; }
     .m-axis { color: #1d4ed8; } .m-mid { color: #0f766e; } .m-upset { color: #c2410c; }
     .rc-main { grid-area: main; min-width: 0; }
     .rc-name { display: inline; width: auto; font-weight: bold; font-size: .92rem; color: var(--primary); text-decoration: underline; text-underline-offset: 2px; }
@@ -203,13 +220,13 @@
       font-size: .82rem; font-weight: bold; color: #fff; flex-shrink: 0;
     }
     .h-num-anchor { background: var(--primary); }
-    .h-num-upset  { background: var(--accent); }
+    .h-num-upset  { background: var(--role-u); }
     .h-num-mid    { background: #0f766e; }
     .h-num-pending { background: #cbd5e1; color: #475569; }
     .h-name { font-weight: bold; color: var(--text); font-size: .9rem; }
     .h-jockey { font-size: .75rem; color: var(--muted); margin-top: 1px; }
     .h-pop-anchor { color: var(--primary); font-weight: bold; }
-    .h-pop-upset  { color: var(--accent); font-weight: bold; }
+    .h-pop-upset  { color: var(--role-u); font-weight: bold; }
     .h-pop-mid    { color: #0f766e; font-weight: bold; }
     .h-odds { color: var(--text); font-weight: bold; }
     .upset-key-tag {
@@ -282,10 +299,9 @@
     .filter-btn.active, .filter-btn:hover { background: var(--primary); color: #fff; border-color: var(--primary); }
 
     @media (max-width: 600px) {
-      .r-dist, .r-heads { display: none; }
-      /* 中身と一緒に見出しも隠す（見出しだけ残り、「距離」の下に波乱確率が出ていた。2026-12-04） */
-      .schedule-table thead th:nth-child(3), .schedule-table thead th:nth-child(4) { display: none; }
-      .prob-bar-inline { width: 50px; }
+      /* 距離・頭数は列をやめ、レース名の下の小さな行に入れた（2026-12-04） */
+      .schedule-row td { padding: 10px 6px; }
+      .pcell .pbar { width: 60px; }
       .horse-table thead { display: none; }
       .horse-table tbody td { display: block; padding: 4px 10px; }
       .horse-table tbody td::before { content: attr(data-label); color: var(--muted); font-size: .72rem; margin-right: 6px; }
@@ -327,8 +343,11 @@
   <div class="container">
     <div style="padding:28px 0 8px;display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:8px;">
       <h1 style="font-size:1.6rem;color:var(--primary);">今週の予測</h1>
-      <p style="color:var(--muted);font-size:.85rem;" id="js-update-date"><!--S:js-update-date-->対象: 2026-12-06 までの今週末のレース／最終更新 12/4 22:27<!--/S:js-update-date--></p>
+      <p style="color:var(--muted);font-size:.85rem;" id="js-update-date"><!--S:js-update-date-->対象：12/6（日）までの今週末のレース<!--/S:js-update-date--></p>
     </div>
+
+    <!-- いまの状態（何時の版・次の更新・発走で確定）。src/site_ui.render_now_band -->
+    <div id="js-now-band"><!--S:js-now-band--><div class="now-band"><div class="nb-row"><span class="st st-upd" style="width:22px;height:22px" aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13"><path d="M13 8a5 5 0 1 1-1.5-3.5M13 2.5v3h-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>いまの予測</span><strong>12/4（金）22:27 の版</strong></div><div class="nb-row"><span class="st st-next" style="width:22px;height:22px" aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13"><path d="M13 8a5 5 0 1 1-1.5-3.5M13 2.5v3h-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>次の更新</span><strong>土 8:30</strong></div><div class="nb-row"><span class="st st-lock" style="width:22px;height:22px" aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13"><rect x="3.5" y="7" width="9" height="6.5" rx="1.2" fill="currentColor"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span><span>発走したレースは確定</span><strong>もう変わりません</strong></div></div><!--/S:js-now-band--></div>
 
     <!-- データ状態バナー（JSで制御） -->
     <div id="js-data-banner" style="display:none;"></div>
@@ -347,10 +366,11 @@
       <label class="only-listed"><input type="checkbox" id="js-only-listed"> 買い目のあるレースだけ</label>
       <button type="button" class="filter-open" data-sheet="sheet-filter">絞り込み<span id="js-filter-count"></span></button>
     </div>
+    <div class="role-key list-key"><span><span class="thr"></span>波乱確率の縦線＝50%（ここを超えると買い目）</span><span class="rk-roles"><span><span class="c c-a"></span>軸</span><span><span class="c c-m"></span>中穴</span><span><span class="c c-u"></span>穴</span></span><span>🔒＝発走済み・確定</span></div>
     <p id="js-count" style="font-size:.82rem;color:var(--muted);margin-bottom:10px;"></p>
 
     <!-- レースカード一覧 -->
-    <div id="js-picks"><!--S:js-picks--><p style="font-size:.88rem;color:#64748b;margin-bottom:14px;">AIが波乱確率50%以上と判定した<strong>20レース</strong>です（対象: 2026-12-06 まで）。軸（1・2番人気のうちAIの3着以内の確率が高いほう1頭）× 中穴（3〜5番人気の上位2頭）× 穴（6番人気以下の上位3頭）の三連複6点です。</p>
+    <div id="js-picks"><!--S:js-picks--><p style="font-size:.88rem;color:#64748b;margin-bottom:14px;">AIが波乱確率50%以上と判定した<strong>20レース</strong>です（対象：12/6（日）まで）。軸（1・2番人気のうちAIの3着以内の確率が高いほう1頭）× 中穴（3〜5番人気の上位2頭）× 穴（6番人気以下の上位3頭）の三連複6点です。</p>
 <section style="margin-bottom:22px;padding-bottom:18px;border-bottom:1px solid #e2e8f0;"><h3 style="font-size:1rem;margin-bottom:4px;">中京 7R 3歳以上1勝クラス</h3><p style="font-size:.82rem;color:#64748b;margin-bottom:4px;">ダート1200m / 14頭／波乱確率 72.8%（高）</p><p style="font-size:.78rem;color:#94a3b8;margin-bottom:8px;">最終更新 12/4 22:27・発走 13:00・馬場 稍重（発表済み）</p><p style="font-size:.85rem;margin-bottom:8px;">買い目: 軸14 ／ 中穴13・6 ／ 穴4・2・12</p><table><thead><tr><th>区分</th><th>馬番</th><th>馬名</th><th>騎手</th><th>人気</th><th>オッズ</th><th>AIの3着以内の確率</th><th>参考（過去の成績など）</th></tr></thead><tbody><tr><td>軸</td><td>14</td><td>ゼンノフォトン</td><td>◇小林美</td><td>1番人気</td><td>4.5倍</td><td>45.2%</td><td>上昇トレンド・前走激走(+3)</td></tr><tr><td>中穴</td><td>13</td><td>ペイシャクロス</td><td>◇永島</td><td>4番人気</td><td>6.9倍</td><td>37.9%</td><td>近走2.3人気上回り</td></tr><tr><td>中穴</td><td>6</td><td>スリーコーズ</td><td>△石神道</td><td>3番人気</td><td>6.7倍</td><td>37.2%</td><td></td></tr><tr><td>穴</td><td>4</td><td>ラッキーバック</td><td>原</td><td>6番人気</td><td>11.4倍</td><td>31.1%</td><td>近走1.7人気上回り・上昇トレンド・最適間隔(42日)・前走激走(+4)</td></tr><tr><td>穴</td><td>2</td><td>ワンウェイトゥヘル</td><td>佐々木</td><td>7番人気</td><td>13.1倍</td><td>24.6%</td><td>騎手強化(佐々木)・最適間隔(83日)</td></tr><tr><td>穴</td><td>12</td><td>ディーエストッキー</td><td>小沢</td><td>9番人気</td><td>16.4倍</td><td>21.9%</td><td>最適間隔(75日)</td></tr></tbody></table></section>
 <section style="margin-bottom:22px;padding-bottom:18px;border-bottom:1px solid #e2e8f0;"><h3 style="font-size:1rem;margin-bottom:4px;">中京 12R 3歳以上1勝クラス</h3><p style="font-size:.82rem;color:#64748b;margin-bottom:4px;">芝1400m / 18頭／波乱確率 70.4%（高）</p><p style="font-size:.78rem;color:#94a3b8;margin-bottom:8px;">最終更新 12/4 22:27・発走 16:00・馬場 良（発表済み）</p><p style="font-size:.85rem;margin-bottom:8px;">買い目: 軸18 ／ 中穴16・3 ／ 穴17・15・11</p><table><thead><tr><th>区分</th><th>馬番</th><th>馬名</th><th>騎手</th><th>人気</th><th>オッズ</th><th>AIの3着以内の確率</th><th>参考（過去の成績など）</th></tr></thead><tbody><tr><td>軸</td><td>18</td><td>サリュエ</td><td>高杉</td><td>1番人気</td><td>4.8倍</td><td>41.1%</td><td>近走2.7人気上回り・上昇トレンド・前走激走(+7)</td></tr><tr><td>中穴</td><td>16</td><td>ミスターマーボー</td><td>原</td><td>3番人気</td><td>8.2倍</td><td>34.0%</td><td>上昇トレンド・前走激走(+4)</td></tr><tr><td>中穴</td><td>3</td><td>フルールジェンヌ</td><td>◇今村</td><td>5番人気</td><td>9.4倍</td><td>23.3%</td><td>最適間隔(49日)</td></tr><tr><td>穴</td><td>17</td><td>ザカリナン</td><td>松本</td><td>6番人気</td><td>9.6倍</td><td>29.0%</td><td>最適間隔(90日)</td></tr><tr><td>穴</td><td>15</td><td>エナジーショット</td><td>小沢</td><td>7番人気</td><td>10.6倍</td><td>27.1%</td><td>上昇トレンド・最適間隔(48日)・前走激走(+3)</td></tr><tr><td>穴</td><td>11</td><td>チュウワメロディー</td><td>小崎</td><td>8番人気</td><td>13.9倍</td><td>25.8%</td><td></td></tr></tbody></table></section>
 <section style="margin-bottom:22px;padding-bottom:18px;border-bottom:1px solid #e2e8f0;"><h3 style="font-size:1rem;margin-bottom:4px;">阪神 11R りんくうS</h3><p style="font-size:.82rem;color:#64748b;margin-bottom:4px;">ダート1200m / 16頭／波乱確率 70.1%（高）</p><p style="font-size:.78rem;color:#94a3b8;margin-bottom:8px;">最終更新 12/4 22:27・発走 15:10・馬場 未発表（良として計算）</p><p style="font-size:.85rem;margin-bottom:8px;">買い目: 軸 メイショウホウレン ／ 中穴 マニバドラ・カルプスペルシュ ／ 穴 ショウナンアビアス・ジョーメッドヴィン・エンヤラヴフェイス</p><p style="font-size:.78rem;color:#b45309;margin-bottom:8px;">馬番が決まる前の予想オッズでの予測です。買い目は馬名で書いています（馬番は決まり次第、次の更新で入ります）。</p><table><thead><tr><th>区分</th><th>馬番</th><th>馬名</th><th>騎手</th><th>人気</th><th>オッズ</th><th>AIの3着以内の確率</th><th>参考（過去の成績など）</th></tr></thead><tbody><tr><td>軸</td><td></td><td>メイショウホウレン</td><td>浜中</td><td>1番人気</td><td>4.6倍</td><td>44.3%</td><td></td></tr><tr><td>中穴</td><td></td><td>マニバドラ</td><td>松若</td><td>3番人気</td><td>6.8倍</td><td>34.2%</td><td>上昇トレンド</td></tr><tr><td>中穴</td><td></td><td>カルプスペルシュ</td><td>富田</td><td>5番人気</td><td>9.8倍</td><td>26.8%</td><td></td></tr><tr><td>穴</td><td></td><td>ショウナンアビアス</td><td>北村友</td><td>6番人気</td><td>12.2倍</td><td>25.6%</td><td>最適間隔(64日)</td></tr><tr><td>穴</td><td></td><td>ジョーメッドヴィン</td><td>吉村</td><td>7番人気</td><td>14.3倍</td><td>22.9%</td><td>近走3.0人気上回り・上昇トレンド・前走激走(+5)</td></tr><tr><td>穴</td><td></td><td>エンヤラヴフェイス</td><td>川須</td><td>8番人気</td><td>16.6倍</td><td>20.9%</td><td>近走3.7人気上回り・馬場適性○・最適間隔(63日)</td></tr></tbody></table></section>
@@ -419,6 +439,9 @@ function toggleMenu() {
 
 const THRESHOLD_PCT = 50;   // src/site_config.PUBLISH_THRESHOLD（build_static_pages が焼き直す）
 const filters = { date: 'all', buy: 'all', venue: 'all', surface: 'all', level: 'all', hyakuman: 'all' };
+// 土日（レースの当日）は買い目のあるレースだけを最初に見せる。チェックを外せば全レース
+const IS_RACE_DAY = [0, 6].includes(new Date().getDay());
+if (IS_RACE_DAY) filters.buy = 'listed';
 const SHEET_FILTERS = ['venue', 'surface', 'level', 'hyakuman'];
 
 function setFilter(key, val, btn) {
@@ -467,6 +490,7 @@ function buildDayTabs(data) {
 }
 document.addEventListener('DOMContentLoaded', () => {
   const cb = document.getElementById('js-only-listed');
+  if (cb && IS_RACE_DAY) cb.checked = true;
   if (cb) cb.addEventListener('change', () => { filters.buy = cb.checked ? 'listed' : 'all'; applyFilters(); });
   const rs = document.getElementById('js-filter-reset');
   if (rs) rs.addEventListener('click', resetSheetFilters);
@@ -558,7 +582,7 @@ const ROLE_TAG = {
 };
 // 近5走の場の1文字（競馬新聞でよく使う略し方。中山と中京が同じ「中」にならないよう中京は「名」）
 const VENUE_SHORT = { '01': '札', '02': '函', '03': '福', '04': '新', '05': '東', '06': '中', '07': '名', '08': '京', '09': '阪', '10': '小' };
-const ROLE_MARK = { anchor: ['◎', '軸', 'm-axis'], mid: ['○', '中穴', 'm-mid'], upset: ['▲', '穴', 'm-upset'] };
+const ROLE_MARK = { anchor: ['軸', '軸', 'c c-a'], mid: ['中', '中穴', 'c c-m'], upset: ['穴', '穴', 'c c-u'] };
 function pastChip(x, H) {
   const pos = x[H.finish_pos], hc = x[H.head_count], d = x[H.date] || '';
   const md = d ? parseInt(d.substring(5, 7), 10) + '/' + parseInt(d.substring(8, 10), 10) : '';
@@ -579,7 +603,7 @@ function fillRunners(raceId) {
     box.dataset.filled = '1';
     const hasMarks = runners.some(rn => ROLE_MARK[rn.role]);
     let html = `<div class="runners-title">出馬表 <span>（馬名を押すと過去の全出走）</span></div>`;
-    if (hasMarks) html += `<p class="rc-legend"><span class="m-axis">◎軸</span> <span class="m-mid">○中穴</span> <span class="m-upset">▲穴</span>＝買い目の馬</p>`;
+    if (hasMarks) html += `<p class="rc-legend role-key"><span><span class="c c-a">軸</span>軸</span><span><span class="c c-m">中</span>中穴</span><span><span class="c c-u">穴</span>穴</span>＝買い目の馬</p>`;
     if (!h) html += '<p class="runners-note">過去の成績を読み込めませんでした。時間をおいて開き直してください。</p>';
     html += '<div class="rc">';
     runners.forEach(rn => {
@@ -656,7 +680,7 @@ function buildRaceDetail(r) {
   const isPending = r.status === 'pending' || r.prob == null;
   const prob = r.prob;
   const level = r.upset_level || (prob >= 60 ? '高' : prob >= 45 ? '中' : '低');
-  const levelColor = level === '高' ? '#e74c3c' : level === '中' ? '#e8a020' : '#27ae60';
+  const levelColor = '#0f2540';   // 赤は赤字・注意だけに使う（2026-12-04 色の決まり）
   const isConfirmed = (r.horses || []).some(h => h.popularity != null || h.odds != null);
 
   const runnersBox = `<div class="runners" id="runners-${r.race_id}"></div>`;
@@ -673,7 +697,6 @@ function buildRaceDetail(r) {
       <div class="detail-prob-bar">
         <div style="height:100%;background:${levelColor};width:${Math.min(prob,100)}%;border-radius:3px;"></div>
       </div>
-      <span class="upset-badge-sm ${level === '高' ? 'upset-high' : level === '中' ? 'upset-mid' : 'upset-low'}">波乱度 ${level}</span>
       ${r.hyakuman_flag ? `<span class="hyakuman-badge" style="font-size:.72rem;padding:3px 10px;">💰 100万馬券候補</span>` : ''}
     </div>`;
 
@@ -694,7 +717,7 @@ function buildRaceDetail(r) {
   }
 
   if (r.status === 'below') {
-    return html + `<div class="detail-below">波乱確率が${THRESHOLD_PCT}%未満のため、買い目は出していません（「過去の成績」でも買っていない扱いです）。</div>` + runnersBox;
+    return html + `<div class="detail-below">波乱確率が${THRESHOLD_PCT}%未満のため、買い目は出していません（「AIの成績」でも買っていない扱いです）。</div>` + runnersBox;
   }
 
   if (!isConfirmed) {
@@ -719,6 +742,48 @@ function buildRaceDetail(r) {
 
   html += runnersBox;
   return html;
+}
+
+// 段階のアイコン（src/site_ui.py と同じ形）。発走を過ぎたレースは確定（もう書き換えない）
+const LOCK_SVG = '<svg viewBox="0 0 16 16" width="10" height="10" aria-hidden="true"><rect x="3.5" y="7" width="9" height="6.5" rx="1.2" fill="currentColor"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>';
+function isStarted(r) {
+  if (!r.race_date || !r.post_time) return false;
+  return new Date(`${r.race_date}T${r.post_time}:00`) <= new Date();
+}
+const ROLE_CLASS = { anchor: 'c-a', mid: 'c-m', upset: 'c-u' };
+function chipsHtml(r) {
+  // 買い目の馬を色丸で（軸＝青・中穴＝緑・穴＝橙）。馬番が決まる前は馬名で
+  const by = { anchor: [], mid: [], upset: [] };
+  (r.horses || []).forEach(h => { if (by[h.role]) by[h.role].push(h); });
+  if (!by.anchor.length) return '';
+  const fixed = r.number_fixed !== false;
+  const one = (h, role) => fixed
+    ? `<span class="c ${ROLE_CLASS[role]}" title="${esc(h.name || '')}">${h.num}</span>`
+    : `<span class="c ${ROLE_CLASS[role]} c-text">${esc(h.name || '')}</span>`;
+  const grp = role => by[role].map(h => one(h, role)).join('');
+  if (!fixed) {
+    // 馬番の発表前は馬名なので、軸・中穴・穴を1行ずつ（色の塊がそのまま読めるように）
+    const LB = { anchor: '軸', mid: '中穴', upset: '穴' };
+    return `<div class="chips chips-names">${['anchor', 'mid', 'upset'].map(k =>
+      `<div class="chip-row"><span class="chip-lb">${LB[k]}</span>${grp(k)}</div>`).join('')}`
+      + `<span class="pts">${r.buy_points || 6}点・馬番の発表前</span></div>`;
+  }
+  return `<div class="chips">${grp('anchor')}<span class="x">×</span>${grp('mid')}<span class="x">×</span>${grp('upset')}`
+    + `<span class="pts">${r.buy_points || 6}点</span></div>`;
+}
+
+// トップの「荒れそうなレース」から来たとき（#race_id）は、そのレースの日を選んで開く
+function openFromHash(data) {
+  const id = decodeURIComponent((location.hash || '').slice(1));
+  const r = id && data.find(x => x.race_id === id);
+  if (!r) return;
+  const tab = document.querySelector(`.day-tab[data-date="${r.race_date}"]`);
+  if (tab) tab.click();
+  const row = document.querySelector(`.schedule-row[data-id="${id}"]`);
+  if (!row) return;
+  if (row.style.display === 'none') { const cb = document.getElementById('js-only-listed'); if (cb && cb.checked) cb.click(); }
+  toggleRow(id);
+  row.scrollIntoView({ block: 'start' });
 }
 
 function buildVenueGroups(data) {
@@ -755,37 +820,41 @@ function buildVenueGroups(data) {
       </div>
       <div class="schedule-table-wrap">
         <table class="schedule-table">
-          <thead><tr><th>R</th><th>レース名</th><th>距離</th><th>頭数</th><th>波乱確率</th></tr></thead>
+          <thead><tr><th>発走</th><th>レース・買い目</th><th>波乱確率</th><th></th></tr></thead>
           <tbody>`;
 
     g.races.forEach(r => {
       const isPending = r.status === 'pending' || r.prob == null;
       const prob = r.prob;
       const level = r.upset_level || (prob >= 60 ? '高' : prob >= 45 ? '中' : '低');
-      const levelColor = level === '高' ? '#e74c3c' : level === '中' ? '#e8a020' : '#27ae60';
-      const raceName = (r.race_name && r.race_name !== 'None') ? r.race_name : `${r.race_number}R`;
-      const dist = r.distance ? `${r.distance}m` : '';
+      const raceName = (r.race_name && r.race_name !== 'None') ? r.race_name : '';
+      const dist = r.distance ? `${r.surface || ''}${r.distance}` : '';
+      const meta = [dist, r.head_count ? r.head_count + '頭' : ''].filter(Boolean).join('・');
       const gradeBadge = r.grade ? `<span class="grade-badge-sm">${r.grade}</span>` : '';
-      const hyakumanBadge = r.hyakuman_flag ? `<span class="hyakuman-badge">💰 100万馬券候補</span>` : '';
       const status = r.status || (isPending ? 'pending' : 'listed');
+      const started = isStarted(r);
+      const post = r.post_time
+        ? `<span class="rp-time${started ? ' done' : ''}">${r.post_time}</span>${started ? `<span class="rp-lock">${LOCK_SVG}確定</span>` : ''}`
+        : '<span class="rp-time">—</span>';
       const probHtml = status === 'excluded'
         ? `<span class="upset-badge-sm upset-excluded">対象外</span>`
         : isPending
-        ? `<span class="upset-badge-sm upset-pending">出走確認待ち</span>`
-        : status === 'below'
-        ? `<div class="prob-bar-inline"><div class="prob-bar-fill" style="width:${Math.min(prob,100)}%;background:#cbd5e1;"></div></div><span class="prob-pct" style="color:#94a3b8">${prob}%</span>`
-        : `<div class="prob-bar-inline"><div class="prob-bar-fill" style="width:${Math.min(prob,100)}%;background:${levelColor};"></div></div><span class="prob-pct" style="color:${levelColor}">${prob}%</span><span class="buy-mark">買い目</span>`;
+        ? `<span class="upset-badge-sm upset-pending">確認待ち</span>`
+        : `<div class="pcell"><span class="ppct${status === 'listed' ? '' : ' off'}">${prob}%</span>`
+          + `<div class="pbar${status === 'listed' ? ' on' : ''}"><i style="width:${Math.min(prob, 100)}%"></i><b style="left:${THRESHOLD_PCT}%"></b></div></div>`;
+      const under = status === 'listed' ? chipsHtml(r)
+        : status === 'below' ? `<div class="rn-nobuy">${THRESHOLD_PCT}%未満・買い目なし</div>` : '';
 
       html += `
-        <tr class="schedule-row${status === 'listed' ? ' row-listed' : ''}" data-id="${r.race_id}" data-date="${r.race_date || ''}" data-status="${status}" data-venue="${venueName}" data-surface="${r.surface || ''}" data-level="${level}" data-hyakuman="${r.hyakuman_flag ? 'true' : 'false'}" onclick="toggleRow('${r.race_id}')">
-          <td class="r-num">${r.race_number}R</td>
-          <td class="r-name">${raceName}${gradeBadge}${hyakumanBadge} <span class="expand-icon">▼</span></td>
-          <td class="r-dist">${r.surface || ''} ${dist}</td>
-          <td class="r-heads">${r.head_count ? r.head_count + '頭' : ''}</td>
+        <tr class="schedule-row${status === 'listed' ? ' row-listed' : ''}${started ? ' row-started' : ''}" data-id="${r.race_id}" data-date="${r.race_date || ''}" data-status="${status}" data-venue="${venueName}" data-surface="${r.surface || ''}" data-level="${level}" data-hyakuman="${r.hyakuman_flag ? 'yes' : 'no'}" onclick="toggleRow('${r.race_id}')">
+          <td class="r-post">${post}</td>
+          <td class="r-name"><div class="rn-top"><span class="rn-no">${r.race_number}R</span><span class="rn-title">${raceName}</span>${gradeBadge}</div>
+            <div class="rn-meta">${meta}</div>${under}</td>
           <td class="r-prob">${probHtml}</td>
+          <td class="r-go" aria-hidden="true">›</td>
         </tr>
         <tr class="detail-row" id="detail-${r.race_id}" style="display:none;">
-          <td colspan="5"><div class="race-detail-inner">${buildRaceDetail(r)}</div></td>
+          <td colspan="4"><div class="race-detail-inner">${buildRaceDetail(r)}</div></td>
         </tr>`;
     });
 
@@ -834,13 +903,15 @@ fetch('data/prediction_latest.json')
         </div>`;
     } else {
       const upd = data.map(r => r.updated_at || '').sort().pop() || '';
-      dateEl.textContent = '対象: ' + latestStr + ' までの今週末のレース' + (upd ? '／最終更新 ' + fmtStamp(upd) : '');
+      { const d = new Date(latestStr + 'T00:00:00');
+        dateEl.textContent = `対象：${d.getMonth() + 1}/${d.getDate()}（${WEEKDAY_JA[d.getDay()]}）までの今週末のレース`; }
     }
 
     buildVenueButtons(data);
     buildDayTabs(data);
     document.getElementById('js-picks').innerHTML = buildVenueGroups(data);
     applyFilters();
+    openFromHash(data);
   })
   .catch(() => {
     document.getElementById('js-picks').innerHTML =
@@ -856,7 +927,7 @@ fetch('data/prediction_latest.json')
 <div id="sheet-schedule" class="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="sheet-schedule-title">
   <div class="sheet-box">
     <div class="sheet-head"><strong id="sheet-schedule-title">予測を作る・作り直す時刻</strong><button type="button" class="sheet-close" aria-label="閉じる">✕</button></div>
-    <div id="js-update-schedule"><!--S:js-update-schedule--><div style="background:#f0f9ff;border:1px solid #7dd3fc;padding:12px 16px;border-radius:10px;margin-bottom:18px;font-size:.85rem;line-height:1.8;color:#0c4a6e;"><strong>予測の更新タイミング</strong><p>予測は一度出して終わりではなく、<strong>最新の情報をもとに作り直しています</strong>。作り直しに使うのは、単勝オッズ（人気の順番も）・出走取消・騎手の乗り替わり・馬場状態です。当日の天候の発表も表示します。見た時刻によって、波乱確率や買い目が変わることがあります。各レースの「最終更新」が、そのレースを最後に作り直した時刻です。</p><details style="margin-top:4px;"><summary style="cursor:pointer;font-weight:bold;">予測を作る・作り直す時刻を見る（最初の公開は木曜 20:30）</summary><table style="margin:6px 0;border-collapse:collapse;font-size:.84rem;"><tr><td style="white-space:nowrap;padding:2px 12px 2px 0;vertical-align:top;"><strong>木曜 20:30</strong></td><td style="padding:2px 0;">土曜のレースを公開（予想オッズが出ていれば予測する。馬番が決まる前は買い目を馬名で表示）</td></tr><tr><td style="white-space:nowrap;padding:2px 12px 2px 0;vertical-align:top;"><strong>金曜 18:30</strong></td><td style="padding:2px 0;">日曜のレースを公開し、土曜のレースも最新のオッズで作り直す</td></tr><tr><td style="white-space:nowrap;padding:2px 12px 2px 0;vertical-align:top;"><strong>土曜 8:30</strong></td><td style="padding:2px 0;">当日の出走取消・オッズ・馬場の発表を反映して作り直す（天候の発表も表示）</td></tr><tr><td style="white-space:nowrap;padding:2px 12px 2px 0;vertical-align:top;"><strong>土曜 10時〜15時（1時間おき）</strong></td><td style="padding:2px 0;">オッズの動きを反映して、発走前のレースを作り直す</td></tr><tr><td style="white-space:nowrap;padding:2px 12px 2px 0;vertical-align:top;"><strong>日曜 8:30</strong></td><td style="padding:2px 0;">当日の出走取消・オッズ・馬場の発表を反映して作り直す（天候の発表も表示）</td></tr><tr><td style="white-space:nowrap;padding:2px 12px 2px 0;vertical-align:top;"><strong>日曜 10時〜15時（1時間おき）</strong></td><td style="padding:2px 0;">オッズの動きを反映して、発走前のレースを作り直す</td></tr></table></details><p style="font-size:.8rem;color:#475569;">※発走時刻を過ぎたレースは書き換えません（結果を見てから直したことにならないように）。※木曜・金曜のオッズは発売前の予想オッズで、当日のオッズとは大きく違うことがあります。※馬場状態は波乱確率の計算に使っています。発表前は「良」として計算し、発表後に作り直します（天候は表示のためで、計算には使っていません）。</p></div><!--/S:js-update-schedule--></div>
+    <div id="js-update-schedule"><!--S:js-update-schedule--><div style="background:#f0f9ff;border:1px solid #7dd3fc;padding:12px 16px;border-radius:10px;margin-bottom:18px;font-size:.85rem;line-height:1.8;color:#0c4a6e;"><strong>予測の更新タイミング</strong><div class="lifecycle" role="img" aria-label="土曜のレース：木20:30初めて公開、金18:30作り直す、土8:30作り直す、土10〜15時 毎時作り直す、土発走発走で確定、月7:00答え合わせ。日曜のレース：金18:30初めて公開、土8:30作り直す、土10〜15時 毎時作り直す、日8:30作り直す、日10〜15時 毎時作り直す、日発走発走で確定、月7:00答え合わせ"><div class="lc-row lc-head"><div></div><div class="">木</div><div class="">金</div><div class="we">土</div><div class="we">日</div><div class="">月</div></div><div class="lc-row lc-lane"><div class="lc-name">土曜の<br>レース</div><div class="lc-cell on first"><div class="lc-ev"><span class="st st-pub" style="width:24px;height:24px" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>20:30</span></div></div><div class="lc-cell on"><div class="lc-ev"><span class="st st-upd" style="width:24px;height:24px" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M13 8a5 5 0 1 1-1.5-3.5M13 2.5v3h-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>18:30</span></div></div><div class="lc-cell on"><div class="lc-ev"><span class="st st-upd" style="width:24px;height:24px" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M13 8a5 5 0 1 1-1.5-3.5M13 2.5v3h-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>8:30</span></div><div class="lc-ev"><span class="st st-upd" style="width:24px;height:24px" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M13 8a5 5 0 1 1-1.5-3.5M13 2.5v3h-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>10〜15時<br>毎時</span></div><div class="lc-ev"><span class="st st-lock" style="width:24px;height:24px" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><rect x="3.5" y="7" width="9" height="6.5" rx="1.2" fill="currentColor"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span><span>発走</span></div></div><div class="lc-cell on"></div><div class="lc-cell on last"><div class="lc-ev"><span class="st st-chk" style="width:24px;height:24px" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>7:00</span></div></div></div><div class="lc-row lc-lane"><div class="lc-name">日曜の<br>レース</div><div class="lc-cell"></div><div class="lc-cell on first"><div class="lc-ev"><span class="st st-pub" style="width:24px;height:24px" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>18:30</span></div></div><div class="lc-cell on"><div class="lc-ev"><span class="st st-upd" style="width:24px;height:24px" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M13 8a5 5 0 1 1-1.5-3.5M13 2.5v3h-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>8:30</span></div><div class="lc-ev"><span class="st st-upd" style="width:24px;height:24px" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M13 8a5 5 0 1 1-1.5-3.5M13 2.5v3h-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>10〜15時<br>毎時</span></div></div><div class="lc-cell on"><div class="lc-ev"><span class="st st-upd" style="width:24px;height:24px" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M13 8a5 5 0 1 1-1.5-3.5M13 2.5v3h-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>8:30</span></div><div class="lc-ev"><span class="st st-upd" style="width:24px;height:24px" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="M13 8a5 5 0 1 1-1.5-3.5M13 2.5v3h-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>10〜15時<br>毎時</span></div><div class="lc-ev"><span class="st st-lock" style="width:24px;height:24px" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><rect x="3.5" y="7" width="9" height="6.5" rx="1.2" fill="currentColor"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span><span>発走</span></div></div><div class="lc-cell on last"><div class="lc-ev"><span class="st st-chk" style="width:24px;height:24px" aria-hidden="true"><svg viewBox="0 0 16 16" width="14" height="14"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>7:00</span></div></div></div></div><div class="lc-legend"><div><span class="st st-pub" style="width:20px;height:20px" aria-hidden="true"><svg viewBox="0 0 16 16" width="12" height="12"><path d="M3 8h10M9 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>初めて公開</div><div><span class="st st-upd" style="width:20px;height:20px" aria-hidden="true"><svg viewBox="0 0 16 16" width="12" height="12"><path d="M13 8a5 5 0 1 1-1.5-3.5M13 2.5v3h-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>作り直す</div><div><span class="st st-lock" style="width:20px;height:20px" aria-hidden="true"><svg viewBox="0 0 16 16" width="12" height="12"><rect x="3.5" y="7" width="9" height="6.5" rx="1.2" fill="currentColor"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span>発走で確定</div><div><span class="st st-chk" style="width:20px;height:20px" aria-hidden="true"><svg viewBox="0 0 16 16" width="12" height="12"><path d="m3.5 8.5 3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>答え合わせ</div></div><p class="lc-note"><span class="st st-lock" style="width:16px;height:16px" aria-hidden="true"><svg viewBox="0 0 16 16" width="10" height="10"><rect x="3.5" y="7" width="9" height="6.5" rx="1.2" fill="currentColor"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span> 発走したレースはもう変えません。15時より後に発走するレースは、15時の版が最終です。</p><p>予測は一度出して終わりではなく、<strong>最新の情報をもとに作り直しています</strong>。作り直しに使うのは、単勝オッズ（人気の順番も）・出走取消・騎手の乗り替わり・馬場状態です。当日の天候の発表も表示します。見た時刻によって、波乱確率や買い目が変わることがあります。各レースの「最終更新」が、そのレースを最後に作り直した時刻です。</p><details style="margin-top:4px;"><summary style="cursor:pointer;font-weight:bold;">予測を作る・作り直す時刻を見る（最初の公開は木曜 20:30）</summary><table style="margin:6px 0;border-collapse:collapse;font-size:.84rem;"><tr><td style="white-space:nowrap;padding:2px 12px 2px 0;vertical-align:top;"><strong>木曜 20:30</strong></td><td style="padding:2px 0;">土曜のレースを公開（予想オッズが出ていれば予測する。馬番が決まる前は買い目を馬名で表示）</td></tr><tr><td style="white-space:nowrap;padding:2px 12px 2px 0;vertical-align:top;"><strong>金曜 18:30</strong></td><td style="padding:2px 0;">日曜のレースを公開し、土曜のレースも最新のオッズで作り直す</td></tr><tr><td style="white-space:nowrap;padding:2px 12px 2px 0;vertical-align:top;"><strong>土曜 8:30</strong></td><td style="padding:2px 0;">当日の出走取消・オッズ・馬場の発表を反映して作り直す（天候の発表も表示）</td></tr><tr><td style="white-space:nowrap;padding:2px 12px 2px 0;vertical-align:top;"><strong>土曜 10時〜15時（1時間おき）</strong></td><td style="padding:2px 0;">オッズの動きを反映して、発走前のレースを作り直す</td></tr><tr><td style="white-space:nowrap;padding:2px 12px 2px 0;vertical-align:top;"><strong>日曜 8:30</strong></td><td style="padding:2px 0;">当日の出走取消・オッズ・馬場の発表を反映して作り直す（天候の発表も表示）</td></tr><tr><td style="white-space:nowrap;padding:2px 12px 2px 0;vertical-align:top;"><strong>日曜 10時〜15時（1時間おき）</strong></td><td style="padding:2px 0;">オッズの動きを反映して、発走前のレースを作り直す</td></tr></table></details><p style="font-size:.8rem;color:#475569;">※発走時刻を過ぎたレースは書き換えません（結果を見てから直したことにならないように）。※木曜・金曜のオッズは発売前の予想オッズで、当日のオッズとは大きく違うことがあります。※馬場状態は波乱確率の計算に使っています。発表前は「良」として計算し、発表後に作り直します（天候は表示のためで、計算には使っていません）。</p></div><!--/S:js-update-schedule--></div>
   </div>
 </div>
 <div id="sheet-coverage" class="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="sheet-coverage-title">
@@ -870,7 +941,7 @@ fetch('data/prediction_latest.json')
     <div class="sheet-head"><strong id="sheet-howto-title">予測の仕組み</strong><button type="button" class="sheet-close" aria-label="閉じる">✕</button></div>
     <p class="sheet-note">⚠️ 本予測はバックテスト検証中の参考情報であり、馬券購入の推奨ではありません。掲載している回収率は過去データでの検証結果で、将来の成績を保証するものではありません。<a href="results.html">→ 過去の成績</a></p>
     <p class="sheet-note">その日のレースはすべて載せています。買い目を出すのは、AIが波乱確率 <strong><span id="js-pub-threshold"><!--S:js-pub-threshold-->50%<!--/S:js-pub-threshold--></span>以上</strong>と判定したレースだけです。</p>
-    <div id="js-flow-diagram"><!--S:js-flow-diagram--><svg viewBox="0 0 360 600" width="100%" style="max-width:560px;display:block;margin:0 auto;" role="img" aria-label="予測の流れ。①過去の結果と今週のオッズを集める。②AIが波乱確率を出し、50%以上のレースだけ載せる。③AIが出走馬ごとに3着以内に来る確率を出す（前走の着差も見る）。1番人気と2番人気のうち確率が高いほうを軸1頭、3〜5番人気で上位2頭を中穴、6番人気以下で上位3頭を穴にする。④軸・中穴・穴を1頭ずつ組んだ三連複を6点、1点300円で買う。" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans','Noto Sans JP',sans-serif"><rect x="10" y="2" width="340" height="62" rx="10" fill="#f0f4f8" stroke="#cbd5e1"/><text x="24" y="27" font-size="15" font-weight="bold" fill="#1a3a5c">① データを集める</text><text x="24" y="49" font-size="12.5" fill="#475569">過去のレース結果 ＋ 今週の出馬表・オッズ</text><line x1="180" y1="64" x2="180" y2="79" stroke="#475569" stroke-width="2"/><path d="M173 78 L180 86 L187 78 Z" fill="#475569"/><rect x="10" y="86" width="340" height="118" rx="10" fill="#fff" stroke="#1a3a5c" stroke-width="1.5"/><text x="24" y="112" font-size="15" font-weight="bold" fill="#1a3a5c">② 荒れそうなレースを選ぶ</text><text x="24" y="134" font-size="12.5" fill="#475569">AIが「波乱確率」（三連複が1万円以上に</text><text x="24" y="152" font-size="12.5" fill="#475569">なる確率）を出し、50%以上のレースだけ載せる</text><rect x="24" y="166" width="26" height="24" rx="4" fill="#e2e8f0"/><rect x="56" y="166" width="26" height="24" rx="4" fill="#e2e8f0"/><rect x="88" y="166" width="26" height="24" rx="4" fill="#e2e8f0"/><rect x="120" y="166" width="26" height="24" rx="4" fill="#e8a020"/><text x="133" y="183" font-size="11" text-anchor="middle" fill="#fff" font-weight="bold">載</text><rect x="152" y="166" width="26" height="24" rx="4" fill="#e2e8f0"/><rect x="184" y="166" width="26" height="24" rx="4" fill="#e2e8f0"/><rect x="216" y="166" width="26" height="24" rx="4" fill="#e2e8f0"/><rect x="248" y="166" width="26" height="24" rx="4" fill="#e8a020"/><text x="261" y="183" font-size="11" text-anchor="middle" fill="#fff" font-weight="bold">載</text><rect x="280" y="166" width="26" height="24" rx="4" fill="#e2e8f0"/><rect x="312" y="166" width="26" height="24" rx="4" fill="#e2e8f0"/><line x1="180" y1="204" x2="180" y2="219" stroke="#475569" stroke-width="2"/><path d="M173 218 L180 226 L187 218 Z" fill="#475569"/><rect x="10" y="226" width="340" height="218" rx="10" fill="#fff" stroke="#1a3a5c" stroke-width="1.5"/><text x="24" y="252" font-size="15" font-weight="bold" fill="#1a3a5c">③ 買う馬を選ぶ</text><text x="24" y="274" font-size="12.5" fill="#475569">AIが出走馬ごとに「3着以内に来る確率」を出す</text><text x="24" y="292" font-size="12.5" fill="#475569">（前走の着差＝1着とのタイム差も見る）</text><circle cx="37" cy="322" r="13" fill="#fff" stroke="#1d4ed8" stroke-width="1.5"/><text x="37" y="326.5" font-size="12" text-anchor="middle" fill="#475569" font-weight="bold">1</text><circle cx="69" cy="322" r="13" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1.5"/><text x="69" y="326.5" font-size="12" text-anchor="middle" fill="#fff" font-weight="bold">2</text><circle cx="101" cy="322" r="13" fill="#0f766e" stroke="#0f766e" stroke-width="1.5"/><text x="101" y="326.5" font-size="12" text-anchor="middle" fill="#fff" font-weight="bold">3</text><circle cx="133" cy="322" r="13" fill="#fff" stroke="#0f766e" stroke-width="1.5"/><text x="133" y="326.5" font-size="12" text-anchor="middle" fill="#475569" font-weight="bold">4</text><circle cx="165" cy="322" r="13" fill="#0f766e" stroke="#0f766e" stroke-width="1.5"/><text x="165" y="326.5" font-size="12" text-anchor="middle" fill="#fff" font-weight="bold">5</text><circle cx="197" cy="322" r="13" fill="#e8a020" stroke="#e8a020" stroke-width="1.5"/><text x="197" y="326.5" font-size="12" text-anchor="middle" fill="#fff" font-weight="bold">6</text><circle cx="229" cy="322" r="13" fill="#fff" stroke="#e8a020" stroke-width="1.5"/><text x="229" y="326.5" font-size="12" text-anchor="middle" fill="#475569" font-weight="bold">7</text><circle cx="261" cy="322" r="13" fill="#e8a020" stroke="#e8a020" stroke-width="1.5"/><text x="261" y="326.5" font-size="12" text-anchor="middle" fill="#fff" font-weight="bold">8</text><circle cx="293" cy="322" r="13" fill="#e8a020" stroke="#e8a020" stroke-width="1.5"/><text x="293" y="326.5" font-size="12" text-anchor="middle" fill="#fff" font-weight="bold">9</text><circle cx="325" cy="322" r="13" fill="#fff" stroke="#e8a020" stroke-width="1.5"/><text x="325" y="326.5" font-size="12" text-anchor="middle" fill="#475569" font-weight="bold">10</text><line x1="24" y1="343" x2="82" y2="343" stroke="#1d4ed8" stroke-width="1.5"/><text x="53" y="359" font-size="11" text-anchor="middle" fill="#475569">1・2番人気</text><line x1="88" y1="343" x2="178" y2="343" stroke="#0f766e" stroke-width="1.5"/><text x="133" y="359" font-size="11" text-anchor="middle" fill="#475569">3〜5番人気</text><line x1="184" y1="343" x2="338" y2="343" stroke="#e8a020" stroke-width="1.5"/><text x="261" y="359" font-size="11" text-anchor="middle" fill="#475569">6番人気以下</text><circle cx="30" cy="382" r="6" fill="#1d4ed8"/><text x="42" y="386.5" font-size="12.5" fill="#2d2d2d">軸＝1・2番人気のうち確率が高いほう1頭</text><circle cx="30" cy="404" r="6" fill="#0f766e"/><text x="42" y="408.5" font-size="12.5" fill="#2d2d2d">中穴＝3〜5番人気で確率の上位2頭</text><circle cx="30" cy="426" r="6" fill="#e8a020"/><text x="42" y="430.5" font-size="12.5" fill="#2d2d2d">穴＝6番人気以下で確率の上位3頭</text><line x1="180" y1="444" x2="180" y2="459" stroke="#475569" stroke-width="2"/><path d="M173 458 L180 466 L187 458 Z" fill="#475569"/><rect x="10" y="466" width="340" height="130" rx="10" fill="#fff7ed" stroke="#e8a020" stroke-width="1.5"/><text x="24" y="492" font-size="15" font-weight="bold" fill="#1a3a5c">④ 三連複を6点買う</text><rect x="24" y="504" width="40" height="24" rx="5" fill="#1d4ed8"/><text x="44" y="520.5" font-size="12" text-anchor="middle" fill="#fff" font-weight="bold">軸</text><text x="73" y="521" font-size="14" text-anchor="middle" fill="#475569">×</text><rect x="82" y="504" width="40" height="24" rx="5" fill="#0f766e"/><text x="102" y="520.5" font-size="12" text-anchor="middle" fill="#fff" font-weight="bold">中1</text><rect x="126" y="504" width="40" height="24" rx="5" fill="#0f766e"/><text x="146" y="520.5" font-size="12" text-anchor="middle" fill="#fff" font-weight="bold">中2</text><text x="175" y="521" font-size="14" text-anchor="middle" fill="#475569">×</text><rect x="184" y="504" width="40" height="24" rx="5" fill="#e8a020"/><text x="204" y="520.5" font-size="12" text-anchor="middle" fill="#fff" font-weight="bold">穴1</text><rect x="228" y="504" width="40" height="24" rx="5" fill="#e8a020"/><text x="248" y="520.5" font-size="12" text-anchor="middle" fill="#fff" font-weight="bold">穴2</text><rect x="272" y="504" width="40" height="24" rx="5" fill="#e8a020"/><text x="292" y="520.5" font-size="12" text-anchor="middle" fill="#fff" font-weight="bold">穴3</text><text x="24" y="552" font-size="12.5" fill="#475569">1〜3着が 軸・中穴・穴 1頭ずつ なら的中</text><text x="24" y="580" font-size="13" font-weight="bold" fill="#1a3a5c">1点300円 × 6点 ＝ 1レース1,800円</text></svg><!--/S:js-flow-diagram--></div>
+    <div id="js-flow-diagram"><!--S:js-flow-diagram--><svg viewBox="0 0 360 600" width="100%" style="max-width:560px;display:block;margin:0 auto;" role="img" aria-label="予測の流れ。①過去の結果と今週のオッズを集める。②AIが波乱確率を出し、50%以上のレースだけ買い目を出す。③AIが出走馬ごとに3着以内に来る確率を出す（前走の着差も見る）。1番人気と2番人気のうち確率が高いほうを軸1頭、3〜5番人気で上位2頭を中穴、6番人気以下で上位3頭を穴にする。④軸・中穴・穴を1頭ずつ組んだ三連複を6点、1点300円で買う。" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans','Noto Sans JP',sans-serif"><rect x="10" y="2" width="340" height="62" rx="10" fill="#f0f4f8" stroke="#cbd5e1"/><text x="24" y="27" font-size="15" font-weight="bold" fill="#1a3a5c">① データを集める</text><text x="24" y="49" font-size="12.5" fill="#475569">過去のレース結果 ＋ 今週の出馬表・オッズ</text><line x1="180" y1="64" x2="180" y2="79" stroke="#475569" stroke-width="2"/><path d="M173 78 L180 86 L187 78 Z" fill="#475569"/><rect x="10" y="86" width="340" height="118" rx="10" fill="#fff" stroke="#1a3a5c" stroke-width="1.5"/><text x="24" y="112" font-size="15" font-weight="bold" fill="#1a3a5c">② 荒れそうなレースを選ぶ</text><text x="24" y="134" font-size="12.5" fill="#475569">AIが「波乱確率」（三連複が1万円以上に</text><text x="24" y="152" font-size="12.5" fill="#475569">なる確率）を出し、50%以上だけ買い目を出す</text><rect x="24" y="166" width="26" height="24" rx="4" fill="#e2e8f0"/><rect x="56" y="166" width="26" height="24" rx="4" fill="#e2e8f0"/><rect x="88" y="166" width="26" height="24" rx="4" fill="#e2e8f0"/><rect x="120" y="166" width="26" height="24" rx="4" fill="#1a3a5c"/><text x="133" y="183" font-size="11" text-anchor="middle" fill="#fff" font-weight="bold">買</text><rect x="152" y="166" width="26" height="24" rx="4" fill="#e2e8f0"/><rect x="184" y="166" width="26" height="24" rx="4" fill="#e2e8f0"/><rect x="216" y="166" width="26" height="24" rx="4" fill="#e2e8f0"/><rect x="248" y="166" width="26" height="24" rx="4" fill="#1a3a5c"/><text x="261" y="183" font-size="11" text-anchor="middle" fill="#fff" font-weight="bold">買</text><rect x="280" y="166" width="26" height="24" rx="4" fill="#e2e8f0"/><rect x="312" y="166" width="26" height="24" rx="4" fill="#e2e8f0"/><line x1="180" y1="204" x2="180" y2="219" stroke="#475569" stroke-width="2"/><path d="M173 218 L180 226 L187 218 Z" fill="#475569"/><rect x="10" y="226" width="340" height="218" rx="10" fill="#fff" stroke="#1a3a5c" stroke-width="1.5"/><text x="24" y="252" font-size="15" font-weight="bold" fill="#1a3a5c">③ 買う馬を選ぶ</text><text x="24" y="274" font-size="12.5" fill="#475569">AIが出走馬ごとに「3着以内に来る確率」を出す</text><text x="24" y="292" font-size="12.5" fill="#475569">（前走の着差＝1着とのタイム差も見る）</text><circle cx="37" cy="322" r="13" fill="#fff" stroke="#1d4ed8" stroke-width="1.5"/><text x="37" y="326.5" font-size="12" text-anchor="middle" fill="#475569" font-weight="bold">1</text><circle cx="69" cy="322" r="13" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1.5"/><text x="69" y="326.5" font-size="12" text-anchor="middle" fill="#fff" font-weight="bold">2</text><circle cx="101" cy="322" r="13" fill="#0f766e" stroke="#0f766e" stroke-width="1.5"/><text x="101" y="326.5" font-size="12" text-anchor="middle" fill="#fff" font-weight="bold">3</text><circle cx="133" cy="322" r="13" fill="#fff" stroke="#0f766e" stroke-width="1.5"/><text x="133" y="326.5" font-size="12" text-anchor="middle" fill="#475569" font-weight="bold">4</text><circle cx="165" cy="322" r="13" fill="#0f766e" stroke="#0f766e" stroke-width="1.5"/><text x="165" y="326.5" font-size="12" text-anchor="middle" fill="#fff" font-weight="bold">5</text><circle cx="197" cy="322" r="13" fill="#d97706" stroke="#d97706" stroke-width="1.5"/><text x="197" y="326.5" font-size="12" text-anchor="middle" fill="#fff" font-weight="bold">6</text><circle cx="229" cy="322" r="13" fill="#fff" stroke="#d97706" stroke-width="1.5"/><text x="229" y="326.5" font-size="12" text-anchor="middle" fill="#475569" font-weight="bold">7</text><circle cx="261" cy="322" r="13" fill="#d97706" stroke="#d97706" stroke-width="1.5"/><text x="261" y="326.5" font-size="12" text-anchor="middle" fill="#fff" font-weight="bold">8</text><circle cx="293" cy="322" r="13" fill="#d97706" stroke="#d97706" stroke-width="1.5"/><text x="293" y="326.5" font-size="12" text-anchor="middle" fill="#fff" font-weight="bold">9</text><circle cx="325" cy="322" r="13" fill="#fff" stroke="#d97706" stroke-width="1.5"/><text x="325" y="326.5" font-size="12" text-anchor="middle" fill="#475569" font-weight="bold">10</text><line x1="24" y1="343" x2="82" y2="343" stroke="#1d4ed8" stroke-width="1.5"/><text x="53" y="359" font-size="11" text-anchor="middle" fill="#475569">1・2番人気</text><line x1="88" y1="343" x2="178" y2="343" stroke="#0f766e" stroke-width="1.5"/><text x="133" y="359" font-size="11" text-anchor="middle" fill="#475569">3〜5番人気</text><line x1="184" y1="343" x2="338" y2="343" stroke="#d97706" stroke-width="1.5"/><text x="261" y="359" font-size="11" text-anchor="middle" fill="#475569">6番人気以下</text><circle cx="30" cy="382" r="6" fill="#1d4ed8"/><text x="42" y="386.5" font-size="12.5" fill="#2d2d2d">軸＝1・2番人気のうち確率が高いほう1頭</text><circle cx="30" cy="404" r="6" fill="#0f766e"/><text x="42" y="408.5" font-size="12.5" fill="#2d2d2d">中穴＝3〜5番人気で確率の上位2頭</text><circle cx="30" cy="426" r="6" fill="#d97706"/><text x="42" y="430.5" font-size="12.5" fill="#2d2d2d">穴＝6番人気以下で確率の上位3頭</text><line x1="180" y1="444" x2="180" y2="459" stroke="#475569" stroke-width="2"/><path d="M173 458 L180 466 L187 458 Z" fill="#475569"/><rect x="10" y="466" width="340" height="130" rx="10" fill="#f8fafc" stroke="#1a3a5c" stroke-width="1.5"/><text x="24" y="492" font-size="15" font-weight="bold" fill="#1a3a5c">④ 三連複を6点買う</text><rect x="24" y="504" width="40" height="24" rx="5" fill="#1d4ed8"/><text x="44" y="520.5" font-size="12" text-anchor="middle" fill="#fff" font-weight="bold">軸</text><text x="73" y="521" font-size="14" text-anchor="middle" fill="#475569">×</text><rect x="82" y="504" width="40" height="24" rx="5" fill="#0f766e"/><text x="102" y="520.5" font-size="12" text-anchor="middle" fill="#fff" font-weight="bold">中1</text><rect x="126" y="504" width="40" height="24" rx="5" fill="#0f766e"/><text x="146" y="520.5" font-size="12" text-anchor="middle" fill="#fff" font-weight="bold">中2</text><text x="175" y="521" font-size="14" text-anchor="middle" fill="#475569">×</text><rect x="184" y="504" width="40" height="24" rx="5" fill="#d97706"/><text x="204" y="520.5" font-size="12" text-anchor="middle" fill="#fff" font-weight="bold">穴1</text><rect x="228" y="504" width="40" height="24" rx="5" fill="#d97706"/><text x="248" y="520.5" font-size="12" text-anchor="middle" fill="#fff" font-weight="bold">穴2</text><rect x="272" y="504" width="40" height="24" rx="5" fill="#d97706"/><text x="292" y="520.5" font-size="12" text-anchor="middle" fill="#fff" font-weight="bold">穴3</text><text x="24" y="552" font-size="12.5" fill="#475569">1〜3着が 軸・中穴・穴 1頭ずつ なら的中</text><text x="24" y="580" font-size="13" font-weight="bold" fill="#1a3a5c">1点300円 × 6点 ＝ 1レース1,800円</text></svg><!--/S:js-flow-diagram--></div>
     <p class="sheet-note">各馬の「AIの3着以内の確率」は馬名の下に出しています。人気超え・騎手変更などのタグは参考情報です。<a href="about.html">→ 2つのAIが何を見ているか（予測ロジック）</a></p>
   </div>
 </div>
