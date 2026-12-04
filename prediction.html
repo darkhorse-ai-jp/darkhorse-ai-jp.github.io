@@ -568,7 +568,7 @@ function pastRow(x, H, full) {
     full ? `<td class="past-race">${esc(x[H.race_name])}</td>` : '',
     `<td>${esc(x[H.surface])}${x[H.distance] || ''}</td>`,
     `<td${posCls}>${pos != null ? pos : '—'}${hc ? '/' + hc : ''}</td>`,
-    `<td>${x[H.popularity] != null ? x[H.popularity] + '人' : '—'}</td>`,
+    `<td>${x[H.popularity] != null ? x[H.popularity] + '番人気' : '—'}</td>`,   // 「3人」と略すと何の数か分からない（2026-12-05）
     full ? `<td>${x[H.win_odds] != null ? x[H.win_odds] : '—'}</td>` : '',
     `<td>${fmtMargin(x[H.margin_sec], pos)}</td>`,
     full ? `<td>${esc(x[H.jockey])}</td>` : '',
