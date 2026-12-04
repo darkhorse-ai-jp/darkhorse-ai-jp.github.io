@@ -1128,3 +1128,16 @@ body.menu-open { overflow: hidden; }
   .sns-btn { padding: 10px 16px; font-size: .82rem; }
   .sns-follow-block { padding: 16px; }
 }
+
+/* ===== スマホの表（2026-12-04 レビューで直した） ===== */
+/* 月ごとの成績：年月は折り返さない。スマホでは金額の列を隠し、回収率を画面に収める */
+.table-wrap td:first-child { white-space: nowrap; }
+@media (max-width: 600px) {
+  .col-money { display: none; }
+  .table-wrap th, .table-wrap td { padding: 9px 8px; }
+}
+/* バックテスト条件：左の見出しの列が1文字幅につぶれて縦書きのようになっていた */
+#js-conditions-table td:first-child { white-space: nowrap; width: 1%; vertical-align: top; }
+@media (max-width: 600px) {
+  #js-conditions-table td { padding: 9px 8px; }
+}
