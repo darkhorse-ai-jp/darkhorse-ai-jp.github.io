@@ -84,7 +84,6 @@
     "buy_str": "軸7 ／ 中穴16・10 ／ 穴1・11・6",
     "buy_points": 6,
     "bet_amount": 1800,
-    "hyakuman_flag": false,
     "top1_odds": 4.1
   },
   {
@@ -172,7 +171,6 @@
     "buy_str": "軸15 ／ 中穴6・13 ／ 穴12・3・2",
     "buy_points": 6,
     "bet_amount": 1800,
-    "hyakuman_flag": false,
     "top1_odds": 4.2
   },
   {
@@ -260,7 +258,6 @@
     "buy_str": "軸6 ／ 中穴7・15 ／ 穴14・9・1",
     "buy_points": 6,
     "bet_amount": 1800,
-    "hyakuman_flag": true,
     "top1_odds": 7.1
   },
   {
@@ -348,7 +345,6 @@
     "buy_str": "軸5 ／ 中穴4・12 ／ 穴10・8・15",
     "buy_points": 6,
     "bet_amount": 1800,
-    "hyakuman_flag": true,
     "top1_odds": 6.1
   },
   {
@@ -436,7 +432,6 @@
     "buy_str": "軸12 ／ 中穴18・3 ／ 穴2・16・15",
     "buy_points": 6,
     "bet_amount": 1800,
-    "hyakuman_flag": false,
     "top1_odds": 4.8
   },
   {
@@ -524,7 +519,6 @@
     "buy_str": "軸7 ／ 中穴16・10 ／ 穴14・2・15",
     "buy_points": 6,
     "bet_amount": 1800,
-    "hyakuman_flag": false,
     "top1_odds": 4.9
   },
   {
@@ -612,7 +606,6 @@
     "buy_str": "軸5 ／ 中穴16・1 ／ 穴6・8・9",
     "buy_points": 6,
     "bet_amount": 1800,
-    "hyakuman_flag": false,
     "top1_odds": 5.7
   },
   {
@@ -700,7 +693,6 @@
     "buy_str": "軸6 ／ 中穴1・2 ／ 穴9・14・7",
     "buy_points": 6,
     "bet_amount": 1800,
-    "hyakuman_flag": false,
     "top1_odds": 4.0
   },
   {
@@ -788,7 +780,6 @@
     "buy_str": "軸6 ／ 中穴3・10 ／ 穴2・1・15",
     "buy_points": 6,
     "bet_amount": 1800,
-    "hyakuman_flag": false,
     "top1_odds": 4.2
   },
   {
@@ -876,7 +867,6 @@
     "buy_str": "軸12 ／ 中穴16・4 ／ 穴5・6・15",
     "buy_points": 6,
     "bet_amount": 1800,
-    "hyakuman_flag": false,
     "top1_odds": 4.3
   },
   {
@@ -964,7 +954,6 @@
     "buy_str": "軸8 ／ 中穴7・6 ／ 穴1・14・10",
     "buy_points": 6,
     "bet_amount": 1800,
-    "hyakuman_flag": false,
     "top1_odds": 4.8
   },
   {
@@ -1052,7 +1041,6 @@
     "buy_str": "軸2 ／ 中穴15・11 ／ 穴14・3・10",
     "buy_points": 6,
     "bet_amount": 1800,
-    "hyakuman_flag": false,
     "top1_odds": 4.1
   },
   {
@@ -1140,7 +1128,6 @@
     "buy_str": "軸15 ／ 中穴8・9 ／ 穴5・3・16",
     "buy_points": 6,
     "bet_amount": 1800,
-    "hyakuman_flag": false,
     "top1_odds": 4.7
   },
   {
@@ -1228,7 +1215,6 @@
     "buy_str": "軸12 ／ 中穴6・3 ／ 穴2・5・10",
     "buy_points": 6,
     "bet_amount": 1800,
-    "hyakuman_flag": false,
     "top1_odds": 4.3
   },
   {
@@ -1316,7 +1302,6 @@
     "buy_str": "軸9 ／ 中穴8・5 ／ 穴4・13・1",
     "buy_points": 6,
     "bet_amount": 1800,
-    "hyakuman_flag": false,
     "top1_odds": 4.9
   }
 ]
