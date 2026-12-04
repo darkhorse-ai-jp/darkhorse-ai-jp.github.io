@@ -1417,3 +1417,19 @@ header { background: #0b1f36; box-shadow: none; border-bottom: 1px solid rgba(12
 .logo span { margin-left: .28em; }
 .chip-row { position: relative; padding-left: 28px; }
 .chip-lb { position: absolute; left: 0; top: 4px; }
+
+/* トップの万馬券候補は背景になじむ暗い半透明の表に（白い地が浮いていた。2026-12-05） */
+.board { background: rgba(255, 255, 255, .045); border: 1px solid rgba(125, 211, 252, .22); color: #e2e8f0; }
+.brow { border-top-color: rgba(125, 211, 252, .14); }
+.brow:hover { background: rgba(125, 211, 252, .06); }
+.brank { color: #7dd3fc; font-weight: 300; }
+.btitle { color: #fff; }
+.btitle span, .bmeta, .chips .x, .chips .pts, .chip-lb { color: #94a3b8; }
+.bnum { color: #fff; }
+.home-hero .pbar { background: rgba(255, 255, 255, .14); }
+.home-hero .pbar.on > i { background: #7dd3fc; }
+.home-hero .pbar > b { background: #fff; opacity: .9; }
+.home-hero .role-key .thr { background: #fff; }
+.board-empty { background: rgba(255, 255, 255, .045); color: #cbd5e1; border: 1px solid rgba(125, 211, 252, .22); }
+.home-hero .c, .home-hero .role-key .c { box-shadow: 0 0 0 1px rgba(255, 255, 255, .38); }   /* 暗い地で丸の輪郭を 3:1 以上に */
+.home-hero .chip-lb { font-size: .72rem; }
