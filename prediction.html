@@ -16,7 +16,7 @@
   <meta name="twitter:description" content="競馬AIが今週の三連複万馬券候補レースを無料公開。波乱確率ランキング・軸馬・穴馬候補を木曜夜から順次公開・土日は随時更新。">
   <link rel="canonical" href="https://darkhorse-ai-jp.github.io/prediction.html">
 
-  <link rel="stylesheet" href="css/style.css?v=6895488d31">
+  <link rel="stylesheet" href="css/style.css?v=1758ad5e56">
   <style>
     /* ─── 会場グループ ─── */
     .venue-group {
@@ -271,22 +271,6 @@
     .buy-nums-unconfirmed { font-size: .92rem; font-weight: bold; color: #b7770d; }
     .buy-cost-note { margin-left: auto; font-size: .78rem; color: #b7770d; }
 
-    /* ─── 100万馬券候補バッジ ─── */
-    .hyakuman-badge {
-      display: inline-flex; align-items: center; gap: 3px;
-      font-size: .65rem; font-weight: bold; padding: 2px 8px; border-radius: 8px;
-      background: linear-gradient(135deg, #7c3aed, #a855f7);
-      color: #fff; white-space: nowrap; margin-left: 6px; vertical-align: middle;
-      box-shadow: 0 1px 4px rgba(124,58,237,.3);
-    }
-    .hyakuman-alert {
-      background: linear-gradient(135deg, #f5f0ff, #ede9fe);
-      border: 1px solid #a855f7; border-left: 4px solid #7c3aed;
-      border-radius: 8px; padding: 12px 16px; margin-bottom: 14px; font-size: .83rem;
-    }
-    .hyakuman-alert .title { font-size: .78rem; font-weight: bold; color: #7c3aed; margin-bottom: 6px; }
-    .hyakuman-strategy { background: #fff; border-radius: 6px; padding: 8px 12px; margin-top: 8px; font-size: .8rem; }
-    .hyakuman-strategy li { margin: 3px 0; color: #4c1d95; }
 
     /* ─── フィルターバー ─── */
     .filter-section { margin-bottom: 20px; }
@@ -438,11 +422,11 @@ function toggleMenu() {
 }
 
 const THRESHOLD_PCT = 50;   // src/site_config.PUBLISH_THRESHOLD（build_static_pages が焼き直す）
-const filters = { date: 'all', buy: 'all', venue: 'all', surface: 'all', level: 'all', hyakuman: 'all' };
+const filters = { date: 'all', buy: 'all', venue: 'all', surface: 'all', level: 'all' };
 // 土日（レースの当日）は買い目のあるレースだけを最初に見せる。チェックを外せば全レース
 const IS_RACE_DAY = [0, 6].includes(new Date().getDay());
 if (IS_RACE_DAY) filters.buy = 'listed';
-const SHEET_FILTERS = ['venue', 'surface', 'level', 'hyakuman'];
+const SHEET_FILTERS = ['venue', 'surface', 'level'];
 
 function setFilter(key, val, btn) {
   filters[key] = val;
@@ -502,10 +486,9 @@ function applyFilters() {
     const v = filters.venue    === 'all' || row.dataset.venue    === filters.venue;
     const s = filters.surface  === 'all' || row.dataset.surface  === filters.surface;
     const l = filters.level    === 'all' || row.dataset.level    === filters.level;
-    const h = filters.hyakuman === 'all' || row.dataset.hyakuman === filters.hyakuman;
     const dt = filters.date === 'all' || row.dataset.date === filters.date;
     const bu = filters.buy === 'all' || row.dataset.status === 'listed';
-    const show = v && s && l && h && bu && dt;
+    const show = v && s && l && bu && dt;
     row.style.display = show ? '' : 'none';
     const detailRow = document.getElementById('detail-' + row.dataset.id);
     if (detailRow && !show) detailRow.style.display = 'none';
@@ -697,24 +680,7 @@ function buildRaceDetail(r) {
       <div class="detail-prob-bar">
         <div style="height:100%;background:${levelColor};width:${Math.min(prob,100)}%;border-radius:3px;"></div>
       </div>
-      ${r.hyakuman_flag ? `<span class="hyakuman-badge" style="font-size:.72rem;padding:3px 10px;">💰 100万馬券候補</span>` : ''}
     </div>`;
-
-  if (r.hyakuman_flag) {
-    const top1o = r.top1_odds ? `1番人気オッズ ${r.top1_odds}倍・` : '';
-    html += `<div class="hyakuman-alert">
-      <div class="title">💰 100万馬券候補レースです</div>
-      <div>${top1o}${r.head_count}頭立て・波乱確率${prob}% — 超高配当が狙えるレースです。</div>
-      <div class="hyakuman-strategy">
-        <strong style="color:#7c3aed;">おすすめ戦略（超穴ボックス）</strong>
-        <ul style="margin:4px 0 0 16px;padding:0;">
-          <li>8番人気以下から3〜4頭選んで三連複ボックス</li>
-          <li>1点あたり100〜200円で複数点購入（総額500〜1,000円）</li>
-          <li>的中率は低いが、当たれば100万円超えも現実的</li>
-        </ul>
-      </div>
-    </div>`;
-  }
 
   if (r.status === 'below') {
     return html + `<div class="detail-below">波乱確率が${THRESHOLD_PCT}%未満のため、買い目は出していません（「AIの成績」でも買っていない扱いです）。</div>` + runnersBox;
@@ -846,7 +812,7 @@ function buildVenueGroups(data) {
         : status === 'below' ? `<div class="rn-nobuy">${THRESHOLD_PCT}%未満・買い目なし</div>` : '';
 
       html += `
-        <tr class="schedule-row${status === 'listed' ? ' row-listed' : ''}${started ? ' row-started' : ''}" data-id="${r.race_id}" data-date="${r.race_date || ''}" data-status="${status}" data-venue="${venueName}" data-surface="${r.surface || ''}" data-level="${level}" data-hyakuman="${r.hyakuman_flag ? 'yes' : 'no'}" onclick="toggleRow('${r.race_id}')">
+        <tr class="schedule-row${status === 'listed' ? ' row-listed' : ''}${started ? ' row-started' : ''}" data-id="${r.race_id}" data-date="${r.race_date || ''}" data-status="${status}" data-venue="${venueName}" data-surface="${r.surface || ''}" data-level="${level}" onclick="toggleRow('${r.race_id}')">
           <td class="r-post">${post}</td>
           <td class="r-name"><div class="rn-top"><span class="rn-no">${r.race_number}R</span><span class="rn-title">${raceName}</span>${gradeBadge}</div>
             <div class="rn-meta">${meta}</div>${under}</td>
@@ -966,11 +932,6 @@ fetch('data/prediction_latest.json')
         <button class="filter-btn" onclick="setFilter('level','高',this)">高（60%+）</button>
         <button class="filter-btn" onclick="setFilter('level','中',this)">中（45〜59%）</button>
         <button class="filter-btn" onclick="setFilter('level','低',this)">低（45%未満）</button>
-      </div>
-      <div class="filter-row">
-        <span class="filter-label">特別：</span>
-        <button class="filter-btn active" onclick="setFilter('hyakuman','all',this)">すべて</button>
-        <button class="filter-btn" style="background:#f5f0ff;border-color:#a855f7;color:#7c3aed;" onclick="setFilter('hyakuman','true',this)">💰 100万馬券候補</button>
       </div>
     </div>
     <div class="sheet-actions">
