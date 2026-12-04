@@ -23,7 +23,7 @@
         "popularity": 1,
         "odds": 4.1,
         "role": "anchor",
-        "top3_pct": 46.0
+        "top3_pct": 46.3
       },
       {
         "num": 16,
@@ -34,7 +34,7 @@
         "popularity": 3,
         "odds": 6.1,
         "role": "mid",
-        "top3_pct": 38.5
+        "top3_pct": 33.7
       },
       {
         "num": 10,
@@ -45,7 +45,7 @@
         "popularity": 4,
         "odds": 8.2,
         "role": "mid",
-        "top3_pct": 29.0
+        "top3_pct": 26.9
       },
       {
         "num": 1,
@@ -56,7 +56,7 @@
         "popularity": 6,
         "odds": 11.3,
         "role": "upset",
-        "top3_pct": 23.9
+        "top3_pct": 25.8
       },
       {
         "num": 11,
@@ -67,21 +67,21 @@
         "popularity": 8,
         "odds": 20.0,
         "role": "upset",
-        "top3_pct": 15.8
+        "top3_pct": 16.7
       },
       {
-        "num": 4,
-        "post": 2,
-        "horse_id": "2022102220",
-        "name": "ニシノラヴァンダ",
-        "jockey": "野中",
-        "popularity": 13,
-        "odds": 31.9,
+        "num": 6,
+        "post": 3,
+        "horse_id": "2022106351",
+        "name": "ベビーズブレス",
+        "jockey": "松本",
+        "popularity": 9,
+        "odds": 24.3,
         "role": "upset",
-        "top3_pct": 15.6
+        "top3_pct": 14.2
       }
     ],
-    "buy_str": "軸7 ／ 中穴16・10 ／ 穴1・11・4",
+    "buy_str": "軸7 ／ 中穴16・10 ／ 穴1・11・6",
     "buy_points": 6,
     "bet_amount": 1800,
     "hyakuman_flag": false,
@@ -103,15 +103,15 @@
     "upset_level": "高",
     "horses": [
       {
-        "num": 8,
-        "post": 4,
-        "horse_id": "2023100797",
-        "name": "ハッピーエンジェル",
-        "jockey": "丹内",
-        "popularity": 2,
-        "odds": 4.6,
+        "num": 15,
+        "post": 7,
+        "horse_id": "2023100925",
+        "name": "サトノワーグナー",
+        "jockey": "斎藤",
+        "popularity": 1,
+        "odds": 4.2,
         "role": "anchor",
-        "top3_pct": 39.3
+        "top3_pct": 41.4
       },
       {
         "num": 6,
@@ -122,7 +122,7 @@
         "popularity": 3,
         "odds": 7.0,
         "role": "mid",
-        "top3_pct": 38.2
+        "top3_pct": 35.3
       },
       {
         "num": 13,
@@ -133,7 +133,7 @@
         "popularity": 4,
         "odds": 8.6,
         "role": "mid",
-        "top3_pct": 30.7
+        "top3_pct": 30.8
       },
       {
         "num": 12,
@@ -144,7 +144,7 @@
         "popularity": 6,
         "odds": 11.4,
         "role": "upset",
-        "top3_pct": 21.9
+        "top3_pct": 23.6
       },
       {
         "num": 3,
@@ -155,7 +155,7 @@
         "popularity": 7,
         "odds": 16.2,
         "role": "upset",
-        "top3_pct": 19.6
+        "top3_pct": 18.4
       },
       {
         "num": 2,
@@ -166,10 +166,10 @@
         "popularity": 8,
         "odds": 23.1,
         "role": "upset",
-        "top3_pct": 17.7
+        "top3_pct": 16.2
       }
     ],
-    "buy_str": "軸8 ／ 中穴6・13 ／ 穴12・3・2",
+    "buy_str": "軸15 ／ 中穴6・13 ／ 穴12・3・2",
     "buy_points": 6,
     "bet_amount": 1800,
     "hyakuman_flag": false,
@@ -191,15 +191,15 @@
     "upset_level": "高",
     "horses": [
       {
-        "num": 8,
-        "post": 4,
-        "horse_id": "2022102514",
-        "name": "ベイビーキッス",
-        "jockey": "菊沢",
-        "popularity": 1,
-        "odds": 7.1,
+        "num": 6,
+        "post": 3,
+        "horse_id": "2021105880",
+        "name": "レッドエヴァンス",
+        "jockey": "斎藤",
+        "popularity": 2,
+        "odds": 7.8,
         "role": "anchor",
-        "top3_pct": 36.0
+        "top3_pct": 32.6
       },
       {
         "num": 7,
@@ -210,7 +210,7 @@
         "popularity": 3,
         "odds": 8.3,
         "role": "mid",
-        "top3_pct": 32.0
+        "top3_pct": 29.6
       },
       {
         "num": 15,
@@ -221,7 +221,7 @@
         "popularity": 4,
         "odds": 8.5,
         "role": "mid",
-        "top3_pct": 30.0
+        "top3_pct": 29.2
       },
       {
         "num": 14,
@@ -232,7 +232,7 @@
         "popularity": 6,
         "odds": 10.7,
         "role": "upset",
-        "top3_pct": 32.1
+        "top3_pct": 29.0
       },
       {
         "num": 9,
@@ -243,7 +243,7 @@
         "popularity": 7,
         "odds": 12.7,
         "role": "upset",
-        "top3_pct": 22.5
+        "top3_pct": 23.3
       },
       {
         "num": 1,
@@ -254,10 +254,10 @@
         "popularity": 8,
         "odds": 14.5,
         "role": "upset",
-        "top3_pct": 20.9
+        "top3_pct": 20.6
       }
     ],
-    "buy_str": "軸8 ／ 中穴7・15 ／ 穴14・9・1",
+    "buy_str": "軸6 ／ 中穴7・15 ／ 穴14・9・1",
     "buy_points": 6,
     "bet_amount": 1800,
     "hyakuman_flag": true,
@@ -287,7 +287,7 @@
         "popularity": 1,
         "odds": 6.1,
         "role": "anchor",
-        "top3_pct": 34.3
+        "top3_pct": 38.5
       },
       {
         "num": 4,
@@ -298,29 +298,18 @@
         "popularity": 4,
         "odds": 8.0,
         "role": "mid",
-        "top3_pct": 31.8
+        "top3_pct": 32.1
       },
       {
-        "num": 11,
-        "post": 6,
-        "horse_id": "2022104813",
-        "name": "ジュタ",
-        "jockey": "坂井",
-        "popularity": 5,
-        "odds": 8.8,
+        "num": 12,
+        "post": 7,
+        "horse_id": "2022105073",
+        "name": "エコロディノス",
+        "jockey": "池添",
+        "popularity": 3,
+        "odds": 7.5,
         "role": "mid",
-        "top3_pct": 26.5
-      },
-      {
-        "num": 8,
-        "post": 5,
-        "horse_id": "2019100318",
-        "name": "ケイアイセナ",
-        "jockey": "武豊",
-        "popularity": 6,
-        "odds": 9.1,
-        "role": "upset",
-        "top3_pct": 26.9
+        "top3_pct": 29.1
       },
       {
         "num": 10,
@@ -331,7 +320,18 @@
         "popularity": 7,
         "odds": 10.3,
         "role": "upset",
-        "top3_pct": 25.0
+        "top3_pct": 27.6
+      },
+      {
+        "num": 8,
+        "post": 5,
+        "horse_id": "2019100318",
+        "name": "ケイアイセナ",
+        "jockey": "武豊",
+        "popularity": 6,
+        "odds": 9.1,
+        "role": "upset",
+        "top3_pct": 27.6
       },
       {
         "num": 15,
@@ -342,10 +342,10 @@
         "popularity": 8,
         "odds": 10.5,
         "role": "upset",
-        "top3_pct": 22.8
+        "top3_pct": 24.6
       }
     ],
-    "buy_str": "軸5 ／ 中穴4・11 ／ 穴8・10・15",
+    "buy_str": "軸5 ／ 中穴4・12 ／ 穴10・8・15",
     "buy_points": 6,
     "bet_amount": 1800,
     "hyakuman_flag": true,
@@ -375,7 +375,7 @@
         "popularity": 1,
         "odds": 4.8,
         "role": "anchor",
-        "top3_pct": 40.1
+        "top3_pct": 38.8
       },
       {
         "num": 18,
@@ -386,7 +386,7 @@
         "popularity": 3,
         "odds": 6.7,
         "role": "mid",
-        "top3_pct": 35.5
+        "top3_pct": 34.1
       },
       {
         "num": 3,
@@ -397,7 +397,7 @@
         "popularity": 5,
         "odds": 11.4,
         "role": "mid",
-        "top3_pct": 29.4
+        "top3_pct": 26.3
       },
       {
         "num": 2,
@@ -408,18 +408,18 @@
         "popularity": 6,
         "odds": 12.3,
         "role": "upset",
-        "top3_pct": 23.7
+        "top3_pct": 25.0
       },
       {
-        "num": 14,
-        "post": 7,
-        "horse_id": "2021106194",
-        "name": "ウインデイジー",
-        "jockey": "松若",
-        "popularity": 8,
-        "odds": 13.4,
+        "num": 16,
+        "post": 8,
+        "horse_id": "2021104948",
+        "name": "キーパフォーマー",
+        "jockey": "吉村",
+        "popularity": 9,
+        "odds": 15.3,
         "role": "upset",
-        "top3_pct": 20.5
+        "top3_pct": 20.0
       },
       {
         "num": 15,
@@ -430,10 +430,10 @@
         "popularity": 7,
         "odds": 13.0,
         "role": "upset",
-        "top3_pct": 20.3
+        "top3_pct": 19.7
       }
     ],
-    "buy_str": "軸12 ／ 中穴18・3 ／ 穴2・14・15",
+    "buy_str": "軸12 ／ 中穴18・3 ／ 穴2・16・15",
     "buy_points": 6,
     "bet_amount": 1800,
     "hyakuman_flag": false,
@@ -474,7 +474,7 @@
         "popularity": 3,
         "odds": 8.1,
         "role": "mid",
-        "top3_pct": 33.4
+        "top3_pct": 30.4
       },
       {
         "num": 10,
@@ -485,7 +485,7 @@
         "popularity": 4,
         "odds": 8.3,
         "role": "mid",
-        "top3_pct": 29.9
+        "top3_pct": 26.5
       },
       {
         "num": 14,
@@ -496,18 +496,7 @@
         "popularity": 6,
         "odds": 10.8,
         "role": "upset",
-        "top3_pct": 23.3
-      },
-      {
-        "num": 15,
-        "post": 7,
-        "horse_id": "2023104521",
-        "name": "サムハラ",
-        "jockey": "△石田",
-        "popularity": 8,
-        "odds": 14.4,
-        "role": "upset",
-        "top3_pct": 20.4
+        "top3_pct": 23.7
       },
       {
         "num": 2,
@@ -518,10 +507,21 @@
         "popularity": 7,
         "odds": 12.3,
         "role": "upset",
-        "top3_pct": 20.2
+        "top3_pct": 22.8
+      },
+      {
+        "num": 15,
+        "post": 7,
+        "horse_id": "2023104521",
+        "name": "サムハラ",
+        "jockey": "△石田",
+        "popularity": 8,
+        "odds": 14.4,
+        "role": "upset",
+        "top3_pct": 19.6
       }
     ],
-    "buy_str": "軸7 ／ 中穴16・10 ／ 穴14・15・2",
+    "buy_str": "軸7 ／ 中穴16・10 ／ 穴14・2・15",
     "buy_points": 6,
     "bet_amount": 1800,
     "hyakuman_flag": false,
@@ -543,15 +543,15 @@
     "upset_level": "高",
     "horses": [
       {
-        "num": 11,
-        "post": 6,
-        "horse_id": "2023103861",
-        "name": "タナブイハチターボ",
-        "jockey": "国分恭",
-        "popularity": 2,
-        "odds": 6.0,
+        "num": 5,
+        "post": 3,
+        "horse_id": "2021101399",
+        "name": "ヴァンヴィーヴ",
+        "jockey": "斎藤",
+        "popularity": 1,
+        "odds": 5.7,
         "role": "anchor",
-        "top3_pct": 37.5
+        "top3_pct": 37.8
       },
       {
         "num": 16,
@@ -562,18 +562,18 @@
         "popularity": 4,
         "odds": 8.0,
         "role": "mid",
-        "top3_pct": 33.6
+        "top3_pct": 31.2
       },
       {
-        "num": 15,
-        "post": 8,
-        "horse_id": "2022106438",
-        "name": "タマモブラウンタイ",
-        "jockey": "丹内",
-        "popularity": 5,
-        "odds": 9.0,
+        "num": 1,
+        "post": 1,
+        "horse_id": "2022101896",
+        "name": "デアリングエア",
+        "jockey": "菊沢",
+        "popularity": 3,
+        "odds": 7.8,
         "role": "mid",
-        "top3_pct": 29.5
+        "top3_pct": 28.4
       },
       {
         "num": 6,
@@ -584,7 +584,7 @@
         "popularity": 6,
         "odds": 9.3,
         "role": "upset",
-        "top3_pct": 23.5
+        "top3_pct": 28.0
       },
       {
         "num": 8,
@@ -595,21 +595,21 @@
         "popularity": 11,
         "odds": 16.8,
         "role": "upset",
-        "top3_pct": 20.1
+        "top3_pct": 21.1
       },
       {
-        "num": 10,
+        "num": 9,
         "post": 5,
-        "horse_id": "2022102635",
-        "name": "バンブルビー",
-        "jockey": "横山琉",
-        "popularity": 10,
-        "odds": 16.2,
+        "horse_id": "2022104722",
+        "name": "ダンケルド",
+        "jockey": "杉原",
+        "popularity": 8,
+        "odds": 14.7,
         "role": "upset",
-        "top3_pct": 18.7
+        "top3_pct": 20.9
       }
     ],
-    "buy_str": "軸11 ／ 中穴16・15 ／ 穴6・8・10",
+    "buy_str": "軸5 ／ 中穴16・1 ／ 穴6・8・9",
     "buy_points": 6,
     "bet_amount": 1800,
     "hyakuman_flag": false,
@@ -639,7 +639,7 @@
         "popularity": 1,
         "odds": 4.0,
         "role": "anchor",
-        "top3_pct": 47.6
+        "top3_pct": 48.0
       },
       {
         "num": 1,
@@ -650,7 +650,7 @@
         "popularity": 4,
         "odds": 10.6,
         "role": "mid",
-        "top3_pct": 30.6
+        "top3_pct": 30.2
       },
       {
         "num": 2,
@@ -661,7 +661,7 @@
         "popularity": 3,
         "odds": 6.8,
         "role": "mid",
-        "top3_pct": 29.0
+        "top3_pct": 29.9
       },
       {
         "num": 9,
@@ -672,7 +672,7 @@
         "popularity": 6,
         "odds": 11.7,
         "role": "upset",
-        "top3_pct": 29.8
+        "top3_pct": 29.4
       },
       {
         "num": 14,
@@ -683,21 +683,21 @@
         "popularity": 7,
         "odds": 12.5,
         "role": "upset",
-        "top3_pct": 25.5
+        "top3_pct": 27.0
       },
       {
-        "num": 8,
+        "num": 7,
         "post": 4,
-        "horse_id": "2020103063",
-        "name": "マルディランダ",
-        "jockey": "小沢",
-        "popularity": 10,
-        "odds": 20.0,
+        "horse_id": "2020103356",
+        "name": "クファシル",
+        "jockey": "斎藤",
+        "popularity": 9,
+        "odds": 18.8,
         "role": "upset",
-        "top3_pct": 19.1
+        "top3_pct": 19.5
       }
     ],
-    "buy_str": "軸6 ／ 中穴1・2 ／ 穴9・14・8",
+    "buy_str": "軸6 ／ 中穴1・2 ／ 穴9・14・7",
     "buy_points": 6,
     "bet_amount": 1800,
     "hyakuman_flag": false,
@@ -727,7 +727,7 @@
         "popularity": 1,
         "odds": 4.2,
         "role": "anchor",
-        "top3_pct": 38.4
+        "top3_pct": 40.0
       },
       {
         "num": 3,
@@ -738,7 +738,7 @@
         "popularity": 4,
         "odds": 6.4,
         "role": "mid",
-        "top3_pct": 35.3
+        "top3_pct": 34.8
       },
       {
         "num": 10,
@@ -749,7 +749,7 @@
         "popularity": 3,
         "odds": 6.4,
         "role": "mid",
-        "top3_pct": 34.9
+        "top3_pct": 33.9
       },
       {
         "num": 2,
@@ -760,7 +760,7 @@
         "popularity": 7,
         "odds": 17.9,
         "role": "upset",
-        "top3_pct": 19.9
+        "top3_pct": 19.4
       },
       {
         "num": 1,
@@ -771,7 +771,7 @@
         "popularity": 6,
         "odds": 15.1,
         "role": "upset",
-        "top3_pct": 19.8
+        "top3_pct": 18.4
       },
       {
         "num": 15,
@@ -782,7 +782,7 @@
         "popularity": 8,
         "odds": 20.1,
         "role": "upset",
-        "top3_pct": 16.9
+        "top3_pct": 16.1
       }
     ],
     "buy_str": "軸6 ／ 中穴3・10 ／ 穴2・1・15",
@@ -815,7 +815,7 @@
         "popularity": 1,
         "odds": 4.3,
         "role": "anchor",
-        "top3_pct": 41.2
+        "top3_pct": 42.5
       },
       {
         "num": 16,
@@ -826,7 +826,7 @@
         "popularity": 4,
         "odds": 5.7,
         "role": "mid",
-        "top3_pct": 40.3
+        "top3_pct": 39.2
       },
       {
         "num": 4,
@@ -837,7 +837,7 @@
         "popularity": 3,
         "odds": 5.7,
         "role": "mid",
-        "top3_pct": 37.0
+        "top3_pct": 38.9
       },
       {
         "num": 5,
@@ -848,7 +848,7 @@
         "popularity": 6,
         "odds": 11.8,
         "role": "upset",
-        "top3_pct": 26.8
+        "top3_pct": 26.6
       },
       {
         "num": 6,
@@ -859,7 +859,7 @@
         "popularity": 7,
         "odds": 15.5,
         "role": "upset",
-        "top3_pct": 22.0
+        "top3_pct": 21.4
       },
       {
         "num": 15,
@@ -870,7 +870,7 @@
         "popularity": 8,
         "odds": 21.6,
         "role": "upset",
-        "top3_pct": 17.7
+        "top3_pct": 15.3
       }
     ],
     "buy_str": "軸12 ／ 中穴16・4 ／ 穴5・6・15",
@@ -895,15 +895,15 @@
     "upset_level": "高",
     "horses": [
       {
-        "num": 3,
-        "post": 3,
-        "horse_id": "2021110030",
-        "name": "アンパドゥ",
-        "jockey": "岩田望",
-        "popularity": 1,
-        "odds": 4.8,
+        "num": 8,
+        "post": 5,
+        "horse_id": "2022104814",
+        "name": "ダノンセンチュリー",
+        "jockey": "戸崎圭",
+        "popularity": 2,
+        "odds": 5.0,
         "role": "anchor",
-        "top3_pct": 38.8
+        "top3_pct": 39.9
       },
       {
         "num": 7,
@@ -914,18 +914,18 @@
         "popularity": 3,
         "odds": 8.9,
         "role": "mid",
-        "top3_pct": 29.6
+        "top3_pct": 29.0
       },
       {
-        "num": 12,
-        "post": 7,
-        "horse_id": "2022104401",
-        "name": "ランスオブカオス",
-        "jockey": "石川",
-        "popularity": 5,
-        "odds": 10.3,
+        "num": 6,
+        "post": 4,
+        "horse_id": "2021104094",
+        "name": "シリウスコルト",
+        "jockey": "田辺",
+        "popularity": 4,
+        "odds": 9.0,
         "role": "mid",
-        "top3_pct": 27.4
+        "top3_pct": 28.9
       },
       {
         "num": 1,
@@ -936,7 +936,7 @@
         "popularity": 6,
         "odds": 10.6,
         "role": "upset",
-        "top3_pct": 26.7
+        "top3_pct": 28.8
       },
       {
         "num": 14,
@@ -947,7 +947,7 @@
         "popularity": 7,
         "odds": 11.1,
         "role": "upset",
-        "top3_pct": 24.5
+        "top3_pct": 27.4
       },
       {
         "num": 10,
@@ -958,10 +958,10 @@
         "popularity": 8,
         "odds": 11.3,
         "role": "upset",
-        "top3_pct": 24.4
+        "top3_pct": 27.2
       }
     ],
-    "buy_str": "軸3 ／ 中穴7・12 ／ 穴1・14・10",
+    "buy_str": "軸8 ／ 中穴7・6 ／ 穴1・14・10",
     "buy_points": 6,
     "bet_amount": 1800,
     "hyakuman_flag": false,
@@ -991,18 +991,7 @@
         "popularity": 1,
         "odds": 4.1,
         "role": "anchor",
-        "top3_pct": 47.7
-      },
-      {
-        "num": 11,
-        "post": 6,
-        "horse_id": "2020101610",
-        "name": "ルージュアズライト",
-        "jockey": "杉原",
-        "popularity": 3,
-        "odds": 7.7,
-        "role": "mid",
-        "top3_pct": 28.9
+        "top3_pct": 50.5
       },
       {
         "num": 15,
@@ -1013,29 +1002,18 @@
         "popularity": 5,
         "odds": 9.1,
         "role": "mid",
-        "top3_pct": 28.5
+        "top3_pct": 30.8
       },
       {
-        "num": 3,
-        "post": 2,
-        "horse_id": "2022101557",
-        "name": "アスタールフナ",
-        "jockey": "富田",
-        "popularity": 6,
-        "odds": 11.0,
-        "role": "upset",
-        "top3_pct": 22.7
-      },
-      {
-        "num": 10,
-        "post": 5,
-        "horse_id": "2023105367",
-        "name": "ゴールデンバランス",
-        "jockey": "和田陽",
-        "popularity": 8,
-        "odds": 12.6,
-        "role": "upset",
-        "top3_pct": 21.0
+        "num": 11,
+        "post": 6,
+        "horse_id": "2020101610",
+        "name": "ルージュアズライト",
+        "jockey": "杉原",
+        "popularity": 3,
+        "odds": 7.7,
+        "role": "mid",
+        "top3_pct": 30.6
       },
       {
         "num": 14,
@@ -1046,10 +1024,32 @@
         "popularity": 7,
         "odds": 12.6,
         "role": "upset",
-        "top3_pct": 20.9
+        "top3_pct": 23.6
+      },
+      {
+        "num": 3,
+        "post": 2,
+        "horse_id": "2022101557",
+        "name": "アスタールフナ",
+        "jockey": "富田",
+        "popularity": 6,
+        "odds": 11.0,
+        "role": "upset",
+        "top3_pct": 23.3
+      },
+      {
+        "num": 10,
+        "post": 5,
+        "horse_id": "2023105367",
+        "name": "ゴールデンバランス",
+        "jockey": "和田陽",
+        "popularity": 8,
+        "odds": 12.6,
+        "role": "upset",
+        "top3_pct": 21.2
       }
     ],
-    "buy_str": "軸2 ／ 中穴11・15 ／ 穴3・10・14",
+    "buy_str": "軸2 ／ 中穴15・11 ／ 穴14・3・10",
     "buy_points": 6,
     "bet_amount": 1800,
     "hyakuman_flag": false,
@@ -1079,7 +1079,7 @@
         "popularity": 1,
         "odds": 4.7,
         "role": "anchor",
-        "top3_pct": 38.8
+        "top3_pct": 42.2
       },
       {
         "num": 8,
@@ -1090,29 +1090,18 @@
         "popularity": 3,
         "odds": 8.4,
         "role": "mid",
-        "top3_pct": 31.4
+        "top3_pct": 31.3
       },
       {
-        "num": 6,
-        "post": 3,
-        "horse_id": "2019105188",
-        "name": "クロースコンバット",
-        "jockey": "丹内",
-        "popularity": 4,
-        "odds": 11.7,
+        "num": 9,
+        "post": 5,
+        "horse_id": "2018106458",
+        "name": "メイショウミカワ",
+        "jockey": "太宰",
+        "popularity": 5,
+        "odds": 11.8,
         "role": "mid",
-        "top3_pct": 28.3
-      },
-      {
-        "num": 3,
-        "post": 2,
-        "horse_id": "2020103928",
-        "name": "ホウオウスーペリア",
-        "jockey": "田山",
-        "popularity": 7,
-        "odds": 12.1,
-        "role": "upset",
-        "top3_pct": 22.6
+        "top3_pct": 26.1
       },
       {
         "num": 5,
@@ -1123,21 +1112,32 @@
         "popularity": 8,
         "odds": 12.2,
         "role": "upset",
-        "top3_pct": 22.0
+        "top3_pct": 24.7
       },
       {
-        "num": 10,
-        "post": 5,
-        "horse_id": "2019104632",
-        "name": "プルートマスター",
-        "jockey": "松若",
-        "popularity": 10,
-        "odds": 14.8,
+        "num": 3,
+        "post": 2,
+        "horse_id": "2020103928",
+        "name": "ホウオウスーペリア",
+        "jockey": "田山",
+        "popularity": 7,
+        "odds": 12.1,
         "role": "upset",
-        "top3_pct": 21.7
+        "top3_pct": 24.3
+      },
+      {
+        "num": 16,
+        "post": 8,
+        "horse_id": "2021102256",
+        "name": "ノーブルスカイ",
+        "jockey": "鮫島駿",
+        "popularity": 6,
+        "odds": 12.0,
+        "role": "upset",
+        "top3_pct": 23.0
       }
     ],
-    "buy_str": "軸15 ／ 中穴8・6 ／ 穴3・5・10",
+    "buy_str": "軸15 ／ 中穴8・9 ／ 穴5・3・16",
     "buy_points": 6,
     "bet_amount": 1800,
     "hyakuman_flag": false,
@@ -1167,7 +1167,7 @@
         "popularity": 1,
         "odds": 4.3,
         "role": "anchor",
-        "top3_pct": 45.1
+        "top3_pct": 50.8
       },
       {
         "num": 6,
@@ -1181,15 +1181,15 @@
         "top3_pct": 33.2
       },
       {
-        "num": 14,
-        "post": 8,
-        "horse_id": "2021105358",
-        "name": "アスティスプマンテ",
-        "jockey": "舟山",
-        "popularity": 5,
-        "odds": 9.3,
+        "num": 3,
+        "post": 2,
+        "horse_id": "2021105689",
+        "name": "エヴァンスウィート",
+        "jockey": "吉田隼",
+        "popularity": 4,
+        "odds": 8.0,
         "role": "mid",
-        "top3_pct": 27.2
+        "top3_pct": 30.3
       },
       {
         "num": 2,
@@ -1200,18 +1200,7 @@
         "popularity": 6,
         "odds": 9.4,
         "role": "upset",
-        "top3_pct": 30.9
-      },
-      {
-        "num": 10,
-        "post": 6,
-        "horse_id": "2022110108",
-        "name": "エコロジーク",
-        "jockey": "岩田康",
-        "popularity": 10,
-        "odds": 17.7,
-        "role": "upset",
-        "top3_pct": 22.7
+        "top3_pct": 31.0
       },
       {
         "num": 5,
@@ -1222,10 +1211,21 @@
         "popularity": 7,
         "odds": 14.3,
         "role": "upset",
-        "top3_pct": 22.4
+        "top3_pct": 23.8
+      },
+      {
+        "num": 10,
+        "post": 6,
+        "horse_id": "2022110108",
+        "name": "エコロジーク",
+        "jockey": "岩田康",
+        "popularity": 10,
+        "odds": 17.7,
+        "role": "upset",
+        "top3_pct": 21.2
       }
     ],
-    "buy_str": "軸12 ／ 中穴6・14 ／ 穴2・10・5",
+    "buy_str": "軸12 ／ 中穴6・3 ／ 穴2・5・10",
     "buy_points": 6,
     "bet_amount": 1800,
     "hyakuman_flag": false,
@@ -1255,7 +1255,7 @@
         "popularity": 1,
         "odds": 4.9,
         "role": "anchor",
-        "top3_pct": 42.8
+        "top3_pct": 46.4
       },
       {
         "num": 8,
@@ -1266,7 +1266,7 @@
         "popularity": 3,
         "odds": 6.6,
         "role": "mid",
-        "top3_pct": 32.4
+        "top3_pct": 33.5
       },
       {
         "num": 5,
@@ -1277,7 +1277,7 @@
         "popularity": 4,
         "odds": 7.0,
         "role": "mid",
-        "top3_pct": 31.9
+        "top3_pct": 31.1
       },
       {
         "num": 4,
@@ -1288,7 +1288,7 @@
         "popularity": 7,
         "odds": 13.2,
         "role": "upset",
-        "top3_pct": 27.1
+        "top3_pct": 28.5
       },
       {
         "num": 13,
@@ -1299,21 +1299,21 @@
         "popularity": 6,
         "odds": 12.9,
         "role": "upset",
-        "top3_pct": 20.0
+        "top3_pct": 21.5
       },
       {
-        "num": 10,
-        "post": 5,
-        "horse_id": "2023106412",
-        "name": "ユメシルベ",
-        "jockey": "柴田大",
-        "popularity": 10,
-        "odds": 18.6,
+        "num": 1,
+        "post": 1,
+        "horse_id": "2022104665",
+        "name": "サトノカイロス",
+        "jockey": "亀田",
+        "popularity": 8,
+        "odds": 17.3,
         "role": "upset",
-        "top3_pct": 18.7
+        "top3_pct": 19.1
       }
     ],
-    "buy_str": "軸9 ／ 中穴8・5 ／ 穴4・13・10",
+    "buy_str": "軸9 ／ 中穴8・5 ／ 穴4・13・1",
     "buy_points": 6,
     "bet_amount": 1800,
     "hyakuman_flag": false,
