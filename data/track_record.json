@@ -76,5 +76,83 @@
    3
   ],
   "status": "pending"
+ },
+ {
+  "race_id": "202606050107",
+  "race_date": "2026-12-05",
+  "venue": "06",
+  "race_number": 7,
+  "race_name": "3歳以上1勝クラス",
+  "post_time": "13:20",
+  "prob": 60.2,
+  "buy_str": "軸8 ／ 中穴4・13 ／ 穴10・15・14",
+  "bet_per_point": 300,
+  "bet_amount": 1800,
+  "predicted_at": "2026-12-05 13:00",
+  "axis": [
+   8
+  ],
+  "mid": [
+   4,
+   13
+  ],
+  "upset": [
+   10,
+   15,
+   14
+  ],
+  "status": "pending"
+ },
+ {
+  "race_id": "202607040108",
+  "race_date": "2026-12-05",
+  "venue": "07",
+  "race_number": 8,
+  "race_name": "3歳以上1勝クラス",
+  "post_time": "13:30",
+  "prob": 57.3,
+  "buy_str": "軸15 ／ 中穴2・13 ／ 穴18・9・6",
+  "bet_per_point": 300,
+  "bet_amount": 1800,
+  "predicted_at": "2026-12-05 13:00",
+  "axis": [
+   15
+  ],
+  "mid": [
+   2,
+   13
+  ],
+  "upset": [
+   18,
+   9,
+   6
+  ],
+  "status": "pending"
+ },
+ {
+  "race_id": "202606050108",
+  "race_date": "2026-12-05",
+  "venue": "06",
+  "race_number": 8,
+  "race_name": "イルミネーションJS",
+  "post_time": "13:55",
+  "prob": 50.2,
+  "buy_str": "軸1 ／ 中穴12・7 ／ 穴8・6・3",
+  "bet_per_point": 300,
+  "bet_amount": 1800,
+  "predicted_at": "2026-12-05 13:00",
+  "axis": [
+   1
+  ],
+  "mid": [
+   12,
+   7
+  ],
+  "upset": [
+   8,
+   6,
+   3
+  ],
+  "status": "pending"
  }
 ]
