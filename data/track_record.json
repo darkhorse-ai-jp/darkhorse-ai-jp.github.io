@@ -1,1 +1,28 @@
-[]
+[
+ {
+  "race_id": "202607040103",
+  "race_date": "2026-12-05",
+  "venue": "07",
+  "race_number": 3,
+  "race_name": "3歳以上1勝クラス",
+  "post_time": "10:40",
+  "prob": 61.5,
+  "buy_str": "軸10 ／ 中穴11・1 ／ 穴6・5・14",
+  "bet_per_point": 300,
+  "bet_amount": 1800,
+  "predicted_at": "2026-12-05 10:00",
+  "axis": [
+   10
+  ],
+  "mid": [
+   11,
+   1
+  ],
+  "upset": [
+   6,
+   5,
+   14
+  ],
+  "status": "pending"
+ }
+]
