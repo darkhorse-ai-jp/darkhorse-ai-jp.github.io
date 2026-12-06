@@ -16,7 +16,7 @@
   <meta name="twitter:description" content="競馬AIが今週の三連複万馬券候補レースを無料公開。波乱確率ランキング・軸馬・穴馬候補を木曜夜から順次公開・土日は随時更新。">
   <link rel="canonical" href="https://darkhorse-ai-jp.github.io/prediction.html">
 
-  <link rel="stylesheet" href="css/style.css?v=6aca1e2a99">
+  <link rel="stylesheet" href="css/style.css?v=7a38057a43">
   <style>
     /* ─── 会場グループ ─── */
     .venue-group {
@@ -304,6 +304,8 @@
     <nav>
       <a href="prediction.html">今週の予測</a>
       <a href="results.html">AIの成績</a>
+      <a href="races.html">レース結果</a>
+      <a href="calendar.html">開催カレンダー</a>
       <a href="about.html">予測ロジック</a>
       <a href="column.html">コラム</a>
       <a href="faq.html">FAQ</a>
@@ -316,6 +318,8 @@
     <a href="index.html">トップ</a>
     <a href="prediction.html">今週の予測</a>
     <a href="results.html">AIの成績</a>
+    <a href="races.html">レース結果</a>
+    <a href="calendar.html">開催カレンダー</a>
     <a href="about.html">予測ロジック</a>
     <a href="column.html">コラム</a>
     <a href="faq.html">FAQ</a>
@@ -393,6 +397,8 @@
       <a href="index.html">トップ</a>
       <a href="prediction.html">今週の予測</a>
       <a href="results.html">AIの成績</a>
+      <a href="races.html">レース結果</a>
+      <a href="calendar.html">開催カレンダー</a>
       <a href="about.html">予測ロジック</a>
       <a href="column.html">コラム</a>
       <a href="faq.html">FAQ</a>
@@ -656,12 +662,16 @@ function fmtStamp(s) {
 }
 
 function raceStatusLine(r) {
-  // build_static_pages.race_status_line と同じ内容（最終更新・発走・馬場）
+  // 最終更新・発走は build_static_pages.race_status_line と同じ。天候・馬場はアイコン（焼き込みは文字のまま）
   const parts = [];
   if (r.updated_at) parts.push('最終更新 ' + fmtStamp(r.updated_at));
   if (r.post_time) parts.push('発走 ' + r.post_time);
-  if (r.prob != null) parts.push(r.track_cond ? '馬場 ' + r.track_cond + '（発表済み）' : '馬場 未発表（良として計算）');
-  return parts.length ? `<div style="font-size:.76rem;color:#94a3b8;margin-bottom:6px;">${parts.join('・')}</div>` : '';
+  // 天候・馬場はレース結果のページと同じアイコン（js/race_ui.js）。発表前の馬場は「未発表（計算は良）」と別の見た目（2026-12-06）
+  let cond = '';
+  if (window.DHRace && (r.weather || r.prob != null)) {
+    cond = `<div style="display:flex;flex-wrap:wrap;gap:4px 12px;margin-bottom:6px;">${r.weather ? DHRace.weather(r.weather) : ''}${r.prob != null ? DHRace.track(r.track_cond, r.track_cond_announced !== false && !!r.track_cond) : ''}</div>`;
+  } else if (r.prob != null) parts.push(r.track_cond ? '馬場 ' + r.track_cond + '（発表済み）' : '馬場 未発表（良として計算）');
+  return (parts.length ? `<div style="font-size:.76rem;color:#94a3b8;margin-bottom:4px;">${parts.join('・')}</div>` : '') + cond;
 }
 
 function buildRaceDetail(r) {
@@ -959,6 +969,7 @@ fetch('data/prediction_latest.json')
 
 <script src="js/sheet.js"></script>
 <script src="js/pedigree.js"></script>
+<script src="js/race_ui.js"></script>
 <script>
   // ① 現在ページのナビリンクをアクティブ表示
   (function() {
