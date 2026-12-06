@@ -3,18 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>開催カレンダー（JRAの開催日・重賞） | DarkHorse AI – AI競馬予測</title>
-  <meta name="description" content="JRAの開催日・競馬場・重賞（G1〜G3）を月ごとに。終わった日はレース結果、今週の開催はAIの予測へ進めます。">
-  <meta property="og:title" content="開催カレンダー（JRAの開催日・重賞） | DarkHorse AI – AI競馬予測">
-  <meta property="og:description" content="JRAの開催日・競馬場・重賞（G1〜G3）を月ごとに。終わった日はレース結果、今週の開催はAIの予測へ進めます。">
+  <title>重賞カレンダー（JRAの重賞の年間予定と過去10年の成績） | DarkHorse AI – AI競馬予測</title>
+  <meta name="description" content="JRAの重賞（G1〜G3・障害）の年間予定を月ごとに。レースを押すと、過去10年の1〜3着・人気・三連複の配当・天候と馬場が見られます。">
+  <meta property="og:title" content="重賞カレンダー（JRAの重賞の年間予定と過去10年の成績） | DarkHorse AI – AI競馬予測">
+  <meta property="og:description" content="JRAの重賞（G1〜G3・障害）の年間予定を月ごとに。レースを押すと、過去10年の1〜3着・人気・三連複の配当・天候と馬場が見られます。">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://darkhorse-ai-jp.github.io/calendar.html">
   <meta property="og:site_name" content="DarkHorse AI">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="開催カレンダー（JRAの開催日・重賞） | DarkHorse AI – AI競馬予測">
-  <meta name="twitter:description" content="JRAの開催日・競馬場・重賞（G1〜G3）を月ごとに。終わった日はレース結果、今週の開催はAIの予測へ進めます。">
+  <meta name="twitter:title" content="重賞カレンダー（JRAの重賞の年間予定と過去10年の成績） | DarkHorse AI – AI競馬予測">
+  <meta name="twitter:description" content="JRAの重賞（G1〜G3・障害）の年間予定を月ごとに。レースを押すと、過去10年の1〜3着・人気・三連複の配当・天候と馬場が見られます。">
 
-    <link rel="stylesheet" href="css/style.css?v=7a38057a43">
+    <link rel="stylesheet" href="css/style.css?v=fcfc07d7c7">
   <link rel="canonical" href="https://darkhorse-ai-jp.github.io/calendar.html">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4265350416312017"
      crossorigin="anonymous"></script>
@@ -28,7 +28,7 @@
       <a href="prediction.html">今週の予測</a>
       <a href="results.html">AIの成績</a>
       <a href="races.html">レース結果</a>
-      <a href="calendar.html">開催カレンダー</a>
+      <a href="calendar.html">重賞カレンダー</a>
       <a href="about.html">予測ロジック</a>
       <a href="column.html">コラム</a>
       <a href="faq.html">FAQ</a>
@@ -42,7 +42,7 @@
     <a href="prediction.html">今週の予測</a>
     <a href="results.html">AIの成績</a>
     <a href="races.html">レース結果</a>
-    <a href="calendar.html">開催カレンダー</a>
+    <a href="calendar.html">重賞カレンダー</a>
     <a href="about.html">予測ロジック</a>
     <a href="column.html">コラム</a>
     <a href="faq.html">FAQ</a>
@@ -53,13 +53,17 @@
 <main>
   <div class="container" style="padding:0 16px 24px;max-width:760px;">
     <nav aria-label="パンくず" class="breadcrumb">
-      <a href="index.html">トップ</a><span class="sep">›</span><span>開催カレンダー</span>
+      <a href="index.html">トップ</a><span class="sep">›</span><span>重賞カレンダー</span>
     </nav>
-    <h1 style="font-size:1.4rem;margin:8px 0 4px;">開催カレンダー</h1>
-    <p class="ra-note">JRAの開催日・競馬場と重賞です。終わった日を押すとその日のレース結果へ、今週の開催は予測へ進みます。先の開催は週に1回（月曜の朝）更新しています。雪や台風での中止・代替開催は、<a href="prediction.html">今週の予測</a>のほうが新しい情報です。</p>
-    <div class="cal-nav"><button type="button" id="cal-prev" aria-label="前の月">‹ 前</button><h2 id="cal-title"></h2><button type="button" id="cal-next" aria-label="次の月">次 ›</button></div>
-    <div class="cal-list" id="cal-list"><p class="ra-note">読み込み中…</p></div>
-    <p class="ra-note" style="margin-top:12px">重賞の格付け：<span class="grade G1">G1</span><span class="grade G2">G2</span><span class="grade G3">G3</span><span class="grade J">J</span>＝障害の重賞</p>
+    <h1 style="font-size:1.4rem;margin:8px 0 4px;">重賞カレンダー</h1>
+    <p class="ra-note">JRAの重賞（G1〜G3・障害）の年間予定です。レースを押すと、そのレースの過去10年の成績（1〜3着・人気・三連複の配当・天候と馬場）が出ます（障害は2021年から）。日付・競馬場・距離はJRAの発表どおりで、変わることがあります。</p>
+    <div class="gc-tools">
+      <div class="ra-venues" id="gc-years" role="group" aria-label="年"></div>
+      <div class="ra-venues" id="gc-grades" role="group" aria-label="格付け"></div>
+    </div>
+    <div id="gc-next"></div>
+    <nav class="gc-months" id="gc-months" aria-label="月へ移る"></nav>
+    <div id="gc-list"><p class="ra-note">読み込み中…</p></div>
   </div>
 </main>
 
@@ -70,7 +74,7 @@
       <a href="prediction.html">今週の予測</a>
       <a href="results.html">AIの成績</a>
       <a href="races.html">レース結果</a>
-      <a href="calendar.html">開催カレンダー</a>
+      <a href="calendar.html">重賞カレンダー</a>
       <a href="column.html">コラム</a>
       <a href="faq.html">FAQ</a>
       <a href="disclaimer.html">免責事項</a>
@@ -82,48 +86,124 @@
 </footer>
 <button id="back-to-top" aria-label="ページトップへ">&#8679;</button>
 
+<div id="gc-sheet" class="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="gc-sheet-title">
+  <div class="sheet-box">
+    <div class="sheet-head"><strong id="gc-sheet-title"></strong>
+      <button type="button" class="sheet-close" aria-label="閉じる">✕</button></div>
+    <div id="gc-sheet-body"></div>
+  </div>
+</div>
+<script src="js/sheet.js"></script>
 <script src="js/race_ui.js"></script>
 <script>
 (function () {
   const R = window.DHRace, esc = R.esc, WD = ['日', '月', '火', '水', '木', '金', '土'];
-  const SURF = { turf: '芝', dirt: 'ダ', jump: '障害' };
-  let days = [], months = [], mi = 0, predDates = new Set();
-  const pad = n => String(n).padStart(2, '0');
-  const t = new Date(), today = `${t.getFullYear()}-${pad(t.getMonth() + 1)}-${pad(t.getDate())}`;
-  function render() {
-    const m = months[mi];
-    document.getElementById('cal-title').textContent = `${m.slice(0, 4)}年${parseInt(m.slice(5), 10)}月`;
-    document.getElementById('cal-prev').disabled = mi === 0;
-    document.getElementById('cal-next').disabled = mi === months.length - 1;
-    const list = days.filter(d => d.date.startsWith(m));
-    document.getElementById('cal-list').innerHTML = list.length ? list.map(d => {
-      const dt = new Date(d.date + 'T00:00:00'), wd = dt.getDay();
-      const past = d.date < today, isToday = d.date === today;
-      let href = '', go = '';
-      if (d.has_result) { href = `races.html?date=${d.date.replace(/-/g, '')}`; go = '結果を見る ›'; }
-      else if (predDates.has(d.date)) { href = 'prediction.html'; go = past ? '結果は月曜の朝に入ります。予測を見る ›' : '予測を見る ›'; }
-      else if (past) go = '結果は月曜の朝に入ります';
-      const g = d.graded.map(x => `<div class="cal-g"><span class="grade ${x.grade.startsWith('J') ? 'J' : x.grade}">${esc(x.grade)}</span> ${esc(x.name)}<small class="nw">${esc(R.VENUE[x.venue] || '')} ${esc(SURF[x.surface] || '')}${x.distance ? x.distance + 'm' : ''}</small></div>`).join('');
-      const inner = `<div class="cal-date">${isToday ? '<span class="cal-today">今日</span>' : ''}<b>${dt.getDate()}</b><small class="${wd === 0 || wd === 6 ? 'we' : ''}">${WD[wd]}曜</small></div>
-        <div class="cal-body"><div class="cal-venues">${d.venues.map(v => `<span>${esc(R.VENUE[v] || v)}</span>`).join('')}</div>${g}${go ? `<div class="cal-go">${go}</div>` : ''}</div>`;
-      const cls = `cal-day${isToday ? ' today' : ''}${past ? ' past' : ''}`;
-      return href ? `<a class="${cls} link" href="${href}">${inner}<span class="cal-chev" aria-hidden="true">›</span></a>` : `<div class="${cls}">${inner}</div>`;
-    }).join('') : '<p class="ra-note">この月の開催はありません。</p>';
+  const GRADES = [['all', 'すべて'], ['G1', 'G1'], ['G2', 'G2'], ['G3', 'G3'], ['J', '障害']];
+  const yen = v => v == null ? '—' : v.toLocaleString() + '円';
+  const gcls = g => g.startsWith('J') ? 'J' : (g === '重賞' ? 'G3' : g);
+  const today = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);   // 日本の日付
+  let idx = null, year = null, grade = 'all';
+  const cache = {};
+  function getJSON(url) { return fetch(url).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }); }
+  const md = d => { const t = new Date(d + 'T00:00:00'); return [`${t.getMonth() + 1}/${t.getDate()}`, WD[t.getDay()]]; };
+  const course = (v, s, d) => `${esc(R.VENUE[v] || '')} ${esc(s || '')}${d ? d + 'm' : ''}`;
+
+  function pills(id, items, on, attr) {
+    document.getElementById(id).innerHTML = items.map(([k, label]) =>
+      `<button type="button" data-${attr}="${k}" aria-pressed="${k === on}">${label}</button>`).join('');
   }
-  document.getElementById('cal-prev').addEventListener('click', () => { if (mi > 0) { mi--; render(); } });
-  document.getElementById('cal-next').addEventListener('click', () => { if (mi < months.length - 1) { mi++; render(); } });
-  Promise.all([
-    fetch('data/calendar.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }),
-    fetch('data/prediction_latest.json').then(r => r.ok ? r.json() : []).catch(() => []),
-  ]).then(([cal, pred]) => {
-    days = cal.days;
-    (pred || []).forEach(r => r.race_date && predDates.add(r.race_date));
-    months = [...new Set(days.map(d => d.date.slice(0, 7)))].sort();
-    const want = new URLSearchParams(location.search).get('month');
-    mi = Math.max(0, months.indexOf(want && /^\d{4}-\d{2}$/.test(want) ? want : today.slice(0, 7)));
-    if (months.indexOf(today.slice(0, 7)) < 0 && !want) mi = months.length - 1;
+  function render() {
+    const years = Object.keys(idx.years);
+    pills('gc-years', years.map(y => [y, y + '年']), year, 'year');
+    document.getElementById('gc-years').hidden = years.length < 2;
+    pills('gc-grades', GRADES, grade, 'grade');
+    const list = idx.years[year].filter(u => grade === 'all' || gcls(u.grade) === grade || (grade === 'G3' && u.grade === '重賞'));
+    const next = list.find(u => u.date >= today);
+    let h = '', month = '';
+    list.forEach(u => {
+      const m = parseInt(u.date.slice(5, 7), 10);
+      if (m + '' !== month) { if (month) h += '</div>'; month = m + ''; h += `<h2 class="gc-month" id="m${m}">${m}月</h2><div class="gc-list">`; }
+      const [d, wd] = md(u.date), past = u.date < today, isNext = next && u === next;
+      let res = '';
+      if (u.res && u.res.top.length) {
+        const t = u.res.top[0];
+        res = `<span class="gc-res">1着 ${esc(t[2])}（${t[3] != null ? t[3] + '番人気' : '—'}）・三連複 ${yen(u.res.sanren)}${u.res.sanren >= 10000 ? ' <span class="ra-man">万馬券</span>' : ''}</span>`;
+      } else if (past) res = '<span class="gc-res">結果は月曜の朝に入ります</span>';
+      h += `<button type="button" class="gc-row${past ? ' past' : ''}${isNext ? ' next' : ''}" data-key="${u.key}">
+        <span class="gc-date">${isNext ? '<span class="gc-next">次</span>' : ''}<b>${d}</b><small>${wd}曜</small></span>
+        <span class="gc-body"><span class="gc-name"><span class="grade ${gcls(u.grade)}">${esc(u.grade)}</span>${esc(u.name)}</span>
+        <span class="gc-sub">${course(u.v, u.s, u.d)}・${esc(u.cond)}</span>${res}</span><span class="gc-chev" aria-hidden="true">›</span></button>`;
+    });
+    if (month) h += '</div>';
+    const ms = [...new Set(list.map(u => parseInt(u.date.slice(5, 7), 10)))];
+    document.getElementById('gc-months').innerHTML = ms.map(m => `<a href="#m${m}" data-month="${m}">${m}月</a>`).join('');
+    document.getElementById('gc-next').innerHTML = next ? (() => {
+      const [d, wd] = md(next.date), days = Math.round((new Date(next.date) - new Date(today)) / 864e5);
+      return `<button type="button" class="gc-nextbox" data-key="${next.key}"><span class="gc-nextbox-l">次の重賞${days === 0 ? '（今日）' : `（あと${days}日）`}</span>
+        <span class="gc-name"><span class="grade ${gcls(next.grade)}">${esc(next.grade)}</span>${esc(next.name)}</span>
+        <span class="gc-sub">${d}（${wd}）${course(next.v, next.s, next.d)}・過去の成績を見る ›</span></button>`;
+    })() : '';
+    document.getElementById('gc-list').innerHTML = h || '<p class="ra-note">この条件の重賞はありません。</p>';
+  }
+  function summary(eds) {
+    const done = eds.filter(e => e.top.length);
+    const n = done.length;
+    const fav = done.filter(e => e.fav != null && e.fav <= 3).length;
+    const man = done.filter(e => (e.sanren || 0) >= 10000).length;
+    const ps = done.map(e => e.sanren).filter(v => v != null).sort((a, b) => a - b);
+    const med = ps.length ? (ps.length % 2 ? ps[(ps.length - 1) / 2] : Math.round((ps[ps.length / 2 - 1] + ps[ps.length / 2]) / 2)) : null;
+    return `<div class="gc-sum"><div><b>${fav}/${n}回</b>1番人気が<br>3着以内</div><div><b>${man}/${n}回</b>万馬券が<br>出た</div><div><b>${yen(med)}</b>三連複の<br>真ん中の値</div></div><p class="ra-note">万馬券＝三連複の配当が1万円以上。真ん中の値＝${n}回の配当を小さい順に並べた真ん中。</p>`;
+  }
+  function edition(e, curGrade) {
+    const [d, wd] = md(e.date);
+    const tops = e.top.map(t => `<div class="gc-top"><span class="fin-pos p${t[0]}">${t[0]}</span><span>${t[1] != null ? t[1] : ''}</span>
+      <span class="nm">${esc(t[2])}<small>${t[3] != null ? t[3] + '番人気' : ''}${t[5] ? '・' + esc(t[5]) : ''}</small></span></div>`).join('');
+    const fav = e.fav == null ? '1番人気は取消など' : `1番人気は${e.fav}着`;
+    const link = e.arch ? `<a href="races.html?date=${e.date.replace(/-/g, '')}#${e.id}">全着順 ›</a>` : '';
+    return `<div class="gc-ed"><div class="gc-ed-h"><b>${e.y}年</b><span>${d}（${wd}）</span><span>${course(e.v, e.s, e.d)}</span>${e.g && e.g !== curGrade ? `<span class="grade ${gcls(e.g)}">${esc(e.g)}</span>` : ''}
+      ${R.weather(e.w)}${R.track(e.t)}<span>${e.n}頭</span></div>${tops}
+      <div class="gc-ed-f"><span>三連複 <b>${yen(e.sanren)}</b>${(e.sanren || 0) >= 10000 ? ' <span class="ra-man">万馬券</span>' : ''}</span><span>単勝 ${yen(e.win)}</span><span>${fav}</span>${link}</div></div>`;
+  }
+  function openSeries(key, opener) {
+    const u = Object.values(idx.years).flat().find(x => x.key === key);
+    if (!u) return;
+    document.getElementById('gc-sheet-title').innerHTML = `<span class="grade ${gcls(u.grade)}">${esc(u.grade)}</span> ${esc(u.name)}`;
+    const body = document.getElementById('gc-sheet-body');
+    body.innerHTML = '<p class="ra-note">読み込み中…</p>';
+    window.openSheet('gc-sheet', opener);
+    history.replaceState(null, '', '#' + key);
+    (cache[key] ? Promise.resolve(cache[key]) : getJSON(`data/graded/${key}.json`)).then(s => {
+      cache[key] = s;
+      const eds = s.eds.slice(0, 10);
+      const former = s.former.length ? `<p class="sheet-note">前の名前：${s.former.map(f => `${esc(f[0])}（${f[1]}年まで）`).join('、')}</p>` : '';
+      body.innerHTML = `<p class="sheet-note">${esc(u.date.slice(0, 4))}年は ${md(u.date).join('（')}）${course(u.v, u.s, u.d)}・${esc(u.cond)}</p>${former}` +
+        (eds.length ? `<div class="ra-h">過去${eds.length}回の成績</div>${summary(eds)}${eds.map(e => edition(e, u.grade)).join('')}
+          <p class="ra-note">年によって競馬場・距離が違うことがあります（改修工事など）。2021年までは重賞の結果だけを集めたもので、「全着順」はありません。${u.grade.startsWith('J') ? '障害の重賞は2021年からの記録です（それより前の日程の記録に障害が入っていません）。' : ''}</p>`
+          : '<p class="ra-note">新しくできた重賞で、まだ過去の成績がありません。</p>');
+    }).catch(() => { body.innerHTML = '<p class="ra-note">成績を読み込めませんでした。時間をおいて開き直してください。</p>'; });
+  }
+  document.addEventListener('click', e => {
+    const y = e.target.closest('[data-year]'), g = e.target.closest('[data-grade]:not(.gc-row)'), r = e.target.closest('.gc-row');
+    if (y) { year = y.dataset.year; render(); }
+    else if (g) { grade = g.dataset.grade; render(); }
+    else if (r || e.target.closest('.gc-nextbox')) { const b = r || e.target.closest('.gc-nextbox'); openSeries(b.dataset.key, b); }
+    else if (e.target.closest('[data-month]')) {
+      e.preventDefault();
+      const t = document.getElementById('m' + e.target.closest('[data-month]').dataset.month);
+      if (t) t.scrollIntoView({ block: 'start' });
+    }
+  });
+  document.getElementById('gc-sheet').addEventListener('click', e => {
+    if (e.target.id === 'gc-sheet' || e.target.closest('.sheet-close')) history.replaceState(null, '', location.pathname + location.search);
+  });
+  getJSON('data/graded/index.json').then(j => {
+    idx = j;
+    const years = Object.keys(j.years);
+    year = years.includes(today.slice(0, 4)) ? today.slice(0, 4) : years[0];
     render();
-  }).catch(() => { document.getElementById('cal-list').innerHTML = '<p class="ra-note">カレンダーを読み込めませんでした。時間をおいて開き直してください。</p>'; });
+    const key = location.hash.slice(1);
+    if (/^[0-9a-f]{10}$/.test(key)) openSeries(key, null);
+  }).catch(() => { document.getElementById('gc-list').innerHTML = '<p class="ra-note">重賞の予定を読み込めませんでした。時間をおいて開き直してください。</p>'; });
 })();
 </script>
 
