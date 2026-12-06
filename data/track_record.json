@@ -388,5 +388,57 @@
    10
   ],
   "status": "pending"
+ },
+ {
+  "race_id": "202606050209",
+  "race_date": "2026-12-06",
+  "venue": "06",
+  "race_number": 9,
+  "race_name": "南総S",
+  "post_time": "14:10",
+  "prob": 50.6,
+  "buy_str": "軸9 ／ 中穴6・8 ／ 穴4・11・12",
+  "bet_per_point": 300,
+  "bet_amount": 1800,
+  "predicted_at": "2026-12-06 14:00",
+  "axis": [
+   9
+  ],
+  "mid": [
+   6,
+   8
+  ],
+  "upset": [
+   4,
+   11,
+   12
+  ],
+  "status": "pending"
+ },
+ {
+  "race_id": "202607040209",
+  "race_date": "2026-12-06",
+  "venue": "07",
+  "race_number": 9,
+  "race_name": "栄特別",
+  "post_time": "14:20",
+  "prob": 53.0,
+  "buy_str": "軸6 ／ 中穴15・18 ／ 穴2・1・7",
+  "bet_per_point": 300,
+  "bet_amount": 1800,
+  "predicted_at": "2026-12-06 14:00",
+  "axis": [
+   6
+  ],
+  "mid": [
+   15,
+   18
+  ],
+  "upset": [
+   2,
+   1,
+   7
+  ],
+  "status": "pending"
  }
 ]
