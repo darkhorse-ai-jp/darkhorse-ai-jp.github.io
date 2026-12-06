@@ -1608,25 +1608,7 @@ a.run-card[href]:hover { text-decoration: none; }
 .ai-box b { color: #0f2540; }
 .ra-note { font-size: .76rem; color: #64748b; line-height: 1.7; }
 
-.cal-nav { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 12px 0; }
-.cal-nav button { min-width: 44px; min-height: 44px; border: 1px solid #cbd5e1; background: #fff; border-radius: 10px; font: inherit; cursor: pointer; color: #1a3a5c; padding: 0 12px; }
-.cal-nav button:disabled { color: #cbd5e1; cursor: default; }
-.cal-nav h2 { font-size: 1.1rem; margin: 0; color: #0f2540; }
-.cal-list { display: grid; gap: 8px; }
-.cal-day { display: grid; grid-template-columns: 56px 1fr; gap: 8px; border: 1px solid #e2e8f0; border-radius: 10px; padding: 8px 10px; background: #fff; color: inherit; text-decoration: none; }
 a.cal-day:hover { background: #f8fafc; text-decoration: none; }
-.cal-day.today { border: 2px solid #0f2540; }
-.cal-day.past { background: #f8fafc; }
-.cal-date { text-align: center; line-height: 1.2; color: #0f2540; }
-.cal-date b { display: block; font-size: 1.3rem; }
-.cal-date small { font-size: .72rem; color: #64748b; }
-.cal-date .we { color: #0f2540; font-weight: 700; }
-.cal-body { min-width: 0; display: grid; gap: 4px; }
-.cal-venues { display: flex; flex-wrap: wrap; gap: 4px; }
-.cal-venues span { font-size: .76rem; border: 1px solid #cbd5e1; border-radius: 12px; padding: 1px 8px; color: #334155; }
-.cal-g { font-size: .82rem; color: #0f172a; overflow-wrap: anywhere; }
-.cal-g small { color: #64748b; font-size: .72rem; margin-left: 4px; }
-.cal-go { font-size: .74rem; color: #1a3a5c; }
 /* 枠の色（JRA の枠の色。予測ページの .w1〜.w8 と同じ） */
 .fin-num .rc-waku { width: 24px; height: 24px; display: inline-flex; align-items: center; justify-content: center; font-size: .8rem; font-weight: bold; border-radius: 3px; border: 1px solid #94a3b8; }
 .fin-num .w1 { background: #fff; color: #222; } .fin-num .w2 { background: #222; color: #fff; border-color: #222; } .fin-num .w3 { background: #e53935; color: #fff; border-color: #e53935; } .fin-num .w4 { background: #1e63c6; color: #fff; border-color: #1e63c6; }
@@ -1641,10 +1623,42 @@ a.cal-day:hover { background: #f8fafc; text-decoration: none; }
 .run-here { display: inline-block; font-size: .64rem; font-weight: 700; color: #fff; background: #0f2540; border-radius: 4px; padding: 0 4px; }
 a.run-card[href]:hover { background: #f8fafc; }
 @media (hover: hover) { a.run-card[href]:hover { background: #eef2f7; } }
-.cal-today { display: block; font-size: .62rem; font-weight: 700; color: #fff; background: #0f2540; border-radius: 4px; margin: 0 auto 2px; width: 3em; }
-.cal-venues span { border: 0; background: #f1f5f9; border-radius: 4px; }
-.cal-day.link { grid-template-columns: 56px 1fr 14px; align-items: center; min-height: 56px; }
-.cal-chev { color: #1a3a5c; font-size: 1.3rem; }
-.cal-go { font-weight: 600; }
-#ra-day, #cal-list { padding-bottom: 56px; }   /* 右下の「⇧」ボタンが最後の行に重ならない */
+#ra-day, #gc-list { padding-bottom: 56px; }   /* 右下の「⇧」ボタンが最後の行に重ならない */
 .pay-t th { background: none; color: #475569; border: 0; border-top: 1px solid #f1f5f9; }
+/* 重賞カレンダー（calendar.html。2026-12-06 作り替え）。紺の濃淡だけ */
+.gc-tools { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 8px 0 4px; }
+.gc-tools .ra-venues { margin: 0; }
+.gc-month { font-size: 1.05rem; color: #0f2540; margin: 18px 0 6px; padding-bottom: 4px; border-bottom: 2px solid #1a3a5c; }
+.gc-list { display: grid; gap: 6px; }
+.gc-row { display: grid; grid-template-columns: 50px 1fr 14px; gap: 8px; align-items: center; width: 100%; text-align: left; border: 1px solid #e2e8f0; border-radius: 10px; padding: 8px 10px; background: #fff; font: inherit; color: inherit; cursor: pointer; min-height: 56px; }
+.gc-row.past { background: #f8fafc; }
+.gc-row.next { border: 2px solid #0f2540; }
+@media (hover: hover) { .gc-row:hover { background: #eef2f7; } }
+.gc-date { text-align: center; line-height: 1.15; color: #0f2540; }
+.gc-date b { display: block; font-size: 1.05rem; }
+.gc-date small { font-size: .7rem; color: #64748b; }
+.gc-next { display: block; font-size: .6rem; font-weight: 700; color: #fff; background: #0f2540; border-radius: 4px; margin-bottom: 2px; }
+.gc-body { min-width: 0; display: grid; gap: 2px; }
+.gc-name { font-weight: 700; color: #0f172a; overflow-wrap: anywhere; }
+.gc-name .grade { margin: 0 4px 0 0; }
+.gc-sub { font-size: .74rem; color: #64748b; }
+.gc-res { font-size: .76rem; color: #334155; }
+.gc-chev { color: #1a3a5c; font-size: 1.3rem; }
+.gc-sum { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin: 6px 0 10px; }
+.gc-sum div { background: #f1f5f9; border-radius: 8px; padding: 6px 4px; text-align: center; font-size: .68rem; color: #475569; line-height: 1.4; }
+.gc-sum b { display: block; font-size: 1.05rem; color: #0f2540; }
+.gc-ed { border: 1px solid #e2e8f0; border-radius: 10px; padding: 8px 10px; margin-bottom: 8px; }
+.gc-ed-h { display: flex; flex-wrap: wrap; gap: 2px 8px; align-items: center; font-size: .78rem; color: #475569; margin-bottom: 4px; }
+.gc-ed-h b { font-size: .95rem; color: #0f2540; }
+.gc-top { display: grid; grid-template-columns: 30px 26px 1fr; gap: 2px 6px; align-items: center; font-size: .86rem; padding: 3px 0; }
+.gc-top .fin-pos { grid-row: auto; font-size: .9rem; line-height: 24px; }
+.gc-top .nm { min-width: 0; overflow-wrap: anywhere; }
+.gc-top .nm small { color: #64748b; font-size: .72rem; margin-left: 4px; }
+.gc-ed-f { display: flex; flex-wrap: wrap; gap: 2px 10px; align-items: center; font-size: .76rem; color: #334155; margin-top: 4px; padding-top: 4px; border-top: 1px solid #f1f5f9; }
+.gc-ed-f a { margin-left: auto; min-height: 44px; display: inline-flex; align-items: center; font-weight: 600; }
+.gc-month { scroll-margin-top: 72px; }   /* 上に残るヘッダーの下に見出しが来るように */
+.gc-months { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 0; }
+.gc-months a { min-width: 48px; min-height: 44px; display: inline-flex; align-items: center; justify-content: center; border: 1px solid #cbd5e1; border-radius: 10px; font-size: .86rem; color: #1a3a5c; text-decoration: none; background: #fff; }
+.gc-nextbox { display: grid; gap: 2px; width: 100%; text-align: left; border: 2px solid #0f2540; border-radius: 10px; padding: 10px 12px; background: #fff; font: inherit; color: inherit; cursor: pointer; margin-top: 10px; }
+.gc-nextbox-l { font-size: .72rem; font-weight: 700; color: #fff; background: #0f2540; border-radius: 4px; padding: 0 6px; justify-self: start; }
+
