@@ -16,7 +16,7 @@
   <meta name="twitter:description" content="競馬AIが今週の三連複万馬券候補レースを無料公開。波乱確率ランキング・軸馬・穴馬候補を木曜夜から順次公開・土日は随時更新。">
   <link rel="canonical" href="https://darkhorse-ai-jp.github.io/prediction.html">
 
-  <link rel="stylesheet" href="css/style.css?v=1758ad5e56">
+  <link rel="stylesheet" href="css/style.css?v=6aca1e2a99">
   <style>
     /* ─── 会場グループ ─── */
     .venue-group {
@@ -586,7 +586,7 @@ function fillRunners(raceId) {
   loadHistory().then(h => {
     box.dataset.filled = '1';
     const hasMarks = runners.some(rn => ROLE_MARK[rn.role]);
-    let html = `<div class="runners-title">出馬表 <span>（馬名を押すと過去の全出走）</span></div>`;
+    let html = `<div class="runners-title">出馬表 <span>（馬名を押すと血統と過去の全出走）</span></div>`;
     if (hasMarks) html += `<p class="rc-legend role-key"><span><span class="c c-a">軸</span>軸</span><span><span class="c c-m">中</span>中穴</span><span><span class="c c-u">穴</span>穴</span>＝買い目の馬</p>`;
     if (!h) html += '<p class="runners-note">過去の成績を読み込めませんでした。時間をおいて開き直してください。</p>';
     html += '<div class="rc">';
@@ -600,7 +600,7 @@ function fillRunners(raceId) {
         ${waku}${num}
         <span class="rc-mark ${mk ? mk[2] : ''}" title="${mk ? mk[1] : ''}">${mk ? mk[0] : ''}</span>
         <div class="rc-main">
-          <button type="button" class="runner-head rc-name" data-hid="${esc(rn.horse_id)}" data-name="${esc(rn.name)}" ${past.length ? '' : 'disabled'}>${esc(rn.name)}</button>
+          <button type="button" class="runner-head rc-name" data-hid="${esc(rn.horse_id)}" data-name="${esc(rn.name)}" data-rid="${esc(raceId)}">${esc(rn.name)}</button>
           <span class="rc-sa">${esc(rn.sex_age || '')}</span>
           <div class="rc-sub">${esc(jw)}</div>
         </div>
@@ -613,22 +613,26 @@ function fillRunners(raceId) {
     box.innerHTML = html;
   });
 }
-function openHorse(hid, name) {
-  loadHistory().then(h => {
-    if (!h) return;
-    const past = h.horses[hid] || [];
-    const m = document.getElementById('horse-modal');
-    document.getElementById('horse-modal-title').textContent = `${name}（全${past.length}走）`;
-    document.getElementById('horse-modal-body').innerHTML =
-      `<table class="past-table past-full"><thead><tr><th>日付</th><th>場</th><th>レース</th><th>距離</th><th>着/頭</th><th>人気</th><th>単勝</th><th>1着との差</th><th>騎手</th></tr></thead>
-       <tbody>${past.map(x => pastRow(x, h.idx, true)).join('')}</tbody></table>`;
+function openHorse(hid, name, rid) {
+  // 血統（data/pedigree/<race_id>.json）と過去の出走を両方読んでから開く。どちらかが読めなくても開く
+  Promise.all([loadHistory(), window.DHPedigree ? DHPedigree.load(rid) : Promise.resolve(null)]).then(([h, ped]) => {
+    const past = h ? (h.horses[hid] || []) : [];
+    document.getElementById('horse-modal-title').textContent = h ? `${name}（全${past.length}走）` : name;
+    const pedBox = document.getElementById('horse-modal-ped');
+    if (window.DHPedigree) pedBox.replaceChildren(DHPedigree.element(ped, hid));
+    document.getElementById('horse-modal-body').innerHTML = !h
+      ? '<p class="runners-note">過去の成績を読み込めませんでした。時間をおいて開き直してください。</p>'
+      : past.length
+      ? `<table class="past-table past-full"><thead><tr><th>日付</th><th>場</th><th>レース</th><th>距離</th><th>着/頭</th><th>人気</th><th>単勝</th><th>1着との差</th><th>騎手</th></tr></thead>
+       <tbody>${past.map(x => pastRow(x, h.idx, true)).join('')}</tbody></table>`
+      : '<p class="runners-note">2022年以降のJRAの出走はありません（初めて走る馬など）。</p>';
     openSheet('horse-modal');
   });
 }
 
 document.addEventListener('click', e => {
   const head = e.target.closest('.runner-head');
-  if (head && !head.disabled) { e.stopPropagation(); openHorse(head.dataset.hid, head.dataset.name); }
+  if (head && !head.disabled) { e.stopPropagation(); openHorse(head.dataset.hid, head.dataset.name, head.dataset.rid); }
 });
 
 let allData = [];
@@ -946,12 +950,15 @@ fetch('data/prediction_latest.json')
   <div class="sheet-box">
     <div class="sheet-head"><strong id="horse-modal-title"></strong>
       <button type="button" id="horse-modal-close" class="sheet-close" aria-label="閉じる">✕</button></div>
+    <div id="horse-modal-ped"></div>
+    <div class="pd-hist-h">過去の出走</div>
     <p class="sheet-note">2022年以降のJRAのレースだけです（地方・海外・それより前のレースは入っていません）。1着との差は秒（1着の馬は2着につけた差）。</p>
     <div id="horse-modal-body" class="past-wrap"></div>
   </div>
 </div>
 
 <script src="js/sheet.js"></script>
+<script src="js/pedigree.js"></script>
 <script>
   // ① 現在ページのナビリンクをアクティブ表示
   (function() {
