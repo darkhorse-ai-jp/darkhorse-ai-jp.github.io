@@ -1538,3 +1538,113 @@ header { background: #0b1f36; box-shadow: none; border-bottom: 1px solid rgba(12
 .pd-btn { width: 100%; min-height: 44px; margin-top: 8px; border: 1px solid #cbd5e1; background: #fff; border-radius: 8px; font: inherit; font-size: .82rem; color: #334155; cursor: pointer; }
 .pd-foot { font-size: .72rem; color: #64748b; line-height: 1.7; margin-top: 12px; border-top: 1px solid #e2e8f0; padding-top: 8px; }
 .pd-hist-h { font-size: .86rem; font-weight: 700; color: #0f2540; margin: 6px 0 4px; }
+
+/* ===== レース結果・開催カレンダー（races.html / calendar.html。js/race_ui.js。2026-12-06） ===== */
+.rw, .rt { display: inline-flex; align-items: center; gap: 4px; font-size: .78rem; color: #1a3a5c; white-space: nowrap; }
+.rw svg { color: #1a3a5c; }
+.rw-none, .rt-none { color: #94a3b8; }
+.rt-pending { color: #475569; border: 1px dashed #94a3b8; border-radius: 6px; padding: 0 6px; }
+.rt-pending small { font-size: .7rem; }
+.rt-bars { display: inline-flex; gap: 2px; align-items: flex-end; }
+.rt-bars i { display: block; width: 4px; background: #e2e8f0; border-radius: 1px; }
+.rt-bars i:nth-child(1) { height: 6px; } .rt-bars i:nth-child(2) { height: 8px; } .rt-bars i:nth-child(3) { height: 10px; } .rt-bars i:nth-child(4) { height: 12px; }
+.rt-bars i.on { background: #1a3a5c; }
+.run-list { display: grid; gap: 6px; }
+.run-card { display: flex; gap: 10px; align-items: center; background: #f8fafc; border-radius: 8px; padding: 7px 10px; color: inherit; text-decoration: none; min-height: 44px; }
+a.run-card[href]:hover { text-decoration: none; }
+.run-pos { flex-shrink: 0; width: 42px; text-align: center; font-weight: 700; font-size: 1.05rem; color: #334155; }
+.run-pos small { font-size: .66rem; font-weight: 400; color: #64748b; }
+.run-pos.p1, .run-pos.p2, .run-pos.p3 { color: #0f2540; }
+.run-pos.p1 { background: #1a3a5c; color: #fff; border-radius: 6px; }
+.run-pos.p1 small { color: #e2e8f0; }
+.run-pos.p2, .run-pos.p3 { background: #e2e8f0; border-radius: 6px; }
+.run-main { min-width: 0; display: grid; gap: 1px; }
+.run-l1 { font-size: .8rem; color: #334155; overflow-wrap: anywhere; }
+.run-l1 b { color: #0f172a; }
+.run-l2 { font-size: .74rem; color: #64748b; }
+
+.ra-pick { display: grid; gap: 8px; margin: 12px 0 16px; }
+.ra-pick select { min-height: 44px; font: inherit; border: 1px solid #cbd5e1; border-radius: 8px; padding: 0 10px; background: #fff; }
+.ra-days { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 4px; }
+.ra-day { flex-shrink: 0; min-width: 72px; min-height: 52px; border: 1px solid #cbd5e1; background: #fff; border-radius: 10px; font: inherit; cursor: pointer; padding: 4px 8px; text-align: center; line-height: 1.3; color: #0f2540; }
+.ra-day b { display: block; font-size: .95rem; }
+.ra-day small { font-size: .68rem; color: #64748b; }
+.ra-day[aria-pressed="true"] { background: #1a3a5c; color: #fff; border-color: #1a3a5c; }
+.ra-day[aria-pressed="true"] small { color: #e2e8f0; }
+.ra-venues { display: inline-flex; border: 1px solid #cbd5e1; border-radius: 22px; overflow: hidden; margin: 4px 0 10px; }
+.ra-venues button { border: 0; background: #fff; font: inherit; font-size: .86rem; min-height: 44px; padding: 0 16px; cursor: pointer; color: #334155; }
+.ra-venues button[aria-pressed="true"] { background: #1a3a5c; color: #fff; }
+.ra-race { border: 1px solid #e2e8f0; border-radius: 10px; margin-bottom: 8px; background: #fff; }
+.ra-race > button { width: 100%; display: grid; grid-template-columns: 40px 1fr auto; gap: 2px 8px; align-items: center; text-align: left; font: inherit; background: none; border: 0; padding: 9px 10px; cursor: pointer; color: inherit; min-height: 56px; }
+.ra-no { grid-row: 1 / span 2; font-weight: 700; color: #1a3a5c; font-size: 1rem; text-align: center; }
+.ra-name { font-weight: 700; font-size: .92rem; color: #0f172a; overflow-wrap: anywhere; }
+.ra-meta { grid-column: 2; display: flex; flex-wrap: wrap; gap: 2px 10px; font-size: .76rem; color: #475569; align-items: center; }
+.ra-pay { grid-row: 1 / span 2; grid-column: 3; text-align: right; font-size: .72rem; color: #64748b; line-height: 1.3; }
+.ra-pay b { display: block; font-size: .92rem; color: #0f172a; }
+.ra-man { display: inline-block; font-size: .66rem; font-weight: 700; color: #fff; background: #1a3a5c; border-radius: 4px; padding: 0 4px; margin-top: 2px; }
+.ra-detail { padding: 0 10px 12px; border-top: 1px solid #e2e8f0; }
+.ra-h { font-size: .84rem; font-weight: 700; color: #0f2540; margin: 12px 0 6px; }
+.ra-cond { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 10px; font-size: .8rem; }
+.grade { display: inline-block; font-size: .66rem; font-weight: 700; border-radius: 4px; padding: 0 5px; margin-left: 4px; vertical-align: 2px; line-height: 16px; }
+.grade.G1 { background: #0f2540; color: #fff; }
+.grade.G2 { background: #476685; color: #fff; }
+.grade.G3 { background: #e2e8f0; color: #0f2540; }
+.grade.J { background: #fff; color: #334155; border: 1px solid #94a3b8; }
+.fin { display: grid; gap: 4px; }
+.fin-row { display: grid; grid-template-columns: 34px 26px 1fr; gap: 0 8px; align-items: center; background: #f8fafc; border-radius: 8px; padding: 6px 8px; }
+.fin-pos { grid-row: 1 / span 2; font-weight: 700; text-align: center; font-size: 1rem; color: #334155; }
+.fin-pos.p1 { background: #1a3a5c; color: #fff; border-radius: 6px; }
+.fin-pos.p2, .fin-pos.p3 { background: #e2e8f0; border-radius: 6px; color: #0f2540; }
+.fin-pos.out { font-size: .7rem; font-weight: 400; color: #64748b; }
+.fin-num { grid-row: 1 / span 2; display: grid; place-items: center; }
+.fin-name { font-weight: 700; font-size: .9rem; overflow-wrap: anywhere; }
+.fin-name button { font: inherit; background: none; border: 0; padding: 0; color: #1a3a5c; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; text-align: left; min-height: 28px; }
+.fin-sub { font-size: .74rem; color: #64748b; }
+.pay-t { width: 100%; border-collapse: collapse; font-size: .8rem; }
+.pay-t th { text-align: left; font-weight: 600; color: #475569; padding: 4px 6px 4px 0; white-space: nowrap; vertical-align: top; width: 4.5em; }
+.pay-t td { padding: 4px 0; border-top: 1px solid #f1f5f9; }
+.pay-t td.amt { text-align: right; font-weight: 700; color: #0f172a; white-space: nowrap; }
+.ai-box { background: #f1f5f9; border-radius: 8px; padding: 8px 10px; font-size: .8rem; color: #334155; line-height: 1.6; margin-top: 10px; }
+.ai-box b { color: #0f2540; }
+.ra-note { font-size: .76rem; color: #64748b; line-height: 1.7; }
+
+.cal-nav { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 12px 0; }
+.cal-nav button { min-width: 44px; min-height: 44px; border: 1px solid #cbd5e1; background: #fff; border-radius: 10px; font: inherit; cursor: pointer; color: #1a3a5c; padding: 0 12px; }
+.cal-nav button:disabled { color: #cbd5e1; cursor: default; }
+.cal-nav h2 { font-size: 1.1rem; margin: 0; color: #0f2540; }
+.cal-list { display: grid; gap: 8px; }
+.cal-day { display: grid; grid-template-columns: 56px 1fr; gap: 8px; border: 1px solid #e2e8f0; border-radius: 10px; padding: 8px 10px; background: #fff; color: inherit; text-decoration: none; }
+a.cal-day:hover { background: #f8fafc; text-decoration: none; }
+.cal-day.today { border: 2px solid #0f2540; }
+.cal-day.past { background: #f8fafc; }
+.cal-date { text-align: center; line-height: 1.2; color: #0f2540; }
+.cal-date b { display: block; font-size: 1.3rem; }
+.cal-date small { font-size: .72rem; color: #64748b; }
+.cal-date .we { color: #0f2540; font-weight: 700; }
+.cal-body { min-width: 0; display: grid; gap: 4px; }
+.cal-venues { display: flex; flex-wrap: wrap; gap: 4px; }
+.cal-venues span { font-size: .76rem; border: 1px solid #cbd5e1; border-radius: 12px; padding: 1px 8px; color: #334155; }
+.cal-g { font-size: .82rem; color: #0f172a; overflow-wrap: anywhere; }
+.cal-g small { color: #64748b; font-size: .72rem; margin-left: 4px; }
+.cal-go { font-size: .74rem; color: #1a3a5c; }
+/* 枠の色（JRA の枠の色。予測ページの .w1〜.w8 と同じ） */
+.fin-num .rc-waku { width: 24px; height: 24px; display: inline-flex; align-items: center; justify-content: center; font-size: .8rem; font-weight: bold; border-radius: 3px; border: 1px solid #94a3b8; }
+.fin-num .w1 { background: #fff; color: #222; } .fin-num .w2 { background: #222; color: #fff; border-color: #222; } .fin-num .w3 { background: #e53935; color: #fff; border-color: #e53935; } .fin-num .w4 { background: #1e63c6; color: #fff; border-color: #1e63c6; }
+.fin-num .w5 { background: #f5c400; color: #222; border-color: #d4a900; } .fin-num .w6 { background: #2e7d32; color: #fff; border-color: #2e7d32; } .fin-num .w7 { background: #f57c00; color: #fff; border-color: #f57c00; } .fin-num .w8 { background: #f06292; color: #fff; border-color: #f06292; }
+.fin-num .w0 { background: #e2e8f0; color: #64748b; border-color: #e2e8f0; }
+/* レビュー反映（2026-12-06） */
+.nw { white-space: nowrap; }
+.fin-pos small { display: block; font-size: .58rem; font-weight: 700; line-height: 1; }
+.ra-open { grid-column: 2 / span 2; justify-self: end; font-size: .7rem; color: #1a3a5c; }
+.ra-race > button[aria-expanded="true"] .ra-open { visibility: hidden; }
+.run-card.here { outline: 2px solid #0f2540; }
+.run-here { display: inline-block; font-size: .64rem; font-weight: 700; color: #fff; background: #0f2540; border-radius: 4px; padding: 0 4px; }
+a.run-card[href]:hover { background: #f8fafc; }
+@media (hover: hover) { a.run-card[href]:hover { background: #eef2f7; } }
+.cal-today { display: block; font-size: .62rem; font-weight: 700; color: #fff; background: #0f2540; border-radius: 4px; margin: 0 auto 2px; width: 3em; }
+.cal-venues span { border: 0; background: #f1f5f9; border-radius: 4px; }
+.cal-day.link { grid-template-columns: 56px 1fr 14px; align-items: center; min-height: 56px; }
+.cal-chev { color: #1a3a5c; font-size: 1.3rem; }
+.cal-go { font-weight: 600; }
+#ra-day, #cal-list { padding-bottom: 56px; }   /* 右下の「⇧」ボタンが最後の行に重ならない */
+.pay-t th { background: none; color: #475569; border: 0; border-top: 1px solid #f1f5f9; }

@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>レース結果（2022年〜の全レース） | DarkHorse AI – AI競馬予測</title>
+  <meta name="description" content="2022年からのJRAの全レースの着順・払戻・天候・馬場。日付と競馬場を選んで、1レースずつの結果とAIの予測の答え合わせを見られます。">
+  <meta property="og:title" content="レース結果（2022年〜の全レース） | DarkHorse AI – AI競馬予測">
+  <meta property="og:description" content="2022年からのJRAの全レースの着順・払戻・天候・馬場。日付と競馬場を選んで、1レースずつの結果とAIの予測の答え合わせを見られます。">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://darkhorse-ai-jp.github.io/races.html">
+  <meta property="og:site_name" content="DarkHorse AI">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="レース結果（2022年〜の全レース） | DarkHorse AI – AI競馬予測">
+  <meta name="twitter:description" content="2022年からのJRAの全レースの着順・払戻・天候・馬場。日付と競馬場を選んで、1レースずつの結果とAIの予測の答え合わせを見られます。">
+
+    <link rel="stylesheet" href="css/style.css?v=7a38057a43">
+  <link rel="canonical" href="https://darkhorse-ai-jp.github.io/races.html">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4265350416312017"
+     crossorigin="anonymous"></script>
+</head>
+<body>
+
+<header>
+  <div class="header-inner">
+    <a class="logo" href="index.html"><img class="logo-mark" src="images/brand/logo-mark.svg" width="32" height="32" alt="">DarkHorse <span>AI</span></a>
+    <nav>
+      <a href="prediction.html">今週の予測</a>
+      <a href="results.html">AIの成績</a>
+      <a href="races.html">レース結果</a>
+      <a href="calendar.html">開催カレンダー</a>
+      <a href="about.html">予測ロジック</a>
+      <a href="column.html">コラム</a>
+      <a href="faq.html">FAQ</a>
+    </nav>
+    <button class="hamburger" id="hamburger-btn" onclick="document.getElementById('mobile-nav').classList.toggle('open')" aria-label="メニュー">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-nav" id="mobile-nav">
+    <a href="index.html">トップ</a>
+    <a href="prediction.html">今週の予測</a>
+    <a href="results.html">AIの成績</a>
+    <a href="races.html">レース結果</a>
+    <a href="calendar.html">開催カレンダー</a>
+    <a href="about.html">予測ロジック</a>
+    <a href="column.html">コラム</a>
+    <a href="faq.html">FAQ</a>
+    <a href="contact.html">お問い合わせ</a>
+  </div>
+</header>
+
+<main>
+  <div class="container" style="padding:0 16px 24px;max-width:760px;">
+    <nav aria-label="パンくず" class="breadcrumb">
+      <a href="index.html">トップ</a><span class="sep">›</span><span>レース結果</span>
+    </nav>
+    <h1 style="font-size:1.4rem;margin:8px 0 4px;">レース結果</h1>
+    <p class="ra-note">2022年からのJRAの全レースの着順・払戻・天候・馬場です（地方・海外は入っていません）。土日のレースの結果は月曜の朝に入ります。AIが予測を出したレースには、そのときの予測と当たり外れも載せています。</p>
+    <div class="ra-pick">
+      <label class="ra-note" for="ra-month">月を選ぶ</label>
+      <select id="ra-month"></select>
+      <div class="ra-days" id="ra-days" role="group" aria-label="開催日"></div>
+    </div>
+    <div id="ra-day"><p class="ra-note">読み込み中…</p></div>
+    <p class="ra-note" style="margin-top:16px">先の開催は <a href="calendar.html">開催カレンダー</a>、今週の予測は <a href="prediction.html">今週の予測</a> へ。</p>
+  </div>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-links">
+      <a href="index.html">トップ</a>
+      <a href="prediction.html">今週の予測</a>
+      <a href="results.html">AIの成績</a>
+      <a href="races.html">レース結果</a>
+      <a href="calendar.html">開催カレンダー</a>
+      <a href="column.html">コラム</a>
+      <a href="faq.html">FAQ</a>
+      <a href="disclaimer.html">免責事項</a>
+      <a href="privacy.html">プライバシーポリシー</a>
+      <a href="contact.html">お問い合わせ</a>
+    </div>
+    <p>&copy; 2026 DarkHorse AI. All rights reserved.</p>
+  </div>
+</footer>
+<button id="back-to-top" aria-label="ページトップへ">&#8679;</button>
+
+<div id="horse-modal" class="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="horse-modal-title">
+  <div class="sheet-box">
+    <div class="sheet-head"><strong id="horse-modal-title"></strong>
+      <button type="button" class="sheet-close" aria-label="閉じる">✕</button></div>
+    <div id="horse-modal-ped"></div>
+    <p class="sheet-note">2022年以降のJRAのレースだけです（地方・海外・それより前のレースは入っていません）。レースを押すと、そのレースの結果へ。</p>
+    <div id="horse-modal-body" class="run-list"></div>
+  </div>
+</div>
+<script src="js/sheet.js"></script>
+<script src="js/race_ui.js"></script>
+<script>
+(function () {
+  const R = window.DHRace, esc = R.esc;
+  const BET = { win: '単勝', place: '複勝', wakuren: '枠連', umaren: '馬連', wide: 'ワイド', umatan: '馬単', sanrenpuku: '三連複', sanrentan: '三連単' };
+  const WD = ['日', '月', '火', '水', '木', '金', '土'];
+  let index = [], cur = null, venue = null;
+  const dayCache = {}, horseCache = {};
+  const ymd = d => d.replace(/-/g, '');
+  const fromYmd = s => /^\d{8}$/.test(s || '') ? `${s.slice(0, 4)}-${s.slice(4, 6)}-${s.slice(6, 8)}` : null;
+  const md = d => { const t = new Date(d + 'T00:00:00'); return `${t.getMonth() + 1}/${t.getDate()}（${WD[t.getDay()]}）`; };
+  const yen = v => v == null ? '—' : v.toLocaleString() + '円';
+  function getJSON(url) { return fetch(url).then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }); }
+
+  function months() { return [...new Set(index.map(d => d.date.slice(0, 7)))]; }
+  function renderPicker() {
+    const sel = document.getElementById('ra-month'), m = cur.slice(0, 7);
+    sel.innerHTML = months().map(x => `<option value="${x}"${x === m ? ' selected' : ''}>${x.slice(0, 4)}年${parseInt(x.slice(5), 10)}月</option>`).join('');
+    const days = index.filter(d => d.date.startsWith(m)).slice().reverse();
+    document.getElementById('ra-days').innerHTML = days.map(d =>
+      `<button type="button" class="ra-day" data-date="${d.date}" aria-pressed="${d.date === cur}"><b>${md(d.date)}</b><small>${d.venues.map(v => R.VENUE[v]).join('・')}</small></button>`).join('');
+    const on = document.querySelector('.ra-day[aria-pressed="true"]');
+    if (on) on.scrollIntoView({ block: 'nearest', inline: 'center' });
+  }
+  function raceHead(r) {
+    const man = r.sanren != null && r.sanren >= 10000 ? '<span class="ra-man">万馬券</span>' : '';
+    const n = (r.pay.sanrenpuku || []).length;
+    return `<button type="button" aria-expanded="false" data-race="${r.id}"><span class="ra-no">${r.no}R</span>
+      <span class="ra-name">${esc(r.name)}${r.grade ? `<span class="grade ${r.grade.startsWith('J') ? 'J' : r.grade}">${esc(r.grade)}</span>` : ''}</span>
+      <span class="ra-pay">三連複<b>${yen(r.sanren)}</b>${n > 1 ? `ほか${n - 1}通り<br>` : ''}${man}</span>
+      <span class="ra-meta"><span>${esc(r.surface || '')}${r.dist || ''}m・${r.heads || '—'}頭</span>${R.weather(r.weather)}${R.track(r.track)}</span><span class="ra-open" aria-hidden="true">着順と払戻 ▼</span></button>`;
+  }
+  const fmtTime = t => t == null ? '' : `${Math.floor(t / 60)}:${(t % 60).toFixed(1).padStart(4, '0')}`;
+  function finRow(x, i, all) {
+    const [pos, post, num, name, hid, pop, odds, m, jockey, time] = x;
+    const cls = pos == null ? ' out' : pos <= 3 ? ` p${pos}` : '';
+    const tie = pos != null && all.filter(y => y[0] === pos).length > 1;
+    const parts = [pop != null ? `${pop}番人気` : '', odds != null ? `単勝${odds}` : '', pos === 1 && time != null ? `タイム${fmtTime(time)}` : '', pos != null ? R.margin(m, pos) : ''].filter(Boolean);
+    const sub = parts.map(p => `<span class="nw">${esc(p)}</span>`).join('・') + (jockey ? `・<span class="nw">${esc(jockey)}</span>` : '');
+    return `<div class="fin-row"><span class="fin-pos${cls}">${pos != null ? pos + (tie ? '<small>同着</small>' : '') : '取消<br>など'}</span>
+      <span class="fin-num">${post != null ? `<span class="rc-waku w${post}" title="${post}枠">${num != null ? num : '—'}</span>` : `<span class="rc-waku w0">${num != null ? num : '—'}</span>`}</span>
+      <span class="fin-name"><button type="button" data-hid="${esc(hid)}" data-name="${esc(name)}">${esc(name)}</button></span>
+      <span class="fin-sub">${sub}</span></div>`;
+  }
+  function aiBox(r) {
+    if (!r.ai) return '';
+    const a = r.ai;
+    let res = '答え合わせはこれから（月曜の朝）';
+    if (a.status === 'settled') res = a.hit ? `<b>的中</b>（${(a.bet || 0).toLocaleString()}円 → ${(a.payout || 0).toLocaleString()}円）` : `外れ（${(a.bet || 0).toLocaleString()}円）`;
+    else if (a.status === 'no_numbers') res = '馬番が決まる前の予測のため、答え合わせの対象外';
+    return `<div class="ai-box">AIはこのレースを公開していました：波乱確率 <b>${a.prob}%</b>・買い目 ${esc(a.buy_str || '')}<br>${res}</div>`;
+  }
+  function raceDetail(r) {
+    let h = aiBox(r);
+    h += `<div class="ra-h">着順</div><div class="fin">${r.runners.map(finRow).join('')}</div>`;
+    h += `<div class="ra-h">払戻</div><table class="pay-t"><tbody>`;
+    Object.keys(BET).forEach(k => {
+      (r.pay[k] || []).forEach((p, i) => { h += `<tr>${i === 0 ? `<th rowspan="${r.pay[k].length}">${BET[k]}</th>` : ''}<td>${esc(p[0])}</td><td class="amt">${yen(p[1])}</td></tr>`; });
+    });
+    return h + '</tbody></table><p class="ra-note">着順が無い馬は、出走取消・除外・競走中止のどれかです（区別できる記録がありません）。</p>';
+  }
+  function renderDay(d) {
+    const vs = [...new Set(d.races.map(r => r.v))];
+    if (!vs.includes(venue)) venue = vs[0];
+    let h = `<h2 style="font-size:1.1rem;margin:0 0 6px;">${md(d.date)}の結果</h2><div class="ra-venues" role="group" aria-label="競馬場">` +
+      vs.map(v => `<button type="button" data-venue="${v}" aria-pressed="${v === venue}">${R.VENUE[v]}</button>`).join('') + '</div>';
+    h += d.races.filter(r => r.v === venue).map(r => `<div class="ra-race" id="${r.id}">${raceHead(r)}<div class="ra-detail" hidden></div></div>`).join('');
+    document.getElementById('ra-day').innerHTML = h;
+  }
+  function openRace(id, scroll) {
+    const box = document.getElementById(id);
+    if (!box) return;
+    const btn = box.querySelector('button[data-race]'), det = box.querySelector('.ra-detail');
+    const open = btn.getAttribute('aria-expanded') !== 'true';
+    btn.setAttribute('aria-expanded', open);
+    if (open && !det.dataset.done) { det.innerHTML = raceDetail(dayCache[cur].races.find(r => r.id === id)); det.dataset.done = '1'; }
+    det.hidden = !open;
+    history.replaceState(null, '', `?date=${ymd(cur)}${open ? '#' + id : ''}`);
+    if (scroll) box.scrollIntoView({ block: 'start' });
+  }
+  function loadDay(date, push, raceId) {
+    cur = date;
+    renderPicker();
+    if (push) history.pushState(null, '', `?date=${ymd(date)}`);
+    const box = document.getElementById('ra-day');
+    box.innerHTML = '<p class="ra-note">読み込み中…</p>';
+    (dayCache[date] ? Promise.resolve(dayCache[date]) : getJSON(`data/races/${date}.json`).then(d => (dayCache[date] = d)))
+      .then(d => {
+        if (raceId) { const r = d.races.find(x => x.id === raceId); if (r) venue = r.v; }
+        renderDay(d);
+        if (raceId) openRace(raceId, true);
+      })
+      .catch(() => { box.innerHTML = '<p class="ra-note">この日の結果を読み込めませんでした。時間をおいて開き直してください。</p>'; });
+  }
+  function openHorse(hid, name, fromRace) {
+    const k = String(hid).slice(-2);
+    (horseCache[k] ? Promise.resolve(horseCache[k]) : getJSON(`data/horses/${k}.json`).then(d => (horseCache[k] = d)))
+      .catch(() => null)
+      .then(d => {
+        const h = d && d.horses[hid], H = {};
+        if (d) d.fields.forEach((f, i) => H[f] = i);
+        document.getElementById('horse-modal-title').textContent = h ? `${name}（全${h.runs.length}走）` : name;
+        document.getElementById('horse-modal-ped').innerHTML = h && h.ped
+          ? `<p class="ra-note" style="margin:0 0 8px">父 <b>${esc(h.ped[0])}</b>・母 <b>${esc(h.ped[1])}</b>・母の父 <b>${esc(h.ped[2])}</b></p>` : '';
+        document.getElementById('horse-modal-body').innerHTML = !d ? '<p class="ra-note">読み込めませんでした。時間をおいて開き直してください。</p>'
+          : h ? h.runs.map(x => R.runCard(x, H, fromRace)).join('') : '<p class="ra-note">記録がありません。</p>';
+        openSheet('horse-modal');
+      });
+  }
+  document.addEventListener('click', e => {
+    const day = e.target.closest('.ra-day');
+    if (day) { loadDay(day.dataset.date, true); return; }
+    const v = e.target.closest('[data-venue]');
+    if (v) { venue = v.dataset.venue; renderDay(dayCache[cur]); return; }
+    const hb = e.target.closest('.fin-name button');
+    if (hb) { openHorse(hb.dataset.hid, hb.dataset.name, hb.closest('.ra-race').id); return; }
+    const rb = e.target.closest('button[data-race]');
+    if (rb) openRace(rb.dataset.race, false);
+  });
+  document.getElementById('ra-month').addEventListener('change', e => {
+    const d = index.find(x => x.date.startsWith(e.target.value));
+    if (d) loadDay(d.date, true);
+  });
+  function fromUrl() {
+    const want = fromYmd(new URLSearchParams(location.search).get('date'));
+    const date = index.some(d => d.date === want) ? want : index[0].date;
+    loadDay(date, false, location.hash.slice(1) || null);
+  }
+  window.addEventListener('popstate', fromUrl);
+  getJSON('data/races/index.json').then(d => { index = d.days; if (!index.length) throw new Error('empty'); fromUrl(); })
+    .catch(() => { document.getElementById('ra-day').innerHTML = '<p class="ra-note">結果の一覧を読み込めませんでした。時間をおいて開き直してください。</p>'; });
+})();
+</script>
+
+<script>
+
+  // ① 現在ページのナビリンクをアクティブ表示
+  (function() {
+    const page = location.pathname.split('/').pop() || 'index.html';
+    document.querySelectorAll('nav a, .mobile-nav a').forEach(a => {
+      if (a.getAttribute('href') === page) a.setAttribute('aria-current', 'page');
+    });
+  })();
+
+  // ② ハンバーガーメニュー開放時に背景スクロールを無効化
+  (function() {
+    const btn = document.getElementById('hamburger-btn');
+    const nav = document.getElementById('mobile-nav');
+    if (!btn || !nav) return;
+    const origClick = btn.onclick;
+    btn.onclick = function(e) {
+      if (origClick) origClick.call(this, e);
+      document.body.classList.toggle('menu-open', nav.classList.contains('open'));
+    };
+    nav.querySelectorAll('a').forEach(a => {
+      a.addEventListener('click', () => {
+        nav.classList.remove('open');
+        btn.setAttribute('aria-expanded', 'false');
+        document.body.classList.remove('menu-open');
+      });
+    });
+  })();
+
+  // ③ ページトップへ戻るボタン
+  (function() {
+    const btn = document.getElementById('back-to-top');
+    if (!btn) return;
+    window.addEventListener('scroll', () => {
+      btn.classList.toggle('visible', window.scrollY > 300);
+    }, { passive: true });
+    btn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+  })();
+</script>
+</body>
+</html>
