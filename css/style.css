@@ -1644,13 +1644,42 @@ a.run-card[href]:hover { background: #f8fafc; }
 .gc-sub { font-size: .74rem; color: #64748b; }
 .gc-res { font-size: .76rem; color: #334155; }
 .gc-chev { color: #1a3a5c; font-size: 1.3rem; }
-.gc-sum { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin: 6px 0 10px; }
+.gc-sum { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; margin: 6px 0 4px; }
 .gc-sum div { background: #f1f5f9; border-radius: 8px; padding: 6px 4px; text-align: center; font-size: .68rem; color: #475569; line-height: 1.4; }
 .gc-sum b { display: block; font-size: 1.05rem; color: #0f2540; }
-.gc-ed { border: 1px solid #e2e8f0; border-radius: 10px; padding: 8px 10px; margin-bottom: 8px; }
+.gc-ed { padding: 4px 2px 8px; }
+.gc-tbl { width: 100%; border-collapse: collapse; table-layout: fixed; font-size: .8rem; }
+.gc-tbl th { background: #0f2540; color: #fff; font-size: .7rem; font-weight: 600; text-align: left; padding: 4px 3px; line-height: 1.2; white-space: normal; }
+.gc-tbl th small { display: block; font-weight: 400; font-size: .6rem; color: #cbd5e1; }
+#gc-sheet .sheet-box { max-height: 94vh; }
+#gc-sheet .ra-h { margin-top: 6px; }
+.gc-tbl th:nth-child(1) { width: 50px; } .gc-tbl th:nth-child(3) { width: 66px; } .gc-tbl th:nth-child(4) { width: 72px; text-align: right; } .gc-tbl th:nth-child(5) { width: 34px; text-align: center; }
+.gc-tr { cursor: pointer; }
+.gc-tr td { padding: 0 3px; height: 44px; border-bottom: 1px solid #e2e8f0; vertical-align: middle; }
+.gc-tr td, .gc-tr:hover td { background: #fff; }   /* 触ったあとの色を残さない（万馬券の行の色と紛れる） */
+.gc-tr.man td, .gc-tr.man:hover td { background: #eef2f7; }
+.gc-tr.open td { border-bottom-color: transparent; }
+.gc-tr.open td:first-child, .gc-dt td { box-shadow: inset 3px 0 0 #0f2540; }
+.gc-y { border: 0; background: none; font: inherit; font-weight: 700; color: #0f2540; padding: 0; min-height: 44px; width: 100%; text-align: left; cursor: pointer; line-height: 1.15; }
+.gc-arr::after { content: "▾"; font-weight: 400; color: #64748b; margin-left: 2px; font-size: .7rem; }
+.gc-y[aria-expanded="true"] .gc-arr::after { content: "▴"; }
+.gc-y small { display: block; font-size: .62rem; font-weight: 400; color: #475569; }
+.gc-t1 { overflow-wrap: anywhere; line-height: 1.25; color: #0f172a; }
+.gc-pops { white-space: nowrap; }
+.gc-pop { display: inline-block; min-width: 18px; height: 20px; line-height: 20px; margin-right: 2px; border-radius: 4px; text-align: center; font-style: normal; font-size: .72rem; font-weight: 700; background: #e2e8f0; color: #0f2540; }
+.gc-pop.mid { background: #94a3b8; color: #0f2540; }
+.gc-pop.ana { background: #0f2540; color: #fff; }
+.gc-pay { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.gc-tr.man .gc-pay { font-weight: 700; color: #0f2540; }
+.gc-pay .ra-man { margin: 0 0 0 3px; vertical-align: 1px; }
+.gc-trk { text-align: center; color: #334155; }
+.gc-dt td { background: #fff; border-bottom: 1px solid #e2e8f0; padding: 0 6px; }
+.gc-legend { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; font-size: .68rem; color: #475569; margin: 6px 0 8px; }
+.gc-legend span { white-space: nowrap; display: inline-flex; align-items: center; gap: 3px; }
+.gc-legend + .gc-legend { margin-top: -4px; }
 .gc-ed-h { display: flex; flex-wrap: wrap; gap: 2px 8px; align-items: center; font-size: .78rem; color: #475569; margin-bottom: 4px; }
 .gc-ed-h b { font-size: .95rem; color: #0f2540; }
-.gc-top { display: grid; grid-template-columns: 30px 26px 1fr; gap: 2px 6px; align-items: center; font-size: .86rem; padding: 3px 0; }
+.gc-top { display: grid; grid-template-columns: 30px 34px 1fr; gap: 2px 6px; align-items: center; font-size: .86rem; padding: 3px 0; }
 .gc-top .fin-pos { grid-row: auto; font-size: .9rem; line-height: 24px; }
 .gc-top .nm { min-width: 0; overflow-wrap: anywhere; }
 .gc-top .nm small { color: #64748b; font-size: .72rem; margin-left: 4px; }
