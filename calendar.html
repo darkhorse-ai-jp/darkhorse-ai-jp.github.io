@@ -14,7 +14,7 @@
   <meta name="twitter:title" content="重賞カレンダー（JRAの重賞の年間予定と過去10年の成績） | DarkHorse AI – AI競馬予測">
   <meta name="twitter:description" content="JRAの重賞（G1〜G3・障害）の年間予定を月ごとに。レースを押すと、過去10年の1〜3着・人気・三連複の配当・天候と馬場が見られます。">
 
-    <link rel="stylesheet" href="css/style.css?v=fcfc07d7c7">
+    <link rel="stylesheet" href="css/style.css?v=5c89894538">
   <link rel="canonical" href="https://darkhorse-ai-jp.github.io/calendar.html">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4265350416312017"
      crossorigin="anonymous"></script>
@@ -152,17 +152,33 @@
     const man = done.filter(e => (e.sanren || 0) >= 10000).length;
     const ps = done.map(e => e.sanren).filter(v => v != null).sort((a, b) => a - b);
     const med = ps.length ? (ps.length % 2 ? ps[(ps.length - 1) / 2] : Math.round((ps[ps.length / 2 - 1] + ps[ps.length / 2]) / 2)) : null;
-    return `<div class="gc-sum"><div><b>${fav}/${n}回</b>1番人気が<br>3着以内</div><div><b>${man}/${n}回</b>万馬券が<br>出た</div><div><b>${yen(med)}</b>三連複の<br>真ん中の値</div></div><p class="ra-note">万馬券＝三連複の配当が1万円以上。真ん中の値＝${n}回の配当を小さい順に並べた真ん中。</p>`;
+    return `<div class="gc-sum"><div><b>${fav}/${n}回</b>1番人気が<br>3着以内</div><div><b>${man}/${n}回</b>万馬券が<br>出た</div><div><b>${yen(med)}</b>三連複の<br>真ん中の値</div></div>`;
   }
-  function edition(e, curGrade) {
+  // 過去の成績は1年1行の表（2026-12-06 オーナー依頼：見やすく・縦に長くしない）。行を押すと2・3着や配当の詳しいところが開く
+  const popChip = p => p == null ? '<i class="gc-pop">—</i>' : `<i class="gc-pop${p >= 6 ? ' ana' : p >= 4 ? ' mid' : ''}">${p}</i>`;
+  const shortTrack = t => ({ '稍重': '稍', '不良': '不' }[t] || t || '—');
+  function table(eds, u) {
+    const rows = eds.map((e, i) => {
+      const t1 = e.top.find(t => t[0] === 1), byPos = [1, 2, 3].map(p => e.top.find(t => t[0] === p));
+      const diff = e.v !== u.v ? esc(R.VENUE[e.v] || '') : (e.d !== u.d ? e.d + 'm' : '');
+      const man = (e.sanren || 0) >= 10000;
+      return `<tr class="gc-tr${man ? ' man' : ''}" data-i="${i}"><td><button type="button" class="gc-y" aria-expanded="false" aria-controls="gc-dt${i}">${e.y}<span class="gc-arr" aria-hidden="true"></span>${diff ? `<small>${diff}</small>` : ''}</button></td>
+        <td class="gc-t1">${t1 ? esc(t1[2]) : '—'}</td><td class="gc-pops">${byPos.map(t => popChip(t && t[3])).join('')}</td>
+        <td class="gc-pay">${e.sanren != null ? e.sanren.toLocaleString() : '—'}${man ? '<span class="ra-man">万</span>' : ''}</td><td class="gc-trk">${esc(shortTrack(e.t))}</td></tr>
+        <tr class="gc-dt" id="gc-dt${i}" hidden><td colspan="5">${detail(e, u.grade)}</td></tr>`;
+    }).join('');
+    return `<table class="gc-tbl"><thead><tr><th>年</th><th>1着の馬</th><th>人気<small>1・2・3着</small></th><th>三連複<small>円</small></th><th>馬場</th></tr></thead><tbody>${rows}</tbody></table>
+      <p class="gc-legend"><span><i class="gc-pop">1</i>1〜3番人気</span><span><i class="gc-pop mid">4</i>4・5番人気</span><span><i class="gc-pop ana">6</i>6番人気以下</span></p><p class="gc-legend">行を押すと、2・3着の馬と騎手・単勝の配当などが出ます。</p>`;
+  }
+  function detail(e, curGrade) {
     const [d, wd] = md(e.date);
-    const tops = e.top.map(t => `<div class="gc-top"><span class="fin-pos p${t[0]}">${t[0]}</span><span>${t[1] != null ? t[1] : ''}</span>
+    const tops = e.top.map(t => `<div class="gc-top"><span class="fin-pos p${t[0]}">${t[0]}</span><span class="gc-num">${t[1] != null ? t[1] + '番' : ''}</span>
       <span class="nm">${esc(t[2])}<small>${t[3] != null ? t[3] + '番人気' : ''}${t[5] ? '・' + esc(t[5]) : ''}</small></span></div>`).join('');
     const fav = e.fav == null ? '1番人気は取消など' : `1番人気は${e.fav}着`;
     const link = e.arch ? `<a href="races.html?date=${e.date.replace(/-/g, '')}#${e.id}">全着順 ›</a>` : '';
-    return `<div class="gc-ed"><div class="gc-ed-h"><b>${e.y}年</b><span>${d}（${wd}）</span><span>${course(e.v, e.s, e.d)}</span>${e.g && e.g !== curGrade ? `<span class="grade ${gcls(e.g)}">${esc(e.g)}</span>` : ''}
+    return `<div class="gc-ed"><div class="gc-ed-h"><span>${d}（${wd}）</span><span>${course(e.v, e.s, e.d)}</span>${e.g && e.g !== curGrade ? `<span class="grade ${gcls(e.g)}">${esc(e.g)}</span>` : ''}
       ${R.weather(e.w)}${R.track(e.t)}<span>${e.n}頭</span></div>${tops}
-      <div class="gc-ed-f"><span>三連複 <b>${yen(e.sanren)}</b>${(e.sanren || 0) >= 10000 ? ' <span class="ra-man">万馬券</span>' : ''}</span><span>単勝 ${yen(e.win)}</span><span>${fav}</span>${link}</div></div>`;
+      <div class="gc-ed-f"><span>三連複 <b>${yen(e.sanren)}</b></span><span>単勝 ${yen(e.win)}</span><span>${fav}</span>${link}</div></div>`;
   }
   function openSeries(key, opener) {
     const u = Object.values(idx.years).flat().find(x => x.key === key);
@@ -177,8 +193,8 @@
       const eds = s.eds.slice(0, 10);
       const former = s.former.length ? `<p class="sheet-note">前の名前：${s.former.map(f => `${esc(f[0])}（${f[1]}年まで）`).join('、')}</p>` : '';
       body.innerHTML = `<p class="sheet-note">${esc(u.date.slice(0, 4))}年は ${md(u.date).join('（')}）${course(u.v, u.s, u.d)}・${esc(u.cond)}</p>${former}` +
-        (eds.length ? `<div class="ra-h">過去${eds.length}回の成績</div>${summary(eds)}${eds.map(e => edition(e, u.grade)).join('')}
-          <p class="ra-note">年によって競馬場・距離が違うことがあります（改修工事など）。2021年までは重賞の結果だけを集めたもので、「全着順」はありません。${u.grade.startsWith('J') ? '障害の重賞は2021年からの記録です（それより前の日程の記録に障害が入っていません）。' : ''}</p>`
+        (eds.length ? `<div class="ra-h">過去${eds.length}回の成績</div>${summary(eds)}${table(eds, u)}
+          <p class="ra-note">万馬券＝三連複の配当が1万円以上。真ん中の値＝${eds.filter(e => e.top.length).length}回の配当を小さい順に並べた真ん中。年によって競馬場・距離が違うことがあります（改修工事など）。2021年までは重賞の結果だけを集めたもので、「全着順」はありません。${u.grade.startsWith('J') ? '障害の重賞は2021年からの記録です（それより前の日程の記録に障害が入っていません）。' : ''}</p>`
           : '<p class="ra-note">新しくできた重賞で、まだ過去の成績がありません。</p>');
     }).catch(() => { body.innerHTML = '<p class="ra-note">成績を読み込めませんでした。時間をおいて開き直してください。</p>'; });
   }
@@ -194,6 +210,12 @@
     }
   });
   document.getElementById('gc-sheet').addEventListener('click', e => {
+    const tr = e.target.closest('.gc-tr');
+    if (tr) {
+      const btn = tr.querySelector('.gc-y'), dt = document.getElementById(btn.getAttribute('aria-controls')), open = btn.getAttribute('aria-expanded') !== 'true';
+      btn.setAttribute('aria-expanded', open); dt.hidden = !open; tr.classList.toggle('open', open);
+      return;
+    }
     if (e.target.id === 'gc-sheet' || e.target.closest('.sheet-close')) history.replaceState(null, '', location.pathname + location.search);
   });
   getJSON('data/graded/index.json').then(j => {
