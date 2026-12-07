@@ -73,6 +73,60 @@
     return `<div class="pd-sib"><span class="pd-nm">${esc(s.name)}</span><span class="rk"><b>${s.starts}戦${s.wins}勝</b><br>3着以内 ${s.top3}回</span><span class="sm">${meta}${s.last_win ? '<br>主な勝ち鞍 ' + esc(s.last_win) : ''}</span></div>`;
   }
 
+  // ---- 系統図（2026-12-07）：フォルダのツリーのように押すと1段ずつ開く ----
+  // 位置の書き方：s=父 d=母。sd＝父の母。1・2代は開くと親と「子」が出る。3代は名前だけ。
+  // 開閉の id は位置で付ける（同じ祖先が2か所に出ても［インブリード］ぶつからない）
+  let seq = 0;
+  const KIDS_FIRST = 5;
+  const roleOf = pos => pos.split('').map(c => (c === 's' ? '父' : '母')).join('の');
+  const chev = '<svg class="pt-chev" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path d="m6 4 4 4-4 4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  function metaOf(n) {
+    return [n.origin, n.birth_year ? n.birth_year + '年生' : ''].filter(Boolean).join('・');
+  }
+  function recShort(n) {
+    if (n.kind === 'record') return `<span class="pt-rec">${n.starts}戦${n.wins}勝${n.main_wins ? '・' + esc(n.main_wins) : ''}</span>`;
+    if (n.kind === 'overseas') return '<span class="pt-rec pd-gray">海外の成績は未収録</span>';
+    if (n.kind === 'unraced') return '<span class="pt-rec pd-gray">未出走</span>';
+    if (n.kind === 'pending') return '<span class="pt-rec pd-gray">成績はまだ取れていません</span>';
+    if (n.kind === 'unknown') return '<span class="pt-rec pd-gray">成績の記録なし</span>';
+    return '';
+  }
+  function label(pos, n) {
+    return `<span class="pt-role">${roleOf(pos)}</span><span class="pt-main"><span class="pd-nm">${esc(n.name || '不明')}</span><span class="pd-meta">${esc(metaOf(n))}</span>${recShort(n)}</span>`;
+  }
+  function kidRow(k) {
+    const meta = [k.birth_year ? k.birth_year + '年生' : '', k.last_win ? `主な勝ち鞍 <span class="nw">${esc(k.last_win)}</span>` : ''].filter(Boolean).join('・');
+    return `<div class="pt-kid"><span class="pd-nm">${esc(k.name)}</span><span class="rk">${k.starts}戦${k.wins}勝<small>3着以内${k.top3}回</small></span>${meta ? `<span class="sm">${meta}</span>` : ''}</div>`;
+  }
+  function kidsFolder(pos, n, horseId, uid) {
+    const all = ((n.kids && n.kids.top) || []).filter(k => k.hid !== horseId);
+    const total = (n.kids ? n.kids.n : 0) - (((n.kids && n.kids.top) || []).length - all.length);
+    // だれの子かを行に書く（下へ送って親の行が見えなくなっても分かるように）
+    const what = `${esc(n.name || '')}の子${pos === 'd' ? '＝きょうだい' : ''}<small>（2022年以降にJRAで走った）</small>`;
+    if (!total) return `<div class="pt-leaf pt-kids-none">${what}は、手元の記録にいません</div>`;
+    const id = `${uid}-${pos}-k`;
+    let inner = all.slice(0, KIDS_FIRST).map(kidRow).join('');
+    if (all.length > KIDS_FIRST) inner += `<div data-pt-more hidden>${all.slice(KIDS_FIRST).map(kidRow).join('')}</div><button type="button" class="pd-btn pt-more" data-pt-morebtn>ほか${all.length - KIDS_FIRST}頭を見る</button>`;
+    if (total > all.length) inner += `<p class="pt-note">成績の良い${all.length}頭を出しています（全部で${total.toLocaleString()}頭）。</p>`;
+    return `<button type="button" class="pt-row pt-kids" aria-expanded="false" aria-controls="${id}" data-pt>${chev}<span class="pt-main"><span class="pt-kidlbl">${what}</span><b>${total.toLocaleString()}頭</b></span></button><div class="pt-sub" id="${id}" hidden>${inner}</div>`;
+  }
+  function treeNode(file, h, pos, horseId, uid) {
+    const key = h.anc[pos];
+    const n = key ? file.nodes[key] : null;
+    if (!n) {
+      const why = h.anc_full ? '記録なし' : 'まだ取れていません（次の更新で入ります）';
+      return `<div class="pt-leaf"><span class="pt-role">${roleOf(pos)}</span><span class="pd-gray">${why}</span></div>`;
+    }
+    if (pos.length >= 3) return `<div class="pt-leaf">${label(pos, n)}</div>`;
+    const id = `${uid}-${pos}`;
+    const sub = treeNode(file, h, pos + 's', horseId, uid) + treeNode(file, h, pos + 'd', horseId, uid) + kidsFolder(pos, n, horseId, uid);
+    return `<button type="button" class="pt-row${pos[pos.length - 1] === 'd' ? ' dam' : ''}" aria-expanded="false" aria-controls="${id}" data-pt>${chev}${label(pos, n)}</button><div class="pt-sub" id="${id}" hidden>${sub}</div>`;
+  }
+  function tree(file, h, horseId) {
+    const uid = 'pt' + (++seq);
+    return `<div class="pd-h">系統図<small>押すと開きます</small></div><div class="pt-tree">${treeNode(file, h, 's', horseId, uid)}${treeNode(file, h, 'd', horseId, uid)}</div>`;
+  }
+
   // シートの一番上に置く「血統」の1行と、開いたときの中身
   function element(file, horseId) {
     const ico = '<span class="pd-ico" aria-hidden="true"><svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="4" cy="10" r="2"/><circle cx="16" cy="4.5" r="2"/><circle cx="16" cy="15.5" r="2"/><path d="M6 10h4M10 4.5v11M10 4.5h4M10 15.5h4"/></svg></span>';
@@ -85,14 +139,14 @@
     }
     const t = h.tree, race = file.race;
     const head = `<button type="button" class="pd-toggle" aria-expanded="false" data-pd-toggle>${ico}<span class="pd-sum"><b>血統</b><i><em>父</em>${esc(t.sire.name)}</i><i><em>母の父</em>${esc(t.bms.name)}</i></span><svg class="pd-chev" viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><path d="m4 6 4 4 4-4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>`;
-    let b = `<p class="pd-notai">血統は参考の情報です。AIの予測にはまだ使っていません。</p>
-      <div class="pd-h">血統表<small>上が父方、下が母方</small></div><div class="pd-tree">
+    let b = '<p class="pd-notai">血統は参考の情報です。AIの予測にはまだ使っていません。</p>';
+    b += h.anc && file.nodes ? tree(file, h, horseId) : `<div class="pd-h">血統表<small>上が父方、下が母方</small></div><div class="pd-tree">
       <div class="pd-line">${node('父', t.sire)}${node('父の父', t.sire_sire, true)}</div>
       <div class="pd-line dam">${node('母', t.dam)}${node('母の父', t.bms, true)}</div></div>`;
     if (race.surface && race.band) {
       const base = file.base[race.surface][race.band];
       const pick = g => g ? g[race.surface][race.band] : null;
-      b += `<div class="pd-h">${SURF[race.surface]}${esc(race.band)}で3着以内に入った割合<small>今日は${SURF[race.surface]}${race.distance}m</small></div><div class="pd-cond">
+      b += `<div class="pd-h">${SURF[race.surface]}${esc(race.band)}で3着以内に入った割合<small class="nw">今日は${SURF[race.surface]}${race.distance}m</small></div><div class="pd-cond">
         ${bar(`父 ${esc(t.sire.name)} の子`, pick(h.sire_grid), base)}
         ${bar(`母の父 ${esc(t.bms.name)} の孫`, pick(h.bms_grid), base)}</div>
         <div class="pd-thin">縦の線が、同じ条件の全馬の平均です。</div>`;
@@ -101,11 +155,13 @@
       <div class="pd-seg" role="group" aria-label="だれの成績を見るか"><button type="button" data-pd-grid="sire" aria-pressed="true">父の子</button><button type="button" data-pd-grid="bms" aria-pressed="false">母の父の孫</button></div>
       <div data-pd-gridbox>${grid(file, h.sire_grid)}</div>`;
     const sibs = h.siblings || [];
-    b += `<div class="pd-h">きょうだい<small>母 ${esc(t.dam.name)} の子 ${sibs.length}頭</small></div>`;
-    if (sibs.length) {
-      b += `<div class="pd-sibs">${sibs.slice(0, 3).map(sib).join('')}</div>`;
-      if (sibs.length > 3) b += `<div class="pd-sibs" data-pd-more hidden style="margin-top:6px">${sibs.slice(3).map(sib).join('')}</div><button type="button" class="pd-btn" data-pd-morebtn>ほか${sibs.length - 3}頭を見る</button>`;
-    } else b += '<div class="pd-thin">2022年以降にJRAで走ったきょうだいはいません。</div>';
+    if (!(h.anc && file.nodes)) {   // 系統図の無い古いファイル：きょうだいを今までどおり別の欄に
+      b += `<div class="pd-h">きょうだい<small>母 ${esc(t.dam.name)} の子 ${sibs.length}頭</small></div>`;
+      if (sibs.length) {
+        b += `<div class="pd-sibs">${sibs.slice(0, 3).map(sib).join('')}</div>`;
+        if (sibs.length > 3) b += `<div class="pd-sibs" data-pd-more hidden style="margin-top:6px">${sibs.slice(3).map(sib).join('')}</div><button type="button" class="pd-btn" data-pd-morebtn>ほか${sibs.length - 3}頭を見る</button>`;
+      } else b += '<div class="pd-thin">2022年以降にJRAで走ったきょうだいはいません。</div>';
+    }
     b += `<p class="pd-foot">子・孫・きょうだいの数字は2022年以降のJRAのレース（障害を除く）から数えています。親の成績は通算（中央・地方）。海外で走った馬の海外の成績は入っていません。</p>
       <button type="button" class="pd-btn" data-pd-close>血統を閉じる ▲</button>`;
     const wrap = document.createElement('div');
@@ -124,6 +180,19 @@
       toggle.setAttribute('aria-expanded', open);
       body.hidden = !open;
       if (!open) toggle.scrollIntoView({ block: 'nearest' });
+      return;
+    }
+    const row = e.target.closest('[data-pt]');
+    if (row) {
+      const open = row.getAttribute('aria-expanded') !== 'true';
+      row.setAttribute('aria-expanded', open);
+      document.getElementById(row.getAttribute('aria-controls')).hidden = !open;
+      return;
+    }
+    const more = e.target.closest('[data-pt-morebtn]');
+    if (more) {
+      more.previousElementSibling.hidden = false;
+      more.remove();
       return;
     }
     const g = e.target.closest('[data-pd-grid]');
