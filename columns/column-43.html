@@ -3,44 +3,63 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>春G1の穴馬傾向をデータで考える馬券戦略 | DarkHorse AI コラム</title>
-  <meta name="description" content="春のG1で穴馬をどう考えるか。DarkHorse AIの検証データをもとに、波乱の見極め方と大舞台での買い方の注意点を考えます。">
-  <meta property="og:title" content="春G1の穴馬傾向をデータで考える馬券戦略 | DarkHorse AI">
+  <title>春のG1、勝ち馬は何番人気？過去10年の結果を数える | DarkHorse AI コラム</title>
+  <meta name="description" content="フェブラリーステークスから宝塚記念まで、春のG1の2017〜2026年の結果を集計しました。勝ち馬の人気、1番人気の着順、レースごとの万馬券の回数を図と回数で紹介します。">
+  <meta property="og:title" content="春のG1、勝ち馬は何番人気？過去10年の結果を数える | DarkHorse AI">
   <meta property="og:type" content="article">
+  <link rel="canonical" href="https://darkhorse-ai-jp.github.io/columns/column-43.html">
   <link rel="stylesheet" href="../css/style.css">
   <style>
-    .article-body { max-width: 720px; }
-    .article-body h2 { font-size: 1.2rem; color: var(--primary); border-bottom: 2px solid var(--accent); padding-bottom: 6px; margin: 32px 0 14px; }
-    .article-body p { margin-bottom: 14px; line-height: 1.8; }
-    .article-body ul, .article-body ol { margin: 10px 0 16px 20px; line-height: 2; }
-    .point-box { background: #f0f4f8; border-left: 4px solid var(--accent); padding: 16px 20px; border-radius: 4px; margin: 20px 0; }
-  </style>
+.article-body { max-width: 720px; }
+.article-body h2 { font-size: 1.15rem; color: #0f2540; border-bottom: 2px solid #0f2540; padding-bottom: 6px; margin: 32px 0 14px; }
+.article-body p { margin-bottom: 14px; line-height: 1.85; }
+.col-meta { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-bottom: 10px; font-size: .78rem; color: #475569; }
+.col-cat { display: inline-block; background: #0f2540; color: #fff; font-size: .74rem; font-weight: 700; padding: 1px 8px; border-radius: 4px; }
+.col-points { background: #f1f5f9; border-left: 4px solid #0f2540; border-radius: 6px; padding: 12px 16px; margin: 8px 0 24px; }
+.col-points b { display: block; color: #0f2540; margin-bottom: 4px; }
+.col-points ul { margin: 0 0 0 1.2em; line-height: 1.8; }
+.col-fig { margin: 18px -8px 22px; padding: 10px 4px 10px; border: 1px solid #e2e8f0; border-radius: 10px; background: #fff; }
+.col-fig svg { display: block; max-width: 560px; margin: 0 auto; }
+.col-fig figcaption { font-size: .8rem; color: #334155; margin-top: 6px; line-height: 1.6; }
+.col-fig figcaption b { color: #0f2540; margin-right: 4px; }
+.col-src { display: block; color: #64748b; font-size: .74rem; }
+.col-data summary { cursor: pointer; font-size: .8rem; color: #1a3a5c; font-weight: 600; min-height: 44px; display: flex; align-items: center; }
+.col-table-wrap { overflow-x: auto; }
+.col-table { border-collapse: collapse; width: 100%; font-size: .78rem; }
+.col-table th { background: #0f2540; color: #fff; padding: 5px 6px; text-align: left; white-space: nowrap; font-weight: 600; }
+.col-table td { padding: 5px 6px; border-bottom: 1px solid #e2e8f0; }
+.col-table td.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.col-about { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px 14px; font-size: .82rem; color: #334155; line-height: 1.75; margin-top: 28px; }
+.col-about b { color: #0f2540; }
+.col-revised { font-size: .78rem; color: #475569; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 8px 10px; }
+.col-related a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
+</style>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4265350416312017" crossorigin="anonymous"></script>
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "BlogPosting",
-    "headline": "春G1の穴馬傾向をデータで考える馬券戦略",
-    "description": "春のG1で穴馬をどう考えるか。DarkHorse AIの検証データをもとに、波乱の見極め方と大舞台での買い方の注意点を考えます。",
-    "datePublished": "2026-10-01",
-    "dateModified": "2026-10-01",
-    "url": "https://darkhorse-ai-jp.github.io/columns/column-43.html",
-    "inLanguage": "ja",
-    "author": {
-      "@type": "Organization",
-      "name": "DarkHorse AI"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "DarkHorse AI",
-      "url": "https://darkhorse-ai-jp.github.io/"
-    },
-    "articleSection": "馬券戦略",
-    "mainEntityOfPage": {
-      "@type": "WebPage",
-      "@id": "https://darkhorse-ai-jp.github.io/columns/column-43.html"
-    }
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "春のG1、勝ち馬は何番人気？過去10年の結果を数える",
+  "description": "フェブラリーステークスから宝塚記念まで、春のG1の2017〜2026年の結果を集計しました。勝ち馬の人気、1番人気の着順、レースごとの万馬券の回数を図と回数で紹介します。",
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-07",
+  "url": "https://darkhorse-ai-jp.github.io/columns/column-43.html",
+  "inLanguage": "ja",
+  "author": {
+    "@type": "Organization",
+    "name": "DarkHorse AI"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "DarkHorse AI",
+    "url": "https://darkhorse-ai-jp.github.io/"
+  },
+  "articleSection": "重賞データ",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://darkhorse-ai-jp.github.io/columns/column-43.html"
   }
+}
   </script>
 </head>
 <body>
@@ -74,34 +93,35 @@
 </header>
 <main>
   <div class="container">
-    <div class="article-body" style="padding:32px 0;">
-      <p style="font-size:.85rem;color:var(--muted);margin-bottom:8px;"><a href="../column.html">コラム</a> &gt; 馬券戦略</p>
-      <div style="display:flex;gap:8px;align-items:center;margin-bottom:12px;">
-        <span style="display:inline-block;background:#e8f5e9;color:var(--hit);font-size:.75rem;padding:2px 8px;border-radius:10px;">馬券戦略</span>
-        <span style="font-size:.78rem;color:var(--muted);">2026年10月</span>
-      </div>
-      <h1 style="font-size:1.55rem;line-height:1.4;margin-bottom:24px;">春G1の穴馬傾向をデータで考える馬券戦略</h1>
-      <div class="correction-notice" style="background:#fff7ed;border-left:4px solid #ea580c;padding:12px 16px;border-radius:4px;margin-bottom:20px;font-size:.85rem;line-height:1.8;"><strong>訂正（2026年12月3日）</strong><br>この記事に書いた回収率・的中率は、バックテストの計算の誤り（買っていない組み合わせも的中に数えていた、払戻を1点の金額に合わせていなかった）で実際より高く出ていました。計算し直すと回収率は100%を下回ります（赤字）。正しい値は<a href="../results.html">AIの成績</a>をご覧ください。</div>
-
-<h2>秋のG1を前に、春の大舞台を考え直す</h2><p>10月に入り、秋のG1シーズンが近づいてきました。少し季節外れですが、今回はあえて「春のG1」をテーマにします。春は世代の頂点を決めるレースや古馬の大一番が続き、人気が一部の有力馬に集まりやすい時期です。そうした大舞台で穴馬をどう考えればよいのか、DarkHorse AIのデータの見方を中心に整理します。</p><p>最初にお断りしておくと、DarkHorse AIはG1だけを対象にしたモデルではありません。分析対象は13987レースで、G1はその中のごく一部です。ですから本稿では「春G1の穴馬はこう来る」と言い切るのではなく、データから言えることと言えないことを分けて考えます。</p><h2>波乱は「3レースに1回」起きている</h2><p>DarkHorse AIの集計では、分析対象レースのうち波乱の発生率は31.9%でした。つまり、およそ3レースに1回は人気どおりに決まっていません。「大舞台は堅く収まる」という印象を持つ人は多いですが、レース全体で見ると波乱は決して珍しくありません。</p><p>ただし、ここで「では穴を買い続ければいい」とはなりません。人気薄の馬は実力に対して過大に買われやすい傾向（Favorite-Longshot Bias）があり、手当たり次第に穴を狙うと長い目で見て負けやすいとされています。大事なのは、波乱が起きそうなレースを<strong>選ぶ</strong>ことです。</p><p>DarkHorse AIは、レースごとに波乱が起きる確率を予測し、その値が閾値0.3以上のレースだけに参加します。モデルのAUCは0.7125で、ランダムな予想（0.5）よりは波乱レースを見分けられていますが、完璧からは程遠い水準です。</p><h2>検証期間の成績と、その読み方</h2><p>学習データは2022年01月〜2025年10月、成績はその後の2025年10月〜2026年09月の検証データで測っています。学習に使っていない期間で測ることで、「過去問を覚えただけ」の成績にならないようにしています。</p><p>検証期間の参加レース数は1573、的中率は10.5%、バックテスト回収率は105.6%、最大ドローダウンは7.5%でした。回収率は100%を上回りましたが、あくまで過去データでの検証結果です。的中率10.5%ということは、10回買っておよそ9回は外れる計算で、ハズレが長く続く時期も当然あります。</p><p>もう一つ、条件を絞り込んだ「最適化条件」では回収率162.2%という数字も出ています。ただし、これは過去データに合わせて条件を選んだ結果であり、将来も同じ成績になるとは考えないほうが安全です。条件を後から選べば数字が良く見えるのは当然なので、DarkHorse AIでは基本の105.6%を実力の目安として見ています。</p><h2>春G1で穴馬を考えるときの心構え</h2><p>データから導ける大舞台での考え方は、次の3つです。第一に、G1だからと特別扱いせず、波乱が起きそうなレースかどうかで参加を決めること。第二に、穴馬は「人気がないから」ではなく、根拠があるときだけ買い目に入れること。第三に、外れが続く前提で、1レースに使う金額を抑えることです。</p><p>G1は注目度が高いぶん、つい熱くなって予算を超えがちです。秋のG1でも、同じ心構えで臨むのがよさそうです。</p><div class='point-box'><strong>ポイント</strong><br>・分析対象13987レースのうち、波乱の発生率は31.9%<br>・波乱確率が閾値0.3以上のレースに絞って参加（検証期間は1573レース）<br>・検証期間の回収率は105.6%、的中率は10.5%、最大ドローダウンは7.5%。過去の検証結果であり、将来の成績を保証するものではない<br>・最適化条件の162.2%は後から条件を選んだ数値のため、実力の目安にはしない<br>・G1でも予算を決めて、無理のない範囲で楽しむ</div>
-
-      <!-- AdSense広告：記事本文下（審査通過後にコメント解除） -->
-      <!-- ================================================
-      <div class="ad-unit ad-col-inline" data-label="スポンサー">
-        <ins class="adsbygoogle"
-             style="display:block"
-             data-ad-client="ca-pub-4265350416312017"
-             data-ad-slot="XXXXXXXXXX"
-             data-ad-format="auto"
-             data-full-width-responsive="true"></ins>
-        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-      </div>
-      ================================================ -->
-
-      <div style="margin-top:40px;padding-top:24px;border-top:1px solid var(--border);">
+    <article class="article-body" style="padding:32px 0;">
+      <p style="font-size:.85rem;color:var(--muted);margin-bottom:8px;"><a href="../column.html">コラム</a> &gt; 重賞データ</p>
+      <div class="col-meta"><span class="col-cat">重賞データ</span><span>2026年12月7日 更新（初出 2026年10月）</span><span>図2枚</span></div>
+      <h1 style="font-size:1.5rem;line-height:1.45;margin-bottom:16px;">春のG1、勝ち馬は何番人気？過去10年の結果を数える</h1>
+      <p class="col-revised">この記事は2026年12月に、手元のレースデータの集計とグラフで全面的に書き直しました。前の版は数字の裏付けが不十分でした。</p>
+      <div class="col-points"><b>この記事の要点</b><ul><li>春のG1で1番人気が勝ったのは120回中35回、6番人気以下が勝ったのは26回でした。</li><li>1番人気の着順は、1着35回・2着25回・3着17回でした。</li><li>高松宮記念とNHKマイルカップは、どちらも万馬券が7回・7回と目立ちましたが、回数が少なくたまたまの可能性も大きい結果です。</li></ul></div>
+<h2>春のG1を勝ったのは何番人気の馬か</h2>
+<p>フェブラリーステークス、高松宮記念、大阪杯、桜花賞、皐月賞、天皇賞（春）、NHKマイルカップ、ヴィクトリアマイル、優駿牝馬（オークス）、東京優駿（日本ダービー）、安田記念、宝塚記念。春に行われるこれらのG1について、2017〜2026年の結果、合計120回を集計しました。データは当サイトの重賞カレンダーと同じものです。</p>
+<p>勝ち馬の人気を区切って数えると、1番人気が勝ったのは35回、2〜3番人気が43回、4〜5番人気が16回、6番人気以下が26回でした。上位人気の馬が勝つ場面が目立つ一方で、6番人気以下の馬が勝ったレースも見られます。</p>
+<p>ただし、区切りによって含まれる人気の幅が違います。1番人気はその馬だけですが、6番人気以下には多くの馬がまとめて入っています。そのため、回数をそのまま並べて「どの人気が有利か」と読むことはできない点に気をつけてください。</p>
+<figure class="col-fig" id="fig1"><svg class="col-chart" data-kind="hbar" viewBox="0 0 360 158" width="100%" role="img" aria-label="1番人気 35回、2〜3番人気 43回、4〜5番人気 16回、6番人気以下 26回" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif"><line x1="92.0" y1="8" x2="92.0" y2="136" stroke="#e2e8f0"/><text x="92.0" y="152" font-size="12" fill="#475569" text-anchor="middle">0</text><line x1="130.8" y1="8" x2="130.8" y2="136" stroke="#e2e8f0"/><text x="130.8" y="152" font-size="12" fill="#475569" text-anchor="middle">10</text><line x1="169.6" y1="8" x2="169.6" y2="136" stroke="#e2e8f0"/><text x="169.6" y="152" font-size="12" fill="#475569" text-anchor="middle">20</text><line x1="208.4" y1="8" x2="208.4" y2="136" stroke="#e2e8f0"/><text x="208.4" y="152" font-size="12" fill="#475569" text-anchor="middle">30</text><line x1="247.2" y1="8" x2="247.2" y2="136" stroke="#e2e8f0"/><text x="247.2" y="152" font-size="12" fill="#475569" text-anchor="middle">40</text><line x1="286.0" y1="8" x2="286.0" y2="136" stroke="#e2e8f0"/><text x="286.0" y="152" font-size="12" fill="#475569" text-anchor="middle">50</text><text x="86" y="27" font-size="13" fill="#0f172a" text-anchor="end">1番人気</text><rect x="92" y="14" width="135.8" height="18" rx="3" fill="#476685"><title>1番人気：35回</title></rect><text x="231.8" y="27" font-size="13" fill="#0f172a">35回</text><text x="86" y="59" font-size="13" fill="#0f172a" text-anchor="end">2〜3番人気</text><rect x="92" y="46" width="166.8" height="18" rx="3" fill="#476685"><title>2〜3番人気：43回</title></rect><text x="262.8" y="59" font-size="13" fill="#0f172a">43回</text><text x="86" y="91" font-size="13" fill="#0f172a" text-anchor="end">4〜5番人気</text><rect x="92" y="78" width="62.1" height="18" rx="3" fill="#476685"><title>4〜5番人気：16回</title></rect><text x="158.1" y="91" font-size="13" fill="#0f172a">16回</text><text x="86" y="123" font-size="13" fill="#0f172a" text-anchor="end">6番人気以下</text><rect x="92" y="110" width="100.9" height="18" rx="3" fill="#476685"><title>6番人気以下：26回</title></rect><text x="196.9" y="123" font-size="13" fill="#0f172a">26回</text></svg><figcaption><b>図1</b>勝ち馬の人気（フェブラリーステークス・高松宮記念・大阪杯・桜花賞・皐月賞・天皇賞（春）・NHKマイルカップ・ヴィクトリアマイル・優駿牝馬・東京優駿・安田記念・宝塚記念・合計120回）<span class="col-src">2017〜2026年・120回（フェブラリーステークス・高松宮記念・大阪杯・桜花賞・皐月賞・天皇賞（春）・NHKマイルカップ・ヴィクトリアマイル・優駿牝馬・東京優駿・安田記念・宝塚記念）</span></figcaption></figure>
+<h2>1番人気の馬は何着だったか</h2>
+<p>次に、1番人気の馬に絞って着順を数えました。1着が35回、2着が25回、3着が17回でした。3着より後ろでは、4〜6着が18回、7〜9着が11回、10着以下が13回、競走中止・取消が1回でした。</p>
+<p>多くのレースで1番人気は3着以内に入っていますが、掲示板を外したり、大きく負けたりした場面もありました。なお、10着以下の区切りはたくさんの着順をまとめています。区切りの幅が違うので、この図から「勝つか大敗するかのどちらかになりやすい」といった傾向を読み取ることはできません。</p>
+<figure class="col-fig" id="fig2"><svg class="col-chart" data-kind="hbar" viewBox="0 0 360 254" width="100%" role="img" aria-label="1着 35回、2着 25回、3着 17回、4〜6着 18回、7〜9着 11回、10着以下 13回、競走中止・取消 1回" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif"><line x1="105.0" y1="8" x2="105.0" y2="232" stroke="#e2e8f0"/><text x="105.0" y="248" font-size="12" fill="#475569" text-anchor="middle">0</text><line x1="141.2" y1="8" x2="141.2" y2="232" stroke="#e2e8f0"/><text x="141.2" y="248" font-size="12" fill="#475569" text-anchor="middle">10</text><line x1="177.4" y1="8" x2="177.4" y2="232" stroke="#e2e8f0"/><text x="177.4" y="248" font-size="12" fill="#475569" text-anchor="middle">20</text><line x1="213.6" y1="8" x2="213.6" y2="232" stroke="#e2e8f0"/><text x="213.6" y="248" font-size="12" fill="#475569" text-anchor="middle">30</text><line x1="249.8" y1="8" x2="249.8" y2="232" stroke="#e2e8f0"/><text x="249.8" y="248" font-size="12" fill="#475569" text-anchor="middle">40</text><line x1="286.0" y1="8" x2="286.0" y2="232" stroke="#e2e8f0"/><text x="286.0" y="248" font-size="12" fill="#475569" text-anchor="middle">50</text><text x="99" y="27" font-size="13" fill="#0f172a" text-anchor="end">1着</text><rect x="105" y="14" width="126.7" height="18" rx="3" fill="#476685"><title>1着：35回</title></rect><text x="235.7" y="27" font-size="13" fill="#0f172a">35回</text><text x="99" y="59" font-size="13" fill="#0f172a" text-anchor="end">2着</text><rect x="105" y="46" width="90.5" height="18" rx="3" fill="#476685"><title>2着：25回</title></rect><text x="199.5" y="59" font-size="13" fill="#0f172a">25回</text><text x="99" y="91" font-size="13" fill="#0f172a" text-anchor="end">3着</text><rect x="105" y="78" width="61.5" height="18" rx="3" fill="#476685"><title>3着：17回</title></rect><text x="170.5" y="91" font-size="13" fill="#0f172a">17回</text><text x="99" y="123" font-size="13" fill="#0f172a" text-anchor="end">4〜6着</text><rect x="105" y="110" width="65.2" height="18" rx="3" fill="#476685"><title>4〜6着：18回</title></rect><text x="174.2" y="123" font-size="13" fill="#0f172a">18回</text><text x="99" y="155" font-size="13" fill="#0f172a" text-anchor="end">7〜9着</text><rect x="105" y="142" width="39.8" height="18" rx="3" fill="#476685"><title>7〜9着：11回</title></rect><text x="148.8" y="155" font-size="13" fill="#0f172a">11回</text><text x="99" y="187" font-size="13" fill="#0f172a" text-anchor="end">10着以下</text><rect x="105" y="174" width="47.1" height="18" rx="3" fill="#476685"><title>10着以下：13回</title></rect><text x="156.1" y="187" font-size="13" fill="#0f172a">13回</text><text x="99" y="219" font-size="13" fill="#0f172a" text-anchor="end">競走中止・取消</text><rect x="105" y="206" width="3.6" height="18" rx="3" fill="#476685"><title>競走中止・取消：1回</title></rect><text x="112.6" y="219" font-size="13" fill="#0f172a">1回</text></svg><figcaption><b>図2</b>1番人気の着順（春のG1・合計120回）<span class="col-src">2017〜2026年・120回（フェブラリーステークス・高松宮記念・大阪杯・桜花賞・皐月賞・天皇賞（春）・NHKマイルカップ・ヴィクトリアマイル・優駿牝馬・東京優駿・安田記念・宝塚記念）</span></figcaption></figure>
+<h2>レースごとの1番人気と万馬券</h2>
+<p>レースごとに、1番人気が3着以内に入った回数と、万馬券（三連複の配当が100円あたり1万円以上）になった回数を見てみます。天皇賞（春）は10回中9回、フェブラリーステークスは10回中8回、安田記念は10回中8回で、1番人気が3着以内に入っていました。万馬券になったのは、それぞれ4回・4回・4回でした。</p>
+<p>一方、高松宮記念は1番人気が3着以内に入ったのが10回中4回で、万馬券は7回でした。NHKマイルカップも1番人気の3着以内が10回中4回、万馬券が7回で、この集計の中では万馬券になった回数が目立ちます。出走馬の力が近い年が多かったことなどが考えられますが、原因ははっきりしません。</p>
+<p>そのほかのレースでは、1番人気の3着以内と万馬券の回数は、桜花賞が7回と3回、ヴィクトリアマイルが7回と3回、東京優駿が7回と4回、大阪杯が6回と3回、皐月賞が6回と4回、優駿牝馬が6回と6回、宝塚記念が5回と5回でした。天皇賞（春）と宝塚記念は改修工事などで競馬場が変わった年があるため、場所の違いを傾向とは考えていません。</p>
+<h2>まとめ</h2>
+<p>春のG1では、1番人気の馬が勝ったのは120回中35回で、1番人気が3着以内に入ったレースも多く見られました。そのいっぽうで、6番人気以下の馬が勝ったことも26回あり、高松宮記念やNHKマイルカップのように万馬券になった回数が目立つレースもありました。</p>
+<p>ただし、この集計は2017〜2026年の結果だけを数えたものです。どのG1も年にひと開催しかなく、レースごとの回数はそれぞれ10回ほどしかありません。この回数では、ある年の結果がたまたま違っていただけで印象が大きく変わります。レースごとの違いも、たまたまの可能性が大きいと考えてください。</p>
+<p>過去の集計は次のレースの結果を約束するものではありません。馬券を考えるときの材料のひとつとして、当日の出走馬や馬場の様子とあわせて眺めていただければと思います。</p>
+      <div class="col-about"><b>データについて</b><br>フェブラリーステークス・高松宮記念・大阪杯・桜花賞・皐月賞・天皇賞（春）・NHKマイルカップ・ヴィクトリアマイル・優駿牝馬・東京優駿・安田記念・宝塚記念の2017〜2026年の結果（合計120回）です。重賞カレンダーと同じデータです。1つの重賞は年1回なので、10回ほどの結果から「傾向」と言える差は小さく、次の結果を約束するものではありません。<br>※本記事は過去のデータの集計で、馬券の購入を勧めるものではありません。</div>
+      <p class="col-related"><a href="../calendar.html">重賞カレンダーで過去10年の全成績を見る ›</a><br><a href="../prediction.html">今週の予測を見る ›</a></p>
+      <div style="margin-top:32px;padding-top:20px;border-top:1px solid var(--border);">
         <a href="../column.html" style="color:var(--primary);font-size:.9rem;">&larr; コラム一覧に戻る</a>
       </div>
-    </div>
+    </article>
   </div>
 </main>
 <footer style="background:var(--card-bg);border-top:1px solid var(--border);padding:32px 20px;margin-top:60px;text-align:center;color:var(--muted);font-size:.82rem;">

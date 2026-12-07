@@ -3,46 +3,63 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>2026年の競馬AI予測：最新AI技術と競馬データ分析の融合可能性 | DarkHorse AI コラム</title>
-  <meta name="description" content="2026年の展望として、大規模言語モデル（LLM）や強化学習など最新AI技術が競馬予測に応用できるかを検討。DarkHorse AIの2026年技術ロードマップを解説します。">
-  <meta property="og:title" content="2026年の競馬AI予測：最新AI技術と競馬データ分析の融合可能性 | DarkHorse AI">
+  <title>予測の「実績」と「検証」は何が違う？答え合わせで見比べる | DarkHorse AI コラム</title>
+  <meta name="description" content="DarkHorse AIがレース前に公開した予測の答え合わせ（実績）と、学習に使っていない期間で後から計算した検証（バックテスト）の違いを、回収率と的中率で見比べます。">
+  <meta property="og:title" content="予測の「実績」と「検証」は何が違う？答え合わせで見比べる | DarkHorse AI">
   <meta property="og:type" content="article">
+  <link rel="canonical" href="https://darkhorse-ai-jp.github.io/columns/column-28.html">
   <link rel="stylesheet" href="../css/style.css">
   <style>
-    .article-body { max-width: 720px; }
-    .article-body h2 { font-size: 1.2rem; color: var(--primary); border-bottom: 2px solid var(--accent); padding-bottom: 6px; margin: 32px 0 14px; }
-    .article-body p { margin-bottom: 14px; line-height: 1.8; }
-    .article-body ul, .article-body ol { margin: 10px 0 16px 20px; line-height: 2; }
-    .point-box { background: #f0f4f8; border-left: 4px solid var(--accent); padding: 16px 20px; border-radius: 4px; margin: 20px 0; }
-    .point-box strong { display: block; margin-bottom: 6px; }
-    .data-highlight { background: var(--primary); color: #fff; display: inline-block; padding: 2px 10px; border-radius: 4px; font-size: .9rem; font-weight: bold; }
-  </style>
+.article-body { max-width: 720px; }
+.article-body h2 { font-size: 1.15rem; color: #0f2540; border-bottom: 2px solid #0f2540; padding-bottom: 6px; margin: 32px 0 14px; }
+.article-body p { margin-bottom: 14px; line-height: 1.85; }
+.col-meta { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-bottom: 10px; font-size: .78rem; color: #475569; }
+.col-cat { display: inline-block; background: #0f2540; color: #fff; font-size: .74rem; font-weight: 700; padding: 1px 8px; border-radius: 4px; }
+.col-points { background: #f1f5f9; border-left: 4px solid #0f2540; border-radius: 6px; padding: 12px 16px; margin: 8px 0 24px; }
+.col-points b { display: block; color: #0f2540; margin-bottom: 4px; }
+.col-points ul { margin: 0 0 0 1.2em; line-height: 1.8; }
+.col-fig { margin: 18px -8px 22px; padding: 10px 4px 10px; border: 1px solid #e2e8f0; border-radius: 10px; background: #fff; }
+.col-fig svg { display: block; max-width: 560px; margin: 0 auto; }
+.col-fig figcaption { font-size: .8rem; color: #334155; margin-top: 6px; line-height: 1.6; }
+.col-fig figcaption b { color: #0f2540; margin-right: 4px; }
+.col-src { display: block; color: #64748b; font-size: .74rem; }
+.col-data summary { cursor: pointer; font-size: .8rem; color: #1a3a5c; font-weight: 600; min-height: 44px; display: flex; align-items: center; }
+.col-table-wrap { overflow-x: auto; }
+.col-table { border-collapse: collapse; width: 100%; font-size: .78rem; }
+.col-table th { background: #0f2540; color: #fff; padding: 5px 6px; text-align: left; white-space: nowrap; font-weight: 600; }
+.col-table td { padding: 5px 6px; border-bottom: 1px solid #e2e8f0; }
+.col-table td.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.col-about { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px 14px; font-size: .82rem; color: #334155; line-height: 1.75; margin-top: 28px; }
+.col-about b { color: #0f2540; }
+.col-revised { font-size: .78rem; color: #475569; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 8px 10px; }
+.col-related a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
+</style>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4265350416312017" crossorigin="anonymous"></script>
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "BlogPosting",
-    "headline": "2026年の競馬AI予測：最新AI技術と競馬データ分析の融合可能性",
-    "description": "2026年の展望として、大規模言語モデル（LLM）や強化学習など最新AI技術が競馬予測に応用できるかを検討。DarkHorse AIの2026年技術ロードマップを解説します。",
-    "datePublished": "2026-05-01",
-    "dateModified": "2026-05-01",
-    "url": "https://darkhorse-ai-jp.github.io/columns/column-28.html",
-    "inLanguage": "ja",
-    "author": {
-      "@type": "Organization",
-      "name": "DarkHorse AI"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "DarkHorse AI",
-      "url": "https://darkhorse-ai-jp.github.io/"
-    },
-    "articleSection": "コラム",
-    "mainEntityOfPage": {
-      "@type": "WebPage",
-      "@id": "https://darkhorse-ai-jp.github.io/columns/column-28.html"
-    }
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "予測の「実績」と「検証」は何が違う？答え合わせで見比べる",
+  "description": "DarkHorse AIがレース前に公開した予測の答え合わせ（実績）と、学習に使っていない期間で後から計算した検証（バックテスト）の違いを、回収率と的中率で見比べます。",
+  "datePublished": "2026-05-01",
+  "dateModified": "2026-12-07",
+  "url": "https://darkhorse-ai-jp.github.io/columns/column-28.html",
+  "inLanguage": "ja",
+  "author": {
+    "@type": "Organization",
+    "name": "DarkHorse AI"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "DarkHorse AI",
+    "url": "https://darkhorse-ai-jp.github.io/"
+  },
+  "articleSection": "AIのしくみ",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://darkhorse-ai-jp.github.io/columns/column-28.html"
   }
+}
   </script>
 </head>
 <body>
@@ -76,127 +93,51 @@
 </header>
 <main>
   <div class="container">
-    <div class="article-body" style="padding:32px 0;">
-      <p style="font-size:.85rem;color:var(--muted);margin-bottom:8px;"><a href="../column.html">コラム</a> &gt; AI解説</p>
-      <div style="display:inline-block;background:#e8eaf6;color:#3949ab;font-size:.8rem;padding:2px 10px;border-radius:10px;margin-bottom:12px;">AI解説</div>
-      <h1 style="font-size:1.6rem;color:var(--primary);margin-bottom:8px;line-height:1.4;">2026年の競馬AI予測：最新AI技術と競馬データ分析の融合可能性</h1>
-      <p style="color:var(--muted);font-size:.85rem;margin-bottom:24px;">2026年5月 | DarkHorse AI編集部</p>
-      <p>
-        2026年の幕開けとともに、AI技術は目覚ましい進化を遂げています。大規模言語モデル（LLM）の登場により、テキストデータの分析が格段に進歩しました。こうした最新技術を競馬予測にどう活かすか、現実的な観点から考えます。
-      </p>
-
-      <h2>LLMは競馬予測に使えるか？</h2>
-      <p>
-        ChatGPTやClaudeなどの大規模言語モデルは、テキストを理解・生成する能力において人間に匹敵するレベルに達しています。競馬への応用として考えられるのが「調教コメント・馬柱のテキスト情報の解析」です。
-      </p>
-      <p>
-        調教師のコメント（「手応えは良かった」「少し硬さが残った」など）は従来のAIでは数値化が困難でしたが、LLMを使って感情・確信度・具体性のスコア化が可能になりつつあります。ただし2026年現在、これらのデータをJRAの公開情報から自動収集するのは技術的・規約的な障壁があり、本格実装には至っていません。
-      </p>
-
-      <h2>強化学習は競馬に有効か？</h2>
-      <p>
-        強化学習は「試行錯誤を通じて最適な戦略を学習する」AIです。馬券購入戦略の最適化（どのレースに参加するか・何頭ボックスにするか）を強化学習で解く試みは理論的には有効です。
-      </p>
-      <p>
-        しかし競馬データは「1日の試合数が少ない（最大12レース程度）」「強化学習に必要なリアルタイムフィードバックが不足」という問題があります。現時点ではLightGBMを軸にしたアーキテクチャが競馬予測において最もコストパフォーマンスが高いと判断しています。
-      </p>
-
-      <h2>DarkHorse AI 2026年ロードマップ</h2>
-      <p>
-        2026年のDarkHorse AIの技術改善は、革新的な新技術より「既存アーキテクチャの精度向上」に重点を置きます。具体的には「特徴量数を現在の13種から20種へ拡充」「G1専用サブモデルの開発」「オッズ変動データのリアルタイム取得」の3点です。
-      </p>
-      <p>
-        地道な改善こそが長期的な精度向上に繋がるという観点から、流行りの技術に飛びつくより、データ品質の向上と特徴量設計に集中します。
-      </p>
-
-      <div class="point-box">
-        <strong>まとめ：2026年のAI競馬予測の方向性</strong>
-        <ul style="margin:8px 0 0 0;">
-          <li>LLMの調教コメント解析は有望だが実装ハードルが高い</li>
-          <li>強化学習は競馬のデータ特性（試合数が少ない）と相性が悪い</li>
-          <li>2026年はLightGBM軸の精度向上に集中</li>
-          <li>特徴量20種拡充・G1専用モデル・オッズ変動データが目標</li>
-        </ul>
+    <article class="article-body" style="padding:32px 0;">
+      <p style="font-size:.85rem;color:var(--muted);margin-bottom:8px;"><a href="../column.html">コラム</a> &gt; AIのしくみ</p>
+      <div class="col-meta"><span class="col-cat">AIのしくみ</span><span>2026年12月7日 更新（初出 2026年5月）</span><span>図2枚</span></div>
+      <h1 style="font-size:1.5rem;line-height:1.45;margin-bottom:16px;">予測の「実績」と「検証」は何が違う？答え合わせで見比べる</h1>
+      <p class="col-revised">この記事は2026年12月に、手元のレースデータの集計とグラフで全面的に書き直しました。前の版は数字の裏付けが不十分でした。</p>
+      <div class="col-points"><b>この記事の要点</b><ul><li>レース前に公開した予測の答え合わせ（実績）は21レースで、回収率は35.4%でした。100%を下回っているので赤字です。</li><li>検証（バックテスト）は380レースで、回収率は107.7%でした。ただ、ぶれの幅は77.0〜138.9%と100%をまたいでいるため、黒字とは言い切れません。</li><li>実績はまだレース数が少なく、的中率も回収率も大きくぶれます。今の数字だけで良し悪しを決めるのは早いと考えられます。</li></ul></div>
+<h2>「実績」と「検証」はどう違うのか</h2>
+<p>DarkHorse AIの成績ページでは、AIの成績を「実績」と「検証（バックテスト）」に分けて載せています。実績は、レースの前にサイトで公開した買い目を、結果が出たあとに答え合わせしたものです。予測を出した時点では誰も結果を知らないので、実際に使ったときの姿にいちばん近い数字です。</p>
+<p>検証は、AIの学習に使っていない期間のレースをAIに後から予測させ、成績を計算したものです。学習に使ったのは2022年1月から2025年10月まで、検証は2025年10月から2026年12月までのレースです。答えを見ないように期間を分けてはいますが、後から計算するぶん、レース前に公開する予測と条件がまったく同じとは限りません。</p>
+<p>このサイトでは、三連複の配当が100円あたり1万円以上になるレースを万馬券と呼んでいます。荒れそうなレースに絞って買い目を出しているので、どちらの成績も、当たりが出るかどうかで大きく動きやすい性質を持っています。</p>
+<h2>回収率：実績は赤字、検証も黒字とは言い切れない</h2>
+<p>実績は21レースで、的中は1回、回収率は35.4%でした。回収率100%は、買った額と同じだけ戻ることを表します。実績はこれを下回っているので、赤字です。</p>
+<p>検証は380レースで買い目を出し、的中は35回、回収率は107.7%でした。ただ、図の細い線で示したぶれの幅は77.0〜138.9%で、点線の100%をまたいでいます。どのレースで当たりが出たかによって数字は大きく変わるので、検証の結果も黒字とは言い切れません。</p>
+<p>万馬券を狙う買い方では、当たる回数が少ないぶん、当たりが出るかどうかで回収率が大きく上下します。実績のようにレース数が少ないうちは、なおさらその影響を強く受けます。</p>
+<figure class="col-fig" id="fig1"><svg class="col-chart" data-kind="hbar" viewBox="0 0 360 94" width="100%" role="img" aria-label="実績（公開した予測） 35.4%、検証（後から計算） 107.7%" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif"><line x1="144.0" y1="8" x2="144.0" y2="72" stroke="#e2e8f0"/><text x="144.0" y="88" font-size="12" fill="#475569" text-anchor="middle">0%</text><line x1="179.5" y1="8" x2="179.5" y2="72" stroke="#e2e8f0"/><line x1="215.0" y1="8" x2="215.0" y2="72" stroke="#e2e8f0"/><line x1="250.5" y1="8" x2="250.5" y2="72" stroke="#e2e8f0"/><line x1="286.0" y1="8" x2="286.0" y2="72" stroke="#e2e8f0"/><text x="286.0" y="88" font-size="12" fill="#475569" text-anchor="middle">200%</text><text x="138" y="27" font-size="13" fill="#0f172a" text-anchor="end">実績（公開した予測）</text><rect x="144" y="14" width="25.1" height="18" rx="3" fill="#476685"><title>実績（公開した予測）：35.4%</title></rect><text x="173.1" y="27" font-size="13" fill="#0f172a">35.4%</text><text x="138" y="59" font-size="13" fill="#0f172a" text-anchor="end">検証（後から計算）</text><rect x="144" y="46" width="76.5" height="18" rx="3" fill="#476685"><title>検証（後から計算）：107.7%</title></rect><line x1="198.7" y1="55" x2="242.6" y2="55" stroke="#0f172a" stroke-width="1.5"/><line x1="198.7" y1="50" x2="198.7" y2="60" stroke="#0f172a" stroke-width="1.5"/><line x1="242.6" y1="50" x2="242.6" y2="60" stroke="#0f172a" stroke-width="1.5"/><text x="246.6" y="59" font-size="13" fill="#0f172a">107.7%</text><line x1="215.0" y1="4" x2="215.0" y2="72" stroke="#0f172a" stroke-dasharray="4 3"/><text x="215.0" y="88" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle">100%</text></svg><figcaption><b>図1</b>実績と検証の回収率（点線＝100%・細い線＝検証のぶれの幅）<span class="col-src">公開した予測 21レース・検証 380レース</span></figcaption></figure>
+<h2>的中率：実績は幅が広く、まだ比べにくい</h2>
+<p>的中率（的中の数をレース数で割ったもの）は、実績が4.8%、検証が9.2%でした。</p>
+<p>図の細い線は95%の幅です。実績はレース数が少ないため、幅がとても広くなっています。今の時点では、実績と検証の間にはっきりした差は見えません。</p>
+<p>実績が検証を下回っている理由としては、たまたま外れが続いた可能性や、レース前の予測と後からの計算とで条件が違う可能性が考えられます。ただ、今のデータではどちらなのか見分けられません。</p>
+<figure class="col-fig" id="fig2"><svg class="col-chart" data-kind="hbar" viewBox="0 0 360 94" width="100%" role="img" aria-label="実績（公開した予測） 4.8%、検証（後から計算） 9.2%" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif"><line x1="144.0" y1="8" x2="144.0" y2="72" stroke="#e2e8f0"/><text x="144.0" y="88" font-size="12" fill="#475569" text-anchor="middle">0%</text><line x1="172.4" y1="8" x2="172.4" y2="72" stroke="#e2e8f0"/><text x="172.4" y="88" font-size="12" fill="#475569" text-anchor="middle">5%</text><line x1="200.8" y1="8" x2="200.8" y2="72" stroke="#e2e8f0"/><text x="200.8" y="88" font-size="12" fill="#475569" text-anchor="middle">10%</text><line x1="229.2" y1="8" x2="229.2" y2="72" stroke="#e2e8f0"/><text x="229.2" y="88" font-size="12" fill="#475569" text-anchor="middle">15%</text><line x1="257.6" y1="8" x2="257.6" y2="72" stroke="#e2e8f0"/><text x="257.6" y="88" font-size="12" fill="#475569" text-anchor="middle">20%</text><line x1="286.0" y1="8" x2="286.0" y2="72" stroke="#e2e8f0"/><text x="286.0" y="88" font-size="12" fill="#475569" text-anchor="middle">25%</text><text x="138" y="27" font-size="13" fill="#0f172a" text-anchor="end">実績（公開した予測）</text><rect x="144" y="14" width="27.3" height="18" rx="3" fill="#476685"><title>実績（公開した予測）：4.8%</title></rect><line x1="148.5" y1="23" x2="272.9" y2="23" stroke="#0f172a" stroke-width="1.5"/><line x1="148.5" y1="18" x2="148.5" y2="28" stroke="#0f172a" stroke-width="1.5"/><line x1="272.9" y1="18" x2="272.9" y2="28" stroke="#0f172a" stroke-width="1.5"/><text x="276.9" y="27" font-size="13" fill="#0f172a">4.8%</text><text x="138" y="59" font-size="13" fill="#0f172a" text-anchor="end">検証（後から計算）</text><rect x="144" y="46" width="52.3" height="18" rx="3" fill="#476685"><title>検証（後から計算）：9.2%</title></rect><line x1="182.1" y1="55" x2="215.0" y2="55" stroke="#0f172a" stroke-width="1.5"/><line x1="182.1" y1="50" x2="182.1" y2="60" stroke="#0f172a" stroke-width="1.5"/><line x1="215.0" y1="50" x2="215.0" y2="60" stroke="#0f172a" stroke-width="1.5"/><text x="219.0" y="59" font-size="13" fill="#0f172a">9.2%</text></svg><figcaption><b>図2</b>実績と検証の的中率（細い線＝95%の幅。実績はレース数が少なく幅が広い）<span class="col-src">公開した予測 21レース・検証 380レース</span></figcaption></figure>
+<h2>数字を読むときのポイント</h2>
+<p>検証の成績は、実績がたまるまでの目安として見るのがよいと考えられます。検証が良く見えても、実際に公開した予測で同じ成績が出るとは限りません。反対に、実績が振るわない時期があっても、レース数が少ないうちはたまたまの外れが重なっただけかもしれません。</p>
+<p>実績はレースが増えるたびに更新されます。レース数が増えれば幅が狭まり、検証の数字とどのくらい近いのかが少しずつ見えてくると考えられます。</p>
+<h2>まとめ</h2>
+<p>レース前に公開した予測の実績は21レースで回収率35.4%となり、赤字です。検証は380レースで回収率107.7%ですが、ぶれの幅が100%をまたいでいるため、黒字とは言い切れません。的中率も、実績の幅が広く、今ははっきりした差は見えません。</p>
+<p>データには限界があります。実績はまだレース数が少なく、検証も2025年10月から2026年12月までの限られた期間です。どちらの数字も、たまたまの当たり外れの影響を強く受けています。ここに載せたのは過去の集計であり、次のレースの結果を約束するものではありません。</p>
+      <div class="col-about"><b>データについて</b><br>実績はレース前に公開した買い目の答え合わせ、検証は学習に使っていない期間で後から計算したものです。<br>※本記事は過去のデータの集計で、馬券の購入を勧めるものではありません。</div>
+      <p class="col-related"><a href="../about.html">予測ロジック（AIのしくみ）を見る ›</a><br><a href="../results.html">AIの成績（検証と実績）を見る ›</a><br><a href="../prediction.html">今週の予測を見る ›</a></p>
+      <div style="margin-top:32px;padding-top:20px;border-top:1px solid var(--border);">
+        <a href="../column.html" style="color:var(--primary);font-size:.9rem;">&larr; コラム一覧に戻る</a>
       </div>
-
-      <p style="font-size:.85rem;color:var(--muted);margin-top:32px;padding-top:16px;border-top:1px solid var(--border);">
-        ※本記事はDarkHorse AIのデータ分析に基づく参考情報です。馬券の購入は自己責任でお願いします。
-        詳細は<a href="../disclaimer.html">免責事項</a>をご確認ください。
-      </p>
-
-      <!-- AdSense広告：記事本文下（審査通過後にコメント解除） -->
-      <!-- ================================================
-      <div class="ad-unit ad-col-inline" data-label="スポンサー">
-        <ins class="adsbygoogle"
-             style="display:block"
-             data-ad-client="ca-pub-4265350416312017"
-             data-ad-slot="XXXXXXXXXX"
-             data-ad-format="auto"
-             data-full-width-responsive="true"></ins>
-        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-      </div>
-      ================================================ -->
-
-      <div class="share-buttons">
-        <span class="share-label">この記事をシェア：</span>
-        <a class="share-btn share-btn-x" href="https://x.com/intent/tweet?text=2026年の競馬AI予測：最新AI技術と競馬データ分析の融合可能性%20%7C%20DarkHorse%20AI&url=https://mspj0123.github.io/darkhorse-site/column-28.html" target="_blank" rel="noopener">𝕏 でシェア</a>
-        <a class="share-btn share-btn-line" href="https://social-plugins.line.me/lineit/share?url=https://mspj0123.github.io/darkhorse-site/column-28.html" target="_blank" rel="noopener">LINE でシェア</a>
-        <button class="share-btn share-btn-copy" onclick="navigator.clipboard.writeText(location.href).then(()=>{this.textContent='コピーしました！';setTimeout(()=>{this.textContent='URLをコピー'},2000)})">URLをコピー</button>
-      </div>
-
-      <div class="related-articles">
-        <div class="rel-title">関連記事</div>
-        <ul>
-          <li><span class="rel-tag">AI解説</span><a href="column-03.html">競馬予測にAIを使うとはどういうことか？LightGBMをわかりやすく解説</a></li>
-          <li><span class="rel-tag">AI解説</span><a href="column-05.html">バックテストとは？競馬AI予測の信頼性を確かめる方法</a></li>
-          <li><span class="rel-tag">AI解説</span><a href="column-24.html">交差検証の正しい使い方：競馬AIで陥りやすい評価の罠</a></li>
-        </ul>
-      </div>
-
-    </div>
+    </article>
   </div>
 </main>
-<footer>
-  <div class="footer-links">
-    <a href="../disclaimer.html">免責事項</a>
-    <a href="../privacy.html">プライバシーポリシー</a>
-    <a href="../contact.html">お問い合わせ</a>
+<footer style="background:var(--card-bg);border-top:1px solid var(--border);padding:32px 20px;margin-top:60px;text-align:center;color:var(--muted);font-size:.82rem;">
+  <div class="container">
+    <p style="margin-bottom:8px;"><a href="../index.html" style="color:var(--primary);font-weight:bold;">DarkHorse AI</a></p>
+    <p style="margin-bottom:12px;">AIが分析する競馬万馬券予測サイト</p>
+    <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-bottom:12px;">
+      <a href="../disclaimer.html" style="color:var(--muted);">免責事項</a>
+      <a href="../privacy.html" style="color:var(--muted);">プライバシーポリシー</a>
+      <a href="../contact.html" style="color:var(--muted);">お問い合わせ</a>
+    </div>
+    <p>&copy; 2026 DarkHorse AI. All rights reserved.</p>
   </div>
-  <p>&copy; 2026 DarkHorse AI. All rights reserved.</p>
 </footer>
-<button id="back-to-top" aria-label="ページトップへ">&#8679;</button>
-<script>
-  (function() {
-    const page = location.pathname.split('/').pop() || 'index.html';
-    document.querySelectorAll('nav a, .mobile-nav a').forEach(a => {
-      if (a.getAttribute('href') === page) a.setAttribute('aria-current', 'page');
-    });
-  })();
-  (function() {
-    const btn = document.getElementById('hamburger-btn');
-    const nav = document.getElementById('mobile-nav');
-    if (!btn || !nav) return;
-    const origClick = btn.onclick;
-    btn.onclick = function(e) {
-      if (origClick) origClick.call(this, e);
-      document.body.classList.toggle('menu-open', nav.classList.contains('open'));
-    };
-    nav.querySelectorAll('a').forEach(a => {
-      a.addEventListener('click', () => {
-        nav.classList.remove('open');
-        btn.setAttribute('aria-expanded', 'false');
-        document.body.classList.remove('menu-open');
-      });
-    });
-  })();
-  (function() {
-    const btn = document.getElementById('back-to-top');
-    if (!btn) return;
-    window.addEventListener('scroll', () => {
-      btn.classList.toggle('visible', window.scrollY > 300);
-    }, { passive: true });
-    btn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
-  })();
-</script>
 </body>
 </html>

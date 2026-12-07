@@ -3,44 +3,63 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>特徴量エンジニアリング入門：競馬AIが見る指標 | DarkHorse AI コラム</title>
-  <meta name="description" content="競馬AIの精度を左右する特徴量エンジニアリングを解説。オッズや近走成績などの代表的な指標と、データリークという落とし穴、DarkHorse AIの実測値を紹介します。">
-  <meta property="og:title" content="特徴量エンジニアリング入門：競馬AIが見る指標 | DarkHorse AI">
+  <title>前走の着差は次のレースの成績とどうつながるか | DarkHorse AI コラム</title>
+  <meta name="description" content="前走で1着からどれだけ離されたかと、次のレースの3着以内率の関係を集計しました。人気が同じ馬だけで見たときの差もあわせて紹介します。">
+  <meta property="og:title" content="前走の着差は次のレースの成績とどうつながるか | DarkHorse AI">
   <meta property="og:type" content="article">
+  <link rel="canonical" href="https://darkhorse-ai-jp.github.io/columns/column-42.html">
   <link rel="stylesheet" href="../css/style.css">
   <style>
-    .article-body { max-width: 720px; }
-    .article-body h2 { font-size: 1.2rem; color: var(--primary); border-bottom: 2px solid var(--accent); padding-bottom: 6px; margin: 32px 0 14px; }
-    .article-body p { margin-bottom: 14px; line-height: 1.8; }
-    .article-body ul, .article-body ol { margin: 10px 0 16px 20px; line-height: 2; }
-    .point-box { background: #f0f4f8; border-left: 4px solid var(--accent); padding: 16px 20px; border-radius: 4px; margin: 20px 0; }
-  </style>
+.article-body { max-width: 720px; }
+.article-body h2 { font-size: 1.15rem; color: #0f2540; border-bottom: 2px solid #0f2540; padding-bottom: 6px; margin: 32px 0 14px; }
+.article-body p { margin-bottom: 14px; line-height: 1.85; }
+.col-meta { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-bottom: 10px; font-size: .78rem; color: #475569; }
+.col-cat { display: inline-block; background: #0f2540; color: #fff; font-size: .74rem; font-weight: 700; padding: 1px 8px; border-radius: 4px; }
+.col-points { background: #f1f5f9; border-left: 4px solid #0f2540; border-radius: 6px; padding: 12px 16px; margin: 8px 0 24px; }
+.col-points b { display: block; color: #0f2540; margin-bottom: 4px; }
+.col-points ul { margin: 0 0 0 1.2em; line-height: 1.8; }
+.col-fig { margin: 18px -8px 22px; padding: 10px 4px 10px; border: 1px solid #e2e8f0; border-radius: 10px; background: #fff; }
+.col-fig svg { display: block; max-width: 560px; margin: 0 auto; }
+.col-fig figcaption { font-size: .8rem; color: #334155; margin-top: 6px; line-height: 1.6; }
+.col-fig figcaption b { color: #0f2540; margin-right: 4px; }
+.col-src { display: block; color: #64748b; font-size: .74rem; }
+.col-data summary { cursor: pointer; font-size: .8rem; color: #1a3a5c; font-weight: 600; min-height: 44px; display: flex; align-items: center; }
+.col-table-wrap { overflow-x: auto; }
+.col-table { border-collapse: collapse; width: 100%; font-size: .78rem; }
+.col-table th { background: #0f2540; color: #fff; padding: 5px 6px; text-align: left; white-space: nowrap; font-weight: 600; }
+.col-table td { padding: 5px 6px; border-bottom: 1px solid #e2e8f0; }
+.col-table td.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.col-about { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px 14px; font-size: .82rem; color: #334155; line-height: 1.75; margin-top: 28px; }
+.col-about b { color: #0f2540; }
+.col-revised { font-size: .78rem; color: #475569; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 8px 10px; }
+.col-related a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
+</style>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4265350416312017" crossorigin="anonymous"></script>
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "BlogPosting",
-    "headline": "特徴量エンジニアリング入門：競馬AIが見る指標",
-    "description": "競馬AIの精度を左右する特徴量エンジニアリングを解説。オッズや近走成績などの代表的な指標と、データリークという落とし穴、DarkHorse AIの実測値を紹介します。",
-    "datePublished": "2026-09-01",
-    "dateModified": "2026-09-01",
-    "url": "https://darkhorse-ai-jp.github.io/columns/column-42.html",
-    "inLanguage": "ja",
-    "author": {
-      "@type": "Organization",
-      "name": "DarkHorse AI"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "DarkHorse AI",
-      "url": "https://darkhorse-ai-jp.github.io/"
-    },
-    "articleSection": "AI解説",
-    "mainEntityOfPage": {
-      "@type": "WebPage",
-      "@id": "https://darkhorse-ai-jp.github.io/columns/column-42.html"
-    }
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "前走の着差は次のレースの成績とどうつながるか",
+  "description": "前走で1着からどれだけ離されたかと、次のレースの3着以内率の関係を集計しました。人気が同じ馬だけで見たときの差もあわせて紹介します。",
+  "datePublished": "2026-09-01",
+  "dateModified": "2026-12-07",
+  "url": "https://darkhorse-ai-jp.github.io/columns/column-42.html",
+  "inLanguage": "ja",
+  "author": {
+    "@type": "Organization",
+    "name": "DarkHorse AI"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "DarkHorse AI",
+    "url": "https://darkhorse-ai-jp.github.io/"
+  },
+  "articleSection": "AIのしくみ",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://darkhorse-ai-jp.github.io/columns/column-42.html"
   }
+}
   </script>
 </head>
 <body>
@@ -74,34 +93,37 @@
 </header>
 <main>
   <div class="container">
-    <div class="article-body" style="padding:32px 0;">
-      <p style="font-size:.85rem;color:var(--muted);margin-bottom:8px;"><a href="../column.html">コラム</a> &gt; AI解説</p>
-      <div style="display:flex;gap:8px;align-items:center;margin-bottom:12px;">
-        <span style="display:inline-block;background:#e8eaf6;color:#3949ab;font-size:.75rem;padding:2px 8px;border-radius:10px;">AI解説</span>
-        <span style="font-size:.78rem;color:var(--muted);">2026年9月</span>
-      </div>
-      <h1 style="font-size:1.55rem;line-height:1.4;margin-bottom:24px;">特徴量エンジニアリング入門：競馬AIが見る指標</h1>
-      <div class="correction-notice" style="background:#fff7ed;border-left:4px solid #ea580c;padding:12px 16px;border-radius:4px;margin-bottom:20px;font-size:.85rem;line-height:1.8;"><strong>訂正（2026年12月3日）</strong><br>この記事に書いた回収率・的中率は、バックテストの計算の誤り（買っていない組み合わせも的中に数えていた、払戻を1点の金額に合わせていなかった）で実際より高く出ていました。計算し直すと回収率は100%を下回ります（赤字）。正しい値は<a href="../results.html">AIの成績</a>をご覧ください。</div>
-
-<h2>特徴量とは「馬を見る目」を数字にしたもの</h2><p>競馬AIの性能を左右するのは、モデルの種類よりも「何を入力するか」です。DarkHorse AIでは、表形式のデータに強いLightGBMを使っています。ただ、馬柱をそのまま渡しても意味のある予測はできません。着順、タイム、騎手、馬場状態といった生のデータを、AIが比べて学習できる形に加工する必要があります。この作業を「特徴量エンジニアリング」と呼びます。</p><p>ベテランの競馬ファンは、新聞を見ながら「前走は不利があった」「この距離は得意」と頭の中で考えています。特徴量エンジニアリングは、その考えを一つずつ数値のルールに置き換える作業だと考えると分かりやすいでしょう。</p><h2>競馬データで注目される指標</h2><p>競馬の予測でよく使われる特徴量は、大きく次の4つに分けられます。</p><p><strong>市場の評価</strong>：単勝オッズや人気順です。大勢の予想が集まった情報なので、これだけでも強い手がかりになります。ただし人気薄ばかりを狙うと、穴馬ほど実力以上に買われやすい「Favorite-Longshot Bias（人気薄の過大評価）」に飲み込まれがちです。</p><p><strong>馬の実力と調子</strong>：近走の着順、上がりタイム、休み明けかどうかなど。</p><p><strong>人の要素</strong>：騎手や調教師の成績です。後で説明するとおり、扱い方に注意が必要です。</p><p><strong>条件への適性</strong>：コース、距離、芝・ダート、馬場状態、出走頭数など。</p><p>万馬券を狙うなら、「どの馬が勝つか」だけでなく「そのレースが荒れやすいか」を見ることが大切です。そこでDarkHorse AIでは、レースの波乱を判定する役割と、狙う馬を選ぶ役割を分けて考えています。</p><h2>最大の落とし穴は「未来の情報」</h2><p>特徴量づくりで一番怖いのがデータリークです。予測する時点では知り得ない情報が、入力に紛れ込んでしまうことを指します。たとえば騎手の成績を「その年の最終成績」で計算すると、レース当日にはまだ出ていない結果を使うことになります。過去データでは驚くほど当たるのに、実際の運用では通用しない。これが典型的な失敗パターンです。</p><p>そのため、成績を集計する特徴量は、そのレースより前のデータだけで計算した累積値を使います。学習と検証も時期で分けています。学習データは2022年01月〜2025年10月、検証データは2025年10月〜2026年09月です。</p><h2>数字で見る現在地</h2><p>2026年9月14日時点の実測値を紹介します。分析の対象は13,909レースで、波乱の発生率は31.9%でした。モデルのAUCは0.7109です。荒れるレースと荒れないレースをある程度は見分けられていますが、万能な精度とは言えません。</p><p>波乱確率の閾値は0.3を採用しています。バックテストでは参加レース数1,527、的中率10.4%、回収率106.2%、最大ドローダウン7.7%でした。回収率は100%を上回りましたが、あくまで過去データで試した結果です。将来も同じ成績になるとは限りません。的中率が低いため、外れが続く期間があることも覚悟しておく必要があります。</p><p>条件を最適化した場合は、回収率165.9%、的中率10.6%という数値も出ています。ただ、過去データに合わせて条件を調整するほど、見かけの成績は良くなりやすいものです。この数値は参考値として慎重に扱うべきでしょう。</p><div class='point-box'><strong>ポイント</strong><br>・特徴量とは、競馬ファンの「見る目」を数値のルールにしたもの<br>・代表的な指標は、オッズ・人気、近走成績、騎手・調教師、条件への適性<br>・成績の集計はレース前のデータだけで行い、時期を分けて検証する<br>・回収率106.2%は過去データでの結果で、将来の利益を保証するものではない<br>・最適化条件での165.9%は、過去データへの当てはめすぎも疑って参考値として見る</div>
-
-      <!-- AdSense広告：記事本文下（審査通過後にコメント解除） -->
-      <!-- ================================================
-      <div class="ad-unit ad-col-inline" data-label="スポンサー">
-        <ins class="adsbygoogle"
-             style="display:block"
-             data-ad-client="ca-pub-4265350416312017"
-             data-ad-slot="XXXXXXXXXX"
-             data-ad-format="auto"
-             data-full-width-responsive="true"></ins>
-        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-      </div>
-      ================================================ -->
-
-      <div style="margin-top:40px;padding-top:24px;border-top:1px solid var(--border);">
+    <article class="article-body" style="padding:32px 0;">
+      <p style="font-size:.85rem;color:var(--muted);margin-bottom:8px;"><a href="../column.html">コラム</a> &gt; AIのしくみ</p>
+      <div class="col-meta"><span class="col-cat">AIのしくみ</span><span>2026年12月7日 更新（初出 2026年9月）</span><span>図2枚</span></div>
+      <h1 style="font-size:1.5rem;line-height:1.45;margin-bottom:16px;">前走の着差は次のレースの成績とどうつながるか</h1>
+      <p class="col-revised">この記事は2026年12月に、手元のレースデータの集計とグラフで全面的に書き直しました。前の版は数字の裏付けが不十分でした。</p>
+      <div class="col-points"><b>この記事の要点</b><ul><li>前走のある馬全体の3着以内率は22.2%。前走で1着と僅差だった馬は37.7%で、全体よりはっきり高めでした</li><li>前走で大きく離された馬は8.6%で、全体よりはっきり低めでした</li><li>4〜6番人気だけで見ると開きは小さくなりますが、僅差負けの馬は高く、大差負けの馬は低い傾向が残りました</li></ul></div>
+<h2>着順ではなく「着差」を見る理由</h2>
+<p>前走の成績というと、まず何着だったかを思い浮かべる方が多いと思います。ただ、同じ着順でも、1着とほとんど差のない負け方と、大きく離された負け方では中身がかなり違います。</p>
+<p>そこで DarkHorse AI では、前走の成績を着順だけでなく、1着の馬とのタイムの差（着差）でも見ています。この記事では、2022年1月5日〜2026年12月6日の中央競馬14,580レースを対象に、前走の着差ごとに次のレースで3着以内に入った割合を数えました。対象になった出走は172,302頭です。</p>
+<h2>僅差で負けた馬は、次も上位に来やすい</h2>
+<p>前走のある馬全体の3着以内率は22.2%でした。これに対し、前走で勝った馬は34.1%（95%の幅は33.4〜34.9%）、1着とごくわずかな差で負けた馬は37.7%（同37.2〜38.3%）で、どちらも全体よりはっきり高い結果でした。少し離された馬も25.6%で、全体より高めです。</p>
+<p>反対に、前走で大きめに離された馬は15.8%、さらに大差で負けた馬は8.6%で、どちらも全体よりはっきり低くなりました。着差が広がるほど3着以内率が下がっていく様子が図から読み取れます。</p>
+<p>前走の勝ち馬より僅差負けの馬のほうが率が高く見えるのは、勝った馬は次にクラスが上がり、相手が強くなることが多いからかもしれません。ただし、この集計だけでは理由までは分かりません。</p>
+<figure class="col-fig" id="fig1"><svg class="col-chart" data-kind="hbar" viewBox="0 0 360 190" width="100%" role="img" aria-label="勝った 34.1%、0.1〜0.4秒差 37.7%、0.5〜0.9秒差 25.6%、1.0〜1.9秒差 15.8%、2.0秒差以上 8.6%" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif"><line x1="131.0" y1="8" x2="131.0" y2="168" stroke="#e2e8f0"/><text x="131.0" y="184" font-size="12" fill="#475569" text-anchor="middle">0%</text><line x1="162.0" y1="8" x2="162.0" y2="168" stroke="#e2e8f0"/><text x="162.0" y="184" font-size="12" fill="#475569" text-anchor="middle">10%</text><line x1="193.0" y1="8" x2="193.0" y2="168" stroke="#e2e8f0"/><line x1="224.0" y1="8" x2="224.0" y2="168" stroke="#e2e8f0"/><line x1="255.0" y1="8" x2="255.0" y2="168" stroke="#e2e8f0"/><text x="255.0" y="184" font-size="12" fill="#475569" text-anchor="middle">40%</text><line x1="286.0" y1="8" x2="286.0" y2="168" stroke="#e2e8f0"/><text x="286.0" y="184" font-size="12" fill="#475569" text-anchor="middle">50%</text><text x="125" y="27" font-size="13" fill="#0f172a" text-anchor="end">勝った</text><rect x="131" y="14" width="105.7" height="18" rx="3" fill="#476685"><title>勝った：34.1%</title></rect><line x1="234.5" y1="23" x2="239.2" y2="23" stroke="#0f172a" stroke-width="1.5"/><line x1="234.5" y1="18" x2="234.5" y2="28" stroke="#0f172a" stroke-width="1.5"/><line x1="239.2" y1="18" x2="239.2" y2="28" stroke="#0f172a" stroke-width="1.5"/><text x="243.2" y="27" font-size="13" fill="#0f172a">34.1%</text><text x="125" y="59" font-size="13" fill="#0f172a" text-anchor="end">0.1〜0.4秒差</text><rect x="131" y="46" width="116.9" height="18" rx="3" fill="#476685"><title>0.1〜0.4秒差：37.7%</title></rect><line x1="246.3" y1="55" x2="249.7" y2="55" stroke="#0f172a" stroke-width="1.5"/><line x1="246.3" y1="50" x2="246.3" y2="60" stroke="#0f172a" stroke-width="1.5"/><line x1="249.7" y1="50" x2="249.7" y2="60" stroke="#0f172a" stroke-width="1.5"/><text x="253.7" y="59" font-size="13" fill="#0f172a">37.7%</text><text x="125" y="91" font-size="13" fill="#0f172a" text-anchor="end">0.5〜0.9秒差</text><rect x="131" y="78" width="79.4" height="18" rx="3" fill="#476685"><title>0.5〜0.9秒差：25.6%</title></rect><line x1="209.1" y1="87" x2="211.6" y2="87" stroke="#0f172a" stroke-width="1.5"/><line x1="209.1" y1="82" x2="209.1" y2="92" stroke="#0f172a" stroke-width="1.5"/><line x1="211.6" y1="82" x2="211.6" y2="92" stroke="#0f172a" stroke-width="1.5"/><text x="215.6" y="91" font-size="13" fill="#0f172a">25.6%</text><text x="125" y="123" font-size="13" fill="#0f172a" text-anchor="end">1.0〜1.9秒差</text><rect x="131" y="110" width="49.0" height="18" rx="3" fill="#476685"><title>1.0〜1.9秒差：15.8%</title></rect><line x1="179.1" y1="119" x2="180.9" y2="119" stroke="#0f172a" stroke-width="1.5"/><line x1="179.1" y1="114" x2="179.1" y2="124" stroke="#0f172a" stroke-width="1.5"/><line x1="180.9" y1="114" x2="180.9" y2="124" stroke="#0f172a" stroke-width="1.5"/><text x="184.9" y="123" font-size="13" fill="#0f172a">15.8%</text><text x="125" y="155" font-size="13" fill="#0f172a" text-anchor="end">2.0秒差以上</text><rect x="131" y="142" width="26.7" height="18" rx="3" fill="#476685"><title>2.0秒差以上：8.6%</title></rect><line x1="156.7" y1="151" x2="158.6" y2="151" stroke="#0f172a" stroke-width="1.5"/><line x1="156.7" y1="146" x2="156.7" y2="156" stroke="#0f172a" stroke-width="1.5"/><line x1="158.6" y1="146" x2="158.6" y2="156" stroke="#0f172a" stroke-width="1.5"/><text x="162.6" y="155" font-size="13" fill="#0f172a">8.6%</text><line x1="199.8" y1="4" x2="199.8" y2="168" stroke="#0f172a" stroke-dasharray="4 3"/><text x="199.8" y="184" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle">全体</text></svg><figcaption><b>図1</b>前走の着差ごとの、次のレースの3着以内率<span class="col-src">2022年1月5日〜2026年12月6日（2023年8月・2023年9月は手元にデータがありません）・14,580レース（障害・新馬を除く。前走が手元のデータにある馬）</span></figcaption><details class="col-data"><summary>図1の数字を表で見る</summary><div class="col-table-wrap"><table class="col-table"><thead><tr><th>前走</th><th>出走数</th><th>3着以内率</th><th>95%の幅</th></tr></thead><tbody><tr><td>前走勝った</td><td class="n">17,163</td><td class="n">34.1%</td><td class="n">33.4〜34.9%</td></tr><tr><td>前走0.1〜0.4秒差</td><td class="n">28,695</td><td class="n">37.7%</td><td class="n">37.2〜38.3%</td></tr><tr><td>前走0.5〜0.9秒差</td><td class="n">40,714</td><td class="n">25.6%</td><td class="n">25.2〜26.0%</td></tr><tr><td>前走1.0〜1.9秒差</td><td class="n">52,219</td><td class="n">15.8%</td><td class="n">15.5〜16.1%</td></tr><tr><td>前走2.0秒差以上</td><td class="n">33,511</td><td class="n">8.6%</td><td class="n">8.3〜8.9%</td></tr></tbody></table></div></details></figure>
+<h2>人気をそろえると、どうなるか</h2>
+<p>前走の着差がよい馬は、次のレースでも人気になりやすいはずです。そこで、4〜6番人気の馬だけに絞って同じ集計をしました。人気が同じくらいの馬どうしでも差が残るかを見るためです。</p>
+<p>4〜6番人気で前走僅差負けの馬は30.0%（95%の幅は29.0〜31.0%）で、はっきり高めでした。一方、前走で勝った馬は27.4%、少し離された馬は28.7%で、どちらもはっきりした差は見えません。</p>
+<p>大きめに離された馬は27.0%、大差負けの馬は23.7%で、はっきり低めでした。全体で見たときほどの開きはありませんが、人気をそろえても着差の情報が少し残っていることがうかがえます。オッズにはすでに前走の内容がかなり織り込まれていると考えられます。</p>
+<figure class="col-fig" id="fig2"><svg class="col-chart" data-kind="hbar" viewBox="0 0 360 190" width="100%" role="img" aria-label="勝った 27.4%、0.1〜0.4秒差 30.0%、0.5〜0.9秒差 28.7%、1.0〜1.9秒差 27.0%、2.0秒差以上 23.7%" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif"><line x1="131.0" y1="8" x2="131.0" y2="168" stroke="#e2e8f0"/><text x="131.0" y="184" font-size="12" fill="#475569" text-anchor="middle">0%</text><line x1="162.0" y1="8" x2="162.0" y2="168" stroke="#e2e8f0"/><text x="162.0" y="184" font-size="12" fill="#475569" text-anchor="middle">10%</text><line x1="193.0" y1="8" x2="193.0" y2="168" stroke="#e2e8f0"/><text x="193.0" y="184" font-size="12" fill="#475569" text-anchor="middle">20%</text><line x1="224.0" y1="8" x2="224.0" y2="168" stroke="#e2e8f0"/><text x="224.0" y="184" font-size="12" fill="#475569" text-anchor="middle">30%</text><line x1="255.0" y1="8" x2="255.0" y2="168" stroke="#e2e8f0"/><text x="255.0" y="184" font-size="12" fill="#475569" text-anchor="middle">40%</text><line x1="286.0" y1="8" x2="286.0" y2="168" stroke="#e2e8f0"/><text x="286.0" y="184" font-size="12" fill="#475569" text-anchor="middle">50%</text><text x="125" y="27" font-size="13" fill="#0f172a" text-anchor="end">勝った</text><rect x="131" y="14" width="84.9" height="18" rx="3" fill="#476685"><title>勝った：27.4%</title></rect><line x1="211.9" y1="23" x2="220.3" y2="23" stroke="#0f172a" stroke-width="1.5"/><line x1="211.9" y1="18" x2="211.9" y2="28" stroke="#0f172a" stroke-width="1.5"/><line x1="220.3" y1="18" x2="220.3" y2="28" stroke="#0f172a" stroke-width="1.5"/><text x="224.3" y="27" font-size="13" fill="#0f172a">27.4%</text><text x="125" y="59" font-size="13" fill="#0f172a" text-anchor="end">0.1〜0.4秒差</text><rect x="131" y="46" width="93.0" height="18" rx="3" fill="#476685"><title>0.1〜0.4秒差：30.0%</title></rect><line x1="220.9" y1="55" x2="227.1" y2="55" stroke="#0f172a" stroke-width="1.5"/><line x1="220.9" y1="50" x2="220.9" y2="60" stroke="#0f172a" stroke-width="1.5"/><line x1="227.1" y1="50" x2="227.1" y2="60" stroke="#0f172a" stroke-width="1.5"/><text x="231.1" y="59" font-size="13" fill="#0f172a">30.0%</text><text x="125" y="91" font-size="13" fill="#0f172a" text-anchor="end">0.5〜0.9秒差</text><rect x="131" y="78" width="89.0" height="18" rx="3" fill="#476685"><title>0.5〜0.9秒差：28.7%</title></rect><line x1="217.5" y1="87" x2="222.4" y2="87" stroke="#0f172a" stroke-width="1.5"/><line x1="217.5" y1="82" x2="217.5" y2="92" stroke="#0f172a" stroke-width="1.5"/><line x1="222.4" y1="82" x2="222.4" y2="92" stroke="#0f172a" stroke-width="1.5"/><text x="226.4" y="91" font-size="13" fill="#0f172a">28.7%</text><text x="125" y="123" font-size="13" fill="#0f172a" text-anchor="end">1.0〜1.9秒差</text><rect x="131" y="110" width="83.7" height="18" rx="3" fill="#476685"><title>1.0〜1.9秒差：27.0%</title></rect><line x1="211.9" y1="119" x2="217.2" y2="119" stroke="#0f172a" stroke-width="1.5"/><line x1="211.9" y1="114" x2="211.9" y2="124" stroke="#0f172a" stroke-width="1.5"/><line x1="217.2" y1="114" x2="217.2" y2="124" stroke="#0f172a" stroke-width="1.5"/><text x="221.2" y="123" font-size="13" fill="#0f172a">27.0%</text><text x="125" y="155" font-size="13" fill="#0f172a" text-anchor="end">2.0秒差以上</text><rect x="131" y="142" width="73.5" height="18" rx="3" fill="#476685"><title>2.0秒差以上：23.7%</title></rect><line x1="200.4" y1="151" x2="208.8" y2="151" stroke="#0f172a" stroke-width="1.5"/><line x1="200.4" y1="146" x2="200.4" y2="156" stroke="#0f172a" stroke-width="1.5"/><line x1="208.8" y1="146" x2="208.8" y2="156" stroke="#0f172a" stroke-width="1.5"/><text x="212.8" y="155" font-size="13" fill="#0f172a">23.7%</text></svg><figcaption><b>図2</b>4〜6番人気の馬だけで見た、前走の着差と3着以内率（人気が同じでも差が出るか）<span class="col-src">2022年1月5日〜2026年12月6日（2023年8月・2023年9月は手元にデータがありません）・14,580レース（障害・新馬を除く。前走が手元のデータにある馬）</span></figcaption></figure>
+<h2>AI ではこの材料をどう使っているか</h2>
+<p>サイトの AI は、馬ごとに3着以内に入る確率を出すとき、単勝オッズだけの見立てを出発点にして、オッズでは説明しきれない部分を別の材料で補う作りにしています。前走の着差はその材料の一つです。</p>
+<p>上の集計のとおり、人気をそろえると着差による違いは小さくなります。そのため、着差だけで馬を選べるわけではなく、ほかの材料と合わせてわずかな上乗せを探す使い方になっています。検証の成績も公開していますが、それは過去の期間で確かめた結果であり、これからの結果を約束するものではありません。</p>
+<h2>まとめ</h2>
+<p>前走で1着と僅差だった馬は次のレースでも3着以内に入る割合が高く、大きく離された馬は低いという傾向が見られました。4〜6番人気に絞ると開きは小さくなり、前走の勝ち馬などははっきりした差が見えなくなります。</p>
+<p>この集計は2022年1月5日〜2026年12月6日の手元にあるデータだけによるもので、2023年8月と2023年9月は含まれていません。前走が地方や海外のレースの場合なども入っていません。区切りによっては件数が少なく、たまたまのぶれが含まれている可能性もあります。過去の傾向を眺めるための材料としてご覧ください。</p>
+      <div class="col-about"><b>データについて</b><br>集計したのは2022年1月5日〜2026年12月6日の中央競馬（JRA）の14,580レースです（障害・新馬を除く。前走が手元のデータにある馬）。（2023年8月・2023年9月は手元にデータがありません）万馬券は三連複の配当が100円あたり1万円以上のレース。率の横の細い線は95%の幅（たまたまのぶれの大きさの目安）で、幅が重なる差ははっきりした差とは言えません。<br>※本記事は過去のデータの集計で、馬券の購入を勧めるものではありません。</div>
+      <p class="col-related"><a href="../about.html">予測ロジック（AIのしくみ）を見る ›</a><br><a href="../results.html">AIの成績（検証と実績）を見る ›</a><br><a href="../prediction.html">今週の予測を見る ›</a></p>
+      <div style="margin-top:32px;padding-top:20px;border-top:1px solid var(--border);">
         <a href="../column.html" style="color:var(--primary);font-size:.9rem;">&larr; コラム一覧に戻る</a>
       </div>
-    </div>
+    </article>
   </div>
 </main>
 <footer style="background:var(--card-bg);border-top:1px solid var(--border);padding:32px 20px;margin-top:60px;text-align:center;color:var(--muted);font-size:.82rem;">

@@ -3,46 +3,63 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>春クラシック開幕：桜花賞・皐月賞で穴馬が出やすい条件をデータで読む | DarkHorse AI コラム</title>
-  <meta name="description" content="4月に集中するクラシック二冠（桜花賞・皐月賞）のデータを分析。人気馬が崩れやすいパターンと穴馬の共通点を解説します。">
-  <meta property="og:title" content="春クラシック開幕：桜花賞・皐月賞で穴馬が出やすい条件をデータで読む | DarkHorse AI">
+  <title>桜花賞・皐月賞の過去10年 人気馬と三連複の配当を振り返る | DarkHorse AI コラム</title>
+  <meta name="description" content="桜花賞と皐月賞の過去10年の結果から、一番人気の着順、勝ち馬の人気、三連複の配当を年ごとに並べました。回数が少ないため、たまたまの可能性も含めて読み解きます。">
+  <meta property="og:title" content="桜花賞・皐月賞の過去10年 人気馬と三連複の配当を振り返る | DarkHorse AI">
   <meta property="og:type" content="article">
+  <link rel="canonical" href="https://darkhorse-ai-jp.github.io/columns/column-07.html">
   <link rel="stylesheet" href="../css/style.css">
   <style>
-    .article-body { max-width: 720px; }
-    .article-body h2 { font-size: 1.2rem; color: var(--primary); border-bottom: 2px solid var(--accent); padding-bottom: 6px; margin: 32px 0 14px; }
-    .article-body p { margin-bottom: 14px; line-height: 1.8; }
-    .article-body ul, .article-body ol { margin: 10px 0 16px 20px; line-height: 2; }
-    .point-box { background: #f0f4f8; border-left: 4px solid var(--accent); padding: 16px 20px; border-radius: 4px; margin: 20px 0; }
-    .point-box strong { display: block; margin-bottom: 6px; }
-    .data-highlight { background: var(--primary); color: #fff; display: inline-block; padding: 2px 10px; border-radius: 4px; font-size: .9rem; font-weight: bold; }
-  </style>
+.article-body { max-width: 720px; }
+.article-body h2 { font-size: 1.15rem; color: #0f2540; border-bottom: 2px solid #0f2540; padding-bottom: 6px; margin: 32px 0 14px; }
+.article-body p { margin-bottom: 14px; line-height: 1.85; }
+.col-meta { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-bottom: 10px; font-size: .78rem; color: #475569; }
+.col-cat { display: inline-block; background: #0f2540; color: #fff; font-size: .74rem; font-weight: 700; padding: 1px 8px; border-radius: 4px; }
+.col-points { background: #f1f5f9; border-left: 4px solid #0f2540; border-radius: 6px; padding: 12px 16px; margin: 8px 0 24px; }
+.col-points b { display: block; color: #0f2540; margin-bottom: 4px; }
+.col-points ul { margin: 0 0 0 1.2em; line-height: 1.8; }
+.col-fig { margin: 18px -8px 22px; padding: 10px 4px 10px; border: 1px solid #e2e8f0; border-radius: 10px; background: #fff; }
+.col-fig svg { display: block; max-width: 560px; margin: 0 auto; }
+.col-fig figcaption { font-size: .8rem; color: #334155; margin-top: 6px; line-height: 1.6; }
+.col-fig figcaption b { color: #0f2540; margin-right: 4px; }
+.col-src { display: block; color: #64748b; font-size: .74rem; }
+.col-data summary { cursor: pointer; font-size: .8rem; color: #1a3a5c; font-weight: 600; min-height: 44px; display: flex; align-items: center; }
+.col-table-wrap { overflow-x: auto; }
+.col-table { border-collapse: collapse; width: 100%; font-size: .78rem; }
+.col-table th { background: #0f2540; color: #fff; padding: 5px 6px; text-align: left; white-space: nowrap; font-weight: 600; }
+.col-table td { padding: 5px 6px; border-bottom: 1px solid #e2e8f0; }
+.col-table td.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.col-about { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px 14px; font-size: .82rem; color: #334155; line-height: 1.75; margin-top: 28px; }
+.col-about b { color: #0f2540; }
+.col-revised { font-size: .78rem; color: #475569; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 8px 10px; }
+.col-related a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
+</style>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4265350416312017" crossorigin="anonymous"></script>
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "BlogPosting",
-    "headline": "春クラシック開幕：桜花賞・皐月賞で穴馬が出やすい条件をデータで読む",
-    "description": "4月に集中するクラシック二冠（桜花賞・皐月賞）のデータを分析。人気馬が崩れやすいパターンと穴馬の共通点を解説します。",
-    "datePublished": "2026-05-01",
-    "dateModified": "2026-05-01",
-    "url": "https://darkhorse-ai-jp.github.io/columns/column-07.html",
-    "inLanguage": "ja",
-    "author": {
-      "@type": "Organization",
-      "name": "DarkHorse AI"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "DarkHorse AI",
-      "url": "https://darkhorse-ai-jp.github.io/"
-    },
-    "articleSection": "コラム",
-    "mainEntityOfPage": {
-      "@type": "WebPage",
-      "@id": "https://darkhorse-ai-jp.github.io/columns/column-07.html"
-    }
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "桜花賞・皐月賞の過去10年 人気馬と三連複の配当を振り返る",
+  "description": "桜花賞と皐月賞の過去10年の結果から、一番人気の着順、勝ち馬の人気、三連複の配当を年ごとに並べました。回数が少ないため、たまたまの可能性も含めて読み解きます。",
+  "datePublished": "2026-05-01",
+  "dateModified": "2026-12-07",
+  "url": "https://darkhorse-ai-jp.github.io/columns/column-07.html",
+  "inLanguage": "ja",
+  "author": {
+    "@type": "Organization",
+    "name": "DarkHorse AI"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "DarkHorse AI",
+    "url": "https://darkhorse-ai-jp.github.io/"
+  },
+  "articleSection": "重賞データ",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://darkhorse-ai-jp.github.io/columns/column-07.html"
   }
+}
   </script>
 </head>
 <body>
@@ -76,127 +93,49 @@
 </header>
 <main>
   <div class="container">
-    <div class="article-body" style="padding:32px 0;">
-      <p style="font-size:.85rem;color:var(--muted);margin-bottom:8px;"><a href="../column.html">コラム</a> &gt; データ分析</p>
-      <div style="display:inline-block;background:#fde8e8;color:var(--miss);font-size:.8rem;padding:2px 10px;border-radius:10px;margin-bottom:12px;">データ分析</div>
-      <h1 style="font-size:1.6rem;color:var(--primary);margin-bottom:8px;line-height:1.4;">春クラシック開幕：桜花賞・皐月賞で穴馬が出やすい条件をデータで読む</h1>
-      <p style="color:var(--muted);font-size:.85rem;margin-bottom:24px;">2026年5月 | DarkHorse AI編集部</p>
-      <p>
-        4月は競馬カレンダーの中でも最も注目度が高い月のひとつです。牝馬クラシック第一弾の桜花賞（阪神芝1600m）と、牡馬クラシック第一弾の皐月賞（中山芝2000m）が同月に集中します。どちらも3歳馬にとって初めてのG1であり、実力の測りにくさが波乱を生みやすい環境です。
-      </p>
-
-      <h2>3歳春G1の特性：データが少ない馬の宝庫</h2>
-      <p>
-        桜花賞・皐月賞に出走する馬は、キャリアが3〜6戦程度の若い馬が中心です。過去データが少ないため、AIも人間の予想家も「この馬の本当の実力」を測りにくく、オッズが実力を正確に反映しにくいという特性があります。
-      </p>
-      <p>
-        過去10年の桜花賞で、前走がG1または重賞以外（条件戦・OP）から参戦した馬が3着以内に絡んだ割合は約<span class="data-highlight">35%</span>。実績馬だけでは馬券が組めないことを示す数字です。
-      </p>
-
-      <h2>皐月賞：中山の内回りコースが生む波乱</h2>
-      <p>
-        中山の芝2000mは「内回りコース」を使用するため、直線が短くスタミナ勝負になりにくい一方、前に行けるかどうかの枠順・脚質適性が勝敗を大きく左右します。外枠から差しを得意とする馬が人気になるケースで、波乱が起きやすい傾向があります。
-      </p>
-      <p>
-        また皐月賞は距離経験が少ない馬が多く参戦します。前走が1600mや1800mで今回初の2000m挑戦という馬が複数出走するレースでは、1番人気の複勝率が<span class="data-highlight">約55%</span>まで下がるデータがあります。
-      </p>
-
-      <h2>穴馬の共通パターン</h2>
-      <p>
-        過去の桜花賞・皐月賞で穴をあけた馬に共通するのが「前走で大敗しているが内容は悪くない」パターンです。不利を受けたり展開が向かなかったりした前走を、オッズが過度に評価してしまうケースが多くあります。
-      </p>
-      <p>
-        DarkHorse AIでは「前走着順」だけでなく「上がり3ハロンの相対評価」「前走の不利フラグ」を特徴量として組み込み、こうした隠れた実力馬を検出することを目指しています。
-      </p>
-
-      <div class="point-box">
-        <strong>まとめ：春クラシックの波乱条件</strong>
-        <ul style="margin:8px 0 0 0;">
-          <li>条件戦からの参戦馬が3着以内に絡む確率は約35%</li>
-          <li>皐月賞は内回り・短い直線が脚質適性の差を生む</li>
-          <li>前走大敗でも内容が伴う馬が穴になりやすい</li>
-          <li>キャリアが浅く実力が測りにくい3歳馬の特性を利用</li>
-        </ul>
+    <article class="article-body" style="padding:32px 0;">
+      <p style="font-size:.85rem;color:var(--muted);margin-bottom:8px;"><a href="../column.html">コラム</a> &gt; 重賞データ</p>
+      <div class="col-meta"><span class="col-cat">重賞データ</span><span>2026年12月7日 更新（初出 2026年5月）</span><span>図3枚</span></div>
+      <h1 style="font-size:1.5rem;line-height:1.45;margin-bottom:16px;">桜花賞・皐月賞の過去10年 人気馬と三連複の配当を振り返る</h1>
+      <p class="col-revised">この記事は2026年12月に、手元のレースデータの集計とグラフで全面的に書き直しました。前の版は数字の裏付けが不十分でした。</p>
+      <div class="col-points"><b>この記事の要点</b><ul><li>桜花賞で一番人気が三着以内に入ったのは10回中7回、皐月賞では10回中6回でした</li><li>万馬券は桜花賞で10回中3回、皐月賞で10回中4回で、二つのレースにはっきりした差は見えません</li><li>合計20回のうち、勝ち馬が二・三番人気だったのは10回、一番人気だったのは5回でした</li></ul></div>
+<h2>春のクラシック初戦を並べて見る</h2>
+<p>桜花賞と皐月賞は、どちらも三歳馬のクラシックの初戦にあたるレースです。この記事では、二つのレースの過去10年の結果を、一番人気の着順、勝ち馬の人気、三連複の配当の三つの面から並べてみます。</p>
+<p>ひとつの重賞は年に一度しか行われないため、集計できたのは桜花賞が10回、皐月賞が10回です。この回数では割合を出しても大きくぶれるので、本文では「何回中何回」という回数のまま書きます。どの数字も、たまたまそうなった可能性が大きいことを前提に読んでください。</p>
+<h2>桜花賞：一番人気は堅実、それでも万馬券は出ている</h2>
+<p>桜花賞で一番人気の馬が三着以内に入ったのは、10回中7回でした。リバティアイランドやスターアニスのように、一番人気がそのまま勝った年もあります。反対に、一番人気が10着に負けた年は、7番人気のスターズオンアースが勝ち、三連複は11,740円でした。</p>
+<p>万馬券になったのは10回中3回です。目を引くのは、一番人気のスターアニスが勝った年にも三連複が27,590円になっている点です。勝ち馬が人気どおりでも、二着・三着に人気の薄い馬が入れば配当は大きくなります。一方でアーモンドアイが勝った年の三連複は830円にとどまり、年によって配当の幅はかなり広いことが図から分かります。</p>
+<figure class="col-fig" id="fig1"><svg class="col-chart" data-kind="hbar" viewBox="0 0 360 350" width="100%" role="img" aria-label="2026年 27,590円、2025年 2,200円、2024年 3,260円、2023年 4,750円、2022年 11,740円、2021年 2,660円、2020年 12,590円、2019年 5,990円、2018年 830円、2017年 5,020円" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif"><line x1="79.0" y1="8" x2="79.0" y2="328" stroke="#e2e8f0"/><text x="79.0" y="344" font-size="12" fill="#475569" text-anchor="middle">0</text><line x1="120.4" y1="8" x2="120.4" y2="328" stroke="#e2e8f0"/><text x="120.4" y="344" font-size="12" fill="#475569" text-anchor="middle">1万</text><line x1="161.8" y1="8" x2="161.8" y2="328" stroke="#e2e8f0"/><text x="161.8" y="344" font-size="12" fill="#475569" text-anchor="middle">2万</text><line x1="203.2" y1="8" x2="203.2" y2="328" stroke="#e2e8f0"/><text x="203.2" y="344" font-size="12" fill="#475569" text-anchor="middle">3万</text><line x1="244.6" y1="8" x2="244.6" y2="328" stroke="#e2e8f0"/><text x="244.6" y="344" font-size="12" fill="#475569" text-anchor="middle">4万</text><line x1="286.0" y1="8" x2="286.0" y2="328" stroke="#e2e8f0"/><text x="286.0" y="344" font-size="12" fill="#475569" text-anchor="middle">5万</text><text x="73" y="27" font-size="13" fill="#0f172a" text-anchor="end">2026年</text><rect x="79" y="14" width="114.2" height="18" rx="3" fill="#0f2540"><title>2026年：27,590円</title></rect><text x="197.2" y="27" font-size="13" fill="#0f172a" font-weight="bold">27,590円</text><text x="73" y="59" font-size="13" fill="#0f172a" text-anchor="end">2025年</text><rect x="79" y="46" width="9.1" height="18" rx="3" fill="#476685"><title>2025年：2,200円</title></rect><text x="92.1" y="59" font-size="13" fill="#0f172a">2,200円</text><text x="73" y="91" font-size="13" fill="#0f172a" text-anchor="end">2024年</text><rect x="79" y="78" width="13.5" height="18" rx="3" fill="#476685"><title>2024年：3,260円</title></rect><text x="96.5" y="91" font-size="13" fill="#0f172a">3,260円</text><text x="73" y="123" font-size="13" fill="#0f172a" text-anchor="end">2023年</text><rect x="79" y="110" width="19.7" height="18" rx="3" fill="#476685"><title>2023年：4,750円</title></rect><text x="102.7" y="123" font-size="13" fill="#0f172a">4,750円</text><text x="73" y="155" font-size="13" fill="#0f172a" text-anchor="end">2022年</text><rect x="79" y="142" width="48.6" height="18" rx="3" fill="#0f2540"><title>2022年：11,740円</title></rect><text x="131.6" y="155" font-size="13" fill="#0f172a" font-weight="bold">11,740円</text><text x="73" y="187" font-size="13" fill="#0f172a" text-anchor="end">2021年</text><rect x="79" y="174" width="11.0" height="18" rx="3" fill="#476685"><title>2021年：2,660円</title></rect><text x="94.0" y="187" font-size="13" fill="#0f172a">2,660円</text><text x="73" y="219" font-size="13" fill="#0f172a" text-anchor="end">2020年</text><rect x="79" y="206" width="52.1" height="18" rx="3" fill="#0f2540"><title>2020年：12,590円</title></rect><text x="135.1" y="219" font-size="13" fill="#0f172a" font-weight="bold">12,590円</text><text x="73" y="251" font-size="13" fill="#0f172a" text-anchor="end">2019年</text><rect x="79" y="238" width="24.8" height="18" rx="3" fill="#476685"><title>2019年：5,990円</title></rect><text x="107.8" y="251" font-size="13" fill="#0f172a">5,990円</text><text x="73" y="283" font-size="13" fill="#0f172a" text-anchor="end">2018年</text><rect x="79" y="270" width="3.4" height="18" rx="3" fill="#476685"><title>2018年：830円</title></rect><text x="86.4" y="283" font-size="13" fill="#0f172a">830円</text><text x="73" y="315" font-size="13" fill="#0f172a" text-anchor="end">2017年</text><rect x="79" y="302" width="20.8" height="18" rx="3" fill="#476685"><title>2017年：5,020円</title></rect><text x="103.8" y="315" font-size="13" fill="#0f172a">5,020円</text></svg><figcaption><b>図1</b>桜花賞の三連複の配当（年ごと・新しい順。濃い棒＝万馬券＝1万円以上）<span class="col-src">2017〜2026年・20回（桜花賞・皐月賞）</span></figcaption><details class="col-data"><summary>図1の数字を表で見る</summary><div class="col-table-wrap"><table class="col-table"><thead><tr><th>年</th><th>競馬場</th><th>1着（人気）</th><th>1番人気の着順</th><th>三連複</th></tr></thead><tbody><tr><td>2026</td><td>阪神</td><td>スターアニス（1番人気）</td><td>1着</td><td class="n">27,590円</td></tr><tr><td>2025</td><td>阪神</td><td>エンブロイダリー（3番人気）</td><td>5着</td><td class="n">2,200円</td></tr><tr><td>2024</td><td>阪神</td><td>ステレンボッシュ（2番人気）</td><td>2着</td><td class="n">3,260円</td></tr><tr><td>2023</td><td>阪神</td><td>リバティアイランド（1番人気）</td><td>1着</td><td class="n">4,750円</td></tr><tr><td>2022</td><td>阪神</td><td>スターズオンアース（7番人気）</td><td>10着</td><td class="n">11,740円</td></tr><tr><td>2021</td><td>阪神</td><td>ソダシ（2番人気）</td><td>2着</td><td class="n">2,660円</td></tr><tr><td>2020</td><td>阪神</td><td>デアリングタクト（2番人気）</td><td>2着</td><td class="n">12,590円</td></tr><tr><td>2019</td><td>阪神</td><td>グランアレグリア（2番人気）</td><td>4着</td><td class="n">5,990円</td></tr><tr><td>2018</td><td>阪神</td><td>アーモンドアイ（2番人気）</td><td>2着</td><td class="n">830円</td></tr><tr><td>2017</td><td>阪神</td><td>レーヌミノル（8番人気）</td><td>3着</td><td class="n">5,020円</td></tr></tbody></table></div></details></figure>
+<h2>皐月賞：人気薄の勝利と大きな配当の年も</h2>
+<p>皐月賞で一番人気が三着以内に入ったのは10回中6回でした。サートゥルナーリアやコントレイルのように一番人気が勝った年がある一方、一番人気が15着に沈んだ年もあり、その年の三連複は20,000円でした。</p>
+<p>配当がとくに大きかったのは、9番人気のアルアインが勝った年で、三連複は176,030円でした。7番人気のエポカドーロが勝った年も三連複は53,410円です。万馬券は10回中4回で、桜花賞の3回と並べても、この回数では二つのレースのあいだにはっきりした差は見えません。</p>
+<figure class="col-fig" id="fig2"><svg class="col-chart" data-kind="hbar" viewBox="0 0 360 350" width="100%" role="img" aria-label="2026年 10,420円、2025年 2,730円、2024年 5,940円、2023年 3,770円、2022年 4,190円、2021年 20,000円、2020年 9,150円、2019年 1,480円、2018年 53,410円、2017年 176,030円" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif"><line x1="79.0" y1="8" x2="79.0" y2="328" stroke="#e2e8f0"/><text x="79.0" y="344" font-size="12" fill="#475569" text-anchor="middle">0</text><line x1="130.8" y1="8" x2="130.8" y2="328" stroke="#e2e8f0"/><text x="130.8" y="344" font-size="12" fill="#475569" text-anchor="middle">5万</text><line x1="182.5" y1="8" x2="182.5" y2="328" stroke="#e2e8f0"/><text x="182.5" y="344" font-size="12" fill="#475569" text-anchor="middle">10万</text><line x1="234.2" y1="8" x2="234.2" y2="328" stroke="#e2e8f0"/><text x="234.2" y="344" font-size="12" fill="#475569" text-anchor="middle">15万</text><line x1="286.0" y1="8" x2="286.0" y2="328" stroke="#e2e8f0"/><text x="286.0" y="344" font-size="12" fill="#475569" text-anchor="middle">20万</text><text x="73" y="27" font-size="13" fill="#0f172a" text-anchor="end">2026年</text><rect x="79" y="14" width="10.8" height="18" rx="3" fill="#0f2540"><title>2026年：10,420円</title></rect><text x="93.8" y="27" font-size="13" fill="#0f172a" font-weight="bold">10,420円</text><text x="73" y="59" font-size="13" fill="#0f172a" text-anchor="end">2025年</text><rect x="79" y="46" width="2.8" height="18" rx="3" fill="#476685"><title>2025年：2,730円</title></rect><text x="85.8" y="59" font-size="13" fill="#0f172a">2,730円</text><text x="73" y="91" font-size="13" fill="#0f172a" text-anchor="end">2024年</text><rect x="79" y="78" width="6.1" height="18" rx="3" fill="#476685"><title>2024年：5,940円</title></rect><text x="89.1" y="91" font-size="13" fill="#0f172a">5,940円</text><text x="73" y="123" font-size="13" fill="#0f172a" text-anchor="end">2023年</text><rect x="79" y="110" width="3.9" height="18" rx="3" fill="#476685"><title>2023年：3,770円</title></rect><text x="86.9" y="123" font-size="13" fill="#0f172a">3,770円</text><text x="73" y="155" font-size="13" fill="#0f172a" text-anchor="end">2022年</text><rect x="79" y="142" width="4.3" height="18" rx="3" fill="#476685"><title>2022年：4,190円</title></rect><text x="87.3" y="155" font-size="13" fill="#0f172a">4,190円</text><text x="73" y="187" font-size="13" fill="#0f172a" text-anchor="end">2021年</text><rect x="79" y="174" width="20.7" height="18" rx="3" fill="#0f2540"><title>2021年：20,000円</title></rect><text x="103.7" y="187" font-size="13" fill="#0f172a" font-weight="bold">20,000円</text><text x="73" y="219" font-size="13" fill="#0f172a" text-anchor="end">2020年</text><rect x="79" y="206" width="9.5" height="18" rx="3" fill="#476685"><title>2020年：9,150円</title></rect><text x="92.5" y="219" font-size="13" fill="#0f172a">9,150円</text><text x="73" y="251" font-size="13" fill="#0f172a" text-anchor="end">2019年</text><rect x="79" y="238" width="2.0" height="18" rx="3" fill="#476685"><title>2019年：1,480円</title></rect><text x="85.0" y="251" font-size="13" fill="#0f172a">1,480円</text><text x="73" y="283" font-size="13" fill="#0f172a" text-anchor="end">2018年</text><rect x="79" y="270" width="55.3" height="18" rx="3" fill="#0f2540"><title>2018年：53,410円</title></rect><text x="138.3" y="283" font-size="13" fill="#0f172a" font-weight="bold">53,410円</text><text x="73" y="315" font-size="13" fill="#0f172a" text-anchor="end">2017年</text><rect x="79" y="302" width="182.2" height="18" rx="3" fill="#0f2540"><title>2017年：176,030円</title></rect><text x="265.2" y="315" font-size="13" fill="#0f172a" font-weight="bold">176,030円</text></svg><figcaption><b>図2</b>皐月賞の三連複の配当（年ごと・新しい順。濃い棒＝万馬券＝1万円以上）<span class="col-src">2017〜2026年・20回（桜花賞・皐月賞）</span></figcaption><details class="col-data"><summary>図2の数字を表で見る</summary><div class="col-table-wrap"><table class="col-table"><thead><tr><th>年</th><th>競馬場</th><th>1着（人気）</th><th>1番人気の着順</th><th>三連複</th></tr></thead><tbody><tr><td>2026</td><td>中山</td><td>ロブチェン（1番人気）</td><td>1着</td><td class="n">10,420円</td></tr><tr><td>2025</td><td>中山</td><td>ミュージアムマイル（3番人気）</td><td>2着</td><td class="n">2,730円</td></tr><tr><td>2024</td><td>中山</td><td>ジャスティンミラノ（2番人気）</td><td>6着</td><td class="n">5,940円</td></tr><tr><td>2023</td><td>中山</td><td>ソールオリエンス（2番人気）</td><td>3着</td><td class="n">3,770円</td></tr><tr><td>2022</td><td>中山</td><td>ジオグリフ（5番人気）</td><td>3着</td><td class="n">4,190円</td></tr><tr><td>2021</td><td>中山</td><td>エフフォーリア（2番人気）</td><td>15着</td><td class="n">20,000円</td></tr><tr><td>2020</td><td>中山</td><td>コントレイル（1番人気）</td><td>1着</td><td class="n">9,150円</td></tr><tr><td>2019</td><td>中山</td><td>サートゥルナーリア（1番人気）</td><td>1着</td><td class="n">1,480円</td></tr><tr><td>2018</td><td>中山</td><td>エポカドーロ（7番人気）</td><td>7着</td><td class="n">53,410円</td></tr><tr><td>2017</td><td>中山</td><td>アルアイン（9番人気）</td><td>7着</td><td class="n">176,030円</td></tr></tbody></table></div></details></figure>
+<h2>勝ち馬はどの人気から出たか</h2>
+<p>二つのレースを合わせた20回で、勝ち馬の人気を分けてみました。一番人気が勝ったのは5回、二・三番人気が勝ったのは10回、四・五番人気は1回、六番人気以下は4回でした。</p>
+<p>二・三番人気の勝利がいちばん多く見えますが、まとめた人気の幅が一番人気より広いことにも気をつけてください。また、六番人気以下の勝利も4回あり、人気の薄い馬が勝つ年もまれではなかったと言えます。こうした偏りは、出走馬の顔ぶれやその年の馬場など、さまざまな事情が重なった結果かもしれません。</p>
+<figure class="col-fig" id="fig3"><svg class="col-chart" data-kind="hbar" viewBox="0 0 360 158" width="100%" role="img" aria-label="1番人気 5回、2〜3番人気 10回、4〜5番人気 1回、6番人気以下 4回" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif"><line x1="92.0" y1="8" x2="92.0" y2="136" stroke="#e2e8f0"/><text x="92.0" y="152" font-size="12" fill="#475569" text-anchor="middle">0</text><line x1="130.8" y1="8" x2="130.8" y2="136" stroke="#e2e8f0"/><text x="130.8" y="152" font-size="12" fill="#475569" text-anchor="middle">2</text><line x1="169.6" y1="8" x2="169.6" y2="136" stroke="#e2e8f0"/><text x="169.6" y="152" font-size="12" fill="#475569" text-anchor="middle">4</text><line x1="208.4" y1="8" x2="208.4" y2="136" stroke="#e2e8f0"/><text x="208.4" y="152" font-size="12" fill="#475569" text-anchor="middle">6</text><line x1="247.2" y1="8" x2="247.2" y2="136" stroke="#e2e8f0"/><text x="247.2" y="152" font-size="12" fill="#475569" text-anchor="middle">8</text><line x1="286.0" y1="8" x2="286.0" y2="136" stroke="#e2e8f0"/><text x="286.0" y="152" font-size="12" fill="#475569" text-anchor="middle">10</text><text x="86" y="27" font-size="13" fill="#0f172a" text-anchor="end">1番人気</text><rect x="92" y="14" width="97.0" height="18" rx="3" fill="#476685"><title>1番人気：5回</title></rect><text x="193.0" y="27" font-size="13" fill="#0f172a">5回</text><text x="86" y="59" font-size="13" fill="#0f172a" text-anchor="end">2〜3番人気</text><rect x="92" y="46" width="194.0" height="18" rx="3" fill="#476685"><title>2〜3番人気：10回</title></rect><text x="290.0" y="59" font-size="13" fill="#0f172a">10回</text><text x="86" y="91" font-size="13" fill="#0f172a" text-anchor="end">4〜5番人気</text><rect x="92" y="78" width="19.4" height="18" rx="3" fill="#476685"><title>4〜5番人気：1回</title></rect><text x="115.4" y="91" font-size="13" fill="#0f172a">1回</text><text x="86" y="123" font-size="13" fill="#0f172a" text-anchor="end">6番人気以下</text><rect x="92" y="110" width="77.6" height="18" rx="3" fill="#476685"><title>6番人気以下：4回</title></rect><text x="173.6" y="123" font-size="13" fill="#0f172a">4回</text></svg><figcaption><b>図3</b>勝ち馬の人気（桜花賞・皐月賞・合計20回）<span class="col-src">2017〜2026年・20回（桜花賞・皐月賞）</span></figcaption></figure>
+<h2>まとめ</h2>
+<p>過去10年の桜花賞と皐月賞では、一番人気が三着以内に入った回数はそれぞれ7回と6回で、万馬券はそれぞれ3回と4回でした。一番人気が勝った年でも万馬券になることがあり、勝ち馬の人気だけでは配当の大きさは決まらないことがうかがえます。</p>
+<p>ただし、これは各レース10回ほどの過去の結果を並べたものです。一度の波乱があるだけで印象は大きく変わり、ここで見えた違いもたまたまの可能性が十分にあります。次の桜花賞や皐月賞の結果を約束するものではないので、レースを楽しむときの見方のひとつとして参考にしてください。</p>
+      <div class="col-about"><b>データについて</b><br>桜花賞・皐月賞の2017〜2026年の結果（合計20回）です。重賞カレンダーと同じデータです。1つの重賞は年1回なので、10回ほどの結果から「傾向」と言える差は小さく、次の結果を約束するものではありません。<br>※本記事は過去のデータの集計で、馬券の購入を勧めるものではありません。</div>
+      <p class="col-related"><a href="../calendar.html">重賞カレンダーで過去10年の全成績を見る ›</a><br><a href="../prediction.html">今週の予測を見る ›</a></p>
+      <div style="margin-top:32px;padding-top:20px;border-top:1px solid var(--border);">
+        <a href="../column.html" style="color:var(--primary);font-size:.9rem;">&larr; コラム一覧に戻る</a>
       </div>
-
-      <p style="font-size:.85rem;color:var(--muted);margin-top:32px;padding-top:16px;border-top:1px solid var(--border);">
-        ※本記事はDarkHorse AIのデータ分析に基づく参考情報です。馬券の購入は自己責任でお願いします。
-        詳細は<a href="../disclaimer.html">免責事項</a>をご確認ください。
-      </p>
-
-      <!-- AdSense広告：記事本文下（審査通過後にコメント解除） -->
-      <!-- ================================================
-      <div class="ad-unit ad-col-inline" data-label="スポンサー">
-        <ins class="adsbygoogle"
-             style="display:block"
-             data-ad-client="ca-pub-4265350416312017"
-             data-ad-slot="XXXXXXXXXX"
-             data-ad-format="auto"
-             data-full-width-responsive="true"></ins>
-        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-      </div>
-      ================================================ -->
-
-      <div class="share-buttons">
-        <span class="share-label">この記事をシェア：</span>
-        <a class="share-btn share-btn-x" href="https://x.com/intent/tweet?text=春クラシック開幕：桜花賞・皐月賞で穴馬が出やすい条件をデータで読む%20%7C%20DarkHorse%20AI&url=https://mspj0123.github.io/darkhorse-site/column-07.html" target="_blank" rel="noopener">𝕏 でシェア</a>
-        <a class="share-btn share-btn-line" href="https://social-plugins.line.me/lineit/share?url=https://mspj0123.github.io/darkhorse-site/column-07.html" target="_blank" rel="noopener">LINE でシェア</a>
-        <button class="share-btn share-btn-copy" onclick="navigator.clipboard.writeText(location.href).then(()=>{this.textContent='コピーしました！';setTimeout(()=>{this.textContent='URLをコピー'},2000)})">URLをコピー</button>
-      </div>
-
-      <div class="related-articles">
-        <div class="rel-title">関連記事</div>
-        <ul>
-          <li><span class="rel-tag">データ分析</span><a href="column-01.html">万馬券が出やすいレースの5つの条件</a></li>
-          <li><span class="rel-tag">データ分析</span><a href="column-04.html">1番人気が飛ぶのはどんなとき？データで見る「波乱の法則」</a></li>
-          <li><span class="rel-tag">データ分析</span><a href="column-06.html">高松宮記念で考える：スプリント戦の波乱パターンをデータで分析</a></li>
-        </ul>
-      </div>
-
-    </div>
+    </article>
   </div>
 </main>
-<footer>
-  <div class="footer-links">
-    <a href="../disclaimer.html">免責事項</a>
-    <a href="../privacy.html">プライバシーポリシー</a>
-    <a href="../contact.html">お問い合わせ</a>
+<footer style="background:var(--card-bg);border-top:1px solid var(--border);padding:32px 20px;margin-top:60px;text-align:center;color:var(--muted);font-size:.82rem;">
+  <div class="container">
+    <p style="margin-bottom:8px;"><a href="../index.html" style="color:var(--primary);font-weight:bold;">DarkHorse AI</a></p>
+    <p style="margin-bottom:12px;">AIが分析する競馬万馬券予測サイト</p>
+    <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-bottom:12px;">
+      <a href="../disclaimer.html" style="color:var(--muted);">免責事項</a>
+      <a href="../privacy.html" style="color:var(--muted);">プライバシーポリシー</a>
+      <a href="../contact.html" style="color:var(--muted);">お問い合わせ</a>
+    </div>
+    <p>&copy; 2026 DarkHorse AI. All rights reserved.</p>
   </div>
-  <p>&copy; 2026 DarkHorse AI. All rights reserved.</p>
 </footer>
-<button id="back-to-top" aria-label="ページトップへ">&#8679;</button>
-<script>
-  (function() {
-    const page = location.pathname.split('/').pop() || 'index.html';
-    document.querySelectorAll('nav a, .mobile-nav a').forEach(a => {
-      if (a.getAttribute('href') === page) a.setAttribute('aria-current', 'page');
-    });
-  })();
-  (function() {
-    const btn = document.getElementById('hamburger-btn');
-    const nav = document.getElementById('mobile-nav');
-    if (!btn || !nav) return;
-    const origClick = btn.onclick;
-    btn.onclick = function(e) {
-      if (origClick) origClick.call(this, e);
-      document.body.classList.toggle('menu-open', nav.classList.contains('open'));
-    };
-    nav.querySelectorAll('a').forEach(a => {
-      a.addEventListener('click', () => {
-        nav.classList.remove('open');
-        btn.setAttribute('aria-expanded', 'false');
-        document.body.classList.remove('menu-open');
-      });
-    });
-  })();
-  (function() {
-    const btn = document.getElementById('back-to-top');
-    if (!btn) return;
-    window.addEventListener('scroll', () => {
-      btn.classList.toggle('visible', window.scrollY > 300);
-    }, { passive: true });
-    btn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
-  })();
-</script>
 </body>
 </html>

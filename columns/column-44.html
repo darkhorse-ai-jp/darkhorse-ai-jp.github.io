@@ -3,44 +3,63 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>夏競馬はなぜ荒れる？函館・福島・小倉を検証 | DarkHorse AI コラム</title>
-  <meta name="description" content="「夏のローカルは荒れる」は本当か。函館・福島・小倉で万馬券が出やすいと言われる理由を整理し、DarkHorse AIの実測値をもとに、データで確かめる手順と数字の読み方を解説します。">
-  <meta property="og:title" content="夏競馬はなぜ荒れる？函館・福島・小倉を検証 | DarkHorse AI">
+  <title>競馬場で万馬券率は違う？ローカル開催と主場、頭数の違いも合わせて見る | DarkHorse AI コラム</title>
+  <meta name="description" content="中央競馬のレースを競馬場ごとに集計し、三連複の万馬券率を比べました。ローカル開催と主場の違い、出走頭数との関係、誤差の範囲の見方を図で解説します。">
+  <meta property="og:title" content="競馬場で万馬券率は違う？ローカル開催と主場、頭数の違いも合わせて見る | DarkHorse AI">
   <meta property="og:type" content="article">
+  <link rel="canonical" href="https://darkhorse-ai-jp.github.io/columns/column-44.html">
   <link rel="stylesheet" href="../css/style.css">
   <style>
-    .article-body { max-width: 720px; }
-    .article-body h2 { font-size: 1.2rem; color: var(--primary); border-bottom: 2px solid var(--accent); padding-bottom: 6px; margin: 32px 0 14px; }
-    .article-body p { margin-bottom: 14px; line-height: 1.8; }
-    .article-body ul, .article-body ol { margin: 10px 0 16px 20px; line-height: 2; }
-    .point-box { background: #f0f4f8; border-left: 4px solid var(--accent); padding: 16px 20px; border-radius: 4px; margin: 20px 0; }
-  </style>
+.article-body { max-width: 720px; }
+.article-body h2 { font-size: 1.15rem; color: #0f2540; border-bottom: 2px solid #0f2540; padding-bottom: 6px; margin: 32px 0 14px; }
+.article-body p { margin-bottom: 14px; line-height: 1.85; }
+.col-meta { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-bottom: 10px; font-size: .78rem; color: #475569; }
+.col-cat { display: inline-block; background: #0f2540; color: #fff; font-size: .74rem; font-weight: 700; padding: 1px 8px; border-radius: 4px; }
+.col-points { background: #f1f5f9; border-left: 4px solid #0f2540; border-radius: 6px; padding: 12px 16px; margin: 8px 0 24px; }
+.col-points b { display: block; color: #0f2540; margin-bottom: 4px; }
+.col-points ul { margin: 0 0 0 1.2em; line-height: 1.8; }
+.col-fig { margin: 18px -8px 22px; padding: 10px 4px 10px; border: 1px solid #e2e8f0; border-radius: 10px; background: #fff; }
+.col-fig svg { display: block; max-width: 560px; margin: 0 auto; }
+.col-fig figcaption { font-size: .8rem; color: #334155; margin-top: 6px; line-height: 1.6; }
+.col-fig figcaption b { color: #0f2540; margin-right: 4px; }
+.col-src { display: block; color: #64748b; font-size: .74rem; }
+.col-data summary { cursor: pointer; font-size: .8rem; color: #1a3a5c; font-weight: 600; min-height: 44px; display: flex; align-items: center; }
+.col-table-wrap { overflow-x: auto; }
+.col-table { border-collapse: collapse; width: 100%; font-size: .78rem; }
+.col-table th { background: #0f2540; color: #fff; padding: 5px 6px; text-align: left; white-space: nowrap; font-weight: 600; }
+.col-table td { padding: 5px 6px; border-bottom: 1px solid #e2e8f0; }
+.col-table td.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.col-about { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px 14px; font-size: .82rem; color: #334155; line-height: 1.75; margin-top: 28px; }
+.col-about b { color: #0f2540; }
+.col-revised { font-size: .78rem; color: #475569; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 8px 10px; }
+.col-related a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
+</style>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4265350416312017" crossorigin="anonymous"></script>
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "BlogPosting",
-    "headline": "夏競馬はなぜ荒れる？函館・福島・小倉を検証",
-    "description": "「夏のローカルは荒れる」は本当か。函館・福島・小倉で万馬券が出やすいと言われる理由を整理し、DarkHorse AIの実測値をもとに、データで確かめる手順と数字の読み方を解説します。",
-    "datePublished": "2026-10-01",
-    "dateModified": "2026-10-01",
-    "url": "https://darkhorse-ai-jp.github.io/columns/column-44.html",
-    "inLanguage": "ja",
-    "author": {
-      "@type": "Organization",
-      "name": "DarkHorse AI"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "DarkHorse AI",
-      "url": "https://darkhorse-ai-jp.github.io/"
-    },
-    "articleSection": "データ分析",
-    "mainEntityOfPage": {
-      "@type": "WebPage",
-      "@id": "https://darkhorse-ai-jp.github.io/columns/column-44.html"
-    }
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "競馬場で万馬券率は違う？ローカル開催と主場、頭数の違いも合わせて見る",
+  "description": "中央競馬のレースを競馬場ごとに集計し、三連複の万馬券率を比べました。ローカル開催と主場の違い、出走頭数との関係、誤差の範囲の見方を図で解説します。",
+  "datePublished": "2026-10-01",
+  "dateModified": "2026-12-07",
+  "url": "https://darkhorse-ai-jp.github.io/columns/column-44.html",
+  "inLanguage": "ja",
+  "author": {
+    "@type": "Organization",
+    "name": "DarkHorse AI"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "DarkHorse AI",
+    "url": "https://darkhorse-ai-jp.github.io/"
+  },
+  "articleSection": "データ分析",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://darkhorse-ai-jp.github.io/columns/column-44.html"
   }
+}
   </script>
 </head>
 <body>
@@ -74,34 +93,38 @@
 </header>
 <main>
   <div class="container">
-    <div class="article-body" style="padding:32px 0;">
+    <article class="article-body" style="padding:32px 0;">
       <p style="font-size:.85rem;color:var(--muted);margin-bottom:8px;"><a href="../column.html">コラム</a> &gt; データ分析</p>
-      <div style="display:flex;gap:8px;align-items:center;margin-bottom:12px;">
-        <span style="display:inline-block;background:#fde8e8;color:var(--miss);font-size:.75rem;padding:2px 8px;border-radius:10px;">データ分析</span>
-        <span style="font-size:.78rem;color:var(--muted);">2026年10月</span>
-      </div>
-      <h1 style="font-size:1.55rem;line-height:1.4;margin-bottom:24px;">夏競馬はなぜ荒れる？函館・福島・小倉を検証</h1>
-      <div class="correction-notice" style="background:#fff7ed;border-left:4px solid #ea580c;padding:12px 16px;border-radius:4px;margin-bottom:20px;font-size:.85rem;line-height:1.8;"><strong>訂正（2026年12月3日）</strong><br>この記事に書いた回収率・的中率は、バックテストの計算の誤り（買っていない組み合わせも的中に数えていた、払戻を1点の金額に合わせていなかった）で実際より高く出ていました。計算し直すと回収率は100%を下回ります（赤字）。正しい値は<a href="../results.html">AIの成績</a>をご覧ください。</div>
-
-<h2>「夏は荒れる」は本当か</h2><p>「夏競馬は荒れる」というのは、競馬ファンの間で昔から言われてきたことです。函館・福島・小倉のローカル開催では、人気薄の馬が馬券に絡んで三連複が万馬券になる場面を見た方も多いでしょう。ただ、人の記憶には驚いた結果ほど残りやすく、平凡な決着はすぐに忘れられます。「荒れた気がする」と「実際に荒れている」は別の話です。</p><p>比べるための基準として、全体の数字を確認しておきます。DarkHorse AIが分析対象にしている14,081レースでは、波乱の発生率は31.9%でした。だいたい3レースに1回です。「夏のローカルは荒れる」と言うためには、この全体平均よりはっきり高いことを示す必要があります。</p><h2>荒れる理由として考えられる仮説</h2><p>夏のローカルで波乱が起きやすいと言われる理由は、主に次のようなものです。</p><p><strong>1. コースの形</strong>：小回りで直線が短いコースでは、位置取りや展開の紛れが結果に響きやすく、能力どおりに決まらない場面が増えると言われます。</p><p><strong>2. 芝の違い</strong>：函館は洋芝で時計がかかりやすく、中央の主要場とは求められる適性が違います。他場での実績が当てになりにくい可能性があります。</p><p><strong>3. メンバーの顔ぶれ</strong>：一線級の馬は夏に休むことが多く、条件戦が中心になります。実力が近い馬どうしの争いになり、3歳馬と古馬が初めてぶつかる時期でもあるため、力関係が読みにくくなります。</p><p><strong>4. 馬場と暑さ</strong>：開催が進むと内側の芝が傷み、有利な進路が変わります。暑さによる体調の変化も予想を難しくします。</p><h2>数字で確かめるための手順</h2><p>ここで正直にお伝えすると、DarkHorse AIが現時点で公開している実測値は全体の集計で、<strong>競馬場別・季節別の内訳はまだ出していません</strong>。そのため、この記事では「夏のローカルは何％荒れる」とは書きません。かわりに、確かめるための手順を示します。</p><p>まず、競馬場と月の組み合わせごとに波乱の発生率を集計し、全体の31.9%と比べます。次に、<strong>頭数やクラスを揃えて比べること</strong>が大切です。出走頭数が多いほど組み合わせが増えて荒れやすくなるため、頭数の違いを無視すると「競馬場のせい」と「頭数のせい」を見分けられません。さらに、学習データ（2022年01月〜2025年10月）で見つけた傾向が、検証データ（2025年10月〜2026年10月）でも続いているかを確認します。片方の期間だけで見つかった傾向は、たまたまの偏りかもしれません。</p><h2>モデルの成績と、その読み方</h2><p>参考までに、DarkHorse AIの現在の成績です。モデルのAUCは0.713。波乱確率が0.3以上のレースに絞って参加したバックテストでは、参加レース数は1,627、的中率は10.6%、回収率は106.5%、最大ドローダウンは7.2%でした。</p><p>回収率は100%を超えていますが、これは過去のデータで試した結果で、これから先も同じ成績になる保証はありません。また、条件を最適化した場合の回収率は163.2%になりますが、これは結果を見てから条件を絞り込んだ数字なので、たまたま過去に合っていただけ（過学習）の可能性があります。この数字をそのまま期待するのは危険です。</p><p>「夏だから」という印象だけで人気薄を買うのもおすすめできません。人気薄の馬券はもともと割に合わない値段になりやすい（フェイバリット・ロングショット・バイアス）と知られており、根拠のない穴狙いは不利になりがちです。</p><div class='point-box'><strong>ポイント</strong><br>・全体の波乱発生率は31.9%。「夏は荒れる」と言うには、これより高いことを示す必要がある<br>・荒れる理由の仮説は、コースの形・洋芝・メンバーの顔ぶれ・馬場と暑さ<br>・競馬場別の内訳はまだ未公開。比べるときは頭数・クラスを揃え、検証期間でも確かめる<br>・バックテストの回収率106.5%は将来を保証しない。最適化条件の163.2%は過学習に注意</div>
-
-      <!-- AdSense広告：記事本文下（審査通過後にコメント解除） -->
-      <!-- ================================================
-      <div class="ad-unit ad-col-inline" data-label="スポンサー">
-        <ins class="adsbygoogle"
-             style="display:block"
-             data-ad-client="ca-pub-4265350416312017"
-             data-ad-slot="XXXXXXXXXX"
-             data-ad-format="auto"
-             data-full-width-responsive="true"></ins>
-        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-      </div>
-      ================================================ -->
-
-      <div style="margin-top:40px;padding-top:24px;border-top:1px solid var(--border);">
+      <div class="col-meta"><span class="col-cat">データ分析</span><span>2026年12月7日 更新（初出 2026年10月）</span><span>図2枚</span></div>
+      <h1 style="font-size:1.5rem;line-height:1.45;margin-bottom:16px;">競馬場で万馬券率は違う？ローカル開催と主場、頭数の違いも合わせて見る</h1>
+      <p class="col-revised">この記事は2026年12月に、手元のレースデータの集計とグラフで全面的に書き直しました。前の版は数字の裏付けが不十分でした。</p>
+      <div class="col-points"><b>この記事の要点</b><ul><li>ローカル開催の競馬場（札幌・函館・福島・新潟・中京・小倉）の万馬券率は34.7%、主場（東京・中山・京都・阪神）は29.6%で、どちらも全体の31.8%からはっきり離れていました。</li><li>競馬場ごとに見ると、福島の39.1%と小倉の37.9%が全体よりはっきり高く、東京の27.7%ははっきり低くなりました。ほかの競馬場は、はっきりした差は見えません。</li><li>万馬券率は出走頭数が多いほど高くなりやすく、競馬場の差には頭数の違いも混ざっています。競馬場だけが原因とは言えません。</li></ul></div>
+<h2>どんなデータを見たのか</h2>
+<p>今回は、2022年1月5日〜2026年12月6日の中央競馬（JRA）の14,580レースを競馬場ごとに分けて集計しました。障害レースと新馬戦は除いています。また、2023年8月と9月は手元にデータがないため含まれていません。</p>
+<p>ここでいう万馬券は、三連複の配当が100円あたり1万円以上になったレースのことです。期間全体の万馬券率は31.8%、三連複の配当の真ん中の値は4,790円、平均の出走頭数は13.9頭でした。この全体の値を物差しにして、競馬場ごとの違いを見ていきます。</p>
+<p>率の横には95%の幅も添えています。これは、たまたまのぶれでどのくらい上下しうるかの目安です。幅が全体の値と重なっているときは、はっきりした差とは言えません。</p>
+<h2>ローカル開催と主場の違い</h2>
+<p>まず大きく2つのグループに分けました。札幌・函館・福島・新潟・中京・小倉のローカル開催の競馬場は6,359レースで、万馬券率は34.7%（95%の幅は33.5〜35.9%）でした。東京・中山・京都・阪神の主場は8,221レースで、万馬券率は29.6%（95%の幅は28.6〜30.6%）でした。</p>
+<p>どちらも95%の幅が全体の31.8%にかからず、ローカル開催は全体よりはっきり高く、主場ははっきり低いという結果です。ローカル開催のほうが荒れた決着になりやすい傾向が、この期間のデータには表れていました。理由としては、コースの形や出走メンバーの力関係などがかかわっているのかもしれませんが、このデータだけでは断定できません。</p>
+<h2>競馬場ごとに見ると</h2>
+<p>図では濃い棒がローカル開催、細い線が95%の幅です。全体よりはっきり高かったのは、福島の39.1%（95%の幅は36.2〜42.2%）と小倉の37.9%（同35.1〜40.8%）でした。反対に、東京は27.7%（同26.0〜29.6%）で、全体よりはっきり低くなりました。</p>
+<p>一方、新潟の34.3%、函館の33.3%、札幌の31.9%、中京の31.9%は、ローカル開催ではあるものの、全体とのあいだにはっきりした差は見えません。主場の中山の30.8%、京都の30.5%、阪神の29.7%も同じく、はっきりした差は見えませんでした。ローカル開催のグループ全体が高く出たのは、福島と小倉の影響が大きいことも考えられます。</p>
+<p>函館や札幌は、レース数がそれぞれ657レース、655レースと少なめで、95%の幅が広くなっています。数字が全体と違って見えても、たまたまのぶれで説明できる範囲だという点に注意してください。</p>
+<figure class="col-fig" id="fig1"><svg class="col-chart" data-kind="hbar" viewBox="0 0 360 350" width="100%" role="img" aria-label="福島 39.1%、小倉 37.9%、新潟 34.3%、函館 33.3%、中京 31.9%、札幌 31.9%、中山 30.8%、京都 30.5%、阪神 29.7%、東京 27.7%" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif"><line x1="56.0" y1="8" x2="56.0" y2="328" stroke="#e2e8f0"/><text x="56.0" y="344" font-size="12" fill="#475569" text-anchor="middle">0%</text><line x1="102.0" y1="8" x2="102.0" y2="328" stroke="#e2e8f0"/><text x="102.0" y="344" font-size="12" fill="#475569" text-anchor="middle">10%</text><line x1="148.0" y1="8" x2="148.0" y2="328" stroke="#e2e8f0"/><text x="148.0" y="344" font-size="12" fill="#475569" text-anchor="middle">20%</text><line x1="194.0" y1="8" x2="194.0" y2="328" stroke="#e2e8f0"/><line x1="240.0" y1="8" x2="240.0" y2="328" stroke="#e2e8f0"/><text x="240.0" y="344" font-size="12" fill="#475569" text-anchor="middle">40%</text><line x1="286.0" y1="8" x2="286.0" y2="328" stroke="#e2e8f0"/><text x="286.0" y="344" font-size="12" fill="#475569" text-anchor="middle">50%</text><text x="50" y="27" font-size="13" fill="#0f172a" text-anchor="end">福島</text><rect x="56" y="14" width="179.9" height="18" rx="3" fill="#0f2540"><title>福島：39.1%</title></rect><line x1="222.5" y1="23" x2="250.1" y2="23" stroke="#0f172a" stroke-width="1.5"/><line x1="222.5" y1="18" x2="222.5" y2="28" stroke="#0f172a" stroke-width="1.5"/><line x1="250.1" y1="18" x2="250.1" y2="28" stroke="#0f172a" stroke-width="1.5"/><text x="254.1" y="27" font-size="13" fill="#0f172a" font-weight="bold">39.1%</text><text x="50" y="59" font-size="13" fill="#0f172a" text-anchor="end">小倉</text><rect x="56" y="46" width="174.3" height="18" rx="3" fill="#0f2540"><title>小倉：37.9%</title></rect><line x1="217.5" y1="55" x2="243.7" y2="55" stroke="#0f172a" stroke-width="1.5"/><line x1="217.5" y1="50" x2="217.5" y2="60" stroke="#0f172a" stroke-width="1.5"/><line x1="243.7" y1="50" x2="243.7" y2="60" stroke="#0f172a" stroke-width="1.5"/><text x="247.7" y="59" font-size="13" fill="#0f172a" font-weight="bold">37.9%</text><text x="50" y="91" font-size="13" fill="#0f172a" text-anchor="end">新潟</text><rect x="56" y="78" width="157.8" height="18" rx="3" fill="#0f2540"><title>新潟：34.3%</title></rect><line x1="201.8" y1="87" x2="226.2" y2="87" stroke="#0f172a" stroke-width="1.5"/><line x1="201.8" y1="82" x2="201.8" y2="92" stroke="#0f172a" stroke-width="1.5"/><line x1="226.2" y1="82" x2="226.2" y2="92" stroke="#0f172a" stroke-width="1.5"/><text x="230.2" y="91" font-size="13" fill="#0f172a" font-weight="bold">34.3%</text><text x="50" y="123" font-size="13" fill="#0f172a" text-anchor="end">函館</text><rect x="56" y="110" width="153.2" height="18" rx="3" fill="#0f2540"><title>函館：33.3%</title></rect><line x1="193.1" y1="119" x2="226.2" y2="119" stroke="#0f172a" stroke-width="1.5"/><line x1="193.1" y1="114" x2="193.1" y2="124" stroke="#0f172a" stroke-width="1.5"/><line x1="226.2" y1="114" x2="226.2" y2="124" stroke="#0f172a" stroke-width="1.5"/><text x="230.2" y="123" font-size="13" fill="#0f172a" font-weight="bold">33.3%</text><text x="50" y="155" font-size="13" fill="#0f172a" text-anchor="end">中京</text><rect x="56" y="142" width="146.7" height="18" rx="3" fill="#0f2540"><title>中京：31.9%</title></rect><line x1="192.6" y1="151" x2="212.9" y2="151" stroke="#0f172a" stroke-width="1.5"/><line x1="192.6" y1="146" x2="192.6" y2="156" stroke="#0f172a" stroke-width="1.5"/><line x1="212.9" y1="146" x2="212.9" y2="156" stroke="#0f172a" stroke-width="1.5"/><text x="216.9" y="155" font-size="13" fill="#0f172a" font-weight="bold">31.9%</text><text x="50" y="187" font-size="13" fill="#0f172a" text-anchor="end">札幌</text><rect x="56" y="174" width="146.7" height="18" rx="3" fill="#0f2540"><title>札幌：31.9%</title></rect><line x1="187.1" y1="183" x2="219.8" y2="183" stroke="#0f172a" stroke-width="1.5"/><line x1="187.1" y1="178" x2="187.1" y2="188" stroke="#0f172a" stroke-width="1.5"/><line x1="219.8" y1="178" x2="219.8" y2="188" stroke="#0f172a" stroke-width="1.5"/><text x="223.8" y="187" font-size="13" fill="#0f172a" font-weight="bold">31.9%</text><text x="50" y="219" font-size="13" fill="#0f172a" text-anchor="end">中山</text><rect x="56" y="206" width="141.7" height="18" rx="3" fill="#476685"><title>中山：30.8%</title></rect><line x1="188.5" y1="215" x2="206.9" y2="215" stroke="#0f172a" stroke-width="1.5"/><line x1="188.5" y1="210" x2="188.5" y2="220" stroke="#0f172a" stroke-width="1.5"/><line x1="206.9" y1="210" x2="206.9" y2="220" stroke="#0f172a" stroke-width="1.5"/><text x="210.9" y="219" font-size="13" fill="#0f172a">30.8%</text><text x="50" y="251" font-size="13" fill="#0f172a" text-anchor="end">京都</text><rect x="56" y="238" width="140.3" height="18" rx="3" fill="#476685"><title>京都：30.5%</title></rect><line x1="187.1" y1="247" x2="206.4" y2="247" stroke="#0f172a" stroke-width="1.5"/><line x1="187.1" y1="242" x2="187.1" y2="252" stroke="#0f172a" stroke-width="1.5"/><line x1="206.4" y1="242" x2="206.4" y2="252" stroke="#0f172a" stroke-width="1.5"/><text x="210.4" y="251" font-size="13" fill="#0f172a">30.5%</text><text x="50" y="283" font-size="13" fill="#0f172a" text-anchor="end">阪神</text><rect x="56" y="270" width="136.6" height="18" rx="3" fill="#476685"><title>阪神：29.7%</title></rect><line x1="183.4" y1="279" x2="202.3" y2="279" stroke="#0f172a" stroke-width="1.5"/><line x1="183.4" y1="274" x2="183.4" y2="284" stroke="#0f172a" stroke-width="1.5"/><line x1="202.3" y1="274" x2="202.3" y2="284" stroke="#0f172a" stroke-width="1.5"/><text x="206.3" y="283" font-size="13" fill="#0f172a">29.7%</text><text x="50" y="315" font-size="13" fill="#0f172a" text-anchor="end">東京</text><rect x="56" y="302" width="127.4" height="18" rx="3" fill="#476685"><title>東京：27.7%</title></rect><line x1="175.6" y1="311" x2="192.2" y2="311" stroke="#0f172a" stroke-width="1.5"/><line x1="175.6" y1="306" x2="175.6" y2="316" stroke="#0f172a" stroke-width="1.5"/><line x1="192.2" y1="306" x2="192.2" y2="316" stroke="#0f172a" stroke-width="1.5"/><text x="196.2" y="315" font-size="13" fill="#0f172a">27.7%</text><line x1="202.3" y1="4" x2="202.3" y2="328" stroke="#0f172a" stroke-dasharray="4 3"/><text x="202.3" y="344" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle">全体</text></svg><figcaption><b>図1</b>競馬場ごとの万馬券率（濃い棒＝ローカル開催・細い線＝95%の幅）<span class="col-src">2022年1月5日〜2026年12月6日（2023年8月・2023年9月は手元にデータがありません）・14,580レース（障害・新馬を除く）</span></figcaption><details class="col-data"><summary>図1の数字を表で見る</summary><div class="col-table-wrap"><table class="col-table"><thead><tr><th>競馬場</th><th>レース数</th><th>万馬券率</th><th>95%の幅</th><th>平均頭数</th></tr></thead><tbody><tr><td>中京</td><td class="n">1,727</td><td class="n">31.9%</td><td class="n">29.7〜34.1%</td><td class="n">13.8頭</td></tr><tr><td>中山</td><td class="n">2,060</td><td class="n">30.8%</td><td class="n">28.8〜32.8%</td><td class="n">14.5頭</td></tr><tr><td>京都</td><td class="n">1,828</td><td class="n">30.5%</td><td class="n">28.5〜32.7%</td><td class="n">13.4頭</td></tr><tr><td>函館</td><td class="n">657</td><td class="n">33.3%</td><td class="n">29.8〜37.0%</td><td class="n">12.6頭</td></tr><tr><td>小倉</td><td class="n">1,101</td><td class="n">37.9%</td><td class="n">35.1〜40.8%</td><td class="n">14.5頭</td></tr><tr><td>新潟</td><td class="n">1,204</td><td class="n">34.3%</td><td class="n">31.7〜37.0%</td><td class="n">14.3頭</td></tr><tr><td>札幌</td><td class="n">655</td><td class="n">31.9%</td><td class="n">28.5〜35.6%</td><td class="n">12.8頭</td></tr><tr><td>東京</td><td class="n">2,368</td><td class="n">27.7%</td><td class="n">26.0〜29.6%</td><td class="n">14.2頭</td></tr><tr><td>福島</td><td class="n">1,015</td><td class="n">39.1%</td><td class="n">36.2〜42.2%</td><td class="n">14.7頭</td></tr><tr><td>阪神</td><td class="n">1,965</td><td class="n">29.7%</td><td class="n">27.7〜31.8%</td><td class="n">13.4頭</td></tr></tbody></table></div></details></figure>
+<h2>出走頭数の違いも混ざっている</h2>
+<p>万馬券率は、出走頭数が多いレースほど高くなりやすいことが分かっています。馬が多いほど3着以内に入る組み合わせが増え、人気の薄い馬が入りこむ余地も広がるためと考えられます。そこで、競馬場ごとの平均の出走頭数も並べました。</p>
+<p>万馬券率がはっきり高かった福島は平均14.7頭、小倉は14.5頭と、頭数の多い側にありました。逆に、函館は12.6頭、札幌は12.8頭と少なめです。東京は14.2頭でした。競馬場ごとの万馬券率の違いには、こうした頭数の違いも混ざっていると考えられます。</p>
+<p>ただし、中山の平均頭数は14.5頭で小倉と同じでしたが、中山の万馬券率は全体とのはっきりした差が見えませんでした。頭数だけですべてを説明できるわけでもなさそうで、コースの特徴など別の要因もかかわっているのかもしれません。</p>
+<figure class="col-fig" id="fig2"><svg class="col-chart" data-kind="hbar" viewBox="0 0 360 350" width="100%" role="img" aria-label="福島 14.7頭、小倉 14.5頭、新潟 14.3頭、函館 12.6頭、中京 13.8頭、札幌 12.8頭、中山 14.5頭、京都 13.4頭、阪神 13.4頭、東京 14.2頭" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif"><line x1="56.0" y1="8" x2="56.0" y2="328" stroke="#e2e8f0"/><text x="56.0" y="344" font-size="12" fill="#475569" text-anchor="middle">0</text><line x1="113.5" y1="8" x2="113.5" y2="328" stroke="#e2e8f0"/><text x="113.5" y="344" font-size="12" fill="#475569" text-anchor="middle">5</text><line x1="171.0" y1="8" x2="171.0" y2="328" stroke="#e2e8f0"/><text x="171.0" y="344" font-size="12" fill="#475569" text-anchor="middle">10</text><line x1="228.5" y1="8" x2="228.5" y2="328" stroke="#e2e8f0"/><text x="228.5" y="344" font-size="12" fill="#475569" text-anchor="middle">15</text><line x1="286.0" y1="8" x2="286.0" y2="328" stroke="#e2e8f0"/><text x="286.0" y="344" font-size="12" fill="#475569" text-anchor="middle">20</text><text x="50" y="27" font-size="13" fill="#0f172a" text-anchor="end">福島</text><rect x="56" y="14" width="169.1" height="18" rx="3" fill="#0f2540"><title>福島：14.7頭</title></rect><text x="229.1" y="27" font-size="13" fill="#0f172a" font-weight="bold">14.7頭</text><text x="50" y="59" font-size="13" fill="#0f172a" text-anchor="end">小倉</text><rect x="56" y="46" width="166.8" height="18" rx="3" fill="#0f2540"><title>小倉：14.5頭</title></rect><text x="226.8" y="59" font-size="13" fill="#0f172a" font-weight="bold">14.5頭</text><text x="50" y="91" font-size="13" fill="#0f172a" text-anchor="end">新潟</text><rect x="56" y="78" width="164.4" height="18" rx="3" fill="#0f2540"><title>新潟：14.3頭</title></rect><text x="224.4" y="91" font-size="13" fill="#0f172a" font-weight="bold">14.3頭</text><text x="50" y="123" font-size="13" fill="#0f172a" text-anchor="end">函館</text><rect x="56" y="110" width="144.9" height="18" rx="3" fill="#0f2540"><title>函館：12.6頭</title></rect><text x="204.9" y="123" font-size="13" fill="#0f172a" font-weight="bold">12.6頭</text><text x="50" y="155" font-size="13" fill="#0f172a" text-anchor="end">中京</text><rect x="56" y="142" width="158.7" height="18" rx="3" fill="#0f2540"><title>中京：13.8頭</title></rect><text x="218.7" y="155" font-size="13" fill="#0f172a" font-weight="bold">13.8頭</text><text x="50" y="187" font-size="13" fill="#0f172a" text-anchor="end">札幌</text><rect x="56" y="174" width="147.2" height="18" rx="3" fill="#0f2540"><title>札幌：12.8頭</title></rect><text x="207.2" y="187" font-size="13" fill="#0f172a" font-weight="bold">12.8頭</text><text x="50" y="219" font-size="13" fill="#0f172a" text-anchor="end">中山</text><rect x="56" y="206" width="166.8" height="18" rx="3" fill="#476685"><title>中山：14.5頭</title></rect><text x="226.8" y="219" font-size="13" fill="#0f172a">14.5頭</text><text x="50" y="251" font-size="13" fill="#0f172a" text-anchor="end">京都</text><rect x="56" y="238" width="154.1" height="18" rx="3" fill="#476685"><title>京都：13.4頭</title></rect><text x="214.1" y="251" font-size="13" fill="#0f172a">13.4頭</text><text x="50" y="283" font-size="13" fill="#0f172a" text-anchor="end">阪神</text><rect x="56" y="270" width="154.1" height="18" rx="3" fill="#476685"><title>阪神：13.4頭</title></rect><text x="214.1" y="283" font-size="13" fill="#0f172a">13.4頭</text><text x="50" y="315" font-size="13" fill="#0f172a" text-anchor="end">東京</text><rect x="56" y="302" width="163.3" height="18" rx="3" fill="#476685"><title>東京：14.2頭</title></rect><text x="223.3" y="315" font-size="13" fill="#0f172a">14.2頭</text></svg><figcaption><b>図2</b>競馬場ごとの平均の出走頭数（上の図と同じ並び）<span class="col-src">2022年1月5日〜2026年12月6日（2023年8月・2023年9月は手元にデータがありません）・14,580レース（障害・新馬を除く）</span></figcaption></figure>
+<h2>まとめ</h2>
+<p>この期間の集計では、ローカル開催の競馬場は全体より万馬券率がはっきり高く、主場ははっきり低いという結果になりました。競馬場ごとでは、福島と小倉が高く、東京が低い一方、そのほかの競馬場には、はっきりした差は見えませんでした。また、その違いには出走頭数の違いも混ざっており、競馬場そのものだけが原因とは言えません。</p>
+<p>なお、これは2022〜2026年の過去のデータを集計したもので、途中にデータのない月もあります。レース数の少ない競馬場ほど、たまたまのぶれの影響を受けやすくなります。過去の傾向が次のレースの結果を約束するものではありませんので、レースを見るときの参考のひとつとして楽しんでいただければと思います。</p>
+      <div class="col-about"><b>データについて</b><br>集計したのは2022年1月5日〜2026年12月6日の中央競馬（JRA）の14,580レースです（障害・新馬を除く）。（2023年8月・2023年9月は手元にデータがありません）万馬券は三連複の配当が100円あたり1万円以上のレース。率の横の細い線は95%の幅（たまたまのぶれの大きさの目安）で、幅が重なる差ははっきりした差とは言えません。<br>※本記事は過去のデータの集計で、馬券の購入を勧めるものではありません。</div>
+      <p class="col-related"><a href="../prediction.html">今週の予測を見る ›</a></p>
+      <div style="margin-top:32px;padding-top:20px;border-top:1px solid var(--border);">
         <a href="../column.html" style="color:var(--primary);font-size:.9rem;">&larr; コラム一覧に戻る</a>
       </div>
-    </div>
+    </article>
   </div>
 </main>
 <footer style="background:var(--card-bg);border-top:1px solid var(--border);padding:32px 20px;margin-top:60px;text-align:center;color:var(--muted);font-size:.82rem;">
