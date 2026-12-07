@@ -16,7 +16,7 @@
   <meta name="twitter:description" content="競馬AIが今週の三連複万馬券候補レースを無料公開。波乱確率ランキング・軸馬・穴馬候補を木曜夜から順次公開・土日は随時更新。">
   <link rel="canonical" href="https://darkhorse-ai-jp.github.io/prediction.html">
 
-  <link rel="stylesheet" href="css/style.css?v=5c89894538">
+  <link rel="stylesheet" href="css/style.css?v=e0f3ddd26b">
   <style>
     /* ─── 会場グループ ─── */
     .venue-group {
@@ -331,14 +331,19 @@
   <div class="container">
     <div style="padding:28px 0 8px;display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:8px;">
       <h1 style="font-size:1.6rem;color:var(--primary);">今週の予測</h1>
-      <p style="color:var(--muted);font-size:.85rem;" id="js-update-date"><!--S:js-update-date-->先週末（2026-12-06まで）の予測<!--/S:js-update-date--></p>
+      <p style="color:var(--muted);font-size:.85rem;" id="js-update-date"><!--S:js-update-date-->次の開催 12/12（土）・12/13（日）<!--/S:js-update-date--></p>
     </div>
 
     <!-- いまの状態（何時の版・次の更新・発走で確定）。src/site_ui.render_now_band -->
-    <div id="js-now-band"><!--S:js-now-band--><div class="now-band"><div class="nb-row"><span class="st st-upd" style="width:22px;height:22px" aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13"><path d="M13 8a5 5 0 1 1-1.5-3.5M13 2.5v3h-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>いまの予測</span><strong>12/6（日）15:00 の版</strong></div><div class="nb-row"><span class="st st-next" style="width:22px;height:22px" aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13"><path d="M13 8a5 5 0 1 1-1.5-3.5M13 2.5v3h-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>次の更新</span><strong>木 20:30</strong></div><div class="nb-row"><span class="st st-lock" style="width:22px;height:22px" aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13"><rect x="3.5" y="7" width="9" height="6.5" rx="1.2" fill="currentColor"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span><span>発走したレースは確定</span><strong>もう変わりません</strong></div></div><!--/S:js-now-band--></div>
+    <div id="js-now-band" hidden><!--S:js-now-band--><div class="now-band"><div class="nb-row"><span class="st st-upd" style="width:22px;height:22px" aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13"><path d="M13 8a5 5 0 1 1-1.5-3.5M13 2.5v3h-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>いまの予測</span><strong>12/6（日）15:00 の版</strong></div><div class="nb-row"><span class="st st-next" style="width:22px;height:22px" aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13"><path d="M13 8a5 5 0 1 1-1.5-3.5M13 2.5v3h-3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span>次の更新</span><strong>木 20:30</strong></div><div class="nb-row"><span class="st st-lock" style="width:22px;height:22px" aria-hidden="true"><svg viewBox="0 0 16 16" width="13" height="13"><rect x="3.5" y="7" width="9" height="6.5" rx="1.2" fill="currentColor"/><path d="M5.5 7V5a2.5 2.5 0 0 1 5 0v2" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span><span>発走したレースは確定</span><strong>もう変わりません</strong></div></div><!--/S:js-now-band--></div>
 
     <!-- データ状態バナー（JSで制御） -->
     <div id="js-data-banner" style="display:none;"></div>
+
+    <!-- 週明け（載っている予測の日が過ぎたあと）は先週末の予測を出さず、次の開催を出す（2026-12-07 オーナー決定）。中身は src/next_meeting が焼き込む -->
+    <div id="js-next-meeting" data-label="次の開催 12/12（土）・12/13（日）"><!--S:js-next-meeting--><div class="nm-box"><a class="nm-record" href="results.html#record">先週の予測の答え合わせを見る<span aria-hidden="true">›</span></a><p class="nm-lb">次の開催</p><div class="nm-days"><div class="nm-day"><b>12/12（土）</b><span class="nm-venues">中山・中京・阪神</span><span class="nm-pub">予測の公開 12/10（木） 20:30</span></div><div class="nm-day"><b>12/13（日）</b><span class="nm-venues">中山・中京・阪神</span><span class="nm-pub">予測の公開 12/11（金） 18:30</span></div></div><p class="nm-h">この開催の重賞</p><div class="nm-graded"><a class="nm-g" href="calendar.html#3b5c83a7b7"><span class="nm-g-main"><span class="grade G3">G3</span>中日新聞杯</span><span class="nm-g-sub">12/12（土） 中京 芝2000m・過去10年の成績 ›</span></a><a class="nm-g" href="calendar.html#7de73e1b53"><span class="nm-g-main"><span class="grade G1">G1</span>阪神ジュベナイルフィリーズ</span><span class="nm-g-sub">12/13（日） 阪神 芝1600m・過去10年の成績 ›</span></a><a class="nm-g" href="calendar.html#0d36799583"><span class="nm-g-main"><span class="grade G3">G3</span>カペラステークス</span><span class="nm-g-sub">12/13（日） 中山 ダ1200m・過去10年の成績 ›</span></a></div></div><!--/S:js-next-meeting--></div>
+
+    <div id="js-week" hidden>
 
     <!-- 1画面目は状況1行・説明へのリンク・日付・絞り込みだけ。説明の中身は下のシート（ポップアップ）に焼き込む（2026-12-04 作り替え） -->
     <p class="status-line" id="js-status-line"><!--S:js-status-line--><strong>72レース</strong>・買い目のあるレース <strong>21</strong><!--/S:js-status-line--></p>
@@ -382,6 +387,7 @@
 <section style="margin-bottom:22px;padding-bottom:18px;border-bottom:1px solid #e2e8f0;"><h3 style="font-size:1rem;margin-bottom:4px;">中山 8R イルミネーションJS</h3><p style="font-size:.82rem;color:#64748b;margin-bottom:4px;">芝3570m / 13頭／波乱確率 50.2%（中）</p><p style="font-size:.78rem;color:#94a3b8;margin-bottom:8px;">最終更新 12/5 13:00・発走 13:55・馬場 良（発表済み）</p><p style="font-size:.85rem;margin-bottom:8px;">買い目: 軸1 ／ 中穴12・7 ／ 穴8・6・3</p><table><thead><tr><th>区分</th><th>馬番</th><th>馬名</th><th>騎手</th><th>人気</th><th>オッズ</th><th>AIの3着以内の確率</th><th>参考（過去の成績など）</th></tr></thead><tbody><tr><td>軸</td><td>1</td><td>ネビーイーム</td><td>小牧加</td><td>1番人気</td><td>3.9倍</td><td>51.7%</td><td>上昇トレンド・最適間隔(70日)</td></tr><tr><td>中穴</td><td>12</td><td>アンクルブラック</td><td>高田</td><td>3番人気</td><td>5.4倍</td><td>45.5%</td><td>距離適性○(3.6着改善)・騎手強化(高田)・最適間隔(48日)</td></tr><tr><td>中穴</td><td>7</td><td>コンテナワールド</td><td>井上</td><td>4番人気</td><td>6.3倍</td><td>38.3%</td><td></td></tr><tr><td>穴</td><td>8</td><td>ブラックバラード</td><td>伴</td><td>6番人気</td><td>8.8倍</td><td>26.7%</td><td>上昇トレンド・最適間隔(63日)</td></tr><tr><td>穴</td><td>6</td><td>アトラクティーボ</td><td>坂口</td><td>7番人気</td><td>14.3倍</td><td>24.0%</td><td>近走3.3人気上回り・馬場適性○・最適間隔(77日)・前走激走(+4)</td></tr><tr><td>穴</td><td>3</td><td>シャンデルナゴル</td><td>中村</td><td>8番人気</td><td>16.1倍</td><td>20.3%</td><td></td></tr></tbody></table></section>
 <h3 style="font-size:1rem;margin:18px 0 6px;">そのほかのレース（買い目なし）</h3><ul style="font-size:.85rem;line-height:1.9;margin-left:1.2em;"><li>12/5 中山 1R 2歳未勝利 — 波乱確率 16.2%（基準50%未満のため買い目なし）</li><li>12/5 中山 2R 2歳未勝利 — 波乱確率 27.5%（基準50%未満のため買い目なし）</li><li>12/5 中山 3R 2歳未勝利 — 波乱確率 37.9%（基準50%未満のため買い目なし）</li><li>12/5 中山 4R 2歳未勝利 — 波乱確率 19.3%（基準50%未満のため買い目なし）</li><li>12/5 中山 5R 2歳新馬 — 対象外（新馬戦・障害はAIが学習していないため予測なし）</li><li>12/5 中山 6R 2歳新馬 — 対象外（新馬戦・障害はAIが学習していないため予測なし）</li><li>12/5 中山 9R 葉牡丹賞 — 波乱確率 20.0%（基準50%未満のため買い目なし）</li><li>12/5 中山 10R 鹿島特別 — 波乱確率 14.9%（基準50%未満のため買い目なし）</li><li>12/5 中山 11R ステイヤーズS — 波乱確率 47.1%（基準50%未満のため買い目なし）</li><li>12/5 中京 1R 2歳未勝利 — 波乱確率 38.3%（基準50%未満のため買い目なし）</li><li>12/5 中京 2R 3歳以上1勝クラス — 波乱確率 40.2%（基準50%未満のため買い目なし）</li><li>12/5 中京 4R 2歳未勝利 — 波乱確率 38.7%（基準50%未満のため買い目なし）</li><li>12/5 中京 6R 3歳以上1勝クラス — 波乱確率 45.7%（基準50%未満のため買い目なし）</li><li>12/5 中京 9R こうやまき賞 — 波乱確率 11.3%（基準50%未満のため買い目なし）</li><li>12/5 中京 11R 飛騨S — 波乱確率 42.7%（基準50%未満のため買い目なし）</li><li>12/5 阪神 1R 2歳未勝利 — 波乱確率 15.4%（基準50%未満のため買い目なし）</li><li>12/5 阪神 2R 2歳未勝利 — 波乱確率 37.8%（基準50%未満のため買い目なし）</li><li>12/5 阪神 3R 2歳未勝利 — 波乱確率 16.6%（基準50%未満のため買い目なし）</li><li>12/5 阪神 4R 2歳未勝利 — 波乱確率 9.4%（基準50%未満のため買い目なし）</li><li>12/5 阪神 5R 2歳新馬 — 対象外（新馬戦・障害はAIが学習していないため予測なし）</li><li>12/5 阪神 6R 2歳新馬 — 対象外（新馬戦・障害はAIが学習していないため予測なし）</li><li>12/5 阪神 7R 3歳以上1勝クラス — 波乱確率 25.3%（基準50%未満のため買い目なし）</li><li>12/5 阪神 8R さざんか賞 — 波乱確率 10.0%（基準50%未満のため買い目なし）</li><li>12/5 阪神 9R 3歳以上2勝クラス — 波乱確率 45.6%（基準50%未満のため買い目なし）</li><li>12/5 阪神 10R 妙見山S — 波乱確率 49.8%（基準50%未満のため買い目なし）</li><li>12/5 阪神 12R 3歳以上1勝クラス — 波乱確率 48.9%（基準50%未満のため買い目なし）</li><li>12/6 中山 1R 2歳未勝利 — 波乱確率 35.2%（基準50%未満のため買い目なし）</li><li>12/6 中山 2R 2歳未勝利 — 波乱確率 23.8%（基準50%未満のため買い目なし）</li><li>12/6 中山 3R 2歳未勝利 — 波乱確率 16.3%（基準50%未満のため買い目なし）</li><li>12/6 中山 4R 3歳以上障害未勝利 — 対象外（新馬戦・障害はAIが学習していないため予測なし）</li><li>12/6 中山 5R 2歳新馬 — 対象外（新馬戦・障害はAIが学習していないため予測なし）</li><li>12/6 中山 6R 2歳新馬 — 対象外（新馬戦・障害はAIが学習していないため予測なし）</li><li>12/6 中山 7R 3歳以上2勝クラス — 波乱確率 10.6%（基準50%未満のため買い目なし）</li><li>12/6 中山 10R 市川S — 波乱確率 49.9%（基準50%未満のため買い目なし）</li><li>12/6 中山 12R 3歳以上1勝クラス — 波乱確率 41.1%（基準50%未満のため買い目なし）</li><li>12/6 中京 1R 2歳未勝利 — 波乱確率 17.7%（基準50%未満のため買い目なし）</li><li>12/6 中京 2R 3歳以上1勝クラス — 波乱確率 30.0%（基準50%未満のため買い目なし）</li><li>12/6 中京 3R 3歳以上1勝クラス — 波乱確率 28.8%（基準50%未満のため買い目なし）</li><li>12/6 中京 5R 2歳新馬 — 対象外（新馬戦・障害はAIが学習していないため予測なし）</li><li>12/6 中京 8R 3歳以上1勝クラス — 波乱確率 17.3%（基準50%未満のため買い目なし）</li><li>12/6 中京 10R 志摩特別 — 波乱確率 30.3%（基準50%未満のため買い目なし）</li><li>12/6 中京 11R チャンピオンズC — 波乱確率 38.7%（基準50%未満のため買い目なし）</li><li>12/6 阪神 1R 2歳未勝利 — 波乱確率 27.9%（基準50%未満のため買い目なし）</li><li>12/6 阪神 2R 2歳未勝利 — 波乱確率 33.5%（基準50%未満のため買い目なし）</li><li>12/6 阪神 4R 2歳未勝利 — 波乱確率 29.4%（基準50%未満のため買い目なし）</li><li>12/6 阪神 5R 2歳新馬 — 対象外（新馬戦・障害はAIが学習していないため予測なし）</li><li>12/6 阪神 6R 2歳新馬 — 対象外（新馬戦・障害はAIが学習していないため予測なし）</li><li>12/6 阪神 7R 2歳1勝クラス — 波乱確率 8.9%（基準50%未満のため買い目なし）</li><li>12/6 阪神 8R 3歳以上2勝クラス — 波乱確率 30.8%（基準50%未満のため買い目なし）</li><li>12/6 阪神 9R 豊中特別 — 波乱確率 9.6%（基準50%未満のため買い目なし）</li><li>12/6 阪神 10R 元町S — 波乱確率 19.9%（基準50%未満のため買い目なし）</li></ul>
 <p style="font-size:.8rem;color:#94a3b8;margin-top:10px;">※本ページの情報は参考目的であり、馬券購入を推奨するものではありません。</p><!--/S:js-picks--></div>
+    </div>
 
     <!-- 予測リスト直下の免責注記 -->
     <p style="font-size:.78rem;color:var(--muted);margin-top:16px;line-height:1.7;border-top:1px solid var(--border);padding-top:12px;">
@@ -845,6 +851,14 @@ function buildVenueGroups(data) {
   return html || '<p style="color:#999;text-align:center;padding:40px;">表示できるレースがありません</p>';
 }
 
+function showNextMeeting(on) {
+  const nm = document.getElementById('js-next-meeting');
+  nm.hidden = !on;
+  document.getElementById('js-week').hidden = on;
+  document.getElementById('js-now-band').hidden = on;
+  if (on) document.getElementById('js-update-date').textContent = nm.dataset.label || '次の開催の予測は公開前です';
+}
+
 fetch('data/prediction_latest.json')
   .then(res => res.json())
   .then(data => {
@@ -855,12 +869,14 @@ fetch('data/prediction_latest.json')
     const bannerEl = document.getElementById('js-data-banner');
     // 表示中データのうち最も新しいレース日で判定する（配列は波乱確率順なので data[0] は最新とは限らない）
     const latestStr = data.map(r => r.race_date || '').sort().pop() || '';
-    const today     = new Date(new Date().toDateString());
-    const raceDate  = latestStr ? new Date(latestStr) : null;
-    const diffDays  = raceDate ? Math.floor((today - raceDate) / 86400000) : 9999;
+    // 日付は文字列で比べる（new Date('YYYY-MM-DD') は UTC なので、月曜の朝9時まで「今週末」と出ていた。2026-12-07）
+    const t0 = new Date();
+    const todayStr = `${t0.getFullYear()}-${String(t0.getMonth() + 1).padStart(2, '0')}-${String(t0.getDate()).padStart(2, '0')}`;
+    const diffDays  = latestStr ? Math.round((new Date(todayStr) - new Date(latestStr)) / 86400000) : 9999;
 
     if (diffDays > 10) {
       // 想定外の状態。古いデータを「今週の予測」として見せない。
+      showNextMeeting(false);
       dateEl.textContent = '検証データ期間: ' + latestStr + ' 前後';
       bannerEl.style.display = '';
       bannerEl.innerHTML = `
@@ -874,15 +890,11 @@ fetch('data/prediction_latest.json')
           </div>
         </div>`;
     } else if (diffDays > 0) {
-      // 開催が終わった直後。次の木曜までは先週末の予測がそのまま残る。
-      dateEl.textContent = '先週末（' + latestStr + 'まで）の予測';
-      bannerEl.style.display = '';
-      bannerEl.innerHTML = `
-        <div style="background:#fff8e1;border:2px solid #f0ad4e;padding:14px 18px;border-radius:10px;margin-bottom:20px;font-size:.88rem;line-height:1.9;color:#2c3e50;">
-          <strong>🕒 これは先週末（${latestStr}まで）の予測です。</strong>
-          <span>今週末の土曜分は木曜の夜、日曜分は金曜の夕方に公開します。</span>
-        </div>`;
+      // 週明け：先週末の予測は出さず、次の開催を出す（2026-12-07 オーナー決定。答え合わせは成績ページの実績）
+      showNextMeeting(true);
+      return;
     } else {
+      showNextMeeting(false);
       const upd = data.map(r => r.updated_at || '').sort().pop() || '';
       { const d = new Date(latestStr + 'T00:00:00');
         dateEl.textContent = `対象：${d.getMonth() + 1}/${d.getDate()}（${WEEKDAY_JA[d.getDay()]}）までの今週末のレース`; }
@@ -895,6 +907,7 @@ fetch('data/prediction_latest.json')
     openFromHash(data);
   })
   .catch(() => {
+    showNextMeeting(true);
     document.getElementById('js-picks').innerHTML =
       '<div style="text-align:center;padding:60px;color:#999;">' +
       '<div style="font-size:2.5rem;margin-bottom:12px;">🏇</div>' +
