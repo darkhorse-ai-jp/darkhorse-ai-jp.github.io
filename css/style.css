@@ -1709,3 +1709,18 @@ a.run-card[href]:hover { background: #f8fafc; }
 .nm-g-main .grade { margin: 0 6px 0 0; }
 .nm-g-sub { font-size: .76rem; color: #1a3a5c; }
 .nm-record { display: flex; justify-content: space-between; align-items: center; min-height: 44px; padding: 0 12px; margin: 0 0 12px; border-radius: 8px; background: #eef2f7; color: #0f2540; font-weight: 700; font-size: .9rem; text-decoration: none; }
+
+/* トップの「次の開催」は万馬券候補の表と同じ暗い半透明に（白い地が浮いていた。2026-12-07 オーナー指摘） */
+.home-hero .nm-box { background: rgba(255, 255, 255, .045); border: 1px solid rgba(125, 211, 252, .22); border-radius: 14px; color: #e2e8f0; margin: 0; }
+.home-hero .nm-record { background: rgba(125, 211, 252, .12); color: #fff; border: 1px solid rgba(125, 211, 252, .35); }
+.home-hero .nm-record span { color: #7dd3fc; }
+.home-hero .nm-lb { background: none; color: #7dd3fc; border: 1px solid rgba(125, 211, 252, .5); }
+.home-hero .nm-day { border-bottom-color: rgba(125, 211, 252, .14); }
+.home-hero .nm-day b, .home-hero .nm-venues { color: #fff; }
+.home-hero .nm-pub, .home-hero .nm-note { color: #94a3b8; }
+.home-hero .nm-h { color: #e2e8f0; }
+.home-hero .nm-g { background: none; border-color: rgba(125, 211, 252, .22); }
+.home-hero .nm-g:hover { background: rgba(125, 211, 252, .06); }
+.home-hero .nm-g-main { color: #fff; }
+.home-hero .nm-g-sub { color: #7dd3fc; }
+.home-hero .nm-g .grade.G1 { box-shadow: 0 0 0 1px rgba(255, 255, 255, .5); }   /* 暗い地で紺の札の輪郭を見せる */
