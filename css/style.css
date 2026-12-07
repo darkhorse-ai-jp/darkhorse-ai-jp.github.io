@@ -1691,3 +1691,21 @@ a.run-card[href]:hover { background: #f8fafc; }
 .gc-nextbox { display: grid; gap: 2px; width: 100%; text-align: left; border: 2px solid #0f2540; border-radius: 10px; padding: 10px 12px; background: #fff; font: inherit; color: inherit; cursor: pointer; margin-top: 10px; }
 .gc-nextbox-l { font-size: .72rem; font-weight: 700; color: #fff; background: #0f2540; border-radius: 4px; padding: 0 6px; justify-self: start; }
 
+
+/* 次の開催（週明けの予測ページ・トップ。2026-12-07） */
+.nm-box { border: 2px solid #0f2540; border-radius: 12px; padding: 12px 14px; margin: 8px 0 16px; background: #fff; }
+.nm-lb { display: inline-block; font-size: .74rem; font-weight: 700; color: #fff; background: #0f2540; border-radius: 4px; padding: 1px 8px; margin: 0 0 8px; }
+.nm-days { display: grid; gap: 6px; }
+.nm-day { display: grid; grid-template-columns: auto 1fr; gap: 0 10px; align-items: baseline; padding: 6px 0; border-bottom: 1px solid #e2e8f0; }
+.nm-day:last-child { border-bottom: 0; }
+.nm-day b { font-size: 1.15rem; color: #0f2540; }
+.nm-venues { font-size: .95rem; color: #0f172a; font-weight: 600; }
+.nm-pub { grid-column: 1 / -1; font-size: .8rem; color: #475569; }
+.nm-note { font-size: .88rem; color: #334155; }
+.nm-h { font-size: .84rem; font-weight: 700; color: #0f2540; margin: 12px 0 6px; }
+.nm-graded { display: grid; gap: 6px; }
+.nm-g { display: grid; gap: 2px; min-height: 44px; padding: 8px 10px; border: 1px solid #cbd5e1; border-radius: 10px; text-decoration: none; color: inherit; background: #fff; }
+.nm-g-main { font-weight: 700; color: #0f172a; }
+.nm-g-main .grade { margin: 0 6px 0 0; }
+.nm-g-sub { font-size: .76rem; color: #1a3a5c; }
+.nm-record { display: flex; justify-content: space-between; align-items: center; min-height: 44px; padding: 0 12px; margin: 0 0 12px; border-radius: 8px; background: #eef2f7; color: #0f2540; font-weight: 700; font-size: .9rem; text-decoration: none; }
