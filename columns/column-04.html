@@ -3,53 +3,66 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>1番人気が飛ぶのはどんなとき？データで見る「波乱の法則」 | DarkHorse AI</title>
-  <meta name="description" content="競馬で1番人気が3着以内に入らない「番狂わせ」はいつ起きるのか？AIが過去データを分析し、1番人気が信頼できないレースのパターンを解説します。">
-  <meta property="og:title" content="1番人気が飛ぶのはどんなとき？データで見る波乱の法則 | DarkHorse AI">
+  <title>1番人気が3着を外すのはどんなとき？オッズ・頭数・馬場で見る | DarkHorse AI コラム</title>
+  <meta name="description" content="中央競馬の1番人気が3着以内に来ないのはどんなときか。単勝オッズ、出走頭数、芝・ダートと馬場状態ごとの3着以内率を、たまたまのぶれの幅と一緒に集計して確かめました。">
+  <meta property="og:title" content="1番人気が3着を外すのはどんなとき？オッズ・頭数・馬場で見る | DarkHorse AI">
   <meta property="og:type" content="article">
+  <link rel="canonical" href="https://darkhorse-ai-jp.github.io/columns/column-04.html">
   <link rel="stylesheet" href="../css/style.css">
   <style>
-    .article-body { max-width: 720px; }
-    .article-body h2 { font-size: 1.2rem; color: var(--primary); border-bottom: 2px solid var(--accent); padding-bottom: 6px; margin: 32px 0 14px; }
-    .article-body p { margin-bottom: 14px; line-height: 1.8; }
-    .article-body ul { margin: 10px 0 16px 20px; line-height: 2; }
-    .point-box { background: #f0f4f8; border-left: 4px solid var(--accent); padding: 16px 20px; border-radius: 4px; margin: 20px 0; }
-    .data-highlight { background: var(--primary); color: #fff; display: inline-block; padding: 2px 10px; border-radius: 4px; font-size: .9rem; font-weight: bold; }
-    .warning-box { background: #fde8e8; border-left: 4px solid var(--miss); padding: 16px 20px; border-radius: 4px; margin: 20px 0; }
-    .warning-box strong { color: var(--miss); }
-  </style>
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4265350416312017"
-     crossorigin="anonymous">
-  </script>
+.article-body { max-width: 720px; }
+.article-body h2 { font-size: 1.15rem; color: #0f2540; border-bottom: 2px solid #0f2540; padding-bottom: 6px; margin: 32px 0 14px; }
+.article-body p { margin-bottom: 14px; line-height: 1.85; }
+.col-meta { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-bottom: 10px; font-size: .78rem; color: #475569; }
+.col-cat { display: inline-block; background: #0f2540; color: #fff; font-size: .74rem; font-weight: 700; padding: 1px 8px; border-radius: 4px; }
+.col-points { background: #f1f5f9; border-left: 4px solid #0f2540; border-radius: 6px; padding: 12px 16px; margin: 8px 0 24px; }
+.col-points b { display: block; color: #0f2540; margin-bottom: 4px; }
+.col-points ul { margin: 0 0 0 1.2em; line-height: 1.8; }
+.col-fig { margin: 18px -8px 22px; padding: 10px 4px 10px; border: 1px solid #e2e8f0; border-radius: 10px; background: #fff; }
+.col-fig svg { display: block; max-width: 560px; margin: 0 auto; }
+.col-fig figcaption { font-size: .8rem; color: #334155; margin-top: 6px; line-height: 1.6; }
+.col-fig figcaption b { color: #0f2540; margin-right: 4px; }
+.col-src { display: block; color: #64748b; font-size: .74rem; }
+.col-data summary { cursor: pointer; font-size: .8rem; color: #1a3a5c; font-weight: 600; min-height: 44px; display: flex; align-items: center; }
+.col-table-wrap { overflow-x: auto; }
+.col-table { border-collapse: collapse; width: 100%; font-size: .78rem; }
+.col-table th { background: #0f2540; color: #fff; padding: 5px 6px; text-align: left; white-space: nowrap; font-weight: 600; }
+.col-table td { padding: 5px 6px; border-bottom: 1px solid #e2e8f0; }
+.col-table td.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.col-about { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px 14px; font-size: .82rem; color: #334155; line-height: 1.75; margin-top: 28px; }
+.col-about b { color: #0f2540; }
+.col-revised { font-size: .78rem; color: #475569; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 8px 10px; }
+.col-related a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
+</style>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4265350416312017" crossorigin="anonymous"></script>
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "BlogPosting",
-    "headline": "1番人気が飛ぶのはどんなとき？データで見る「波乱の法則」",
-    "description": "競馬で1番人気が3着以内に入らない「番狂わせ」はいつ起きるのか？AIが過去データを分析し、1番人気が信頼できないレースのパターンを解説します。",
-    "datePublished": "2026-05-01",
-    "dateModified": "2026-05-01",
-    "url": "https://darkhorse-ai-jp.github.io/columns/column-04.html",
-    "inLanguage": "ja",
-    "author": {
-      "@type": "Organization",
-      "name": "DarkHorse AI"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "DarkHorse AI",
-      "url": "https://darkhorse-ai-jp.github.io/"
-    },
-    "articleSection": "コラム",
-    "mainEntityOfPage": {
-      "@type": "WebPage",
-      "@id": "https://darkhorse-ai-jp.github.io/columns/column-04.html"
-    }
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "1番人気が3着を外すのはどんなとき？オッズ・頭数・馬場で見る",
+  "description": "中央競馬の1番人気が3着以内に来ないのはどんなときか。単勝オッズ、出走頭数、芝・ダートと馬場状態ごとの3着以内率を、たまたまのぶれの幅と一緒に集計して確かめました。",
+  "datePublished": "2026-05-01",
+  "dateModified": "2026-12-07",
+  "url": "https://darkhorse-ai-jp.github.io/columns/column-04.html",
+  "inLanguage": "ja",
+  "author": {
+    "@type": "Organization",
+    "name": "DarkHorse AI"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "DarkHorse AI",
+    "url": "https://darkhorse-ai-jp.github.io/"
+  },
+  "articleSection": "データ分析",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://darkhorse-ai-jp.github.io/columns/column-04.html"
   }
+}
   </script>
 </head>
 <body>
-
 <header>
   <div class="header-inner">
     <a class="logo" href="../index.html"><img class="logo-mark" src="../images/brand/logo-mark.svg" width="32" height="32" alt="">DarkHorse <span>AI</span></a>
@@ -78,203 +91,53 @@
     <a href="../contact.html">お問い合わせ</a>
   </div>
 </header>
-
 <main>
   <div class="container">
-    <div class="article-body" style="padding:32px 0;">
-
+    <article class="article-body" style="padding:32px 0;">
       <p style="font-size:.85rem;color:var(--muted);margin-bottom:8px;"><a href="../column.html">コラム</a> &gt; データ分析</p>
-      <div style="display:inline-block;background:#fde8e8;color:var(--miss);font-size:.8rem;padding:2px 10px;border-radius:10px;margin-bottom:12px;">データ分析</div>
-      <h1 style="font-size:1.6rem;color:var(--primary);margin-bottom:8px;line-height:1.4;">
-        1番人気が飛ぶのはどんなとき？<br>データで見る「波乱の法則」
-      </h1>
-      <p style="color:var(--muted);font-size:.85rem;margin-bottom:24px;">2026年5月 | DarkHorse AI編集部</p>
-
-      <p>
-        三連複で万馬券を取るためには、「1番人気が3着以内に入らない」か、
-        「入ったとしても2〜3番人気も沈む」必要があります。
-        では、1番人気が飛びやすいレースには、どんな共通点があるのでしょうか？
-        過去データを分析して見えてきたパターンを紹介します。
-      </p>
-
-      <div class="point-box">
-        <strong>この記事でわかること</strong><br>
-        1番人気の信頼度を下げる要因をデータで確認し、
-        「波乱が起きやすいレース」の見極め方を学びます。
+      <div class="col-meta"><span class="col-cat">データ分析</span><span>2026年12月7日 更新（初出 2026年5月）</span><span>図3枚</span></div>
+      <h1 style="font-size:1.5rem;line-height:1.45;margin-bottom:16px;">1番人気が3着を外すのはどんなとき？オッズ・頭数・馬場で見る</h1>
+      <p class="col-revised">この記事は2026年12月に、手元のレースデータの集計とグラフで全面的に書き直しました。前の版は数字の裏付けが不十分でした。</p>
+      <div class="col-points"><b>この記事の要点</b><ul><li>1番人気でも単勝オッズが高めで支持が割れているレースほど、3着以内率は低めでした</li><li>出走頭数が多いレースでは1番人気の3着以内率が全体よりはっきり低く、少頭数でははっきり高くなりました</li><li>芝の重・不良では3着以内率がはっきり低かった一方、ダートでは馬場状態によるはっきりした差は見えませんでした</li></ul></div>
+<h2>1番人気はどれくらい3着以内に来ているか</h2>
+<p>2022年1月5日〜2026年12月6日の中央競馬（障害・新馬を除く）14,580レースを集計しました。この期間の1番人気は14,548頭で、勝率は33.8%、3着以内率は65.3%でした。</p>
+<p>1番人気はいちばん信頼されている馬ですが、4着以下に沈む、いわゆる「飛ぶ」レースも珍しくありません。それではどんな条件のときに飛びやすいのでしょうか。単勝オッズ、出走頭数、馬場状態の三つの面から見ていきます。</p>
+<h2>単勝オッズが高めの1番人気は3着以内率が低い</h2>
+<p>同じ1番人気でも、単勝オッズはレースによって大きく違います。オッズが低いのは人気が1頭に集まっているとき、高めなのはファンの見立てが割れているときです。オッズの区分ごとに3着以内率を並べたのが図です。</p>
+<p>オッズがいちばん低い区分では3着以内率が82.3%（3,393レース、95%の幅は81.0〜83.6%）、その次の区分では67.2%（6,325レース）で、どちらも全体の65.3%よりはっきり高くなりました。</p>
+<p>反対にオッズが高めの区分では53.3%（3,755レース）、いちばん高い区分では43.1%（1,075レース、95%の幅は40.1〜46.0%）と、全体よりはっきり低くなりました。1番人気という肩書きよりも、どれだけ支持が集まっているかのほうが、3着以内に来るかどうかと結びついているのかもしれません。</p>
+<figure class="col-fig" id="fig1"><svg class="col-chart" data-kind="hbar" viewBox="0 0 360 158" width="100%" role="img" aria-label="1.9倍以下 82.3%、2.0〜2.9倍 67.2%、3.0〜3.9倍 53.3%、4.0倍以上 43.1%" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif"><line x1="118.0" y1="8" x2="118.0" y2="136" stroke="#e2e8f0"/><text x="118.0" y="152" font-size="12" fill="#475569" text-anchor="middle">0%</text><line x1="151.6" y1="8" x2="151.6" y2="136" stroke="#e2e8f0"/><text x="151.6" y="152" font-size="12" fill="#475569" text-anchor="middle">20%</text><line x1="185.2" y1="8" x2="185.2" y2="136" stroke="#e2e8f0"/><text x="185.2" y="152" font-size="12" fill="#475569" text-anchor="middle">40%</text><line x1="218.8" y1="8" x2="218.8" y2="136" stroke="#e2e8f0"/><line x1="252.4" y1="8" x2="252.4" y2="136" stroke="#e2e8f0"/><line x1="286.0" y1="8" x2="286.0" y2="136" stroke="#e2e8f0"/><text x="286.0" y="152" font-size="12" fill="#475569" text-anchor="middle">100%</text><text x="112" y="27" font-size="13" fill="#0f172a" text-anchor="end">1.9倍以下</text><rect x="118" y="14" width="138.3" height="18" rx="3" fill="#476685"><title>1.9倍以下：82.3%</title></rect><line x1="254.1" y1="23" x2="258.4" y2="23" stroke="#0f172a" stroke-width="1.5"/><line x1="254.1" y1="18" x2="254.1" y2="28" stroke="#0f172a" stroke-width="1.5"/><line x1="258.4" y1="18" x2="258.4" y2="28" stroke="#0f172a" stroke-width="1.5"/><text x="262.4" y="27" font-size="13" fill="#0f172a">82.3%</text><text x="112" y="59" font-size="13" fill="#0f172a" text-anchor="end">2.0〜2.9倍</text><rect x="118" y="46" width="112.9" height="18" rx="3" fill="#476685"><title>2.0〜2.9倍：67.2%</title></rect><line x1="228.9" y1="55" x2="232.7" y2="55" stroke="#0f172a" stroke-width="1.5"/><line x1="228.9" y1="50" x2="228.9" y2="60" stroke="#0f172a" stroke-width="1.5"/><line x1="232.7" y1="50" x2="232.7" y2="60" stroke="#0f172a" stroke-width="1.5"/><text x="236.7" y="59" font-size="13" fill="#0f172a">67.2%</text><text x="112" y="91" font-size="13" fill="#0f172a" text-anchor="end">3.0〜3.9倍</text><rect x="118" y="78" width="89.5" height="18" rx="3" fill="#476685"><title>3.0〜3.9倍：53.3%</title></rect><line x1="204.9" y1="87" x2="210.2" y2="87" stroke="#0f172a" stroke-width="1.5"/><line x1="204.9" y1="82" x2="204.9" y2="92" stroke="#0f172a" stroke-width="1.5"/><line x1="210.2" y1="82" x2="210.2" y2="92" stroke="#0f172a" stroke-width="1.5"/><text x="214.2" y="91" font-size="13" fill="#0f172a">53.3%</text><text x="112" y="123" font-size="13" fill="#0f172a" text-anchor="end">4.0倍以上</text><rect x="118" y="110" width="72.4" height="18" rx="3" fill="#476685"><title>4.0倍以上：43.1%</title></rect><line x1="185.4" y1="119" x2="195.3" y2="119" stroke="#0f172a" stroke-width="1.5"/><line x1="185.4" y1="114" x2="185.4" y2="124" stroke="#0f172a" stroke-width="1.5"/><line x1="195.3" y1="114" x2="195.3" y2="124" stroke="#0f172a" stroke-width="1.5"/><text x="199.3" y="123" font-size="13" fill="#0f172a">43.1%</text><line x1="227.7" y1="4" x2="227.7" y2="136" stroke="#0f172a" stroke-dasharray="4 3"/><text x="227.7" y="152" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle">全体</text></svg><figcaption><b>図1</b>1番人気の単勝オッズと3着以内率（オッズが高い＝支持が割れている）（細い線＝95%の幅・点線＝全体）<span class="col-src">2022年1月5日〜2026年12月6日（2023年8月・2023年9月は手元にデータがありません）・14,580レース（障害・新馬を除く）</span></figcaption></figure>
+<h2>出走頭数が多いほど3着以内率は低め</h2>
+<p>次に出走頭数で分けました。10頭以下のレースでは1番人気の3着以内率が76.7%（2,180レース）で、全体よりはっきり高くなりました。</p>
+<p>11〜12頭では66.7%、13〜14頭では64.5%で、いずれも全体とのはっきりした差は見えません。一方、15〜16頭では62.5%（6,439レース）、17〜18頭では59.4%（1,277レース、95%の幅は56.6〜62.0%）と、全体よりはっきり低くなりました。</p>
+<p>頭数が多いと相手の数が増えるうえ、進路がふさがるなどの紛れも起きやすいことが考えられます。また、多頭数のレースでは人気が割れやすく、前の見出しで見たオッズの違いと重なっている可能性もあります。</p>
+<figure class="col-fig" id="fig2"><svg class="col-chart" data-kind="hbar" viewBox="0 0 360 190" width="100%" role="img" aria-label="10頭以下 76.7%、11〜12頭 66.7%、13〜14頭 64.5%、15〜16頭 62.5%、17〜18頭 59.4%" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif"><line x1="92.0" y1="8" x2="92.0" y2="168" stroke="#e2e8f0"/><text x="92.0" y="184" font-size="12" fill="#475569" text-anchor="middle">0%</text><line x1="130.8" y1="8" x2="130.8" y2="168" stroke="#e2e8f0"/><text x="130.8" y="184" font-size="12" fill="#475569" text-anchor="middle">20%</text><line x1="169.6" y1="8" x2="169.6" y2="168" stroke="#e2e8f0"/><text x="169.6" y="184" font-size="12" fill="#475569" text-anchor="middle">40%</text><line x1="208.4" y1="8" x2="208.4" y2="168" stroke="#e2e8f0"/><line x1="247.2" y1="8" x2="247.2" y2="168" stroke="#e2e8f0"/><line x1="286.0" y1="8" x2="286.0" y2="168" stroke="#e2e8f0"/><text x="286.0" y="184" font-size="12" fill="#475569" text-anchor="middle">100%</text><text x="86" y="27" font-size="13" fill="#0f172a" text-anchor="end">10頭以下</text><rect x="92" y="14" width="148.8" height="18" rx="3" fill="#476685"><title>10頭以下：76.7%</title></rect><line x1="237.3" y1="23" x2="244.1" y2="23" stroke="#0f172a" stroke-width="1.5"/><line x1="237.3" y1="18" x2="237.3" y2="28" stroke="#0f172a" stroke-width="1.5"/><line x1="244.1" y1="18" x2="244.1" y2="28" stroke="#0f172a" stroke-width="1.5"/><text x="248.1" y="27" font-size="13" fill="#0f172a">76.7%</text><text x="86" y="59" font-size="13" fill="#0f172a" text-anchor="end">11〜12頭</text><rect x="92" y="46" width="129.4" height="18" rx="3" fill="#476685"><title>11〜12頭：66.7%</title></rect><line x1="217.5" y1="55" x2="225.3" y2="55" stroke="#0f172a" stroke-width="1.5"/><line x1="217.5" y1="50" x2="217.5" y2="60" stroke="#0f172a" stroke-width="1.5"/><line x1="225.3" y1="50" x2="225.3" y2="60" stroke="#0f172a" stroke-width="1.5"/><text x="229.3" y="59" font-size="13" fill="#0f172a">66.7%</text><text x="86" y="91" font-size="13" fill="#0f172a" text-anchor="end">13〜14頭</text><rect x="92" y="78" width="125.1" height="18" rx="3" fill="#476685"><title>13〜14頭：64.5%</title></rect><line x1="213.6" y1="87" x2="220.8" y2="87" stroke="#0f172a" stroke-width="1.5"/><line x1="213.6" y1="82" x2="213.6" y2="92" stroke="#0f172a" stroke-width="1.5"/><line x1="220.8" y1="82" x2="220.8" y2="92" stroke="#0f172a" stroke-width="1.5"/><text x="224.8" y="91" font-size="13" fill="#0f172a">64.5%</text><text x="86" y="123" font-size="13" fill="#0f172a" text-anchor="end">15〜16頭</text><rect x="92" y="110" width="121.2" height="18" rx="3" fill="#476685"><title>15〜16頭：62.5%</title></rect><line x1="210.9" y1="119" x2="215.6" y2="119" stroke="#0f172a" stroke-width="1.5"/><line x1="210.9" y1="114" x2="210.9" y2="124" stroke="#0f172a" stroke-width="1.5"/><line x1="215.6" y1="114" x2="215.6" y2="124" stroke="#0f172a" stroke-width="1.5"/><text x="219.6" y="123" font-size="13" fill="#0f172a">62.5%</text><text x="86" y="155" font-size="13" fill="#0f172a" text-anchor="end">17〜18頭</text><rect x="92" y="142" width="115.2" height="18" rx="3" fill="#476685"><title>17〜18頭：59.4%</title></rect><line x1="201.8" y1="151" x2="212.3" y2="151" stroke="#0f172a" stroke-width="1.5"/><line x1="201.8" y1="146" x2="201.8" y2="156" stroke="#0f172a" stroke-width="1.5"/><line x1="212.3" y1="146" x2="212.3" y2="156" stroke="#0f172a" stroke-width="1.5"/><text x="216.3" y="155" font-size="13" fill="#0f172a">59.4%</text><line x1="218.7" y1="4" x2="218.7" y2="168" stroke="#0f172a" stroke-dasharray="4 3"/><text x="218.7" y="184" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle">全体</text></svg><figcaption><b>図2</b>出走頭数と1番人気の3着以内率（細い線＝95%の幅・点線＝全体）<span class="col-src">2022年1月5日〜2026年12月6日（2023年8月・2023年9月は手元にデータがありません）・14,580レース（障害・新馬を除く）</span></figcaption></figure>
+<h2>芝の道悪では3着以内率が下がる、ダートでははっきりした差なし</h2>
+<p>芝とダート、それぞれ馬場状態ごとに分けた結果が図です。芝の良は65.9%、稍重は62.5%で、全体とのはっきりした差は見えません。芝の重では54.5%（411レース）、不良では42.2%となり、どちらも全体よりはっきり低くなりました。ただし芝の不良は64レースしかなく、95%の幅も30.9〜54.4%と広いので、数字そのものは大きくぶれうると考えてください。</p>
+<p>ダートは良が{f:track.ダート・良.rate}、稍重が{f:track.ダート・稍重.rate}、重が{f:track.ダート・重.rate}、不良が{f:track.ダート・不良.rate}で、どの馬場状態でも全体とのはっきりした差は見えませんでした。芝が渋ると馬ごとの得意不得意が出やすく、人気どおりに決まりにくくなるのかもしれません。</p>
+<figure class="col-fig" id="fig3"><svg class="col-chart" data-kind="hbar" viewBox="0 0 360 286" width="100%" role="img" aria-label="芝・良 65.9%、芝・稍重 62.5%、芝・重 54.5%、芝・不良 42.2%、ダート・良 65.5%、ダート・稍重 67.0%、ダート・重 67.3%、ダート・不良 68.6%" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif"><line x1="92.0" y1="8" x2="92.0" y2="264" stroke="#e2e8f0"/><text x="92.0" y="280" font-size="12" fill="#475569" text-anchor="middle">0%</text><line x1="130.8" y1="8" x2="130.8" y2="264" stroke="#e2e8f0"/><text x="130.8" y="280" font-size="12" fill="#475569" text-anchor="middle">20%</text><line x1="169.6" y1="8" x2="169.6" y2="264" stroke="#e2e8f0"/><text x="169.6" y="280" font-size="12" fill="#475569" text-anchor="middle">40%</text><line x1="208.4" y1="8" x2="208.4" y2="264" stroke="#e2e8f0"/><line x1="247.2" y1="8" x2="247.2" y2="264" stroke="#e2e8f0"/><line x1="286.0" y1="8" x2="286.0" y2="264" stroke="#e2e8f0"/><text x="286.0" y="280" font-size="12" fill="#475569" text-anchor="middle">100%</text><text x="86" y="27" font-size="13" fill="#0f172a" text-anchor="end">芝・良</text><rect x="92" y="14" width="127.8" height="18" rx="3" fill="#476685"><title>芝・良：65.9%</title></rect><line x1="217.3" y1="23" x2="222.2" y2="23" stroke="#0f172a" stroke-width="1.5"/><line x1="217.3" y1="18" x2="217.3" y2="28" stroke="#0f172a" stroke-width="1.5"/><line x1="222.2" y1="18" x2="222.2" y2="28" stroke="#0f172a" stroke-width="1.5"/><text x="226.2" y="27" font-size="13" fill="#0f172a">65.9%</text><text x="86" y="59" font-size="13" fill="#0f172a" text-anchor="end">芝・稍重</text><rect x="92" y="46" width="121.2" height="18" rx="3" fill="#476685"><title>芝・稍重：62.5%</title></rect><line x1="207.6" y1="55" x2="218.9" y2="55" stroke="#0f172a" stroke-width="1.5"/><line x1="207.6" y1="50" x2="207.6" y2="60" stroke="#0f172a" stroke-width="1.5"/><line x1="218.9" y1="50" x2="218.9" y2="60" stroke="#0f172a" stroke-width="1.5"/><text x="222.9" y="59" font-size="13" fill="#0f172a">62.5%</text><text x="86" y="91" font-size="13" fill="#0f172a" text-anchor="end">芝・重</text><rect x="92" y="78" width="105.7" height="18" rx="3" fill="#476685"><title>芝・重：54.5%</title></rect><line x1="188.4" y1="87" x2="207.0" y2="87" stroke="#0f172a" stroke-width="1.5"/><line x1="188.4" y1="82" x2="188.4" y2="92" stroke="#0f172a" stroke-width="1.5"/><line x1="207.0" y1="82" x2="207.0" y2="92" stroke="#0f172a" stroke-width="1.5"/><text x="211.0" y="91" font-size="13" fill="#0f172a">54.5%</text><text x="86" y="123" font-size="13" fill="#0f172a" text-anchor="end">芝・不良</text><rect x="92" y="110" width="81.9" height="18" rx="3" fill="#476685"><title>芝・不良：42.2%</title></rect><line x1="151.9" y1="119" x2="197.5" y2="119" stroke="#0f172a" stroke-width="1.5"/><line x1="151.9" y1="114" x2="151.9" y2="124" stroke="#0f172a" stroke-width="1.5"/><line x1="197.5" y1="114" x2="197.5" y2="124" stroke="#0f172a" stroke-width="1.5"/><text x="201.5" y="123" font-size="13" fill="#0f172a">42.2%</text><text x="86" y="155" font-size="13" fill="#0f172a" text-anchor="end">ダート・良</text><rect x="92" y="142" width="127.1" height="18" rx="3" fill="#476685"><title>ダート・良：65.5%</title></rect><line x1="216.4" y1="151" x2="221.6" y2="151" stroke="#0f172a" stroke-width="1.5"/><line x1="216.4" y1="146" x2="216.4" y2="156" stroke="#0f172a" stroke-width="1.5"/><line x1="221.6" y1="146" x2="221.6" y2="156" stroke="#0f172a" stroke-width="1.5"/><text x="225.6" y="155" font-size="13" fill="#0f172a">65.5%</text><text x="86" y="187" font-size="13" fill="#0f172a" text-anchor="end">ダート・稍重</text><rect x="92" y="174" width="130.0" height="18" rx="3" fill="#476685"><title>ダート・稍重：67.0%</title></rect><line x1="217.3" y1="183" x2="226.6" y2="183" stroke="#0f172a" stroke-width="1.5"/><line x1="217.3" y1="178" x2="217.3" y2="188" stroke="#0f172a" stroke-width="1.5"/><line x1="226.6" y1="178" x2="226.6" y2="188" stroke="#0f172a" stroke-width="1.5"/><text x="230.6" y="187" font-size="13" fill="#0f172a">67.0%</text><text x="86" y="219" font-size="13" fill="#0f172a" text-anchor="end">ダート・重</text><rect x="92" y="206" width="130.6" height="18" rx="3" fill="#476685"><title>ダート・重：67.3%</title></rect><line x1="216.2" y1="215" x2="228.8" y2="215" stroke="#0f172a" stroke-width="1.5"/><line x1="216.2" y1="210" x2="216.2" y2="220" stroke="#0f172a" stroke-width="1.5"/><line x1="228.8" y1="210" x2="228.8" y2="220" stroke="#0f172a" stroke-width="1.5"/><text x="232.8" y="219" font-size="13" fill="#0f172a">67.3%</text><text x="86" y="251" font-size="13" fill="#0f172a" text-anchor="end">ダート・不良</text><rect x="92" y="238" width="133.1" height="18" rx="3" fill="#476685"><title>ダート・不良：68.6%</title></rect><line x1="216.0" y1="247" x2="233.4" y2="247" stroke="#0f172a" stroke-width="1.5"/><line x1="216.0" y1="242" x2="216.0" y2="252" stroke="#0f172a" stroke-width="1.5"/><line x1="233.4" y1="242" x2="233.4" y2="252" stroke="#0f172a" stroke-width="1.5"/><text x="237.4" y="251" font-size="13" fill="#0f172a">68.6%</text><line x1="218.7" y1="4" x2="218.7" y2="264" stroke="#0f172a" stroke-dasharray="4 3"/><text x="218.7" y="280" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle">全体</text></svg><figcaption><b>図3</b>芝・ダートと馬場状態ごとの1番人気の3着以内率（細い線＝95%の幅・点線＝全体）<span class="col-src">2022年1月5日〜2026年12月6日（2023年8月・2023年9月は手元にデータがありません）・14,580レース（障害・新馬を除く）</span></figcaption></figure>
+<h2>まとめ</h2>
+<p>今回の集計では、単勝オッズが高めで支持が割れているとき、出走頭数が多いとき、芝が重・不良のときに、1番人気の3着以内率が全体よりはっきり低くなりました。逆に、ダートの馬場状態や中くらいの頭数では、はっきりした差は見えませんでした。</p>
+<p>これは2022年1月5日〜2026年12月6日の過去の集計で、2023年8月・2023年9月は手元にデータがありません。芝の不良のように件数の少ない条件は、たまたまの偏りが混ざっている可能性があります。また、オッズ・頭数・馬場はそれぞれ別々に見ており、互いの重なりは取り除いていません。次のレースの結果を約束するものではないので、予想を考えるときの手がかりの一つとして読んでいただければと思います。</p>
+      <div class="col-about"><b>データについて</b><br>集計したのは2022年1月5日〜2026年12月6日の中央競馬（JRA）の14,580レースです（障害・新馬を除く）。（2023年8月・2023年9月は手元にデータがありません）万馬券は三連複の配当が100円あたり1万円以上のレース。率の横の細い線は95%の幅（たまたまのぶれの大きさの目安）で、幅が重なる差ははっきりした差とは言えません。<br>※本記事は過去のデータの集計で、馬券の購入を勧めるものではありません。</div>
+      <p class="col-related"><a href="../prediction.html">今週の予測を見る ›</a></p>
+      <div style="margin-top:32px;padding-top:20px;border-top:1px solid var(--border);">
+        <a href="../column.html" style="color:var(--primary);font-size:.9rem;">&larr; コラム一覧に戻る</a>
       </div>
-
-      <h2>そもそも1番人気はどれくらい来るのか？</h2>
-      <p>
-        JRAの全レースを通じた1番人気の連対率（2着以内）は約60〜65%、
-        3着以内に入る確率（複勝率）は約70〜75%程度です。
-        つまり、<span class="data-highlight">約4回に1回は1番人気が3着以内に入らない</span>ことになります。
-      </p>
-      <p>
-        しかし、この確率はレースの条件によって大きく変わります。
-        ある条件下では複勝率が50%を切ることもあり、
-        そのようなレースこそが万馬券のチャンスです。
-      </p>
-
-      <h2>パターン1：単勝オッズが3倍以上の「混戦1番人気」</h2>
-      <p>
-        単勝オッズが2倍以下の「断然人気」は複勝率が85%以上と非常に高く、
-        ほぼ確実に馬券内に絡みます。
-        しかし、1番人気のオッズが<span class="data-highlight">3倍以上</span>になると、
-        複勝率は65%前後まで下がります。
-      </p>
-      <p>
-        「1番人気」とは言っても、単勝3倍は「3頭が横一線の混戦」を意味することが多く、
-        どの馬が来ても不思議ではない状態です。
-        このようなレースでは、6〜10番人気の「穴馬」が突っ込んでくる確率が高まります。
-      </p>
-
-      <h2>パターン2：出走頭数が多い（フルゲート付近）</h2>
-      <p>
-        16頭や18頭のフルゲートに近いレースでは、
-        1番人気の複勝率が平均より5〜8ポイント低くなる傾向があります。
-        頭数が増えると展開の不確実性が増し、不利・包まれ・落馬など
-        実力以外の要素で人気馬が敗れる確率が上がるためです。
-      </p>
-
-      <div class="warning-box">
-        <strong>注意：頭数が少ないレースでの万馬券狙いは非効率</strong><br>
-        8頭以下の少頭数レースでは、1番人気の複勝率が80%を超えることも多く、
-        万馬券が出にくい環境です。
-        DarkHorse AIでも少頭数レースは波乱確率が低く評価されます。
-      </div>
-
-      <h2>パターン3：初距離・初コースの1番人気</h2>
-      <p>
-        前走と距離が大きく変わるレース（例：1200mから2000mへの大幅延長）や、
-        初めてのコース・競馬場で1番人気になる馬は、
-        実績が「別条件でのもの」であり、当該レースで同様のパフォーマンスが出るとは限りません。
-      </p>
-      <p>
-        特に、<span class="data-highlight">前走が短距離で今回が中長距離</span>、
-        あるいは<span class="data-highlight">前走がダートで今回が芝</span>というような
-        大きな条件変化のある1番人気は要注意です。
-      </p>
-
-      <h2>パターン4：悪化した馬場への対応力が未知数</h2>
-      <p>
-        芝の重・不良馬場では「道悪の適性」が問われます。
-        いくら良馬場実績が優秀な馬でも、道悪が苦手なら力を発揮できません。
-        しかし、オッズは過去の良馬場実績をもとに形成されるため、
-        道悪が苦手な人気馬が過剰支持になるケースがあります。
-      </p>
-
-      <h2>1番人気が信頼できるレースとは？</h2>
-      <p>
-        逆に、以下のような条件のレースでは1番人気が堅い傾向があります：
-      </p>
-      <ul>
-        <li>単勝オッズが2倍以下の「断然人気」</li>
-        <li>少頭数（8頭以下）で展開が読みやすいレース</li>
-        <li>同じコース・距離での実績が豊富な馬</li>
-        <li>良馬場での実績が際立つ馬が引き続き良馬場で走る</li>
-      </ul>
-      <p>
-        このようなレースで万馬券を狙っても効率が悪いため、
-        DarkHorse AIは上記条件のレースを波乱確率「低」と判定して参加を推奨しません。
-      </p>
-
-      <div class="point-box">
-        <strong>まとめ：1番人気が飛びやすい条件</strong>
-        <ul style="margin:8px 0 0 0;">
-          <li>単勝オッズ3倍以上の「混戦」1番人気</li>
-          <li>フルゲート付近の多頭数レース</li>
-          <li>初距離・初コースなど条件変化が大きい</li>
-          <li>道悪馬場での実績・適性が不明</li>
-        </ul>
-      </div>
-
-      <p style="font-size:.85rem;color:var(--muted);margin-top:32px;padding-top:16px;border-top:1px solid var(--border);">
-        ※本記事はDarkHorse AIのデータ分析に基づく参考情報です。馬券の購入は自己責任でお願いします。<a href="../disclaimer.html">免責事項</a>
-      </p>
-
-      <!-- AdSense広告：記事本文下（審査通過後にコメント解除） -->
-      <!-- ================================================
-      <div class="ad-unit ad-col-inline" data-label="スポンサー">
-        <ins class="adsbygoogle"
-             style="display:block"
-             data-ad-client="ca-pub-4265350416312017"
-             data-ad-slot="XXXXXXXXXX"
-             data-ad-format="auto"
-             data-full-width-responsive="true"></ins>
-        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-      </div>
-      ================================================ -->
-
-      <div class="share-buttons">
-        <span class="share-label">この記事をシェア：</span>
-        <a class="share-btn share-btn-x" href="https://x.com/intent/tweet?text=1番人気が飛ぶのはどんなとき？データで見る「波乱の法則」%20%7C%20DarkHorse%20AI&url=https://darkhorse-ai-jp.github.io/columns/column-04.html" target="_blank" rel="noopener">𝕏 でシェア</a>
-        <a class="share-btn share-btn-line" href="https://social-plugins.line.me/lineit/share?url=https://darkhorse-ai-jp.github.io/columns/column-04.html" target="_blank" rel="noopener">LINE でシェア</a>
-        <button class="share-btn share-btn-copy" onclick="navigator.clipboard.writeText(location.href).then(()=>{this.textContent='コピーしました！';setTimeout(()=>{this.textContent='URLをコピー'},2000)})">URLをコピー</button>
-      </div>
-
-      <div class="related-articles">
-        <div class="rel-title">関連記事</div>
-        <ul>
-          <li><span class="rel-tag">データ分析</span><a href="column-01.html">万馬券が出やすいレースの5つの条件</a></li>
-          <li><span class="rel-tag">データ分析</span><a href="column-06.html">高松宮記念で考える：スプリント戦の波乱パターンをデータで分析</a></li>
-          <li><span class="rel-tag">データ分析</span><a href="column-07.html">春クラシック開幕：桜花賞・皐月賞で穴馬が出やすい条件をデータで読む</a></li>
-        </ul>
-      </div>
-
-    </div>
+    </article>
   </div>
 </main>
-
-<footer>
-  <div class="footer-links">
-    <a href="../disclaimer.html">免責事項</a>
-    <a href="../privacy.html">プライバシーポリシー</a>
-    <a href="../contact.html">お問い合わせ</a>
+<footer style="background:var(--card-bg);border-top:1px solid var(--border);padding:32px 20px;margin-top:60px;text-align:center;color:var(--muted);font-size:.82rem;">
+  <div class="container">
+    <p style="margin-bottom:8px;"><a href="../index.html" style="color:var(--primary);font-weight:bold;">DarkHorse AI</a></p>
+    <p style="margin-bottom:12px;">AIが分析する競馬万馬券予測サイト</p>
+    <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-bottom:12px;">
+      <a href="../disclaimer.html" style="color:var(--muted);">免責事項</a>
+      <a href="../privacy.html" style="color:var(--muted);">プライバシーポリシー</a>
+      <a href="../contact.html" style="color:var(--muted);">お問い合わせ</a>
+    </div>
+    <p>&copy; 2026 DarkHorse AI. All rights reserved.</p>
   </div>
-  <p>&copy; 2026 DarkHorse AI. All rights reserved.</p>
 </footer>
-<button id="back-to-top" aria-label="ページトップへ">&#8679;</button>
-
-
-<script>
-  // ① 現在ページのナビリンクをアクティブ表示
-  (function() {
-    const page = location.pathname.split('/').pop() || 'index.html';
-    document.querySelectorAll('nav a, .mobile-nav a').forEach(a => {
-      if (a.getAttribute('href') === page) a.setAttribute('aria-current', 'page');
-    });
-  })();
-
-  // ② ハンバーガーメニュー開放時に背景スクロールを無効化
-  (function() {
-    const btn = document.getElementById('hamburger-btn');
-    const nav = document.getElementById('mobile-nav');
-    if (!btn || !nav) return;
-    // onclickに追加（元のonclickを上書きせず補完）
-    const origClick = btn.onclick;
-    btn.onclick = function(e) {
-      if (origClick) origClick.call(this, e);
-      document.body.classList.toggle('menu-open', nav.classList.contains('open'));
-    };
-    // ナビリンクをタップしたらメニューを閉じてスクロール解除
-    nav.querySelectorAll('a').forEach(a => {
-      a.addEventListener('click', () => {
-        nav.classList.remove('open');
-        btn.setAttribute('aria-expanded', 'false');
-        document.body.classList.remove('menu-open');
-      });
-    });
-  })();
-
-  // ③ ページトップへ戻るボタン
-  (function() {
-    const btn = document.getElementById('back-to-top');
-    if (!btn) return;
-    window.addEventListener('scroll', () => {
-      btn.classList.toggle('visible', window.scrollY > 300);
-    }, { passive: true });
-    btn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
-  })();
-</script>
 </body>
 </html>

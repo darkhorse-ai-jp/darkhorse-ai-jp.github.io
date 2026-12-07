@@ -3,46 +3,63 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>新馬戦・未勝利戦はなぜ荒れやすいのか：デビュー戦の波乱メカニズム | DarkHorse AI コラム</title>
-  <meta name="description" content="競馬で最も荒れやすいと言われる新馬戦・未勝利戦（1勝クラス）の波乱メカニズムをデータで解説。夏の新馬シーズンに活用できる分析視点を紹介します。">
-  <meta property="og:title" content="新馬戦・未勝利戦はなぜ荒れやすいのか：デビュー戦の波乱メカニズム | DarkHorse AI">
+  <title>新馬から重賞まで、クラスで万馬券の出やすさは変わるか | DarkHorse AI コラム</title>
+  <meta name="description" content="中央競馬の12,217レースを、新馬・未勝利・1勝クラス・2勝クラス・重賞に分けて万馬券率を比べました。たまたまのぶれの幅も添えて、はっきりした差かどうかを見ます。">
+  <meta property="og:title" content="新馬から重賞まで、クラスで万馬券の出やすさは変わるか | DarkHorse AI">
   <meta property="og:type" content="article">
+  <link rel="canonical" href="https://darkhorse-ai-jp.github.io/columns/column-23.html">
   <link rel="stylesheet" href="../css/style.css">
   <style>
-    .article-body { max-width: 720px; }
-    .article-body h2 { font-size: 1.2rem; color: var(--primary); border-bottom: 2px solid var(--accent); padding-bottom: 6px; margin: 32px 0 14px; }
-    .article-body p { margin-bottom: 14px; line-height: 1.8; }
-    .article-body ul, .article-body ol { margin: 10px 0 16px 20px; line-height: 2; }
-    .point-box { background: #f0f4f8; border-left: 4px solid var(--accent); padding: 16px 20px; border-radius: 4px; margin: 20px 0; }
-    .point-box strong { display: block; margin-bottom: 6px; }
-    .data-highlight { background: var(--primary); color: #fff; display: inline-block; padding: 2px 10px; border-radius: 4px; font-size: .9rem; font-weight: bold; }
-  </style>
+.article-body { max-width: 720px; }
+.article-body h2 { font-size: 1.15rem; color: #0f2540; border-bottom: 2px solid #0f2540; padding-bottom: 6px; margin: 32px 0 14px; }
+.article-body p { margin-bottom: 14px; line-height: 1.85; }
+.col-meta { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-bottom: 10px; font-size: .78rem; color: #475569; }
+.col-cat { display: inline-block; background: #0f2540; color: #fff; font-size: .74rem; font-weight: 700; padding: 1px 8px; border-radius: 4px; }
+.col-points { background: #f1f5f9; border-left: 4px solid #0f2540; border-radius: 6px; padding: 12px 16px; margin: 8px 0 24px; }
+.col-points b { display: block; color: #0f2540; margin-bottom: 4px; }
+.col-points ul { margin: 0 0 0 1.2em; line-height: 1.8; }
+.col-fig { margin: 18px -8px 22px; padding: 10px 4px 10px; border: 1px solid #e2e8f0; border-radius: 10px; background: #fff; }
+.col-fig svg { display: block; max-width: 560px; margin: 0 auto; }
+.col-fig figcaption { font-size: .8rem; color: #334155; margin-top: 6px; line-height: 1.6; }
+.col-fig figcaption b { color: #0f2540; margin-right: 4px; }
+.col-src { display: block; color: #64748b; font-size: .74rem; }
+.col-data summary { cursor: pointer; font-size: .8rem; color: #1a3a5c; font-weight: 600; min-height: 44px; display: flex; align-items: center; }
+.col-table-wrap { overflow-x: auto; }
+.col-table { border-collapse: collapse; width: 100%; font-size: .78rem; }
+.col-table th { background: #0f2540; color: #fff; padding: 5px 6px; text-align: left; white-space: nowrap; font-weight: 600; }
+.col-table td { padding: 5px 6px; border-bottom: 1px solid #e2e8f0; }
+.col-table td.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.col-about { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px 14px; font-size: .82rem; color: #334155; line-height: 1.75; margin-top: 28px; }
+.col-about b { color: #0f2540; }
+.col-revised { font-size: .78rem; color: #475569; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 8px 10px; }
+.col-related a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
+</style>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4265350416312017" crossorigin="anonymous"></script>
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "BlogPosting",
-    "headline": "新馬戦・未勝利戦はなぜ荒れやすいのか：デビュー戦の波乱メカニズム",
-    "description": "競馬で最も荒れやすいと言われる新馬戦・未勝利戦（1勝クラス）の波乱メカニズムをデータで解説。夏の新馬シーズンに活用できる分析視点を紹介します。",
-    "datePublished": "2026-05-01",
-    "dateModified": "2026-05-01",
-    "url": "https://darkhorse-ai-jp.github.io/columns/column-23.html",
-    "inLanguage": "ja",
-    "author": {
-      "@type": "Organization",
-      "name": "DarkHorse AI"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "DarkHorse AI",
-      "url": "https://darkhorse-ai-jp.github.io/"
-    },
-    "articleSection": "コラム",
-    "mainEntityOfPage": {
-      "@type": "WebPage",
-      "@id": "https://darkhorse-ai-jp.github.io/columns/column-23.html"
-    }
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "新馬から重賞まで、クラスで万馬券の出やすさは変わるか",
+  "description": "中央競馬の12,217レースを、新馬・未勝利・1勝クラス・2勝クラス・重賞に分けて万馬券率を比べました。たまたまのぶれの幅も添えて、はっきりした差かどうかを見ます。",
+  "datePublished": "2026-05-01",
+  "dateModified": "2026-12-07",
+  "url": "https://darkhorse-ai-jp.github.io/columns/column-23.html",
+  "inLanguage": "ja",
+  "author": {
+    "@type": "Organization",
+    "name": "DarkHorse AI"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "DarkHorse AI",
+    "url": "https://darkhorse-ai-jp.github.io/"
+  },
+  "articleSection": "データ分析",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://darkhorse-ai-jp.github.io/columns/column-23.html"
   }
+}
   </script>
 </head>
 <body>
@@ -76,127 +93,51 @@
 </header>
 <main>
   <div class="container">
-    <div class="article-body" style="padding:32px 0;">
+    <article class="article-body" style="padding:32px 0;">
       <p style="font-size:.85rem;color:var(--muted);margin-bottom:8px;"><a href="../column.html">コラム</a> &gt; データ分析</p>
-      <div style="display:inline-block;background:#fde8e8;color:var(--miss);font-size:.8rem;padding:2px 10px;border-radius:10px;margin-bottom:12px;">データ分析</div>
-      <h1 style="font-size:1.6rem;color:var(--primary);margin-bottom:8px;line-height:1.4;">新馬戦・未勝利戦はなぜ荒れやすいのか：デビュー戦の波乱メカニズム</h1>
-      <p style="color:var(--muted);font-size:.85rem;margin-bottom:24px;">2026年5月 | DarkHorse AI編集部</p>
-      <p>
-        競馬の中で最も予測が難しいとされるのが新馬戦です。データが少ない・能力が未知数・騎手のエスコートも初めてと、あらゆる要素が不確実な状況です。夏は新馬戦が最も多く行われる季節であり、この波乱の仕組みを理解しておくことは万馬券狙いの基礎知識です。
-      </p>
-
-      <h2>新馬戦のデータ問題：過去0戦の馬をどう評価するか</h2>
-      <p>
-        新馬戦の最大の問題は「過去レースデータがない」ことです。AIが学習に使う特徴量（前走着順・上がりタイム・騎手勝率など）の多くが使えません。そのため新馬戦の波乱確率スコアは「レース条件（頭数・馬場）」と「騎手・調教師の実績」に大きく依存することになります。
-      </p>
-      <p>
-        過去データを見ると、新馬戦の三連複万馬券発生率は<span class="data-highlight">約26%</span>と全レース平均（約16%）の約1.6倍です。「知識の空白」が生む波乱という意味で、新馬戦は最も純粋な形の波乱集積地です。
-      </p>
-
-      <h2>未勝利戦の傾向：2走目以降で激変する評価</h2>
-      <p>
-        未勝利戦（勝ち上がりまで1〜2勝のレース）も波乱が多いカテゴリです。デビューから数戦で急成長する馬がいる一方、人気先行で実力が伴わない馬も混在します。
-      </p>
-      <p>
-        特に注目したいのが「前走で大きく負けた馬の巻き返し」です。未勝利戦では前走着順が悪くても、「スタートで出遅れた」「不利を受けた」といった理由での凡走馬が人気を落としてオッズが上がります。DarkHorse AIでは「前走出遅れフラグ」「前走不利フラグ」を特徴量に組み込み、こうしたケースを検出します。
-      </p>
-
-      <h2>夏の新馬シーズンをどう活用するか</h2>
-      <p>
-        夏の新馬シーズン（7〜9月）は年間の新馬戦の約半数が集中します。この時期の新馬戦は北海道（函館・札幌）と小倉での開催が多く、「洋芝適性」「直線の短いコース適性」という要素が特に重要です。
-      </p>
-      <p>
-        AIではこれらのコース特性フラグを新馬戦にも適用していますが、過去データが少ない分、騎手の新馬勝率（デビュー戦での勝率）が予測の補助情報として重要な役割を果たします。
-      </p>
-
-      <div class="point-box">
-        <strong>まとめ：新馬戦・未勝利戦の波乱ポイント</strong>
-        <ul style="margin:8px 0 0 0;">
-          <li>新馬戦の万馬券発生率は全レース平均の約1.6倍</li>
-          <li>過去データがない分、騎手・調教師実績への依存度が高い</li>
-          <li>前走出遅れ・不利のフラグが穴馬検出に有効</li>
-          <li>夏の北海道新馬は洋芝適性フラグが重要な特徴量</li>
-        </ul>
+      <div class="col-meta"><span class="col-cat">データ分析</span><span>2026年12月7日 更新（初出 2026年5月）</span><span>図2枚</span></div>
+      <h1 style="font-size:1.5rem;line-height:1.45;margin-bottom:16px;">新馬から重賞まで、クラスで万馬券の出やすさは変わるか</h1>
+      <p class="col-revised">この記事は2026年12月に、手元のレースデータの集計とグラフで全面的に書き直しました。前の版は数字の裏付けが不十分でした。</p>
+      <div class="col-points"><b>この記事の要点</b><ul><li>重賞の万馬券率は45.6%で、全体の30.5%よりはっきり高い結果でした。</li><li>未勝利は27.0%で全体より低く、1勝クラスは33.4%で全体より高い結果でした。</li><li>新馬（28.6%）と2勝クラス（32.1%）は、全体とのはっきりした差は見えません。</li></ul></div>
+<h2>どんなデータを集めたか</h2>
+<p>集計したのは2022年1月5日〜2026年12月6日に行われた中央競馬（JRA）の12,217レースです。障害レースと、名前からクラスが分からない特別戦は除き、新馬戦は含めています。なお、2023年8月と2023年9月のデータは手元にありません。</p>
+<p>ここでいう万馬券は、三連複の配当が100円あたり1万円以上になったレースのことです。全体で見ると万馬券率は30.5%、三連複の配当の真ん中の値は4,520円、平均の出走頭数は14.0頭でした。この全体の数字を物差しにして、クラスごとの違いを見ていきます。</p>
+<p>1勝クラスと2勝クラスは、レース名にクラスが入っているレースだけを数えています。「〇〇特別」のような特別戦は名前からクラスが分からないので外しました。重賞は、重賞の日程と照らし合わせて当てはまったレースです。</p>
+<h2>クラスごとの万馬券率</h2>
+<p>図では、点がそのクラスの万馬券率、横の細い線が95%の幅（たまたまのぶれの大きさの目安）、点線が全体の万馬券率です。細い線が点線にかからないほど、全体との違いははっきりしていると考えられます。</p>
+<p>いちばん目立つのは重賞です。645レースで万馬券率は45.6%、95%の幅は41.8〜49.4%でした。全体の30.5%よりはっきり高い結果です。1勝クラスも3,770レースで33.4%（幅は31.9〜34.9%）と、全体よりはっきり高くなっていました。</p>
+<p>反対に、未勝利は5,555レースで27.0%（幅は25.9〜28.2%）と、全体よりはっきり低い結果でした。新馬は28.6%（幅は26.3〜31.0%）、2勝クラスは32.1%（幅は29.0〜35.4%）で、どちらも幅が全体の数字にかかっており、全体とのはっきりした差は見えません。</p>
+<figure class="col-fig" id="fig1"><svg class="col-chart" data-kind="hbar" viewBox="0 0 360 190" width="100%" role="img" aria-label="新馬 28.6%、未勝利 27.0%、1勝クラス 33.4%、2勝クラス 32.1%、重賞 45.6%" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif"><line x1="79.0" y1="8" x2="79.0" y2="168" stroke="#e2e8f0"/><text x="79.0" y="184" font-size="12" fill="#475569" text-anchor="middle">0%</text><line x1="120.4" y1="8" x2="120.4" y2="168" stroke="#e2e8f0"/><text x="120.4" y="184" font-size="12" fill="#475569" text-anchor="middle">10%</text><line x1="161.8" y1="8" x2="161.8" y2="168" stroke="#e2e8f0"/><text x="161.8" y="184" font-size="12" fill="#475569" text-anchor="middle">20%</text><line x1="203.2" y1="8" x2="203.2" y2="168" stroke="#e2e8f0"/><line x1="244.6" y1="8" x2="244.6" y2="168" stroke="#e2e8f0"/><text x="244.6" y="184" font-size="12" fill="#475569" text-anchor="middle">40%</text><line x1="286.0" y1="8" x2="286.0" y2="168" stroke="#e2e8f0"/><text x="286.0" y="184" font-size="12" fill="#475569" text-anchor="middle">50%</text><text x="73" y="27" font-size="13" fill="#0f172a" text-anchor="end">新馬</text><rect x="79" y="14" width="118.4" height="18" rx="3" fill="#476685"><title>新馬：28.6%</title></rect><line x1="187.9" y1="23" x2="207.3" y2="23" stroke="#0f172a" stroke-width="1.5"/><line x1="187.9" y1="18" x2="187.9" y2="28" stroke="#0f172a" stroke-width="1.5"/><line x1="207.3" y1="18" x2="207.3" y2="28" stroke="#0f172a" stroke-width="1.5"/><text x="211.3" y="27" font-size="13" fill="#0f172a">28.6%</text><text x="73" y="59" font-size="13" fill="#0f172a" text-anchor="end">未勝利</text><rect x="79" y="46" width="111.8" height="18" rx="3" fill="#476685"><title>未勝利：27.0%</title></rect><line x1="186.2" y1="55" x2="195.7" y2="55" stroke="#0f172a" stroke-width="1.5"/><line x1="186.2" y1="50" x2="186.2" y2="60" stroke="#0f172a" stroke-width="1.5"/><line x1="195.7" y1="50" x2="195.7" y2="60" stroke="#0f172a" stroke-width="1.5"/><text x="199.7" y="59" font-size="13" fill="#0f172a">27.0%</text><text x="73" y="91" font-size="13" fill="#0f172a" text-anchor="end">1勝クラス</text><rect x="79" y="78" width="138.3" height="18" rx="3" fill="#476685"><title>1勝クラス：33.4%</title></rect><line x1="211.1" y1="87" x2="223.5" y2="87" stroke="#0f172a" stroke-width="1.5"/><line x1="211.1" y1="82" x2="211.1" y2="92" stroke="#0f172a" stroke-width="1.5"/><line x1="223.5" y1="82" x2="223.5" y2="92" stroke="#0f172a" stroke-width="1.5"/><text x="227.5" y="91" font-size="13" fill="#0f172a">33.4%</text><text x="73" y="123" font-size="13" fill="#0f172a" text-anchor="end">2勝クラス</text><rect x="79" y="110" width="132.9" height="18" rx="3" fill="#476685"><title>2勝クラス：32.1%</title></rect><line x1="199.1" y1="119" x2="225.6" y2="119" stroke="#0f172a" stroke-width="1.5"/><line x1="199.1" y1="114" x2="199.1" y2="124" stroke="#0f172a" stroke-width="1.5"/><line x1="225.6" y1="114" x2="225.6" y2="124" stroke="#0f172a" stroke-width="1.5"/><text x="229.6" y="123" font-size="13" fill="#0f172a">32.1%</text><text x="73" y="155" font-size="13" fill="#0f172a" text-anchor="end">重賞</text><rect x="79" y="142" width="188.8" height="18" rx="3" fill="#476685"><title>重賞：45.6%</title></rect><line x1="252.1" y1="151" x2="283.5" y2="151" stroke="#0f172a" stroke-width="1.5"/><line x1="252.1" y1="146" x2="252.1" y2="156" stroke="#0f172a" stroke-width="1.5"/><line x1="283.5" y1="146" x2="283.5" y2="156" stroke="#0f172a" stroke-width="1.5"/><text x="287.5" y="155" font-size="13" fill="#0f172a">45.6%</text><line x1="205.3" y1="4" x2="205.3" y2="168" stroke="#0f172a" stroke-dasharray="4 3"/><text x="205.3" y="184" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle">全体</text></svg><figcaption><b>図1</b>クラスごとの万馬券率（細い線＝95%の幅・点線＝全体）<span class="col-src">2022年1月5日〜2026年12月6日（2023年8月・2023年9月は手元にデータがありません）・12,217レース（障害と、名前からクラスの分からない特別戦を除く。新馬を含む）</span></figcaption><details class="col-data"><summary>図1の数字を表で見る</summary><div class="col-table-wrap"><table class="col-table"><thead><tr><th>クラス</th><th>レース数</th><th>万馬券率</th><th>95%の幅</th><th>配当の真ん中の値</th><th>平均頭数</th></tr></thead><tbody><tr><td>新馬</td><td class="n">1,422</td><td class="n">28.6%</td><td class="n">26.3〜31.0%</td><td class="n">4,310円</td><td class="n">13.1頭</td></tr><tr><td>未勝利</td><td class="n">5,555</td><td class="n">27.0%</td><td class="n">25.9〜28.2%</td><td class="n">3,730円</td><td class="n">14.5頭</td></tr><tr><td>1勝クラス</td><td class="n">3,770</td><td class="n">33.4%</td><td class="n">31.9〜34.9%</td><td class="n">5,180円</td><td class="n">13.6頭</td></tr><tr><td>2勝クラス</td><td class="n">825</td><td class="n">32.1%</td><td class="n">29.0〜35.4%</td><td class="n">4,640円</td><td class="n">13.6頭</td></tr><tr><td>重賞</td><td class="n">645</td><td class="n">45.6%</td><td class="n">41.8〜49.4%</td><td class="n">8,280円</td><td class="n">14.9頭</td></tr></tbody></table></div></details></figure>
+<h2>出走頭数との関係</h2>
+<p>三連複は出走頭数が多いほど組み合わせが増えるため、一般に荒れやすくなると考えられます。平均の出走頭数を見ると、重賞は14.9頭で、全体の14.0頭より多めでした。重賞の万馬券率が高い理由のひとつとして、頭数の多さが関わっているかもしれません。</p>
+<p>ただし、頭数だけでは説明しきれない様子も見えます。未勝利は平均14.5頭と頭数が多いのに、万馬券率は全体より低い結果でした。一方で1勝クラスは平均13.6頭、2勝クラスは平均13.6頭、新馬は平均13.1頭です。未勝利では力の差がはっきりした馬が人気を集めやすい、といった事情も考えられますが、このデータだけでは原因は分かりません。</p>
+<figure class="col-fig" id="fig2"><svg class="col-chart" data-kind="hbar" viewBox="0 0 360 190" width="100%" role="img" aria-label="新馬 13.1頭、未勝利 14.5頭、1勝クラス 13.6頭、2勝クラス 13.6頭、重賞 14.9頭" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif"><line x1="79.0" y1="8" x2="79.0" y2="168" stroke="#e2e8f0"/><text x="79.0" y="184" font-size="12" fill="#475569" text-anchor="middle">0</text><line x1="130.8" y1="8" x2="130.8" y2="168" stroke="#e2e8f0"/><text x="130.8" y="184" font-size="12" fill="#475569" text-anchor="middle">5</text><line x1="182.5" y1="8" x2="182.5" y2="168" stroke="#e2e8f0"/><text x="182.5" y="184" font-size="12" fill="#475569" text-anchor="middle">10</text><line x1="234.2" y1="8" x2="234.2" y2="168" stroke="#e2e8f0"/><text x="234.2" y="184" font-size="12" fill="#475569" text-anchor="middle">15</text><line x1="286.0" y1="8" x2="286.0" y2="168" stroke="#e2e8f0"/><text x="286.0" y="184" font-size="12" fill="#475569" text-anchor="middle">20</text><text x="73" y="27" font-size="13" fill="#0f172a" text-anchor="end">新馬</text><rect x="79" y="14" width="135.4" height="18" rx="3" fill="#476685"><title>新馬：13.1頭</title></rect><text x="218.4" y="27" font-size="13" fill="#0f172a">13.1頭</text><text x="73" y="59" font-size="13" fill="#0f172a" text-anchor="end">未勝利</text><rect x="79" y="46" width="150.1" height="18" rx="3" fill="#476685"><title>未勝利：14.5頭</title></rect><text x="233.1" y="59" font-size="13" fill="#0f172a">14.5頭</text><text x="73" y="91" font-size="13" fill="#0f172a" text-anchor="end">1勝クラス</text><rect x="79" y="78" width="141.0" height="18" rx="3" fill="#476685"><title>1勝クラス：13.6頭</title></rect><text x="224.0" y="91" font-size="13" fill="#0f172a">13.6頭</text><text x="73" y="123" font-size="13" fill="#0f172a" text-anchor="end">2勝クラス</text><rect x="79" y="110" width="140.6" height="18" rx="3" fill="#476685"><title>2勝クラス：13.6頭</title></rect><text x="223.6" y="123" font-size="13" fill="#0f172a">13.6頭</text><text x="73" y="155" font-size="13" fill="#0f172a" text-anchor="end">重賞</text><rect x="79" y="142" width="154.5" height="18" rx="3" fill="#476685"><title>重賞：14.9頭</title></rect><text x="237.5" y="155" font-size="13" fill="#0f172a">14.9頭</text></svg><figcaption><b>図2</b>クラスごとの平均の出走頭数（頭数が多いほど組み合わせが増え、荒れやすい）<span class="col-src">2022年1月5日〜2026年12月6日（2023年8月・2023年9月は手元にデータがありません）・12,217レース（障害と、名前からクラスの分からない特別戦を除く。新馬を含む）</span></figcaption></figure>
+<h2>重賞は年ごとに何レース入ったか</h2>
+<p>重賞は他のクラスに比べてレース数が少ないので、年ごとにどれだけ集計に入ったかも確かめておきます。2022年は136レース、2023年は114レース、2024年は134レース、2025年は134レース、2026年は127レースでした。</p>
+<p>2023年が少なめなのは、2023年8月と2023年9月のデータが無いことが影響していると考えられます。2026年は12月上旬までの集計です。G1・G2・G3をまとめて「重賞」として数えているので、格の違いによる差はこの集計からは分かりません。</p>
+<h2>まとめ</h2>
+<p>2022年1月5日〜2026年12月6日の12,217レースを見ると、重賞と1勝クラスは全体より万馬券率がはっきり高く、未勝利ははっきり低い結果でした。新馬と2勝クラスは、全体とのはっきりした差は見えません。重賞は平均の出走頭数も多めでしたが、未勝利のように頭数が多くても万馬券率が低いクラスもあり、頭数だけで荒れやすさが決まるわけではなさそうです。</p>
+<p>この集計にはいくつかの限界があります。期間は2022年からに限られ、2023年8月・2023年9月は抜けています。1勝クラスと2勝クラスは特別戦を除いているため、そのクラスのレースのすべてではありません。重賞や2勝クラスはレース数が少なく、たまたまのぶれも大きくなります。</p>
+<p>これは過去の集計で、次のレースの結果を約束するものではありません。馬券の購入を勧めるものでもありません。レースを見るときの目安のひとつとして、軽く頭に置いておくくらいがよいと考えています。</p>
+      <div class="col-about"><b>データについて</b><br>集計したのは2022年1月5日〜2026年12月6日の中央競馬（JRA）の12,217レースです（障害と、名前からクラスの分からない特別戦を除く。新馬を含む）。（2023年8月・2023年9月は手元にデータがありません）万馬券は三連複の配当が100円あたり1万円以上のレース。率の横の細い線は95%の幅（たまたまのぶれの大きさの目安）で、幅が重なる差ははっきりした差とは言えません。1勝クラス・2勝クラスは、レース名にクラスが入っているレースだけです（特別戦を除く）。重賞は重賞の日程と当てたレースです。<br>※本記事は過去のデータの集計で、馬券の購入を勧めるものではありません。</div>
+      <p class="col-related"><a href="../prediction.html">今週の予測を見る ›</a></p>
+      <div style="margin-top:32px;padding-top:20px;border-top:1px solid var(--border);">
+        <a href="../column.html" style="color:var(--primary);font-size:.9rem;">&larr; コラム一覧に戻る</a>
       </div>
-
-      <p style="font-size:.85rem;color:var(--muted);margin-top:32px;padding-top:16px;border-top:1px solid var(--border);">
-        ※本記事はDarkHorse AIのデータ分析に基づく参考情報です。馬券の購入は自己責任でお願いします。
-        詳細は<a href="../disclaimer.html">免責事項</a>をご確認ください。
-      </p>
-
-      <!-- AdSense広告：記事本文下（審査通過後にコメント解除） -->
-      <!-- ================================================
-      <div class="ad-unit ad-col-inline" data-label="スポンサー">
-        <ins class="adsbygoogle"
-             style="display:block"
-             data-ad-client="ca-pub-4265350416312017"
-             data-ad-slot="XXXXXXXXXX"
-             data-ad-format="auto"
-             data-full-width-responsive="true"></ins>
-        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-      </div>
-      ================================================ -->
-
-      <div class="share-buttons">
-        <span class="share-label">この記事をシェア：</span>
-        <a class="share-btn share-btn-x" href="https://x.com/intent/tweet?text=新馬戦・未勝利戦はなぜ荒れやすいのか：デビュー戦の波乱メカニズム%20%7C%20DarkHorse%20AI&url=https://mspj0123.github.io/darkhorse-site/column-23.html" target="_blank" rel="noopener">𝕏 でシェア</a>
-        <a class="share-btn share-btn-line" href="https://social-plugins.line.me/lineit/share?url=https://mspj0123.github.io/darkhorse-site/column-23.html" target="_blank" rel="noopener">LINE でシェア</a>
-        <button class="share-btn share-btn-copy" onclick="navigator.clipboard.writeText(location.href).then(()=>{this.textContent='コピーしました！';setTimeout(()=>{this.textContent='URLをコピー'},2000)})">URLをコピー</button>
-      </div>
-
-      <div class="related-articles">
-        <div class="rel-title">関連記事</div>
-        <ul>
-          <li><span class="rel-tag">データ分析</span><a href="column-01.html">万馬券が出やすいレースの5つの条件</a></li>
-          <li><span class="rel-tag">データ分析</span><a href="column-04.html">1番人気が飛ぶのはどんなとき？データで見る「波乱の法則」</a></li>
-          <li><span class="rel-tag">データ分析</span><a href="column-06.html">高松宮記念で考える：スプリント戦の波乱パターンをデータで分析</a></li>
-        </ul>
-      </div>
-
-    </div>
+    </article>
   </div>
 </main>
-<footer>
-  <div class="footer-links">
-    <a href="../disclaimer.html">免責事項</a>
-    <a href="../privacy.html">プライバシーポリシー</a>
-    <a href="../contact.html">お問い合わせ</a>
+<footer style="background:var(--card-bg);border-top:1px solid var(--border);padding:32px 20px;margin-top:60px;text-align:center;color:var(--muted);font-size:.82rem;">
+  <div class="container">
+    <p style="margin-bottom:8px;"><a href="../index.html" style="color:var(--primary);font-weight:bold;">DarkHorse AI</a></p>
+    <p style="margin-bottom:12px;">AIが分析する競馬万馬券予測サイト</p>
+    <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-bottom:12px;">
+      <a href="../disclaimer.html" style="color:var(--muted);">免責事項</a>
+      <a href="../privacy.html" style="color:var(--muted);">プライバシーポリシー</a>
+      <a href="../contact.html" style="color:var(--muted);">お問い合わせ</a>
+    </div>
+    <p>&copy; 2026 DarkHorse AI. All rights reserved.</p>
   </div>
-  <p>&copy; 2026 DarkHorse AI. All rights reserved.</p>
 </footer>
-<button id="back-to-top" aria-label="ページトップへ">&#8679;</button>
-<script>
-  (function() {
-    const page = location.pathname.split('/').pop() || 'index.html';
-    document.querySelectorAll('nav a, .mobile-nav a').forEach(a => {
-      if (a.getAttribute('href') === page) a.setAttribute('aria-current', 'page');
-    });
-  })();
-  (function() {
-    const btn = document.getElementById('hamburger-btn');
-    const nav = document.getElementById('mobile-nav');
-    if (!btn || !nav) return;
-    const origClick = btn.onclick;
-    btn.onclick = function(e) {
-      if (origClick) origClick.call(this, e);
-      document.body.classList.toggle('menu-open', nav.classList.contains('open'));
-    };
-    nav.querySelectorAll('a').forEach(a => {
-      a.addEventListener('click', () => {
-        nav.classList.remove('open');
-        btn.setAttribute('aria-expanded', 'false');
-        document.body.classList.remove('menu-open');
-      });
-    });
-  })();
-  (function() {
-    const btn = document.getElementById('back-to-top');
-    if (!btn) return;
-    window.addEventListener('scroll', () => {
-      btn.classList.toggle('visible', window.scrollY > 300);
-    }, { passive: true });
-    btn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
-  })();
-</script>
 </body>
 </html>

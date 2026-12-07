@@ -3,46 +3,63 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>夏競馬開幕：ローカル開催で波乱が増える理由をデータで解析 | DarkHorse AI コラム</title>
-  <meta name="description" content="7月から始まる夏競馬（函館・福島・小倉）は年間を通じて最も荒れやすいシーズンです。ローカル開催で波乱が増えるメカニズムをデータで解説します。">
-  <meta property="og:title" content="夏競馬開幕：ローカル開催で波乱が増える理由をデータで解析 | DarkHorse AI">
+  <title>夏競馬は本当に荒れる？月ごとの万馬券率をデータで確かめる | DarkHorse AI コラム</title>
+  <meta name="description" content="中央競馬14,580レースを月ごとに集計し、万馬券率を比べました。「夏競馬は荒れる」と言われる7・8月と、夏の競馬場ごとの違いをデータで確かめます。">
+  <meta property="og:title" content="夏競馬は本当に荒れる？月ごとの万馬券率をデータで確かめる | DarkHorse AI">
   <meta property="og:type" content="article">
+  <link rel="canonical" href="https://darkhorse-ai-jp.github.io/columns/column-10.html">
   <link rel="stylesheet" href="../css/style.css">
   <style>
-    .article-body { max-width: 720px; }
-    .article-body h2 { font-size: 1.2rem; color: var(--primary); border-bottom: 2px solid var(--accent); padding-bottom: 6px; margin: 32px 0 14px; }
-    .article-body p { margin-bottom: 14px; line-height: 1.8; }
-    .article-body ul, .article-body ol { margin: 10px 0 16px 20px; line-height: 2; }
-    .point-box { background: #f0f4f8; border-left: 4px solid var(--accent); padding: 16px 20px; border-radius: 4px; margin: 20px 0; }
-    .point-box strong { display: block; margin-bottom: 6px; }
-    .data-highlight { background: var(--primary); color: #fff; display: inline-block; padding: 2px 10px; border-radius: 4px; font-size: .9rem; font-weight: bold; }
-  </style>
+.article-body { max-width: 720px; }
+.article-body h2 { font-size: 1.15rem; color: #0f2540; border-bottom: 2px solid #0f2540; padding-bottom: 6px; margin: 32px 0 14px; }
+.article-body p { margin-bottom: 14px; line-height: 1.85; }
+.col-meta { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-bottom: 10px; font-size: .78rem; color: #475569; }
+.col-cat { display: inline-block; background: #0f2540; color: #fff; font-size: .74rem; font-weight: 700; padding: 1px 8px; border-radius: 4px; }
+.col-points { background: #f1f5f9; border-left: 4px solid #0f2540; border-radius: 6px; padding: 12px 16px; margin: 8px 0 24px; }
+.col-points b { display: block; color: #0f2540; margin-bottom: 4px; }
+.col-points ul { margin: 0 0 0 1.2em; line-height: 1.8; }
+.col-fig { margin: 18px -8px 22px; padding: 10px 4px 10px; border: 1px solid #e2e8f0; border-radius: 10px; background: #fff; }
+.col-fig svg { display: block; max-width: 560px; margin: 0 auto; }
+.col-fig figcaption { font-size: .8rem; color: #334155; margin-top: 6px; line-height: 1.6; }
+.col-fig figcaption b { color: #0f2540; margin-right: 4px; }
+.col-src { display: block; color: #64748b; font-size: .74rem; }
+.col-data summary { cursor: pointer; font-size: .8rem; color: #1a3a5c; font-weight: 600; min-height: 44px; display: flex; align-items: center; }
+.col-table-wrap { overflow-x: auto; }
+.col-table { border-collapse: collapse; width: 100%; font-size: .78rem; }
+.col-table th { background: #0f2540; color: #fff; padding: 5px 6px; text-align: left; white-space: nowrap; font-weight: 600; }
+.col-table td { padding: 5px 6px; border-bottom: 1px solid #e2e8f0; }
+.col-table td.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.col-about { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px 14px; font-size: .82rem; color: #334155; line-height: 1.75; margin-top: 28px; }
+.col-about b { color: #0f2540; }
+.col-revised { font-size: .78rem; color: #475569; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 8px 10px; }
+.col-related a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
+</style>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4265350416312017" crossorigin="anonymous"></script>
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "BlogPosting",
-    "headline": "夏競馬開幕：ローカル開催で波乱が増える理由をデータで解析",
-    "description": "7月から始まる夏競馬（函館・福島・小倉）は年間を通じて最も荒れやすいシーズンです。ローカル開催で波乱が増えるメカニズムをデータで解説します。",
-    "datePublished": "2026-05-01",
-    "dateModified": "2026-05-01",
-    "url": "https://darkhorse-ai-jp.github.io/columns/column-10.html",
-    "inLanguage": "ja",
-    "author": {
-      "@type": "Organization",
-      "name": "DarkHorse AI"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "DarkHorse AI",
-      "url": "https://darkhorse-ai-jp.github.io/"
-    },
-    "articleSection": "コラム",
-    "mainEntityOfPage": {
-      "@type": "WebPage",
-      "@id": "https://darkhorse-ai-jp.github.io/columns/column-10.html"
-    }
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "夏競馬は本当に荒れる？月ごとの万馬券率をデータで確かめる",
+  "description": "中央競馬14,580レースを月ごとに集計し、万馬券率を比べました。「夏競馬は荒れる」と言われる7・8月と、夏の競馬場ごとの違いをデータで確かめます。",
+  "datePublished": "2026-05-01",
+  "dateModified": "2026-12-07",
+  "url": "https://darkhorse-ai-jp.github.io/columns/column-10.html",
+  "inLanguage": "ja",
+  "author": {
+    "@type": "Organization",
+    "name": "DarkHorse AI"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "DarkHorse AI",
+    "url": "https://darkhorse-ai-jp.github.io/"
+  },
+  "articleSection": "データ分析",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://darkhorse-ai-jp.github.io/columns/column-10.html"
   }
+}
   </script>
 </head>
 <body>
@@ -76,133 +93,50 @@
 </header>
 <main>
   <div class="container">
-    <div class="article-body" style="padding:32px 0;">
+    <article class="article-body" style="padding:32px 0;">
       <p style="font-size:.85rem;color:var(--muted);margin-bottom:8px;"><a href="../column.html">コラム</a> &gt; データ分析</p>
-      <div style="display:inline-block;background:#fde8e8;color:var(--miss);font-size:.8rem;padding:2px 10px;border-radius:10px;margin-bottom:12px;">データ分析</div>
-      <h1 style="font-size:1.6rem;color:var(--primary);margin-bottom:8px;line-height:1.4;">夏競馬開幕：ローカル開催で波乱が増える理由をデータで解析</h1>
-      <p style="color:var(--muted);font-size:.85rem;margin-bottom:24px;">2026年5月 | DarkHorse AI編集部</p>
-      <p>
-        7月に入ると競馬は夏モードに切り替わります。函館・福島・小倉といったローカル競馬場でのレースが中心となり、中央の強豪馬が夏休みを取る一方、ここで実績を作ろうとする馬たちが集まります。DarkHorse AIのデータでは、7〜8月のローカル開催は年間で最も三連複万馬券の発生率が高いシーズンです。
-      </p>
-
-      <h2>ローカル開催が荒れやすい3つの理由</h2>
-      <p>
-        第一の理由は「出走メンバーの実力差が小さい」ことです。中央の強豪が不在の夏競馬では、ほぼ同じ実力の馬が集まるため、能力だけでは決まらない展開・運の要素が結果に大きく影響します。
-      </p>
-      <p>
-        第二は「コースの特殊性」です。函館・小倉は直線が短く、前に行ける馬が有利。福島は小回りでコーナーワークが問われます。これらのコース適性は過去データに出にくく、オッズに反映されにくいため波乱につながります。
-      </p>
-      <ul>
-        <li>出走メンバーの実力が均一化されやすい</li>
-        <li>ローカルコースの特殊適性がオッズに反映されにくい</li>
-        <li>暑さ・輸送による体調変化が予測困難</li>
-        <li>夏専門馬（洋芝・短距離得意な馬）の存在</li>
-      </ul>
-
-      <h2>函館開催：洋芝の特殊性</h2>
-      <p>
-        函館の芝は「洋芝（ケンタッキーブルーグラス）」で、本州の野芝・オーバーシードとは全く異なる馬場特性があります。洋芝は柔らかくクッション性が高いため、筋力よりも粘りと体力が求められ、良馬場でも時計がかかりやすいのが特徴です。
-      </p>
-      <p>
-        この「洋芝適性」はデータ化が難しく、函館での過去成績がない馬の適性は未知数です。函館初参戦の人気馬が苦戦するケースは多く、過去の成績を鵜呑みにした馬券は外れやすい傾向があります。
-      </p>
-
-      <h2>夏競馬の狙い目：波乱確率が高い条件</h2>
-      <p>
-        DarkHorse AIの分析では、夏のローカル開催で波乱確率が特に高くなる条件として「16頭以上のフルゲート」「1番人気が3倍以上の混戦」「前走が東京・阪神・中山からの転戦（コース替わり）」の3条件が揃ったレースが挙げられます。
-      </p>
-      <p>
-        7〜8月はこの条件が揃うレースが週に複数登場します。G1が少なく地味なシーズンに見えますが、万馬券狙いには実は最も効率が良い時期といえます。
-      </p>
-
-      <div class="point-box">
-        <strong>まとめ：夏競馬の波乱データ</strong>
-        <ul style="margin:8px 0 0 0;">
-          <li>7〜8月は年間最高水準の万馬券発生率</li>
-          <li>函館の洋芝適性はデータ化が難しく穴を生む</li>
-          <li>フルゲート×混戦×コース替わりが最強の波乱条件</li>
-          <li>G1不在のシーズンこそAI予測の稼ぎどき</li>
-        </ul>
+      <div class="col-meta"><span class="col-cat">データ分析</span><span>2026年12月7日 更新（初出 2026年5月）</span><span>図2枚</span></div>
+      <h1 style="font-size:1.5rem;line-height:1.45;margin-bottom:16px;">夏競馬は本当に荒れる？月ごとの万馬券率をデータで確かめる</h1>
+      <p class="col-revised">この記事は2026年12月に、手元のレースデータの集計とグラフで全面的に書き直しました。前の版は数字の裏付けが不十分でした。</p>
+      <div class="col-points"><b>この記事の要点</b><ul><li>7・8月の万馬券率は30.9%で、全体の31.8%とのはっきりした差は見えませんでした。</li><li>月ごとに見ると、10月だけが28.7%と、全体より誤差の範囲を超えて低くなっていました。</li><li>夏の競馬場ごとに見ても、どこも全体とのはっきりした差は見えませんでした。</li></ul></div>
+<h2>何をどう集計したか</h2>
+<p>競馬ファンのあいだでは「夏競馬は荒れる」とよく言われます。今回は、この言い伝えがデータでも見えるのかを、月ごとの万馬券率で確かめました。</p>
+<p>集計したのは2022年1月5日〜2026年12月6日の中央競馬（JRA）の14,580レースです。障害と新馬は除いています。ここでの万馬券は、三連複の配当が100円あたり1万円以上になったレースのことです。全体の万馬券率は31.8%、三連複の配当の真ん中の値は4,790円、平均の出走頭数は13.9頭でした。</p>
+<p>率には95%の幅も付けています。これは、たまたまのぶれでどのくらい上下しうるかの目安です。全体の率がこの幅の中に入っていれば、差ははっきりしたものとは言えません。</p>
+<h2>月ごとに並べると、目立つのは10月</h2>
+<p>図は月ごとの万馬券率です。薄い帯が7・8月、点線が全体の率を表しています。高めに見える月としては、6月の34.4%、12月の34.4%、5月の33.6%があります。ただ、6月の95%の幅は31.8〜37.1%、12月は31.5〜37.5%で、どちらも全体の率を含んでいます。高く見えても、はっきりした差は見えないということです。</p>
+<p>そのなかで、10月は28.7%で、95%の幅は26.2〜31.3%でした。この幅に全体の率は入っておらず、10月は全体よりはっきり低いという結果です。理由はこのデータだけでは分かりません。秋の開催の番組の組み方や出走頭数などが関係しているかもしれませんが、断定はできません。</p>
+<figure class="col-fig" id="fig1"><svg class="col-chart" data-kind="line" viewBox="0 0 360 214" width="100%" role="img" aria-label="1月 30.6%、2月 31.2%、3月 31.0%、4月 31.5%、5月 33.6%、6月 34.4%、7月 31.8%、8月 29.8%、9月 31.9%、10月 28.7%、11月 33.0%、12月 34.4%" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif"><rect x="194.0" y="22" width="56.0" height="168" fill="#eef2f7"/><text x="222.0" y="35" font-size="12" fill="#475569" text-anchor="middle">夏競馬</text><line x1="40" y1="190.0" x2="348" y2="190.0" stroke="#e2e8f0"/><text x="36" y="194.0" font-size="12" fill="#475569" text-anchor="end">0%</text><line x1="40" y1="156.4" x2="348" y2="156.4" stroke="#e2e8f0"/><text x="36" y="160.4" font-size="12" fill="#475569" text-anchor="end">10%</text><line x1="40" y1="122.8" x2="348" y2="122.8" stroke="#e2e8f0"/><text x="36" y="126.8" font-size="12" fill="#475569" text-anchor="end">20%</text><line x1="40" y1="89.2" x2="348" y2="89.2" stroke="#e2e8f0"/><text x="36" y="93.2" font-size="12" fill="#475569" text-anchor="end">30%</text><line x1="40" y1="55.6" x2="348" y2="55.6" stroke="#e2e8f0"/><text x="36" y="59.6" font-size="12" fill="#475569" text-anchor="end">40%</text><line x1="40" y1="22.0" x2="348" y2="22.0" stroke="#e2e8f0"/><text x="36" y="26.0" font-size="12" fill="#475569" text-anchor="end">50%</text><line x1="40" y1="83.2" x2="348" y2="83.2" stroke="#475569" stroke-dasharray="4 3"/><polyline points="40.0,87.2 68.0,85.2 96.0,85.8 124.0,84.2 152.0,77.1 180.0,74.4 208.0,83.2 236.0,89.9 264.0,82.8 292.0,93.6 320.0,79.1 348.0,74.4" fill="none" stroke="#0f2540" stroke-width="2"/><circle cx="40.0" cy="87.2" r="4" fill="#fff" stroke="#0f2540" stroke-width="2"><title>1月：30.6%</title></circle><text x="40.0" y="205" font-size="12" fill="#0f172a" text-anchor="middle">1月</text><circle cx="68.0" cy="85.2" r="4" fill="#fff" stroke="#0f2540" stroke-width="2"><title>2月：31.2%</title></circle><text x="68.0" y="205" font-size="12" fill="#0f172a" text-anchor="middle">2月</text><circle cx="96.0" cy="85.8" r="4" fill="#fff" stroke="#0f2540" stroke-width="2"><title>3月：31.0%</title></circle><text x="96.0" y="205" font-size="12" fill="#0f172a" text-anchor="middle">3月</text><circle cx="124.0" cy="84.2" r="4" fill="#fff" stroke="#0f2540" stroke-width="2"><title>4月：31.5%</title></circle><text x="124.0" y="205" font-size="12" fill="#0f172a" text-anchor="middle">4月</text><circle cx="152.0" cy="77.1" r="4" fill="#fff" stroke="#0f2540" stroke-width="2"><title>5月：33.6%</title></circle><text x="152.0" y="205" font-size="12" fill="#0f172a" text-anchor="middle">5月</text><circle cx="180.0" cy="74.4" r="5" fill="#0f2540" stroke="#0f2540" stroke-width="2"><title>6月：34.4%</title></circle><text x="180.0" y="65.4" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle">34.4%</text><text x="180.0" y="205" font-size="12" fill="#0f172a" text-anchor="middle">6月</text><circle cx="208.0" cy="83.2" r="4" fill="#fff" stroke="#0f2540" stroke-width="2"><title>7月：31.8%</title></circle><text x="208.0" y="205" font-size="12" fill="#0f172a" text-anchor="middle">7月</text><circle cx="236.0" cy="89.9" r="4" fill="#fff" stroke="#0f2540" stroke-width="2"><title>8月：29.8%</title></circle><text x="236.0" y="205" font-size="12" fill="#0f172a" text-anchor="middle">8月</text><circle cx="264.0" cy="82.8" r="4" fill="#fff" stroke="#0f2540" stroke-width="2"><title>9月：31.9%</title></circle><text x="264.0" y="205" font-size="12" fill="#0f172a" text-anchor="middle">9月</text><circle cx="292.0" cy="93.6" r="5" fill="#0f2540" stroke="#0f2540" stroke-width="2"><title>10月：28.7%</title></circle><text x="292.0" y="84.6" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle">28.7%</text><text x="292.0" y="205" font-size="12" fill="#0f172a" text-anchor="middle">10月</text><circle cx="320.0" cy="79.1" r="4" fill="#fff" stroke="#0f2540" stroke-width="2"><title>11月：33.0%</title></circle><text x="320.0" y="205" font-size="12" fill="#0f172a" text-anchor="middle">11月</text><circle cx="348.0" cy="74.4" r="4" fill="#fff" stroke="#0f2540" stroke-width="2"><title>12月：34.4%</title></circle><text x="348.0" y="205" font-size="12" fill="#0f172a" text-anchor="middle">12月</text></svg><figcaption><b>図1</b>月ごとの万馬券率（薄い帯＝7・8月・点線＝全体）<span class="col-src">2022年1月5日〜2026年12月6日（2023年8月・2023年9月は手元にデータがありません）・14,580レース（障害・新馬を除く）</span></figcaption><details class="col-data"><summary>図1の数字を表で見る</summary><div class="col-table-wrap"><table class="col-table"><thead><tr><th>月</th><th>レース数</th><th>万馬券率</th><th>95%の幅</th><th>平均頭数</th><th>年数</th></tr></thead><tbody><tr><td>1月</td><td class="n">1,238</td><td class="n">30.6%</td><td class="n">28.1〜33.2%</td><td class="n">14.1頭</td><td>5年分</td></tr><tr><td>2月</td><td class="n">1,300</td><td class="n">31.2%</td><td class="n">28.8〜33.8%</td><td class="n">14.1頭</td><td>5年分</td></tr><tr><td>3月</td><td class="n">1,463</td><td class="n">31.0%</td><td class="n">28.6〜33.4%</td><td class="n">14.1頭</td><td>5年分</td></tr><tr><td>4月</td><td class="n">1,382</td><td class="n">31.5%</td><td class="n">29.2〜34.0%</td><td class="n">14.2頭</td><td>5年分</td></tr><tr><td>5月</td><td class="n">1,439</td><td class="n">33.6%</td><td class="n">31.2〜36.1%</td><td class="n">14.0頭</td><td>5年分</td></tr><tr><td>6月</td><td class="n">1,228</td><td class="n">34.4%</td><td class="n">31.8〜37.1%</td><td class="n">14.1頭</td><td>5年分</td></tr><tr><td>7月</td><td class="n">1,278</td><td class="n">31.8%</td><td class="n">29.4〜34.5%</td><td class="n">13.4頭</td><td>5年分</td></tr><tr><td>8月</td><td class="n">1,105</td><td class="n">29.8%</td><td class="n">27.2〜32.5%</td><td class="n">13.7頭</td><td>4年分</td></tr><tr><td>9月</td><td class="n">803</td><td class="n">31.9%</td><td class="n">28.7〜35.2%</td><td class="n">13.2頭</td><td>4年分</td></tr><tr><td>10月</td><td class="n">1,182</td><td class="n">28.7%</td><td class="n">26.2〜31.3%</td><td class="n">13.0頭</td><td>5年分</td></tr><tr><td>11月</td><td class="n">1,186</td><td class="n">33.0%</td><td class="n">30.4〜35.7%</td><td class="n">14.2頭</td><td>5年分</td></tr><tr><td>12月</td><td class="n">976</td><td class="n">34.4%</td><td class="n">31.5〜37.5%</td><td class="n">14.4頭</td><td>5年分</td></tr></tbody></table></div></details></figure>
+<h2>7・8月は本当に荒れるのか</h2>
+<p>7・8月をまとめると、万馬券率は30.9%でした（2,383レース、95%の幅は29.1〜32.8%）。全体の31.8%とのはっきりした差は見えません。</p>
+<p>月別では、7月が31.8%、8月が29.8%です。どちらも全体とのはっきりした差は見えませんでした。少なくともこの期間のデータでは、「夏競馬は荒れる」という言い伝えを裏付ける差は見つからなかった、というのが今回の結果です。</p>
+<p>なお、2023年の8月と9月は手元にデータがありません。そのため集計した年数は、8月が4年分、9月が4年分で、ほかの月より少なくなっています。</p>
+<h2>夏の競馬場ごとに見ても差ははっきりしない</h2>
+<p>7・8月のレースを競馬場ごとに分けたのが次の図です。濃い棒がローカル開催です。福島は32.3%、小倉は32.1%、新潟は31.6%、札幌は31.4%、中京は29.3%、函館は28.3%でした。</p>
+<p>数字には並びの差がありますが、競馬場ごとに分けるとレース数が少なくなり、95%の幅は広くなります。たとえば福島は27.4〜37.6%、函館は23.6〜33.5%です。どの競馬場も全体の率が幅の中に入っていて、はっきりした差は見えません。競馬場の違いで荒れやすさが変わるとは、このデータからは言えないということです。</p>
+<figure class="col-fig" id="fig2"><svg class="col-chart" data-kind="hbar" viewBox="0 0 360 222" width="100%" role="img" aria-label="福島 32.3%、小倉 32.1%、新潟 31.6%、札幌 31.4%、中京 29.3%、函館 28.3%" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif"><line x1="56.0" y1="8" x2="56.0" y2="200" stroke="#e2e8f0"/><text x="56.0" y="216" font-size="12" fill="#475569" text-anchor="middle">0%</text><line x1="102.0" y1="8" x2="102.0" y2="200" stroke="#e2e8f0"/><text x="102.0" y="216" font-size="12" fill="#475569" text-anchor="middle">10%</text><line x1="148.0" y1="8" x2="148.0" y2="200" stroke="#e2e8f0"/><text x="148.0" y="216" font-size="12" fill="#475569" text-anchor="middle">20%</text><line x1="194.0" y1="8" x2="194.0" y2="200" stroke="#e2e8f0"/><line x1="240.0" y1="8" x2="240.0" y2="200" stroke="#e2e8f0"/><text x="240.0" y="216" font-size="12" fill="#475569" text-anchor="middle">40%</text><line x1="286.0" y1="8" x2="286.0" y2="200" stroke="#e2e8f0"/><text x="286.0" y="216" font-size="12" fill="#475569" text-anchor="middle">50%</text><text x="50" y="27" font-size="13" fill="#0f172a" text-anchor="end">福島</text><rect x="56" y="14" width="148.6" height="18" rx="3" fill="#0f2540"><title>福島：32.3%</title></rect><line x1="182.0" y1="23" x2="229.0" y2="23" stroke="#0f172a" stroke-width="1.5"/><line x1="182.0" y1="18" x2="182.0" y2="28" stroke="#0f172a" stroke-width="1.5"/><line x1="229.0" y1="18" x2="229.0" y2="28" stroke="#0f172a" stroke-width="1.5"/><text x="233.0" y="27" font-size="13" fill="#0f172a" font-weight="bold">32.3%</text><text x="50" y="59" font-size="13" fill="#0f172a" text-anchor="end">小倉</text><rect x="56" y="46" width="147.7" height="18" rx="3" fill="#0f2540"><title>小倉：32.1%</title></rect><line x1="181.1" y1="55" x2="228.0" y2="55" stroke="#0f172a" stroke-width="1.5"/><line x1="181.1" y1="50" x2="181.1" y2="60" stroke="#0f172a" stroke-width="1.5"/><line x1="228.0" y1="50" x2="228.0" y2="60" stroke="#0f172a" stroke-width="1.5"/><text x="232.0" y="59" font-size="13" fill="#0f172a" font-weight="bold">32.1%</text><text x="50" y="91" font-size="13" fill="#0f172a" text-anchor="end">新潟</text><rect x="56" y="78" width="145.4" height="18" rx="3" fill="#0f2540"><title>新潟：31.6%</title></rect><line x1="182.5" y1="87" x2="221.6" y2="87" stroke="#0f172a" stroke-width="1.5"/><line x1="182.5" y1="82" x2="182.5" y2="92" stroke="#0f172a" stroke-width="1.5"/><line x1="221.6" y1="82" x2="221.6" y2="92" stroke="#0f172a" stroke-width="1.5"/><text x="225.6" y="91" font-size="13" fill="#0f172a" font-weight="bold">31.6%</text><text x="50" y="123" font-size="13" fill="#0f172a" text-anchor="end">札幌</text><rect x="56" y="110" width="144.4" height="18" rx="3" fill="#0f2540"><title>札幌：31.4%</title></rect><line x1="183.4" y1="119" x2="218.4" y2="119" stroke="#0f172a" stroke-width="1.5"/><line x1="183.4" y1="114" x2="183.4" y2="124" stroke="#0f172a" stroke-width="1.5"/><line x1="218.4" y1="114" x2="218.4" y2="124" stroke="#0f172a" stroke-width="1.5"/><text x="222.4" y="123" font-size="13" fill="#0f172a" font-weight="bold">31.4%</text><text x="50" y="155" font-size="13" fill="#0f172a" text-anchor="end">中京</text><rect x="56" y="142" width="134.8" height="18" rx="3" fill="#0f2540"><title>中京：29.3%</title></rect><line x1="171.0" y1="151" x2="211.9" y2="151" stroke="#0f172a" stroke-width="1.5"/><line x1="171.0" y1="146" x2="171.0" y2="156" stroke="#0f172a" stroke-width="1.5"/><line x1="211.9" y1="146" x2="211.9" y2="156" stroke="#0f172a" stroke-width="1.5"/><text x="215.9" y="155" font-size="13" fill="#0f172a" font-weight="bold">29.3%</text><text x="50" y="187" font-size="13" fill="#0f172a" text-anchor="end">函館</text><rect x="56" y="174" width="130.2" height="18" rx="3" fill="#0f2540"><title>函館：28.3%</title></rect><line x1="164.6" y1="183" x2="210.1" y2="183" stroke="#0f172a" stroke-width="1.5"/><line x1="164.6" y1="178" x2="164.6" y2="188" stroke="#0f172a" stroke-width="1.5"/><line x1="210.1" y1="178" x2="210.1" y2="188" stroke="#0f172a" stroke-width="1.5"/><text x="214.1" y="187" font-size="13" fill="#0f172a" font-weight="bold">28.3%</text><line x1="202.3" y1="4" x2="202.3" y2="200" stroke="#0f172a" stroke-dasharray="4 3"/><text x="202.3" y="216" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle">全体</text></svg><figcaption><b>図2</b>7・8月の競馬場ごとの万馬券率（濃い棒＝ローカル開催）<span class="col-src">2022年1月5日〜2026年12月6日（2023年8月・2023年9月は手元にデータがありません）・14,580レース（障害・新馬を除く）</span></figcaption></figure>
+<h2>まとめ</h2>
+<p>月ごとの万馬券率を比べると、7・8月を含むほとんどの月で全体とのはっきりした差は見えませんでした。そのなかで、10月だけが誤差の範囲を超えて低くなっていました。夏の競馬場ごとに分けても、はっきりした差は見えていません。</p>
+<p>ただし、これは2022年1月5日〜2026年12月6日の過去の集計です。2023年の8・9月が抜けているなど、月によって集計した年数にも違いがあります。10月が低かったのも、たまたまこの期間でそうなった可能性はあります。次のレースの結果を約束するものではありません。月だけで判断せず、ひとつの目安として見ていただければと思います。</p>
+      <div class="col-about"><b>データについて</b><br>集計したのは2022年1月5日〜2026年12月6日の中央競馬（JRA）の14,580レースです（障害・新馬を除く）。（2023年8月・2023年9月は手元にデータがありません）万馬券は三連複の配当が100円あたり1万円以上のレース。率の横の細い線は95%の幅（たまたまのぶれの大きさの目安）で、幅が重なる差ははっきりした差とは言えません。<br>※本記事は過去のデータの集計で、馬券の購入を勧めるものではありません。</div>
+      <p class="col-related"><a href="../prediction.html">今週の予測を見る ›</a></p>
+      <div style="margin-top:32px;padding-top:20px;border-top:1px solid var(--border);">
+        <a href="../column.html" style="color:var(--primary);font-size:.9rem;">&larr; コラム一覧に戻る</a>
       </div>
-
-      <p style="font-size:.85rem;color:var(--muted);margin-top:32px;padding-top:16px;border-top:1px solid var(--border);">
-        ※本記事はDarkHorse AIのデータ分析に基づく参考情報です。馬券の購入は自己責任でお願いします。
-        詳細は<a href="../disclaimer.html">免責事項</a>をご確認ください。
-      </p>
-
-      <!-- AdSense広告：記事本文下（審査通過後にコメント解除） -->
-      <!-- ================================================
-      <div class="ad-unit ad-col-inline" data-label="スポンサー">
-        <ins class="adsbygoogle"
-             style="display:block"
-             data-ad-client="ca-pub-4265350416312017"
-             data-ad-slot="XXXXXXXXXX"
-             data-ad-format="auto"
-             data-full-width-responsive="true"></ins>
-        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-      </div>
-      ================================================ -->
-
-      <div class="share-buttons">
-        <span class="share-label">この記事をシェア：</span>
-        <a class="share-btn share-btn-x" href="https://x.com/intent/tweet?text=夏競馬開幕：ローカル開催で波乱が増える理由をデータで解析%20%7C%20DarkHorse%20AI&url=https://mspj0123.github.io/darkhorse-site/column-10.html" target="_blank" rel="noopener">𝕏 でシェア</a>
-        <a class="share-btn share-btn-line" href="https://social-plugins.line.me/lineit/share?url=https://mspj0123.github.io/darkhorse-site/column-10.html" target="_blank" rel="noopener">LINE でシェア</a>
-        <button class="share-btn share-btn-copy" onclick="navigator.clipboard.writeText(location.href).then(()=>{this.textContent='コピーしました！';setTimeout(()=>{this.textContent='URLをコピー'},2000)})">URLをコピー</button>
-      </div>
-
-      <div class="related-articles">
-        <div class="rel-title">関連記事</div>
-        <ul>
-          <li><span class="rel-tag">データ分析</span><a href="column-01.html">万馬券が出やすいレースの5つの条件</a></li>
-          <li><span class="rel-tag">データ分析</span><a href="column-04.html">1番人気が飛ぶのはどんなとき？データで見る「波乱の法則」</a></li>
-          <li><span class="rel-tag">データ分析</span><a href="column-06.html">高松宮記念で考える：スプリント戦の波乱パターンをデータで分析</a></li>
-        </ul>
-      </div>
-
-    </div>
+    </article>
   </div>
 </main>
-<footer>
-  <div class="footer-links">
-    <a href="../disclaimer.html">免責事項</a>
-    <a href="../privacy.html">プライバシーポリシー</a>
-    <a href="../contact.html">お問い合わせ</a>
+<footer style="background:var(--card-bg);border-top:1px solid var(--border);padding:32px 20px;margin-top:60px;text-align:center;color:var(--muted);font-size:.82rem;">
+  <div class="container">
+    <p style="margin-bottom:8px;"><a href="../index.html" style="color:var(--primary);font-weight:bold;">DarkHorse AI</a></p>
+    <p style="margin-bottom:12px;">AIが分析する競馬万馬券予測サイト</p>
+    <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-bottom:12px;">
+      <a href="../disclaimer.html" style="color:var(--muted);">免責事項</a>
+      <a href="../privacy.html" style="color:var(--muted);">プライバシーポリシー</a>
+      <a href="../contact.html" style="color:var(--muted);">お問い合わせ</a>
+    </div>
+    <p>&copy; 2026 DarkHorse AI. All rights reserved.</p>
   </div>
-  <p>&copy; 2026 DarkHorse AI. All rights reserved.</p>
 </footer>
-<button id="back-to-top" aria-label="ページトップへ">&#8679;</button>
-<script>
-  (function() {
-    const page = location.pathname.split('/').pop() || 'index.html';
-    document.querySelectorAll('nav a, .mobile-nav a').forEach(a => {
-      if (a.getAttribute('href') === page) a.setAttribute('aria-current', 'page');
-    });
-  })();
-  (function() {
-    const btn = document.getElementById('hamburger-btn');
-    const nav = document.getElementById('mobile-nav');
-    if (!btn || !nav) return;
-    const origClick = btn.onclick;
-    btn.onclick = function(e) {
-      if (origClick) origClick.call(this, e);
-      document.body.classList.toggle('menu-open', nav.classList.contains('open'));
-    };
-    nav.querySelectorAll('a').forEach(a => {
-      a.addEventListener('click', () => {
-        nav.classList.remove('open');
-        btn.setAttribute('aria-expanded', 'false');
-        document.body.classList.remove('menu-open');
-      });
-    });
-  })();
-  (function() {
-    const btn = document.getElementById('back-to-top');
-    if (!btn) return;
-    window.addEventListener('scroll', () => {
-      btn.classList.toggle('visible', window.scrollY > 300);
-    }, { passive: true });
-    btn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
-  })();
-</script>
 </body>
 </html>

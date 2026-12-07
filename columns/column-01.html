@@ -3,53 +3,66 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>万馬券が出やすいレースの5つの条件 | DarkHorse AI コラム</title>
-  <meta name="description" content="AIが5万レースを分析してわかった、三連複万馬券（10,000円以上）が出やすいレースの共通条件を解説。出走頭数・人気馬のオッズ・馬場状態など具体的な指標を紹介。">
-  <meta property="og:title" content="万馬券が出やすいレースの5つの条件 | DarkHorse AI">
-  <meta property="og:description" content="AIが5万レースを分析してわかった万馬券が出やすいレースの共通条件を解説。">
+  <title>出走頭数で三連複の荒れ方はどう変わる？全レースで確かめました | DarkHorse AI コラム</title>
+  <meta name="description" content="中央競馬の全レースを出走頭数で分け、三連複の万馬券率と配当の真ん中の値を比べました。頭数が多いほど荒れやすい傾向を、たまたまのぶれの幅も添えて解説します。">
+  <meta property="og:title" content="出走頭数で三連複の荒れ方はどう変わる？全レースで確かめました | DarkHorse AI">
   <meta property="og:type" content="article">
+  <link rel="canonical" href="https://darkhorse-ai-jp.github.io/columns/column-01.html">
   <link rel="stylesheet" href="../css/style.css">
   <style>
-    .article-body { max-width: 720px; }
-    .article-body h2 { font-size: 1.2rem; color: var(--primary); border-bottom: 2px solid var(--accent); padding-bottom: 6px; margin: 32px 0 14px; }
-    .article-body p { margin-bottom: 14px; line-height: 1.8; }
-    .article-body ul { margin: 10px 0 16px 20px; line-height: 2; }
-    .point-box { background: #f0f4f8; border-left: 4px solid var(--accent); padding: 16px 20px; border-radius: 4px; margin: 20px 0; }
-    .point-box strong { display: block; margin-bottom: 6px; font-size: 1rem; }
-    .data-highlight { background: var(--primary); color: #fff; display: inline-block; padding: 2px 10px; border-radius: 4px; font-size: .9rem; font-weight: bold; }
-  </style>
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4265350416312017"
-     crossorigin="anonymous">
-  </script>
+.article-body { max-width: 720px; }
+.article-body h2 { font-size: 1.15rem; color: #0f2540; border-bottom: 2px solid #0f2540; padding-bottom: 6px; margin: 32px 0 14px; }
+.article-body p { margin-bottom: 14px; line-height: 1.85; }
+.col-meta { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-bottom: 10px; font-size: .78rem; color: #475569; }
+.col-cat { display: inline-block; background: #0f2540; color: #fff; font-size: .74rem; font-weight: 700; padding: 1px 8px; border-radius: 4px; }
+.col-points { background: #f1f5f9; border-left: 4px solid #0f2540; border-radius: 6px; padding: 12px 16px; margin: 8px 0 24px; }
+.col-points b { display: block; color: #0f2540; margin-bottom: 4px; }
+.col-points ul { margin: 0 0 0 1.2em; line-height: 1.8; }
+.col-fig { margin: 18px -8px 22px; padding: 10px 4px 10px; border: 1px solid #e2e8f0; border-radius: 10px; background: #fff; }
+.col-fig svg { display: block; max-width: 560px; margin: 0 auto; }
+.col-fig figcaption { font-size: .8rem; color: #334155; margin-top: 6px; line-height: 1.6; }
+.col-fig figcaption b { color: #0f2540; margin-right: 4px; }
+.col-src { display: block; color: #64748b; font-size: .74rem; }
+.col-data summary { cursor: pointer; font-size: .8rem; color: #1a3a5c; font-weight: 600; min-height: 44px; display: flex; align-items: center; }
+.col-table-wrap { overflow-x: auto; }
+.col-table { border-collapse: collapse; width: 100%; font-size: .78rem; }
+.col-table th { background: #0f2540; color: #fff; padding: 5px 6px; text-align: left; white-space: nowrap; font-weight: 600; }
+.col-table td { padding: 5px 6px; border-bottom: 1px solid #e2e8f0; }
+.col-table td.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.col-about { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px 14px; font-size: .82rem; color: #334155; line-height: 1.75; margin-top: 28px; }
+.col-about b { color: #0f2540; }
+.col-revised { font-size: .78rem; color: #475569; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 8px 10px; }
+.col-related a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
+</style>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4265350416312017" crossorigin="anonymous"></script>
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "BlogPosting",
-    "headline": "万馬券が出やすいレースの5つの条件",
-    "description": "AIが5万レースを分析してわかった、三連複万馬券（10,000円以上）が出やすいレースの共通条件を解説。出走頭数・人気馬のオッズ・馬場状態など具体的な指標を紹介。",
-    "datePublished": "2026-05-01",
-    "dateModified": "2026-05-01",
-    "url": "https://darkhorse-ai-jp.github.io/columns/column-01.html",
-    "inLanguage": "ja",
-    "author": {
-      "@type": "Organization",
-      "name": "DarkHorse AI"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "DarkHorse AI",
-      "url": "https://darkhorse-ai-jp.github.io/"
-    },
-    "articleSection": "コラム",
-    "mainEntityOfPage": {
-      "@type": "WebPage",
-      "@id": "https://darkhorse-ai-jp.github.io/columns/column-01.html"
-    }
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "出走頭数で三連複の荒れ方はどう変わる？全レースで確かめました",
+  "description": "中央競馬の全レースを出走頭数で分け、三連複の万馬券率と配当の真ん中の値を比べました。頭数が多いほど荒れやすい傾向を、たまたまのぶれの幅も添えて解説します。",
+  "datePublished": "2026-05-01",
+  "dateModified": "2026-12-07",
+  "url": "https://darkhorse-ai-jp.github.io/columns/column-01.html",
+  "inLanguage": "ja",
+  "author": {
+    "@type": "Organization",
+    "name": "DarkHorse AI"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "DarkHorse AI",
+    "url": "https://darkhorse-ai-jp.github.io/"
+  },
+  "articleSection": "データ分析",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://darkhorse-ai-jp.github.io/columns/column-01.html"
   }
+}
   </script>
 </head>
 <body>
-
 <header>
   <div class="header-inner">
     <a class="logo" href="../index.html"><img class="logo-mark" src="../images/brand/logo-mark.svg" width="32" height="32" alt="">DarkHorse <span>AI</span></a>
@@ -78,186 +91,51 @@
     <a href="../contact.html">お問い合わせ</a>
   </div>
 </header>
-
 <main>
   <div class="container">
-    <div class="article-body" style="padding:32px 0;">
-
-      <p style="font-size:.85rem;color:var(--muted);margin-bottom:8px;">
-        <a href="../column.html">コラム</a> &gt; 万馬券の条件
-      </p>
-      <div style="display:inline-block;background:#fde8e8;color:var(--miss);font-size:.8rem;padding:2px 10px;border-radius:10px;margin-bottom:12px;">データ分析</div>
-      <h1 style="font-size:1.6rem;color:var(--primary);margin-bottom:8px;line-height:1.4;">
-        AIが分析してわかった<br>万馬券が出やすいレースの5つの条件
-      </h1>
-      <p style="color:var(--muted);font-size:.85rem;margin-bottom:24px;">2026年5月 | DarkHorse AI編集部</p>
-
-      <p>
-        三連複で万馬券（10,000円以上）が出るレースには、データ上の共通点があります。
-        DarkHorse AIが過去のJRAレースを機械学習で分析した結果、見えてきた「波乱が起きやすいレースの条件」を紹介します。
-      </p>
-
-      <div class="point-box">
-        <strong>この記事のポイント</strong>
-        万馬券は「運」だけでなく、ある程度「予測可能な条件」のもとで発生しやすい傾向があります。
-        5つの条件を知っておくだけで、レース選びの精度が変わります。
+    <article class="article-body" style="padding:32px 0;">
+      <p style="font-size:.85rem;color:var(--muted);margin-bottom:8px;"><a href="../column.html">コラム</a> &gt; データ分析</p>
+      <div class="col-meta"><span class="col-cat">データ分析</span><span>2026年12月7日 更新（初出 2026年5月）</span><span>図2枚</span></div>
+      <h1 style="font-size:1.5rem;line-height:1.45;margin-bottom:16px;">出走頭数で三連複の荒れ方はどう変わる？全レースで確かめました</h1>
+      <p class="col-revised">この記事は2026年12月に、手元のレースデータの集計とグラフで全面的に書き直しました。前の版は数字の裏付けが不十分でした。</p>
+      <div class="col-points"><b>この記事の要点</b><ul><li>全体の万馬券率は31.8%、10頭以下では9.8%、17〜18頭では48.4%でした</li><li>13〜14頭は31.9%で、全体とのはっきりした差は見えません</li><li>三連複の配当の真ん中の値も、10頭以下の1,520円から17〜18頭の9,135円まで、頭数とともに上がっていました</li></ul></div>
+<h2>集計のしかた</h2>
+<p>今回は、出走頭数によって三連複の荒れ方がどう変わるのかを調べました。集計したのは2022年1月5日〜2026年12月6日の中央競馬（JRA）の14,580レースで、障害レースと新馬戦は除いています。なお、2023年8月と2023年9月は手元にデータがないため、集計に入っていません。</p>
+<p>万馬券は、三連複の配当が100円あたり1万円以上になったレースとしています。期間全体で見ると、万馬券率は31.8%、三連複の配当の真ん中の値は4,790円、平均の出走頭数は13.9頭でした。この全体の数字を物差しにして、頭数ごとの違いを見ていきます。</p>
+<h2>頭数が増えるほど万馬券率は上がっていました</h2>
+<p>出走頭数を五つの区切りに分けて、万馬券率を並べました。10頭以下は9.8%（2,185レース、95%の幅は8.6〜11.1%）、11〜12頭は22.8%（2,128レース、幅は21.1〜24.6%）でした。どちらも全体の31.8%よりはっきり低く、たまたまのぶれでは説明しにくい差です。</p>
+<p>一方、15〜16頭は38.9%（6,452レース、幅は37.8〜40.1%）、17〜18頭は48.4%（1,282レース、幅は45.6〜51.1%）で、こちらは全体よりはっきり高くなっていました。</p>
+<p>真ん中にあたる13〜14頭は31.9%（2,533レース、幅は30.1〜33.7%）で、全体の31.8%とのはっきりした差は見えません。図の細い線が95%の幅で、線どうしが重なる差ははっきりした差とは言えない、という目安で読んでください。</p>
+<figure class="col-fig" id="fig1"><svg class="col-chart" data-kind="vbar" viewBox="0 0 360 214" width="100%" role="img" aria-label="10頭以下 9.8%、11〜12頭 22.8%、13〜14頭 31.9%、15〜16頭 38.9%、17〜18頭 48.4%" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif"><text x="36" y="12" font-size="12" fill="#475569" text-anchor="end">（%）</text><line x1="40" y1="190.0" x2="352" y2="190.0" stroke="#e2e8f0"/><text x="36" y="194.0" font-size="12" fill="#475569" text-anchor="end">0%</text><line x1="40" y1="156.4" x2="352" y2="156.4" stroke="#e2e8f0"/><text x="36" y="160.4" font-size="12" fill="#475569" text-anchor="end">20%</text><line x1="40" y1="122.8" x2="352" y2="122.8" stroke="#e2e8f0"/><text x="36" y="126.8" font-size="12" fill="#475569" text-anchor="end">40%</text><line x1="40" y1="89.2" x2="352" y2="89.2" stroke="#e2e8f0"/><text x="36" y="93.2" font-size="12" fill="#475569" text-anchor="end">60%</text><line x1="40" y1="55.6" x2="352" y2="55.6" stroke="#e2e8f0"/><text x="36" y="59.6" font-size="12" fill="#475569" text-anchor="end">80%</text><line x1="40" y1="22.0" x2="352" y2="22.0" stroke="#e2e8f0"/><text x="36" y="26.0" font-size="12" fill="#475569" text-anchor="end">100%</text><rect x="51.2" y="173.5" width="40.0" height="16.5" rx="3" fill="#476685"><title>10頭以下：9.8%</title></rect><line x1="71.2" y1="175.6" x2="71.2" y2="171.4" stroke="#0f172a" stroke-width="1.5"/><line x1="67.2" y1="171.4" x2="75.2" y2="171.4" stroke="#0f172a" stroke-width="1.5"/><line x1="67.2" y1="175.6" x2="75.2" y2="175.6" stroke="#0f172a" stroke-width="1.5"/><text x="71.2" y="167.4" font-size="12" fill="#0f172a" text-anchor="middle">9.8</text><text x="71.2" y="205" font-size="12" fill="#0f172a" text-anchor="middle">10頭以下</text><rect x="113.6" y="151.7" width="40.0" height="38.3" rx="3" fill="#476685"><title>11〜12頭：22.8%</title></rect><line x1="133.6" y1="154.6" x2="133.6" y2="148.7" stroke="#0f172a" stroke-width="1.5"/><line x1="129.6" y1="148.7" x2="137.6" y2="148.7" stroke="#0f172a" stroke-width="1.5"/><line x1="129.6" y1="154.6" x2="137.6" y2="154.6" stroke="#0f172a" stroke-width="1.5"/><text x="133.6" y="144.7" font-size="12" fill="#0f172a" text-anchor="middle">22.8</text><text x="133.6" y="205" font-size="12" fill="#0f172a" text-anchor="middle">11〜12頭</text><rect x="176.0" y="136.4" width="40.0" height="53.6" rx="3" fill="#476685"><title>13〜14頭：31.9%</title></rect><line x1="196.0" y1="139.4" x2="196.0" y2="133.4" stroke="#0f172a" stroke-width="1.5"/><line x1="192.0" y1="133.4" x2="200.0" y2="133.4" stroke="#0f172a" stroke-width="1.5"/><line x1="192.0" y1="139.4" x2="200.0" y2="139.4" stroke="#0f172a" stroke-width="1.5"/><text x="196.0" y="129.4" font-size="12" fill="#0f172a" text-anchor="middle">31.9</text><text x="196.0" y="205" font-size="12" fill="#0f172a" text-anchor="middle">13〜14頭</text><rect x="238.4" y="124.6" width="40.0" height="65.4" rx="3" fill="#476685"><title>15〜16頭：38.9%</title></rect><line x1="258.4" y1="126.5" x2="258.4" y2="122.6" stroke="#0f172a" stroke-width="1.5"/><line x1="254.4" y1="122.6" x2="262.4" y2="122.6" stroke="#0f172a" stroke-width="1.5"/><line x1="254.4" y1="126.5" x2="262.4" y2="126.5" stroke="#0f172a" stroke-width="1.5"/><text x="258.4" y="118.6" font-size="12" fill="#0f172a" text-anchor="middle">38.9</text><text x="258.4" y="205" font-size="12" fill="#0f172a" text-anchor="middle">15〜16頭</text><rect x="300.8" y="108.7" width="40.0" height="81.3" rx="3" fill="#476685"><title>17〜18頭：48.4%</title></rect><line x1="320.8" y1="113.4" x2="320.8" y2="104.2" stroke="#0f172a" stroke-width="1.5"/><line x1="316.8" y1="104.2" x2="324.8" y2="104.2" stroke="#0f172a" stroke-width="1.5"/><line x1="316.8" y1="113.4" x2="324.8" y2="113.4" stroke="#0f172a" stroke-width="1.5"/><text x="320.8" y="100.2" font-size="12" fill="#0f172a" text-anchor="middle">48.4</text><text x="320.8" y="205" font-size="12" fill="#0f172a" text-anchor="middle">17〜18頭</text></svg><figcaption><b>図1</b>出走頭数ごとの万馬券率（細い線＝95%の幅）<span class="col-src">2022年1月5日〜2026年12月6日（2023年8月・2023年9月は手元にデータがありません）・14,580レース（障害・新馬を除く）</span></figcaption><details class="col-data"><summary>図1の数字を表で見る</summary><div class="col-table-wrap"><table class="col-table"><thead><tr><th>頭数</th><th>レース数</th><th>万馬券率</th><th>95%の幅</th><th>配当の真ん中の値</th></tr></thead><tbody><tr><td>10頭以下</td><td class="n">2,185</td><td class="n">9.8%</td><td class="n">8.6〜11.1%</td><td class="n">1,520円</td></tr><tr><td>11〜12頭</td><td class="n">2,128</td><td class="n">22.8%</td><td class="n">21.1〜24.6%</td><td class="n">3,495円</td></tr><tr><td>13〜14頭</td><td class="n">2,533</td><td class="n">31.9%</td><td class="n">30.1〜33.7%</td><td class="n">5,150円</td></tr><tr><td>15〜16頭</td><td class="n">6,452</td><td class="n">38.9%</td><td class="n">37.8〜40.1%</td><td class="n">6,690円</td></tr><tr><td>17〜18頭</td><td class="n">1,282</td><td class="n">48.4%</td><td class="n">45.6〜51.1%</td><td class="n">9,135円</td></tr></tbody></table></div></details></figure>
+<h2>配当の真ん中の値も頭数とともに上がる</h2>
+<p>万馬券になったかどうかだけでなく、配当そのものの大きさも見てみました。平均ではなく真ん中の値を使うのは、ごく一部の超高配当に引っぱられにくいためです。</p>
+<p>三連複の配当の真ん中の値（100円あたり）は、10頭以下が1,520円、11〜12頭が3,495円、13〜14頭が5,150円、15〜16頭が6,690円、17〜18頭が9,135円でした。頭数の区切りが大きくなるにつれて、順に高くなっているのが図からも読み取れます。全体の真ん中の値は4,790円でした。</p>
+<figure class="col-fig" id="fig2"><svg class="col-chart" data-kind="vbar" viewBox="0 0 360 214" width="100%" role="img" aria-label="10頭以下 1,520円、11〜12頭 3,495円、13〜14頭 5,150円、15〜16頭 6,690円、17〜18頭 9,135円" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif"><text x="48" y="12" font-size="12" fill="#475569" text-anchor="end">（円）</text><line x1="52" y1="190.0" x2="352" y2="190.0" stroke="#e2e8f0"/><text x="48" y="194.0" font-size="12" fill="#475569" text-anchor="end">0</text><line x1="52" y1="156.4" x2="352" y2="156.4" stroke="#e2e8f0"/><text x="48" y="160.4" font-size="12" fill="#475569" text-anchor="end">2,000</text><line x1="52" y1="122.8" x2="352" y2="122.8" stroke="#e2e8f0"/><text x="48" y="126.8" font-size="12" fill="#475569" text-anchor="end">4,000</text><line x1="52" y1="89.2" x2="352" y2="89.2" stroke="#e2e8f0"/><text x="48" y="93.2" font-size="12" fill="#475569" text-anchor="end">6,000</text><line x1="52" y1="55.6" x2="352" y2="55.6" stroke="#e2e8f0"/><text x="48" y="59.6" font-size="12" fill="#475569" text-anchor="end">8,000</text><line x1="52" y1="22.0" x2="352" y2="22.0" stroke="#e2e8f0"/><text x="48" y="26.0" font-size="12" fill="#475569" text-anchor="end">1万</text><rect x="62.0" y="164.5" width="40.0" height="25.5" rx="3" fill="#476685"><title>10頭以下：1,520円</title></rect><text x="82.0" y="160.5" font-size="12" fill="#0f172a" text-anchor="middle">1,520</text><text x="82.0" y="205" font-size="12" fill="#0f172a" text-anchor="middle">10頭以下</text><rect x="122.0" y="131.3" width="40.0" height="58.7" rx="3" fill="#476685"><title>11〜12頭：3,495円</title></rect><text x="142.0" y="127.3" font-size="12" fill="#0f172a" text-anchor="middle">3,495</text><text x="142.0" y="205" font-size="12" fill="#0f172a" text-anchor="middle">11〜12頭</text><rect x="182.0" y="103.5" width="40.0" height="86.5" rx="3" fill="#476685"><title>13〜14頭：5,150円</title></rect><text x="202.0" y="99.5" font-size="12" fill="#0f172a" text-anchor="middle">5,150</text><text x="202.0" y="205" font-size="12" fill="#0f172a" text-anchor="middle">13〜14頭</text><rect x="242.0" y="77.6" width="40.0" height="112.4" rx="3" fill="#476685"><title>15〜16頭：6,690円</title></rect><text x="262.0" y="73.6" font-size="12" fill="#0f172a" text-anchor="middle">6,690</text><text x="262.0" y="205" font-size="12" fill="#0f172a" text-anchor="middle">15〜16頭</text><rect x="302.0" y="36.5" width="40.0" height="153.5" rx="3" fill="#476685"><title>17〜18頭：9,135円</title></rect><text x="322.0" y="32.5" font-size="12" fill="#0f172a" text-anchor="middle">9,135</text><text x="322.0" y="205" font-size="12" fill="#0f172a" text-anchor="middle">17〜18頭</text></svg><figcaption><b>図2</b>出走頭数ごとの三連複の配当の真ん中の値（100円あたり）<span class="col-src">2022年1月5日〜2026年12月6日（2023年8月・2023年9月は手元にデータがありません）・14,580レース（障害・新馬を除く）</span></figcaption></figure>
+<h2>なぜ頭数で違いが出るのか</h2>
+<p>理由としてまず考えられるのは、組み合わせの数です。三連複は着順を問わず3着以内に入る馬の組を当てる馬券なので、出走頭数が増えるほど組み合わせの数がふくらみます。そのぶん票が細かく分かれ、人気の組でも配当がつきやすくなるのかもしれません。</p>
+<p>また、頭数が多いレースでは、馬群がばらけにくく、位置取りや進路の不利を受ける馬が出やすいことも考えられます。人気の馬が力を出し切れない場面が増えれば、人気薄の馬が3着以内に入る余地も広がります。ただし、今回の集計は頭数と配当の関係を並べたもので、こうした理由をデータで確かめたわけではありません。</p>
+<h2>まとめ</h2>
+<p>2022年1月5日〜2026年12月6日の14,580レースを出走頭数で分けると、少頭数のレースは万馬券率がはっきり低く、多頭数のレースははっきり高い、という傾向が見えました。13〜14頭については、全体とのはっきりした差は見えませんでした。三連複の配当の真ん中の値も、頭数とともに高くなっていました。</p>
+<p>一方で、これは限られた期間の過去の集計で、欠けている月もあります。区切りによってはレース数が多くないところもあり、たまたまのぶれが含まれている可能性もあります。また、頭数のほかにも距離や馬場、クラスなど、荒れ方にかかわりそうな条件は数多くあります。この結果は次のレースの結果を約束するものではありませんので、レースを見るときの一つの目安として受け取っていただければと思います。</p>
+      <div class="col-about"><b>データについて</b><br>集計したのは2022年1月5日〜2026年12月6日の中央競馬（JRA）の14,580レースです（障害・新馬を除く）。（2023年8月・2023年9月は手元にデータがありません）万馬券は三連複の配当が100円あたり1万円以上のレース。率の横の細い線は95%の幅（たまたまのぶれの大きさの目安）で、幅が重なる差ははっきりした差とは言えません。<br>※本記事は過去のデータの集計で、馬券の購入を勧めるものではありません。</div>
+      <p class="col-related"><a href="../prediction.html">今週の予測を見る ›</a></p>
+      <div style="margin-top:32px;padding-top:20px;border-top:1px solid var(--border);">
+        <a href="../column.html" style="color:var(--primary);font-size:.9rem;">&larr; コラム一覧に戻る</a>
       </div>
-
-      <h2>条件1：出走頭数が多い（15頭以上）</h2>
-      <p>
-        三連複は1〜3着の組み合わせを当てる馬券です。出走頭数が多ければ多いほど、
-        組み合わせの数が爆発的に増え、人気馬が3頭そろわない確率が上がります。
-      </p>
-      <p>
-        データでは、<span class="data-highlight">16〜18頭立て</span>のレースで万馬券が出る確率は、
-        8頭以下のレースの約2.5倍という結果が出ています。
-        頭数の多いレースを中心に狙うのが万馬券攻略の基本です。
-      </p>
-
-      <h2>条件2：1番人気の単勝オッズが3倍以上</h2>
-      <p>
-        「圧倒的な1番人気」（単勝1.5倍以下）がいるレースは、その馬が3着以内に入る確率が高く、
-        三連複も低配当になりがちです。
-      </p>
-      <p>
-        一方、1番人気の単勝オッズが<span class="data-highlight">3倍以上</span>の「混戦レース」では、
-        上位人気馬の信頼度が相対的に低く、波乱が起きやすくなります。
-        「本命不在のレース」こそが万馬券のチャンスです。
-      </p>
-
-      <h2>条件3：馬場が重・不良</h2>
-      <p>
-        雨で馬場が悪化すると、芝本来のスピードが求められなくなり、
-        「道悪が得意な馬」という隠れた適性が大きな差を生みます。
-        過去成績には現れにくいこの適性の差が、オッズに反映されにくいため大きな波乱につながります。
-      </p>
-      <p>
-        特に<span class="data-highlight">芝の重・不良馬場</span>では万馬券発生率が平均の1.4倍になるというデータがあります。
-      </p>
-
-      <h2>条件4：距離変更・クラス変更のある馬が多い</h2>
-      <p>
-        前走と距離が大きく変わる馬（距離延長・短縮）や、
-        クラスが上がった馬（昇級戦）は、過去の成績が参考にしにくく、
-        オッズが実力を正確に反映しない傾向があります。
-      </p>
-      <p>
-        こうした「実績が見えにくい馬」が多く出走するレースは、
-        予想が難しく、結果として大きな配当になりやすいのです。
-      </p>
-
-      <h2>条件5：騎手・調教師の変更が多い</h2>
-      <p>
-        騎手交代や調教師変更があると、馬の実力が未知数になります。
-        「名手が乗る」ことでオッズが過剰に下がる一方、
-        「無名騎手」が乗る馬が穴をあけるケースも多く見られます。
-      </p>
-      <p>
-        特に<span class="data-highlight">リーディング上位騎手への乗り替わり</span>が多いレースは、
-        人気が集中しすぎて逆に荒れやすいパターンがあります。
-      </p>
-
-      <div class="point-box">
-        <strong>まとめ：5つの条件チェックリスト</strong>
-        <ul style="margin:8px 0 0 0;list-style:none;padding:0;">
-          <li>☐ 出走頭数15頭以上</li>
-          <li>☐ 1番人気の単勝オッズが3倍以上</li>
-          <li>☐ 重・不良馬場（芝）</li>
-          <li>☐ 距離変更・クラス変更馬が複数出走</li>
-          <li>☐ 騎手・調教師の変更が多い</li>
-        </ul>
-      </div>
-
-      <p style="font-size:.85rem;color:var(--muted);margin-top:32px;padding-top:16px;border-top:1px solid var(--border);">
-        ※本記事はDarkHorse AIのデータ分析に基づく参考情報です。馬券の購入は自己責任でお願いします。
-        詳細は<a href="../disclaimer.html">免責事項</a>をご確認ください。
-      </p>
-
-      <!-- AdSense広告：記事本文下（審査通過後にコメント解除） -->
-      <!-- ================================================
-      <div class="ad-unit ad-col-inline" data-label="スポンサー">
-        <ins class="adsbygoogle"
-             style="display:block"
-             data-ad-client="ca-pub-4265350416312017"
-             data-ad-slot="XXXXXXXXXX"
-             data-ad-format="auto"
-             data-full-width-responsive="true"></ins>
-        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-      </div>
-      ================================================ -->
-
-      <!-- SNSシェアボタン -->
-      <div class="share-buttons">
-        <span class="share-label">この記事をシェア：</span>
-        <a class="share-btn share-btn-x" href="https://x.com/intent/tweet?text=AIが分析してわかった%20万馬券が出やすいレースの5つの条件%20%7C%20DarkHorse%20AI&url=https://darkhorse-ai-jp.github.io/columns/column-01.html" target="_blank" rel="noopener">𝕏 でシェア</a>
-        <a class="share-btn share-btn-line" href="https://social-plugins.line.me/lineit/share?url=https://darkhorse-ai-jp.github.io/columns/column-01.html" target="_blank" rel="noopener">LINE でシェア</a>
-        <button class="share-btn share-btn-copy" onclick="navigator.clipboard.writeText(location.href).then(()=>{this.textContent='コピーしました！';setTimeout(()=>{this.textContent='URLをコピー'},2000)})">URLをコピー</button>
-      </div>
-
-      <!-- 関連記事 -->
-      <div class="related-articles">
-        <div class="rel-title">関連記事</div>
-        <ul>
-          <li><span class="rel-tag">データ分析</span><a href="column-04.html">1番人気が飛ぶのはどんなとき？データで見る「波乱の法則」</a></li>
-          <li><span class="rel-tag">データ分析</span><a href="column-06.html">高松宮記念で考える：スプリント戦の波乱パターンをデータで分析</a></li>
-          <li><span class="rel-tag">データ分析</span><a href="column-07.html">春クラシック開幕：桜花賞・皐月賞で穴馬が出やすい条件をデータで読む</a></li>
-        </ul>
-      </div>
-
-    </div>
+    </article>
   </div>
 </main>
-
-<footer>
-  <div class="footer-links">
-    <a href="../disclaimer.html">免責事項</a>
-    <a href="../privacy.html">プライバシーポリシー</a>
-    <a href="../contact.html">お問い合わせ</a>
+<footer style="background:var(--card-bg);border-top:1px solid var(--border);padding:32px 20px;margin-top:60px;text-align:center;color:var(--muted);font-size:.82rem;">
+  <div class="container">
+    <p style="margin-bottom:8px;"><a href="../index.html" style="color:var(--primary);font-weight:bold;">DarkHorse AI</a></p>
+    <p style="margin-bottom:12px;">AIが分析する競馬万馬券予測サイト</p>
+    <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-bottom:12px;">
+      <a href="../disclaimer.html" style="color:var(--muted);">免責事項</a>
+      <a href="../privacy.html" style="color:var(--muted);">プライバシーポリシー</a>
+      <a href="../contact.html" style="color:var(--muted);">お問い合わせ</a>
+    </div>
+    <p>&copy; 2026 DarkHorse AI. All rights reserved.</p>
   </div>
-  <p>&copy; 2026 DarkHorse AI. All rights reserved.</p>
 </footer>
-<button id="back-to-top" aria-label="ページトップへ">&#8679;</button>
-
-
-<script>
-  // ① 現在ページのナビリンクをアクティブ表示
-  (function() {
-    const page = location.pathname.split('/').pop() || 'index.html';
-    document.querySelectorAll('nav a, .mobile-nav a').forEach(a => {
-      if (a.getAttribute('href') === page) a.setAttribute('aria-current', 'page');
-    });
-  })();
-
-  // ② ハンバーガーメニュー開放時に背景スクロールを無効化
-  (function() {
-    const btn = document.getElementById('hamburger-btn');
-    const nav = document.getElementById('mobile-nav');
-    if (!btn || !nav) return;
-    // onclickに追加（元のonclickを上書きせず補完）
-    const origClick = btn.onclick;
-    btn.onclick = function(e) {
-      if (origClick) origClick.call(this, e);
-      document.body.classList.toggle('menu-open', nav.classList.contains('open'));
-    };
-    // ナビリンクをタップしたらメニューを閉じてスクロール解除
-    nav.querySelectorAll('a').forEach(a => {
-      a.addEventListener('click', () => {
-        nav.classList.remove('open');
-        btn.setAttribute('aria-expanded', 'false');
-        document.body.classList.remove('menu-open');
-      });
-    });
-  })();
-
-  // ③ ページトップへ戻るボタン
-  (function() {
-    const btn = document.getElementById('back-to-top');
-    if (!btn) return;
-    window.addEventListener('scroll', () => {
-      btn.classList.toggle('visible', window.scrollY > 300);
-    }, { passive: true });
-    btn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
-  })();
-</script>
 </body>
 </html>

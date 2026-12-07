@@ -3,52 +3,66 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>競馬予測にAIを使うとはどういうことか？LightGBMをわかりやすく解説 | DarkHorse AI</title>
-  <meta name="description" content="競馬予測で使われるAI（機械学習）の仕組みをわかりやすく解説。LightGBMとは何か、なぜ競馬に向いているのか、データリークとは何かを初心者向けに説明します。">
-  <meta property="og:title" content="競馬AIとは？LightGBMをわかりやすく解説 | DarkHorse AI">
+  <title>AIは何を見て「荒れる」と判断するのか、材料の効き方を読む | DarkHorse AI コラム</title>
+  <meta name="description" content="DarkHorse AI のLightGBMが「荒れるか」を判断するしくみと、判断に効いている材料を図で解説します。出走頭数やオッズのばらつきがどう使われているかを紹介します。">
+  <meta property="og:title" content="AIは何を見て「荒れる」と判断するのか、材料の効き方を読む | DarkHorse AI">
   <meta property="og:type" content="article">
+  <link rel="canonical" href="https://darkhorse-ai-jp.github.io/columns/column-03.html">
   <link rel="stylesheet" href="../css/style.css">
   <style>
-    .article-body { max-width: 720px; }
-    .article-body h2 { font-size: 1.2rem; color: var(--primary); border-bottom: 2px solid var(--accent); padding-bottom: 6px; margin: 32px 0 14px; }
-    .article-body p { margin-bottom: 14px; line-height: 1.8; }
-    .article-body ul { margin: 10px 0 16px 20px; line-height: 2; }
-    .point-box { background: #f0f4f8; border-left: 4px solid var(--accent); padding: 16px 20px; border-radius: 4px; margin: 20px 0; }
-    .analogy-box { background: #fff8e1; border: 1px solid var(--accent); padding: 16px 20px; border-radius: 8px; margin: 20px 0; }
-    .analogy-box strong { color: var(--accent); }
-  </style>
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4265350416312017"
-     crossorigin="anonymous">
-  </script>
+.article-body { max-width: 720px; }
+.article-body h2 { font-size: 1.15rem; color: #0f2540; border-bottom: 2px solid #0f2540; padding-bottom: 6px; margin: 32px 0 14px; }
+.article-body p { margin-bottom: 14px; line-height: 1.85; }
+.col-meta { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-bottom: 10px; font-size: .78rem; color: #475569; }
+.col-cat { display: inline-block; background: #0f2540; color: #fff; font-size: .74rem; font-weight: 700; padding: 1px 8px; border-radius: 4px; }
+.col-points { background: #f1f5f9; border-left: 4px solid #0f2540; border-radius: 6px; padding: 12px 16px; margin: 8px 0 24px; }
+.col-points b { display: block; color: #0f2540; margin-bottom: 4px; }
+.col-points ul { margin: 0 0 0 1.2em; line-height: 1.8; }
+.col-fig { margin: 18px -8px 22px; padding: 10px 4px 10px; border: 1px solid #e2e8f0; border-radius: 10px; background: #fff; }
+.col-fig svg { display: block; max-width: 560px; margin: 0 auto; }
+.col-fig figcaption { font-size: .8rem; color: #334155; margin-top: 6px; line-height: 1.6; }
+.col-fig figcaption b { color: #0f2540; margin-right: 4px; }
+.col-src { display: block; color: #64748b; font-size: .74rem; }
+.col-data summary { cursor: pointer; font-size: .8rem; color: #1a3a5c; font-weight: 600; min-height: 44px; display: flex; align-items: center; }
+.col-table-wrap { overflow-x: auto; }
+.col-table { border-collapse: collapse; width: 100%; font-size: .78rem; }
+.col-table th { background: #0f2540; color: #fff; padding: 5px 6px; text-align: left; white-space: nowrap; font-weight: 600; }
+.col-table td { padding: 5px 6px; border-bottom: 1px solid #e2e8f0; }
+.col-table td.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.col-about { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px 14px; font-size: .82rem; color: #334155; line-height: 1.75; margin-top: 28px; }
+.col-about b { color: #0f2540; }
+.col-revised { font-size: .78rem; color: #475569; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 8px 10px; }
+.col-related a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
+</style>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4265350416312017" crossorigin="anonymous"></script>
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "BlogPosting",
-    "headline": "競馬予測にAIを使うとはどういうことか？LightGBMをわかりやすく解説",
-    "description": "競馬予測で使われるAI（機械学習）の仕組みをわかりやすく解説。LightGBMとは何か、なぜ競馬に向いているのか、データリークとは何かを初心者向けに説明します。",
-    "datePublished": "2026-05-01",
-    "dateModified": "2026-05-01",
-    "url": "https://darkhorse-ai-jp.github.io/columns/column-03.html",
-    "inLanguage": "ja",
-    "author": {
-      "@type": "Organization",
-      "name": "DarkHorse AI"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "DarkHorse AI",
-      "url": "https://darkhorse-ai-jp.github.io/"
-    },
-    "articleSection": "コラム",
-    "mainEntityOfPage": {
-      "@type": "WebPage",
-      "@id": "https://darkhorse-ai-jp.github.io/columns/column-03.html"
-    }
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "AIは何を見て「荒れる」と判断するのか、材料の効き方を読む",
+  "description": "DarkHorse AI のLightGBMが「荒れるか」を判断するしくみと、判断に効いている材料を図で解説します。出走頭数やオッズのばらつきがどう使われているかを紹介します。",
+  "datePublished": "2026-05-01",
+  "dateModified": "2026-12-07",
+  "url": "https://darkhorse-ai-jp.github.io/columns/column-03.html",
+  "inLanguage": "ja",
+  "author": {
+    "@type": "Organization",
+    "name": "DarkHorse AI"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "DarkHorse AI",
+    "url": "https://darkhorse-ai-jp.github.io/"
+  },
+  "articleSection": "AIのしくみ",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://darkhorse-ai-jp.github.io/columns/column-03.html"
   }
+}
   </script>
 </head>
 <body>
-
 <header>
   <div class="header-inner">
     <a class="logo" href="../index.html"><img class="logo-mark" src="../images/brand/logo-mark.svg" width="32" height="32" alt="">DarkHorse <span>AI</span></a>
@@ -77,181 +91,51 @@
     <a href="../contact.html">お問い合わせ</a>
   </div>
 </header>
-
 <main>
   <div class="container">
-    <div class="article-body" style="padding:32px 0;">
-
-      <p style="font-size:.85rem;color:var(--muted);margin-bottom:8px;"><a href="../column.html">コラム</a> &gt; AI・テクノロジー</p>
-      <div style="display:inline-block;background:#e8eaf6;color:#3949ab;font-size:.8rem;padding:2px 10px;border-radius:10px;margin-bottom:12px;">AI解説</div>
-      <h1 style="font-size:1.6rem;color:var(--primary);margin-bottom:8px;line-height:1.4;">
-        競馬予測にAIを使うとはどういうことか？<br>LightGBMをわかりやすく解説
-      </h1>
-      <p style="color:var(--muted);font-size:.85rem;margin-bottom:24px;">2026年5月 | DarkHorse AI編集部</p>
-
-      <p>
-        「AIが競馬を予測する」と聞くと、なんだか難しそうに聞こえます。
-        でも実は、AIがやっていることは「膨大な過去データから法則を見つけること」です。
-        この記事では、DarkHorse AIで使っているLightGBMという技術を、
-        プログラミングの知識がなくても理解できるように解説します。
-      </p>
-
-      <h2>AIは「経験豊富なベテラン予想家」のようなもの</h2>
-
-      <div class="analogy-box">
-        <strong>たとえ話：</strong><br>
-        「過去10万レースを全部記憶していて、それぞれのレース条件・結果・配当を
-        瞬時に参照できるベテラン予想家」をイメージしてください。<br><br>
-        その人は「頭数が多くて、1番人気のオッズが4倍以上で、重馬場のレースは、
-        三連複の配当が1万円を超えることが多い」という経験則を持っています。
-        <strong>AIはこれを自動的に学習します。</strong>
+    <article class="article-body" style="padding:32px 0;">
+      <p style="font-size:.85rem;color:var(--muted);margin-bottom:8px;"><a href="../column.html">コラム</a> &gt; AIのしくみ</p>
+      <div class="col-meta"><span class="col-cat">AIのしくみ</span><span>2026年12月7日 更新（初出 2026年5月）</span><span>図2枚</span></div>
+      <h1 style="font-size:1.5rem;line-height:1.45;margin-bottom:16px;">AIは何を見て「荒れる」と判断するのか、材料の効き方を読む</h1>
+      <p class="col-revised">この記事は2026年12月に、手元のレースデータの集計とグラフで全面的に書き直しました。前の版は数字の裏付けが不十分でした。</p>
+      <div class="col-points"><b>この記事の要点</b><ul><li>AIはまずレースごとに「荒れるか」を見積もり、基準を超えたレースだけ馬ごとの確率で買い目を選びます。</li><li>判断にいちばん効いている材料は出走頭数で、その割合は30.2%でした。</li><li>モデルの見分ける力を表すAUCは0.72で、当てずっぽうの0.5と完全な1.0の間にあります。</li></ul></div>
+<h2>予測は二段階で進みます</h2>
+<p>DarkHorse AI の予測は、いきなり馬を選ぶところから始まりません。最初にレースそのものを見て、三連複の配当が100円あたり1万円以上になる「荒れたレース」になりそうかどうかを、確率として見積もります。</p>
+<p>その確率が基準を超えたレースだけを次の段階に進め、そこで馬ごとに3着以内に入る確率を出して買い目を選びます。基準に届かないレースは確率だけを示し、買い目は出しません。「荒れるかどうかの判断」と「どの馬を選ぶかの判断」を別々のモデルに分けているのが、このしくみの特徴です。</p>
+<figure class="col-fig" id="fig1"><svg viewBox="0 0 360 600" width="100%" style="max-width:560px;display:block;margin:0 auto;" role="img" aria-label="予測の流れ。①過去の結果と今週のオッズを集める。②AIが波乱確率を出し、50%以上のレースだけ買い目を出す。③AIが出走馬ごとに3着以内に来る確率を出す（前走の着差も見る）。1番人気と2番人気のうち確率が高いほうを軸1頭、3〜5番人気で上位2頭を中穴、6番人気以下で上位3頭を穴にする。④軸・中穴・穴を1頭ずつ組んだ三連複を6点、1点300円で買う。" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans','Noto Sans JP',sans-serif"><rect x="10" y="2" width="340" height="62" rx="10" fill="#f0f4f8" stroke="#cbd5e1"/><text x="24" y="27" font-size="15" font-weight="bold" fill="#1a3a5c">① データを集める</text><text x="24" y="49" font-size="12.5" fill="#475569">過去のレース結果 ＋ 今週の出馬表・オッズ</text><line x1="180" y1="64" x2="180" y2="79" stroke="#475569" stroke-width="2"/><path d="M173 78 L180 86 L187 78 Z" fill="#475569"/><rect x="10" y="86" width="340" height="118" rx="10" fill="#fff" stroke="#1a3a5c" stroke-width="1.5"/><text x="24" y="112" font-size="15" font-weight="bold" fill="#1a3a5c">② 荒れそうなレースを選ぶ</text><text x="24" y="134" font-size="12.5" fill="#475569">AIが「波乱確率」（三連複が1万円以上に</text><text x="24" y="152" font-size="12.5" fill="#475569">なる確率）を出し、50%以上だけ買い目を出す</text><rect x="24" y="166" width="26" height="24" rx="4" fill="#e2e8f0"/><rect x="56" y="166" width="26" height="24" rx="4" fill="#e2e8f0"/><rect x="88" y="166" width="26" height="24" rx="4" fill="#e2e8f0"/><rect x="120" y="166" width="26" height="24" rx="4" fill="#1a3a5c"/><text x="133" y="183" font-size="11" text-anchor="middle" fill="#fff" font-weight="bold">買</text><rect x="152" y="166" width="26" height="24" rx="4" fill="#e2e8f0"/><rect x="184" y="166" width="26" height="24" rx="4" fill="#e2e8f0"/><rect x="216" y="166" width="26" height="24" rx="4" fill="#e2e8f0"/><rect x="248" y="166" width="26" height="24" rx="4" fill="#1a3a5c"/><text x="261" y="183" font-size="11" text-anchor="middle" fill="#fff" font-weight="bold">買</text><rect x="280" y="166" width="26" height="24" rx="4" fill="#e2e8f0"/><rect x="312" y="166" width="26" height="24" rx="4" fill="#e2e8f0"/><line x1="180" y1="204" x2="180" y2="219" stroke="#475569" stroke-width="2"/><path d="M173 218 L180 226 L187 218 Z" fill="#475569"/><rect x="10" y="226" width="340" height="218" rx="10" fill="#fff" stroke="#1a3a5c" stroke-width="1.5"/><text x="24" y="252" font-size="15" font-weight="bold" fill="#1a3a5c">③ 買う馬を選ぶ</text><text x="24" y="274" font-size="12.5" fill="#475569">AIが出走馬ごとに「3着以内に来る確率」を出す</text><text x="24" y="292" font-size="12.5" fill="#475569">（前走の着差＝1着とのタイム差も見る）</text><circle cx="37" cy="322" r="13" fill="#fff" stroke="#1d4ed8" stroke-width="1.5"/><text x="37" y="326.5" font-size="12" text-anchor="middle" fill="#475569" font-weight="bold">1</text><circle cx="69" cy="322" r="13" fill="#1d4ed8" stroke="#1d4ed8" stroke-width="1.5"/><text x="69" y="326.5" font-size="12" text-anchor="middle" fill="#fff" font-weight="bold">2</text><circle cx="101" cy="322" r="13" fill="#0f766e" stroke="#0f766e" stroke-width="1.5"/><text x="101" y="326.5" font-size="12" text-anchor="middle" fill="#fff" font-weight="bold">3</text><circle cx="133" cy="322" r="13" fill="#fff" stroke="#0f766e" stroke-width="1.5"/><text x="133" y="326.5" font-size="12" text-anchor="middle" fill="#475569" font-weight="bold">4</text><circle cx="165" cy="322" r="13" fill="#0f766e" stroke="#0f766e" stroke-width="1.5"/><text x="165" y="326.5" font-size="12" text-anchor="middle" fill="#fff" font-weight="bold">5</text><circle cx="197" cy="322" r="13" fill="#d97706" stroke="#d97706" stroke-width="1.5"/><text x="197" y="326.5" font-size="12" text-anchor="middle" fill="#fff" font-weight="bold">6</text><circle cx="229" cy="322" r="13" fill="#fff" stroke="#d97706" stroke-width="1.5"/><text x="229" y="326.5" font-size="12" text-anchor="middle" fill="#475569" font-weight="bold">7</text><circle cx="261" cy="322" r="13" fill="#d97706" stroke="#d97706" stroke-width="1.5"/><text x="261" y="326.5" font-size="12" text-anchor="middle" fill="#fff" font-weight="bold">8</text><circle cx="293" cy="322" r="13" fill="#d97706" stroke="#d97706" stroke-width="1.5"/><text x="293" y="326.5" font-size="12" text-anchor="middle" fill="#fff" font-weight="bold">9</text><circle cx="325" cy="322" r="13" fill="#fff" stroke="#d97706" stroke-width="1.5"/><text x="325" y="326.5" font-size="12" text-anchor="middle" fill="#475569" font-weight="bold">10</text><line x1="24" y1="343" x2="82" y2="343" stroke="#1d4ed8" stroke-width="1.5"/><text x="53" y="359" font-size="11" text-anchor="middle" fill="#475569">1・2番人気</text><line x1="88" y1="343" x2="178" y2="343" stroke="#0f766e" stroke-width="1.5"/><text x="133" y="359" font-size="11" text-anchor="middle" fill="#475569">3〜5番人気</text><line x1="184" y1="343" x2="338" y2="343" stroke="#d97706" stroke-width="1.5"/><text x="261" y="359" font-size="11" text-anchor="middle" fill="#475569">6番人気以下</text><circle cx="30" cy="382" r="6" fill="#1d4ed8"/><text x="42" y="386.5" font-size="12.5" fill="#2d2d2d">軸＝1・2番人気のうち確率が高いほう1頭</text><circle cx="30" cy="404" r="6" fill="#0f766e"/><text x="42" y="408.5" font-size="12.5" fill="#2d2d2d">中穴＝3〜5番人気で確率の上位2頭</text><circle cx="30" cy="426" r="6" fill="#d97706"/><text x="42" y="430.5" font-size="12.5" fill="#2d2d2d">穴＝6番人気以下で確率の上位3頭</text><line x1="180" y1="444" x2="180" y2="459" stroke="#475569" stroke-width="2"/><path d="M173 458 L180 466 L187 458 Z" fill="#475569"/><rect x="10" y="466" width="340" height="130" rx="10" fill="#f8fafc" stroke="#1a3a5c" stroke-width="1.5"/><text x="24" y="492" font-size="15" font-weight="bold" fill="#1a3a5c">④ 三連複を6点買う</text><rect x="24" y="504" width="40" height="24" rx="5" fill="#1d4ed8"/><text x="44" y="520.5" font-size="12" text-anchor="middle" fill="#fff" font-weight="bold">軸</text><text x="73" y="521" font-size="14" text-anchor="middle" fill="#475569">×</text><rect x="82" y="504" width="40" height="24" rx="5" fill="#0f766e"/><text x="102" y="520.5" font-size="12" text-anchor="middle" fill="#fff" font-weight="bold">中1</text><rect x="126" y="504" width="40" height="24" rx="5" fill="#0f766e"/><text x="146" y="520.5" font-size="12" text-anchor="middle" fill="#fff" font-weight="bold">中2</text><text x="175" y="521" font-size="14" text-anchor="middle" fill="#475569">×</text><rect x="184" y="504" width="40" height="24" rx="5" fill="#d97706"/><text x="204" y="520.5" font-size="12" text-anchor="middle" fill="#fff" font-weight="bold">穴1</text><rect x="228" y="504" width="40" height="24" rx="5" fill="#d97706"/><text x="248" y="520.5" font-size="12" text-anchor="middle" fill="#fff" font-weight="bold">穴2</text><rect x="272" y="504" width="40" height="24" rx="5" fill="#d97706"/><text x="292" y="520.5" font-size="12" text-anchor="middle" fill="#fff" font-weight="bold">穴3</text><text x="24" y="552" font-size="12.5" fill="#475569">1〜3着が 軸・中穴・穴 1頭ずつ なら的中</text><text x="24" y="580" font-size="13" font-weight="bold" fill="#1a3a5c">1点300円 × 6点 ＝ 1レース1,800円</text></svg><figcaption><b>図1</b>予測の流れ：レースごとに「荒れるか」を出し、基準を超えたレースだけ馬ごとの確率で買い目を選ぶ<span class="col-src">DarkHorse AI のモデル（学習 2022年01月〜2025年10月）</span></figcaption></figure>
+<h2>判断に効いている材料</h2>
+<p>「荒れるか」を見積もるモデルにはLightGBMという手法を使っています。たくさんの小さな判断の木を重ねて答えを出す方法で、どの材料をどれくらい判断に使ったかを数字で確かめられます。図は、判断に使った度合いを全体で割り振った割合を、効いている順に並べたものです。</p>
+<p>いちばん大きいのは出走頭数で30.2%でした。オッズのばらつきが14.7%、1番人気の単勝オッズが14.1%と続きます。その下に、出走馬の近走の着差の平均が7.3%、1番人気と3番人気のオッズの差が6.8%、調教師の過去の勝率の平均が6.6%、騎手の過去の勝率の平均が5.4%、1番人気の前走の着差が5.4%と並びます。</p>
+<figure class="col-fig" id="fig2"><svg class="col-chart" data-kind="hbar" viewBox="0 0 360 398" width="100%" role="img" aria-label="出走頭数 30.2%、オッズのばらつき 14.7%、1番人気の単勝オッズ 14.1%、出走馬の近3走の着差（平均） 7.3%、1番人気と3番人気のオッズの差 6.8%、調教師の過去の勝率（出走馬の平均） 6.6%、騎手の過去の勝率（出走馬の平均） 5.4%、1番人気の前走の着差 5.4%" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif"><line x1="10.0" y1="8" x2="10.0" y2="376" stroke="#e2e8f0"/><text x="10.0" y="392" font-size="12" fill="#475569" text-anchor="middle">0%</text><line x1="65.2" y1="8" x2="65.2" y2="376" stroke="#e2e8f0"/><text x="65.2" y="392" font-size="12" fill="#475569" text-anchor="middle">10%</text><line x1="120.4" y1="8" x2="120.4" y2="376" stroke="#e2e8f0"/><text x="120.4" y="392" font-size="12" fill="#475569" text-anchor="middle">20%</text><line x1="175.6" y1="8" x2="175.6" y2="376" stroke="#e2e8f0"/><text x="175.6" y="392" font-size="12" fill="#475569" text-anchor="middle">30%</text><line x1="230.8" y1="8" x2="230.8" y2="376" stroke="#e2e8f0"/><text x="230.8" y="392" font-size="12" fill="#475569" text-anchor="middle">40%</text><line x1="286.0" y1="8" x2="286.0" y2="376" stroke="#e2e8f0"/><text x="286.0" y="392" font-size="12" fill="#475569" text-anchor="middle">50%</text><text x="10" y="23" font-size="13" fill="#0f172a">出走頭数</text><rect x="10" y="28" width="166.7" height="18" rx="3" fill="#476685"><title>出走頭数：30.2%</title></rect><text x="180.7" y="41" font-size="13" fill="#0f172a">30.2%</text><text x="10" y="69" font-size="13" fill="#0f172a">オッズのばらつき</text><rect x="10" y="74" width="81.1" height="18" rx="3" fill="#476685"><title>オッズのばらつき：14.7%</title></rect><text x="95.1" y="87" font-size="13" fill="#0f172a">14.7%</text><text x="10" y="115" font-size="13" fill="#0f172a">1番人気の単勝オッズ</text><rect x="10" y="120" width="77.8" height="18" rx="3" fill="#476685"><title>1番人気の単勝オッズ：14.1%</title></rect><text x="91.8" y="133" font-size="13" fill="#0f172a">14.1%</text><text x="10" y="161" font-size="13" fill="#0f172a">出走馬の近3走の着差（平均）</text><rect x="10" y="166" width="40.3" height="18" rx="3" fill="#476685"><title>出走馬の近3走の着差（平均）：7.3%</title></rect><text x="54.3" y="179" font-size="13" fill="#0f172a">7.3%</text><text x="10" y="207" font-size="13" fill="#0f172a">1番人気と3番人気のオッズの差</text><rect x="10" y="212" width="37.5" height="18" rx="3" fill="#476685"><title>1番人気と3番人気のオッズの差：6.8%</title></rect><text x="51.5" y="225" font-size="13" fill="#0f172a">6.8%</text><text x="10" y="253" font-size="13" fill="#0f172a">調教師の過去の勝率（出走馬の平均）</text><rect x="10" y="258" width="36.4" height="18" rx="3" fill="#476685"><title>調教師の過去の勝率（出走馬の平均）：6.6%</title></rect><text x="50.4" y="271" font-size="13" fill="#0f172a">6.6%</text><text x="10" y="299" font-size="13" fill="#0f172a">騎手の過去の勝率（出走馬の平均）</text><rect x="10" y="304" width="29.8" height="18" rx="3" fill="#476685"><title>騎手の過去の勝率（出走馬の平均）：5.4%</title></rect><text x="43.8" y="317" font-size="13" fill="#0f172a">5.4%</text><text x="10" y="345" font-size="13" fill="#0f172a">1番人気の前走の着差</text><rect x="10" y="350" width="29.8" height="18" rx="3" fill="#476685"><title>1番人気の前走の着差：5.4%</title></rect><text x="43.8" y="363" font-size="13" fill="#0f172a">5.4%</text></svg><figcaption><b>図2</b>「荒れるか」の判断に効いている材料（上位8つ・合計100%のうち）<span class="col-src">DarkHorse AI のモデル（学習 2022年01月〜2025年10月）</span></figcaption></figure>
+<h2>材料からどんなことが読めるか</h2>
+<p>出走頭数が上位に来るのは、頭数が多いほど3着までに入る馬の組み合わせが増えるため、と考えられます。組み合わせが多ければ、人気の薄い馬が入りこむ余地も広がるのかもしれません。</p>
+<p>オッズのばらつきや1番人気の単勝オッズ、1番人気と3番人気のオッズの差は、どれも「人気がどれだけ偏っているか」を表す材料です。人気が一頭に集まっているレースと、何頭かに割れているレースとでは、結果の読みにくさが違う可能性があります。また、近走の着差や騎手・調教師の過去の勝率は、出走馬の力関係が拮抗しているかどうかを映しているのかもしれません。</p>
+<p>なお、この割合は「その材料をどれだけ判断に使ったか」を表すもので、荒れる方向に働いたのか、荒れない方向に働いたのかまでは分かりません。また、騎手や調教師の勝率はそのレースより前のデータだけで計算しています。</p>
+<h2>モデルの見分ける力</h2>
+<p>荒れたレースと荒れなかったレースをどれだけ見分けられるかは、AUCという指標で表します。当てずっぽうなら0.5、完全に見分けられれば1.0になる目安で、このモデルは0.72でした。</p>
+<p>当てずっぽうよりは見分けられているものの、完全からはまだ遠い位置です。荒れると見積もったレースが落ち着いて決着することも、その逆も、少なからず起こります。確率はあくまで目安として見ていただくのがよいと考えています。</p>
+<h2>まとめ</h2>
+<p>「荒れるか」を判断するAIは、出走頭数を最も多く使い、オッズのばらつきや1番人気のオッズといった人気の偏りを表す材料がそれに続いていました。学習に使ったのは2022年01月〜2025年10月のレースで、2025年10月〜2026年12月のレースで確かめています。</p>
+<p>ここで示した材料の効き方は、限られた期間のレースから学んだ結果です。学習期間が変われば順番が入れ替わる可能性もあり、たまたまの傾向が混じっていることも考えられます。過去の集計にもとづく見立てであり、次のレースの結果を約束するものではありません。</p>
+      <div class="col-about"><b>データについて</b><br>材料の効き方は、モデル（LightGBM）が判断に使った度合いを合計100%で表したものです。学習データは2022年01月〜2025年10月、検証は2025年10月〜2026年12月。<br>※本記事は過去のデータの集計で、馬券の購入を勧めるものではありません。</div>
+      <p class="col-related"><a href="../about.html">予測ロジック（AIのしくみ）を見る ›</a><br><a href="../results.html">AIの成績（検証と実績）を見る ›</a><br><a href="../prediction.html">今週の予測を見る ›</a></p>
+      <div style="margin-top:32px;padding-top:20px;border-top:1px solid var(--border);">
+        <a href="../column.html" style="color:var(--primary);font-size:.9rem;">&larr; コラム一覧に戻る</a>
       </div>
-
-      <h2>LightGBMとは何か？</h2>
-      <p>
-        LightGBMは、Microsoftが開発した機械学習アルゴリズムの一種です。
-        「決定木」と呼ばれる「条件分岐のロジック」を何千本も組み合わせて
-        予測精度を高める仕組みで、特に以下の特徴があります：
-      </p>
-      <ul>
-        <li><strong>速い</strong>：大量のデータを高速に処理できる</li>
-        <li><strong>正確</strong>：Kaggleなどのデータ分析コンテストで世界トップクラスの実績</li>
-        <li><strong>解釈しやすい</strong>：「どの特徴が予測に貢献したか」を数値で確認できる</li>
-      </ul>
-
-      <h2>「データリーク」という落とし穴</h2>
-      <p>
-        AIで競馬予測をするときに最も注意すべきなのが「データリーク」です。
-        聞き慣れない言葉ですが、競馬AI開発では致命的な問題になります。
-      </p>
-
-      <div class="analogy-box">
-        <strong>データリークのたとえ：</strong><br>
-        「この試験は合格率90%だ！」と言うAIがいたとします。
-        でも実はそのAIは、試験の「解答を見ながら」練習していたとしたら？
-        本番では全く使えません。<br><br>
-        競馬でのデータリークも同様で、
-        「レース結果がわかった後のデータ」を使って学習すると、
-        バックテストの成績は良くなりますが、実際には全く機能しません。
-      </div>
-
-      <p>DarkHorse AIでは以下のルールを厳守することでデータリークを防いでいます：</p>
-      <ul>
-        <li>騎手・調教師の成績は「そのレースの直前まで」の累積値のみ使用</li>
-        <li>学習データとテストデータは「時系列」で分割（未来のデータで過去を予測しない）</li>
-        <li>確定オッズのみを使用（最終確定値はレース後に確定するため慎重に扱う）</li>
-      </ul>
-
-      <h2>AIが出力する「波乱確率」とは</h2>
-      <p>
-        DarkHorse AIは各レースについて「三連複万馬券が出る確率」を0〜100%で出力します。
-        これはAIが「このレースの条件は、過去のデータから見て波乱が起きやすいパターンに
-        どれだけ近いか」を計算した結果です。
-      </p>
-      <p>
-        重要なのは、これが「絶対に当たる予測」ではなく、
-        「確率的な判断」だという点です。
-        波乱確率70%のレースでも、30%は波乱が起きません。
-        あくまで「参加する価値があるかどうかの判断基準」として使うものです。
-      </p>
-
-      <div class="point-box">
-        <strong>まとめ</strong>
-        <ul style="margin:8px 0 0 0;">
-          <li>AIは「膨大な経験から法則を見つける」仕組み</li>
-          <li>LightGBMはデータ分析コンテストで世界トップクラスの実績を持つ</li>
-          <li>データリーク防止が競馬AI開発の最重要課題</li>
-          <li>「波乱確率」は絶対予測ではなく確率的な判断指標</li>
-        </ul>
-      </div>
-
-      <p style="font-size:.85rem;color:var(--muted);margin-top:32px;padding-top:16px;border-top:1px solid var(--border);">
-        ※本記事は参考情報です。馬券の購入は自己責任でお願いします。<a href="../disclaimer.html">免責事項</a>
-      </p>
-
-      <!-- AdSense広告：記事本文下（審査通過後にコメント解除） -->
-      <!-- ================================================
-      <div class="ad-unit ad-col-inline" data-label="スポンサー">
-        <ins class="adsbygoogle"
-             style="display:block"
-             data-ad-client="ca-pub-4265350416312017"
-             data-ad-slot="XXXXXXXXXX"
-             data-ad-format="auto"
-             data-full-width-responsive="true"></ins>
-        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-      </div>
-      ================================================ -->
-
-      <div class="share-buttons">
-        <span class="share-label">この記事をシェア：</span>
-        <a class="share-btn share-btn-x" href="https://x.com/intent/tweet?text=競馬予測にAIを使うとはどういうことか？LightGBMをわかりやすく解説%20%7C%20DarkHorse%20AI&url=https://darkhorse-ai-jp.github.io/columns/column-03.html" target="_blank" rel="noopener">𝕏 でシェア</a>
-        <a class="share-btn share-btn-line" href="https://social-plugins.line.me/lineit/share?url=https://darkhorse-ai-jp.github.io/columns/column-03.html" target="_blank" rel="noopener">LINE でシェア</a>
-        <button class="share-btn share-btn-copy" onclick="navigator.clipboard.writeText(location.href).then(()=>{this.textContent='コピーしました！';setTimeout(()=>{this.textContent='URLをコピー'},2000)})">URLをコピー</button>
-      </div>
-
-      <div class="related-articles">
-        <div class="rel-title">関連記事</div>
-        <ul>
-          <li><span class="rel-tag">AI解説</span><a href="column-05.html">バックテストとは？競馬AI予測の信頼性を確かめる方法</a></li>
-          <li><span class="rel-tag">AI解説</span><a href="column-24.html">交差検証の正しい使い方：競馬AIで陥りやすい評価の罠</a></li>
-          <li><span class="rel-tag">AI解説</span><a href="column-28.html">2026年の競馬AI予測：最新AI技術と競馬データ分析の融合可能性</a></li>
-        </ul>
-      </div>
-
-    </div>
+    </article>
   </div>
 </main>
-
-<footer>
-  <div class="footer-links">
-    <a href="../disclaimer.html">免責事項</a>
-    <a href="../privacy.html">プライバシーポリシー</a>
-    <a href="../contact.html">お問い合わせ</a>
+<footer style="background:var(--card-bg);border-top:1px solid var(--border);padding:32px 20px;margin-top:60px;text-align:center;color:var(--muted);font-size:.82rem;">
+  <div class="container">
+    <p style="margin-bottom:8px;"><a href="../index.html" style="color:var(--primary);font-weight:bold;">DarkHorse AI</a></p>
+    <p style="margin-bottom:12px;">AIが分析する競馬万馬券予測サイト</p>
+    <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-bottom:12px;">
+      <a href="../disclaimer.html" style="color:var(--muted);">免責事項</a>
+      <a href="../privacy.html" style="color:var(--muted);">プライバシーポリシー</a>
+      <a href="../contact.html" style="color:var(--muted);">お問い合わせ</a>
+    </div>
+    <p>&copy; 2026 DarkHorse AI. All rights reserved.</p>
   </div>
-  <p>&copy; 2026 DarkHorse AI. All rights reserved.</p>
 </footer>
-<button id="back-to-top" aria-label="ページトップへ">&#8679;</button>
-
-
-<script>
-  // ① 現在ページのナビリンクをアクティブ表示
-  (function() {
-    const page = location.pathname.split('/').pop() || 'index.html';
-    document.querySelectorAll('nav a, .mobile-nav a').forEach(a => {
-      if (a.getAttribute('href') === page) a.setAttribute('aria-current', 'page');
-    });
-  })();
-
-  // ② ハンバーガーメニュー開放時に背景スクロールを無効化
-  (function() {
-    const btn = document.getElementById('hamburger-btn');
-    const nav = document.getElementById('mobile-nav');
-    if (!btn || !nav) return;
-    // onclickに追加（元のonclickを上書きせず補完）
-    const origClick = btn.onclick;
-    btn.onclick = function(e) {
-      if (origClick) origClick.call(this, e);
-      document.body.classList.toggle('menu-open', nav.classList.contains('open'));
-    };
-    // ナビリンクをタップしたらメニューを閉じてスクロール解除
-    nav.querySelectorAll('a').forEach(a => {
-      a.addEventListener('click', () => {
-        nav.classList.remove('open');
-        btn.setAttribute('aria-expanded', 'false');
-        document.body.classList.remove('menu-open');
-      });
-    });
-  })();
-
-  // ③ ページトップへ戻るボタン
-  (function() {
-    const btn = document.getElementById('back-to-top');
-    if (!btn) return;
-    window.addEventListener('scroll', () => {
-      btn.classList.toggle('visible', window.scrollY > 300);
-    }, { passive: true });
-    btn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
-  })();
-</script>
 </body>
 </html>

@@ -26,6 +26,12 @@
       cursor: pointer;
       transition: background .2s, color .2s;
     }
+    .col-filter-btn { min-height: 44px; }
+    .col-card-wrap { display: block; text-decoration: none; color: inherit; }
+    .col-card-meta { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-bottom: 8px; font-size: .78rem; color: #475569; }
+    .col-cat { display: inline-block; background: #0f2540; color: #fff; font-size: .72rem; font-weight: 700; padding: 1px 8px; border-radius: 4px; }
+    .col-card-wrap h3 { font-size: 1.05rem; color: var(--primary); margin-bottom: 6px; line-height: 1.5; }
+    .col-card-wrap p { font-size: .85rem; color: #475569; line-height: 1.6; }
     .col-filter-btn.active,
     .col-filter-btn:hover {
       background: var(--primary);
@@ -75,351 +81,34 @@
     </div>
 
     <!-- カテゴリフィルター -->
-    <div id="col-filters" style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px;">
-      <button class="col-filter-btn active" data-cat="all" onclick="filterColumns('all',this)">すべて</button>
-      <button class="col-filter-btn" data-cat="データ分析" onclick="filterColumns('データ分析',this)">データ分析</button>
-      <button class="col-filter-btn" data-cat="馬券戦略" onclick="filterColumns('馬券戦略',this)">馬券戦略</button>
-      <button class="col-filter-btn" data-cat="AI解説" onclick="filterColumns('AI解説',this)">AI解説</button>
-      <button class="col-filter-btn" data-cat="レース回顧" onclick="filterColumns('レース回顧',this)">レース回顧</button>
+    <div id="col-filters" style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px;"><!--S:col-filters--><button class="col-filter-btn active" data-cat="all" onclick="filterColumns('all',this)">すべて</button><button class="col-filter-btn" data-cat="データ分析" onclick="filterColumns('データ分析',this)">データ分析</button><button class="col-filter-btn" data-cat="馬券の基礎" onclick="filterColumns('馬券の基礎',this)">馬券の基礎</button><button class="col-filter-btn" data-cat="重賞データ" onclick="filterColumns('重賞データ',this)">重賞データ</button><button class="col-filter-btn" data-cat="AIのしくみ" onclick="filterColumns('AIのしくみ',this)">AIのしくみ</button><button class="col-filter-btn" data-cat="ふり返り" onclick="filterColumns('ふり返り',this)">ふり返り</button><!--/S:col-filters-->
     </div>
 
-    <!-- 公開済み記事 -->
-    <a href="columns/column-44.html" data-category="データ分析" class="col-card-wrap" style="display:block;text-decoration:none;color:inherit;">
-      <div class="column-card">
-        <div style="display:flex;align-items:flex-start;gap:16px;">
-          <div style="flex:1;">
-            <div style="display:flex;gap:8px;align-items:center;margin-bottom:8px;">
-              <span style="display:inline-block;background:#fde8e8;color:var(--miss);font-size:.75rem;padding:2px 8px;border-radius:10px;">データ分析</span>
-              <span style="font-size:.78rem;color:var(--muted);">2026年10月</span>
-            </div>
-            <h3 style="font-size:1.05rem;color:var(--primary);margin-bottom:6px;line-height:1.5;">夏競馬はなぜ荒れる？函館・福島・小倉を検証</h3>
-            <p style="font-size:.85rem;color:var(--muted);line-height:1.6;">夏競馬が荒れると言われる理由を仮説として整理し、データでどう確かめるかをDarkHorse AIの実測値とあわせて解説します。</p>
-          </div>
-        </div>
-      </div>
-    </a>
-    <a href="columns/column-43.html" data-category="馬券戦略" class="col-card-wrap" style="display:block;text-decoration:none;color:inherit;">
-      <div class="column-card">
-        <div style="display:flex;align-items:flex-start;gap:16px;">
-          <div style="flex:1;">
-            <div style="display:flex;gap:8px;align-items:center;margin-bottom:8px;">
-              <span style="display:inline-block;background:#e8f5e9;color:var(--hit);font-size:.75rem;padding:2px 8px;border-radius:10px;">馬券戦略</span>
-              <span style="font-size:.78rem;color:var(--muted);">2026年10月</span>
-            </div>
-            <h3 style="font-size:1.05rem;color:var(--primary);margin-bottom:6px;line-height:1.5;">春G1の穴馬傾向をデータで考える馬券戦略</h3>
-            <p style="font-size:.85rem;color:var(--muted);line-height:1.6;">春G1の穴馬を、データでどう考えるか。最適化した数値を鵜呑みにしない理由を整理します。</p>
-          </div>
-        </div>
-      </div>
-    </a>
-    <a href="columns/column-42.html" data-category="AI解説" class="col-card-wrap" style="display:block;text-decoration:none;color:inherit;">
-      <div class="column-card">
-        <div style="display:flex;align-items:flex-start;gap:16px;">
-          <div style="flex:1;">
-            <div style="display:flex;gap:8px;align-items:center;margin-bottom:8px;">
-              <span style="display:inline-block;background:#e8eaf6;color:#3949ab;font-size:.75rem;padding:2px 8px;border-radius:10px;">AI解説</span>
-              <span style="font-size:.78rem;color:var(--muted);">2026年9月</span>
-            </div>
-            <h3 style="font-size:1.05rem;color:var(--primary);margin-bottom:6px;line-height:1.5;">特徴量エンジニアリング入門：競馬AIが見る指標</h3>
-            <p style="font-size:.85rem;color:var(--muted);line-height:1.6;">競馬AIは何を見て予測するのか。代表的な指標とデータリークの怖さ、DarkHorse AIの検証結果を解説します。</p>
-          </div>
-        </div>
-      </div>
-    </a>
-    <a href="columns/column-41.html" data-category="レース回顧" class="col-card-wrap" style="display:block;text-decoration:none;color:inherit;">
-      <div class="column-card">
-        <div style="display:flex;align-items:flex-start;gap:16px;">
-          <div style="flex:1;">
-            <div style="display:flex;gap:8px;align-items:center;margin-bottom:8px;">
-              <span style="display:inline-block;background:#fff3e0;color:#e65100;font-size:.75rem;padding:2px 8px;border-radius:10px;">レース回顧</span>
-              <span style="font-size:.78rem;color:var(--muted);">2026年9月</span>
-            </div>
-            <h3 style="font-size:1.05rem;color:var(--primary);margin-bottom:6px;line-height:1.5;">ジャパンカップの波乱と外国馬の謎</h3>
-            <p style="font-size:.85rem;color:var(--muted);line-height:1.6;">外国馬が絡むジャパンカップはなぜ荒れるのか。オッズのゆがみと波乱の構造を読み解きます。</p>
-          </div>
-        </div>
-      </div>
-    </a>
-    <a href="columns/column-28.html" data-category="AI解説" class="col-card-wrap" style="display:block;text-decoration:none;color:inherit;">
-      <div class="column-card">
-        <div style="display:flex;align-items:flex-start;gap:16px;">
-          <div style="flex:1;">
-            <div style="display:flex;gap:8px;align-items:center;margin-bottom:8px;">
-              <span style="display:inline-block;background:#e8eaf6;color:#3949ab;font-size:.75rem;padding:2px 8px;border-radius:10px;">AI解説</span>
-              <span style="font-size:.78rem;color:var(--muted);">2026年5月</span>
-            </div>
-            <h3 style="font-size:1.05rem;color:var(--primary);margin-bottom:6px;line-height:1.5;">2026年の競馬AI予測：最新AI技術と競馬データ分析の融合可能性</h3>
-            <p style="font-size:.85rem;color:var(--muted);line-height:1.6;">2026年の展望として、大規模言語モデル（LLM）や強化学習など最新AI技術が競馬予測に応用できるかを検討。DarkHorse AIの2026年技術ロードマップを解説しま…</p>
-          </div>
-        </div>
-      </div>
-    </a>
-    <a href="columns/column-26.html" data-category="データ分析" class="col-card-wrap" style="display:block;text-decoration:none;color:inherit;">
-      <div class="column-card">
-        <div style="display:flex;align-items:flex-start;gap:16px;">
-          <div style="flex:1;">
-            <div style="display:flex;gap:8px;align-items:center;margin-bottom:8px;">
-              <span style="display:inline-block;background:#fde8e8;color:var(--miss);font-size:.75rem;padding:2px 8px;border-radius:10px;">データ分析</span>
-              <span style="font-size:.78rem;color:var(--muted);">2026年5月</span>
-            </div>
-            <h3 style="font-size:1.05rem;color:var(--primary);margin-bottom:6px;line-height:1.5;">ジャパンカップ2025：国際G1の波乱パターンと外国馬の最新評価方法</h3>
-            <p style="font-size:.85rem;color:var(--muted);line-height:1.6;">11月のジャパンカップ（G1・東京芝2400m）の過去データと2025年の特徴を分析。外国馬の評価方法と、混合G1で波乱が起きやすい条件を解説します。</p>
-          </div>
-        </div>
-      </div>
-    </a>
-    <a href="columns/column-25.html" data-category="データ分析" class="col-card-wrap" style="display:block;text-decoration:none;color:inherit;">
-      <div class="column-card">
-        <div style="display:flex;align-items:flex-start;gap:16px;">
-          <div style="flex:1;">
-            <div style="display:flex;gap:8px;align-items:center;margin-bottom:8px;">
-              <span style="display:inline-block;background:#fde8e8;color:var(--miss);font-size:.75rem;padding:2px 8px;border-radius:10px;">データ分析</span>
-              <span style="font-size:.78rem;color:var(--muted);">2026年5月</span>
-            </div>
-            <h3 style="font-size:1.05rem;color:var(--primary);margin-bottom:6px;line-height:1.5;">秋G1ラッシュ2025：天皇賞・秋・菊花賞の波乱データを読む</h3>
-            <p style="font-size:.85rem;color:var(--muted);line-height:1.6;">2025年秋のG1シーズン（天皇賞・秋・菊花賞・秋華賞）のデータ分析。前年との比較と、今年特有の注目パターンを解説します。</p>
-          </div>
-        </div>
-      </div>
-    </a>
-    <a href="columns/column-24.html" data-category="AI解説" class="col-card-wrap" style="display:block;text-decoration:none;color:inherit;">
-      <div class="column-card">
-        <div style="display:flex;align-items:flex-start;gap:16px;">
-          <div style="flex:1;">
-            <div style="display:flex;gap:8px;align-items:center;margin-bottom:8px;">
-              <span style="display:inline-block;background:#e8eaf6;color:#3949ab;font-size:.75rem;padding:2px 8px;border-radius:10px;">AI解説</span>
-              <span style="font-size:.78rem;color:var(--muted);">2026年5月</span>
-            </div>
-            <h3 style="font-size:1.05rem;color:var(--primary);margin-bottom:6px;line-height:1.5;">交差検証の正しい使い方：競馬AIで陥りやすい評価の罠</h3>
-            <p style="font-size:.85rem;color:var(--muted);line-height:1.6;">機械学習の精度評価に使う「交差検証」を競馬データに適用する際の注意点を解説。時系列データ特有の問題と、正しい評価設計の方法を初心者向けに説明します。</p>
-          </div>
-        </div>
-      </div>
-    </a>
-    <a href="columns/column-23.html" data-category="データ分析" class="col-card-wrap" style="display:block;text-decoration:none;color:inherit;">
-      <div class="column-card">
-        <div style="display:flex;align-items:flex-start;gap:16px;">
-          <div style="flex:1;">
-            <div style="display:flex;gap:8px;align-items:center;margin-bottom:8px;">
-              <span style="display:inline-block;background:#fde8e8;color:var(--miss);font-size:.75rem;padding:2px 8px;border-radius:10px;">データ分析</span>
-              <span style="font-size:.78rem;color:var(--muted);">2026年5月</span>
-            </div>
-            <h3 style="font-size:1.05rem;color:var(--primary);margin-bottom:6px;line-height:1.5;">新馬戦・未勝利戦はなぜ荒れやすいのか：デビュー戦の波乱メカニズム</h3>
-            <p style="font-size:.85rem;color:var(--muted);line-height:1.6;">競馬で最も荒れやすいと言われる新馬戦・未勝利戦（1勝クラス）の波乱メカニズムをデータで解説。夏の新馬シーズンに活用できる分析視点を紹介します。</p>
-          </div>
-        </div>
-      </div>
-    </a>
-    <a href="columns/column-21.html" data-category="データ分析" class="col-card-wrap" style="display:block;text-decoration:none;color:inherit;">
-      <div class="column-card">
-        <div style="display:flex;align-items:flex-start;gap:16px;">
-          <div style="flex:1;">
-            <div style="display:flex;gap:8px;align-items:center;margin-bottom:8px;">
-              <span style="display:inline-block;background:#fde8e8;color:var(--miss);font-size:.75rem;padding:2px 8px;border-radius:10px;">データ分析</span>
-              <span style="font-size:.78rem;color:var(--muted);">2026年5月</span>
-            </div>
-            <h3 style="font-size:1.05rem;color:var(--primary);margin-bottom:6px;line-height:1.5;">安田記念2025：マイル路線の最新勢力図と波乱条件</h3>
-            <p style="font-size:.85rem;color:var(--muted);line-height:1.6;">6月の安田記念（G1・東京芝1600m）の2025年版データ分析。マイル路線の勢力図の変化と、AIが検出する高配当の可能性を解説します。</p>
-          </div>
-        </div>
-      </div>
-    </a>
-    <a href="columns/column-19.html" data-category="データ分析" class="col-card-wrap" style="display:block;text-decoration:none;color:inherit;">
-      <div class="column-card">
-        <div style="display:flex;align-items:flex-start;gap:16px;">
-          <div style="flex:1;">
-            <div style="display:flex;gap:8px;align-items:center;margin-bottom:8px;">
-              <span style="display:inline-block;background:#fde8e8;color:var(--miss);font-size:.75rem;padding:2px 8px;border-radius:10px;">データ分析</span>
-              <span style="font-size:.78rem;color:var(--muted);">2026年5月</span>
-            </div>
-            <h3 style="font-size:1.05rem;color:var(--primary);margin-bottom:6px;line-height:1.5;">春クラシック2025：大阪杯・桜花賞・皐月賞のデータで読む波乱条件</h3>
-            <p style="font-size:.85rem;color:var(--muted);line-height:1.6;">2025年春クラシックシーズンのデータ分析。大阪杯・桜花賞・皐月賞それぞれの最新トレンドと、AI予測が検出する穴馬パターンを解説します。</p>
-          </div>
-        </div>
-      </div>
-    </a>
-    <a href="columns/column-18.html" data-category="データ分析" class="col-card-wrap" style="display:block;text-decoration:none;color:inherit;">
-      <div class="column-card">
-        <div style="display:flex;align-items:flex-start;gap:16px;">
-          <div style="flex:1;">
-            <div style="display:flex;gap:8px;align-items:center;margin-bottom:8px;">
-              <span style="display:inline-block;background:#fde8e8;color:var(--miss);font-size:.75rem;padding:2px 8px;border-radius:10px;">データ分析</span>
-              <span style="font-size:.78rem;color:var(--muted);">2026年5月</span>
-            </div>
-            <h3 style="font-size:1.05rem;color:var(--primary);margin-bottom:6px;line-height:1.5;">高松宮記念2025：スプリント王決定戦の最新トレンドとデータ予測</h3>
-            <p style="font-size:.85rem;color:var(--muted);line-height:1.6;">2025年の高松宮記念（G1・中京芝1200m）に向けたデータ分析。前年の傾向からの変化点と、AI予測が注目するスプリント路線の最新トレンドを解説します。</p>
-          </div>
-        </div>
-      </div>
-    </a>
-    <a href="columns/column-15.html" data-category="データ分析" class="col-card-wrap" style="display:block;text-decoration:none;color:inherit;">
-      <div class="column-card">
-        <div style="display:flex;align-items:flex-start;gap:16px;">
-          <div style="flex:1;">
-            <div style="display:flex;gap:8px;align-items:center;margin-bottom:8px;">
-              <span style="display:inline-block;background:#fde8e8;color:var(--miss);font-size:.75rem;padding:2px 8px;border-radius:10px;">データ分析</span>
-              <span style="font-size:.78rem;color:var(--muted);">2026年5月</span>
-            </div>
-            <h3 style="font-size:1.05rem;color:var(--primary);margin-bottom:6px;line-height:1.5;">有馬記念の傾向分析：年末の大一番はデータでも荒れるのか</h3>
-            <p style="font-size:.85rem;color:var(--muted);line-height:1.6;">年末最大のG1・有馬記念（中山芝2500m）の過去データを徹底分析。有馬記念独自の波乱パターンと、AIが特に注目する特徴量を解説します。</p>
-          </div>
-        </div>
-      </div>
-    </a>
-    <a href="columns/column-13.html" data-category="データ分析" class="col-card-wrap" style="display:block;text-decoration:none;color:inherit;">
-      <div class="column-card">
-        <div style="display:flex;align-items:flex-start;gap:16px;">
-          <div style="flex:1;">
-            <div style="display:flex;gap:8px;align-items:center;margin-bottom:8px;">
-              <span style="display:inline-block;background:#fde8e8;color:var(--miss);font-size:.75rem;padding:2px 8px;border-radius:10px;">データ分析</span>
-              <span style="font-size:.78rem;color:var(--muted);">2026年5月</span>
-            </div>
-            <h3 style="font-size:1.05rem;color:var(--primary);margin-bottom:6px;line-height:1.5;">秋のG1ラッシュを攻略：天皇賞・秋から菊花賞まで波乱データを読む</h3>
-            <p style="font-size:.85rem;color:var(--muted);line-height:1.6;">10月は菊花賞・秋華賞・天皇賞・秋が集中する最大のG1ラッシュ月です。各レースの波乱傾向とAIが注目する特徴量を比較します。</p>
-          </div>
-        </div>
-      </div>
-    </a>
-    <a href="columns/column-32.html" data-category="データ分析" class="col-card-wrap" style="display:block;text-decoration:none;color:inherit;">
-      <div class="column-card">
-        <div style="display:flex;align-items:flex-start;gap:16px;">
-          <div style="flex:1;">
-            <div style="display:flex;gap:8px;align-items:center;margin-bottom:8px;">
-              <span style="display:inline-block;background:#fde8e8;color:var(--miss);font-size:.75rem;padding:2px 8px;border-radius:10px;">データ分析</span>
-              <span style="font-size:.78rem;color:var(--muted);">2026年5月</span>
-            </div>
-            <h3 style="font-size:1.05rem;color:var(--primary);margin-bottom:6px;line-height:1.5;">2026年5月の万馬券振り返り：波乱92件、発生率31.9%の分析</h3>
-            <p style="font-size:.85rem;color:var(--muted);line-height:1.6;">DarkHorse AIが2026年5月の全競馬データを分析。三連複万馬券は92件発生（発生率31.9%）。※この記事の集計には誤りがあります（記事の冒頭に訂正を載せています）。</p>
-          </div>
-        </div>
-      </div>
-    </a>
-    <a href="columns/column-12.html" data-category="データ分析" class="col-card-wrap" style="display:block;text-decoration:none;color:inherit;">
-      <div class="column-card">
-        <div style="display:flex;align-items:flex-start;gap:16px;">
-          <div style="flex:1;">
-            <div style="display:flex;gap:8px;align-items:center;margin-bottom:8px;">
-              <span style="display:inline-block;background:#fde8e8;color:var(--miss);font-size:.75rem;padding:2px 8px;border-radius:10px;">データ分析</span>
-              <span style="font-size:.78rem;color:var(--muted);">2026年5月</span>
-            </div>
-            <h3 style="font-size:1.05rem;color:var(--primary);margin-bottom:6px;line-height:1.5;">秋のG1への前哨戦：神戸新聞杯・セントライト記念のデータ傾向</h3>
-            <p style="font-size:.85rem;color:var(--muted);line-height:1.6;">9月に行われる秋クラシック前哨戦（神戸新聞杯・セントライト記念）のデータ分析。本番との関連性と波乱が起きやすいパターンを解説します。</p>
-          </div>
-        </div>
-      </div>
-    </a>
-    <a href="columns/column-10.html" data-category="データ分析" class="col-card-wrap" style="display:block;text-decoration:none;color:inherit;">
-      <div class="column-card">
-        <div style="display:flex;align-items:flex-start;gap:16px;">
-          <div style="flex:1;">
-            <div style="display:flex;gap:8px;align-items:center;margin-bottom:8px;">
-              <span style="display:inline-block;background:#fde8e8;color:var(--miss);font-size:.75rem;padding:2px 8px;border-radius:10px;">データ分析</span>
-              <span style="font-size:.78rem;color:var(--muted);">2026年5月</span>
-            </div>
-            <h3 style="font-size:1.05rem;color:var(--primary);margin-bottom:6px;line-height:1.5;">夏競馬開幕：ローカル開催で波乱が増える理由をデータで解析</h3>
-            <p style="font-size:.85rem;color:var(--muted);line-height:1.6;">7月から始まる夏競馬（函館・福島・小倉）は年間を通じて最も荒れやすいシーズンです。ローカル開催で波乱が増えるメカニズムをデータで解説します。</p>
-          </div>
-        </div>
-      </div>
-    </a>
-    <a href="columns/column-09.html" data-category="馬券戦略" class="col-card-wrap" style="display:block;text-decoration:none;color:inherit;">
-      <div class="column-card">
-        <div style="display:flex;align-items:flex-start;gap:16px;">
-          <div style="flex:1;">
-            <div style="display:flex;gap:8px;align-items:center;margin-bottom:8px;">
-              <span style="display:inline-block;background:#e8f5e9;color:var(--hit);font-size:.75rem;padding:2px 8px;border-radius:10px;">馬券戦略</span>
-              <span style="font-size:.78rem;color:var(--muted);">2026年5月</span>
-            </div>
-            <h3 style="font-size:1.05rem;color:var(--primary);margin-bottom:6px;line-height:1.5;">安田記念で考えるマイル最強馬論争：混戦G1を攻略するデータ戦略</h3>
-            <p style="font-size:.85rem;color:var(--muted);line-height:1.6;">6月の東京競馬の締めくくり・安田記念（G1・芝1600m）は毎年混戦になりやすいG1です。混戦レースへの馬券戦略をデータから考えます。</p>
-          </div>
-        </div>
-      </div>
-    </a>
-    <a href="columns/column-07.html" data-category="データ分析" class="col-card-wrap" style="display:block;text-decoration:none;color:inherit;">
-      <div class="column-card">
-        <div style="display:flex;align-items:flex-start;gap:16px;">
-          <div style="flex:1;">
-            <div style="display:flex;gap:8px;align-items:center;margin-bottom:8px;">
-              <span style="display:inline-block;background:#fde8e8;color:var(--miss);font-size:.75rem;padding:2px 8px;border-radius:10px;">データ分析</span>
-              <span style="font-size:.78rem;color:var(--muted);">2026年5月</span>
-            </div>
-            <h3 style="font-size:1.05rem;color:var(--primary);margin-bottom:6px;line-height:1.5;">春クラシック開幕：桜花賞・皐月賞で穴馬が出やすい条件をデータで読む</h3>
-            <p style="font-size:.85rem;color:var(--muted);line-height:1.6;">4月に集中するクラシック二冠（桜花賞・皐月賞）のデータを分析。人気馬が崩れやすいパターンと穴馬の共通点を解説します。</p>
-          </div>
-        </div>
-      </div>
-    </a>
-    <a href="columns/column-06.html" data-category="データ分析" class="col-card-wrap" style="display:block;text-decoration:none;color:inherit;">
-      <div class="column-card">
-        <div style="display:flex;align-items:flex-start;gap:16px;">
-          <div style="flex:1;">
-            <div style="display:flex;gap:8px;align-items:center;margin-bottom:8px;">
-              <span style="display:inline-block;background:#fde8e8;color:var(--miss);font-size:.75rem;padding:2px 8px;border-radius:10px;">データ分析</span>
-              <span style="font-size:.78rem;color:var(--muted);">2026年5月</span>
-            </div>
-            <h3 style="font-size:1.05rem;color:var(--primary);margin-bottom:6px;line-height:1.5;">高松宮記念で考える：スプリント戦の波乱パターンをデータで分析</h3>
-            <p style="font-size:.85rem;color:var(--muted);line-height:1.6;">毎年3月に行われる高松宮記念（G1・中京芝1200m）を題材に、スプリント戦で波乱が起きやすい条件をデータで解説。</p>
-          </div>
-        </div>
-      </div>
-    </a>
-    <a href="columns/column-05.html" data-category="AI解説" class="col-card-wrap" style="display:block;text-decoration:none;color:inherit;">
-      <div class="column-card">
-        <div style="display:flex;align-items:flex-start;gap:16px;">
-          <div style="flex:1;">
-            <div style="display:flex;gap:8px;align-items:center;margin-bottom:8px;">
-              <span style="display:inline-block;background:#e8eaf6;color:#3949ab;font-size:.75rem;padding:2px 8px;border-radius:10px;">AI解説</span>
-              <span style="font-size:.78rem;color:var(--muted);">2026年5月</span>
-            </div>
-            <h3 style="font-size:1.05rem;color:var(--primary);margin-bottom:6px;line-height:1.5;">バックテストとは？競馬AI予測の信頼性を確かめる方法</h3>
-            <p style="font-size:.85rem;color:var(--muted);line-height:1.6;">回収率・的中率・最大ドローダウンの見方と、信頼できるバックテストの設計方法を初心者向けに解説します。</p>
-          </div>
-        </div>
-      </div>
-    </a>
-    <a href="columns/column-01.html" data-category="データ分析" class="col-card-wrap" style="display:block;text-decoration:none;color:inherit;">
-      <div class="column-card">
-        <div style="display:flex;align-items:flex-start;gap:16px;">
-          <div style="flex:1;">
-            <div style="display:flex;gap:8px;align-items:center;margin-bottom:8px;">
-              <span style="display:inline-block;background:#fde8e8;color:var(--miss);font-size:.75rem;padding:2px 8px;border-radius:10px;">データ分析</span>
-              <span style="font-size:.78rem;color:var(--muted);">2026年5月</span>
-            </div>
-            <h3 style="font-size:1.05rem;color:var(--primary);margin-bottom:6px;line-height:1.5;">AIが分析してわかった 万馬券が出やすいレースの5つの条件</h3>
-            <p style="font-size:.85rem;color:var(--muted);line-height:1.6;">出走頭数・人気馬のオッズ・馬場状態など、三連複万馬券が出やすいレースに共通する5つの条件をデータで解説します。</p>
-          </div>
-        </div>
-      </div>
-    </a>
-    <a href="columns/column-03.html" data-category="AI解説" class="col-card-wrap" style="display:block;text-decoration:none;color:inherit;">
-      <div class="column-card">
-        <div style="display:flex;align-items:flex-start;gap:16px;">
-          <div style="flex:1;">
-            <div style="display:flex;gap:8px;align-items:center;margin-bottom:8px;">
-              <span style="display:inline-block;background:#e8eaf6;color:#3949ab;font-size:.75rem;padding:2px 8px;border-radius:10px;">AI解説</span>
-              <span style="font-size:.78rem;color:var(--muted);">2026年5月</span>
-            </div>
-            <h3 style="font-size:1.05rem;color:var(--primary);margin-bottom:6px;line-height:1.5;">競馬予測にAIを使うとはどういうことか？LightGBMをわかりやすく解説</h3>
-            <p style="font-size:.85rem;color:var(--muted);line-height:1.6;">LightGBMとは何か・なぜ競馬に向いているのか・データリークとは何かを、プログラミング知識なしで理解できるように解説します。</p>
-          </div>
-        </div>
-      </div>
-    </a>
-    <a href="columns/column-04.html" data-category="データ分析" class="col-card-wrap" style="display:block;text-decoration:none;color:inherit;">
-      <div class="column-card">
-        <div style="display:flex;align-items:flex-start;gap:16px;">
-          <div style="flex:1;">
-            <div style="display:flex;gap:8px;align-items:center;margin-bottom:8px;">
-              <span style="display:inline-block;background:#fde8e8;color:var(--miss);font-size:.75rem;padding:2px 8px;border-radius:10px;">データ分析</span>
-              <span style="font-size:.78rem;color:var(--muted);">2026年5月</span>
-            </div>
-            <h3 style="font-size:1.05rem;color:var(--primary);margin-bottom:6px;line-height:1.5;">1番人気が飛ぶのはどんなとき？データで見る「波乱の法則」</h3>
-            <p style="font-size:.85rem;color:var(--muted);line-height:1.6;">単勝オッズ・頭数・条件変化など、1番人気が信頼できないレースのパターンをAIの分析結果からひも解きます。</p>
-          </div>
-        </div>
-      </div>
-    </a>
+    <!-- 公開済み記事（src/generate_column が data/columns.json から作る） -->
+    <div id="col-list"><!--S:col-list--><a href="columns/column-44.html" data-category="データ分析" class="col-card-wrap"><div class="column-card"><div class="col-card-meta"><span class="col-cat">データ分析</span><span>2026年12月7日 更新</span><span>図2枚</span></div><h3>競馬場で万馬券率は違う？ローカル開催と主場、頭数の違いも合わせて見る</h3><p>競馬場ごとの万馬券率を集計しました。福島・小倉は全体よりはっきり高く、東京は低めです。ただし出走頭数の違いも混ざっています。</p></div></a>
+<a href="columns/column-43.html" data-category="重賞データ" class="col-card-wrap"><div class="column-card"><div class="col-card-meta"><span class="col-cat">重賞データ</span><span>2026年12月7日 更新</span><span>図2枚</span></div><h3>春のG1、勝ち馬は何番人気？過去10年の結果を数える</h3><p>春のG1の勝ち馬の人気と1番人気の着順を、2017〜2026年の結果から回数で振り返ります。</p></div></a>
+<a href="columns/column-42.html" data-category="AIのしくみ" class="col-card-wrap"><div class="column-card"><div class="col-card-meta"><span class="col-cat">AIのしくみ</span><span>2026年12月7日 更新</span><span>図2枚</span></div><h3>前走の着差は次のレースの成績とどうつながるか</h3><p>前走の着差ごとに次走の3着以内率を集計。僅差負けの馬が高く、大きく離された馬は低い傾向。人気をそろえると差は縮まります。</p></div></a>
+<a href="columns/column-41.html" data-category="馬券の基礎" class="col-card-wrap"><div class="column-card"><div class="col-card-meta"><span class="col-cat">馬券の基礎</span><span>2026年12月7日 更新</span><span>図2枚</span></div><h3>東京芝の人気別データ：3着以内率と単勝の回収率</h3><p>東京芝で、人気ごとに3着以内に入った割合と単勝の回収率を集計しました。よく馬券に絡むことと、配当が見合うことは別の話です。</p></div></a>
+<a href="columns/column-32.html" data-category="ふり返り" class="col-card-wrap"><div class="column-card"><div class="col-card-meta"><span class="col-cat">ふり返り</span><span>2026年12月7日 更新</span><span>図2枚</span></div><h3>2026年5月の万馬券ふり返り 開催日ごとの率と高配当レース</h3><p>2026年5月の万馬券率は35.4%でした。それより前の全期間の31.7%と比べても、はっきりした差は見えません。</p></div></a>
+<a href="columns/column-28.html" data-category="AIのしくみ" class="col-card-wrap"><div class="column-card"><div class="col-card-meta"><span class="col-cat">AIのしくみ</span><span>2026年12月7日 更新</span><span>図2枚</span></div><h3>予測の「実績」と「検証」は何が違う？答え合わせで見比べる</h3><p>実績の回収率は35.4%で赤字です。検証は107.7%ですが、ぶれの幅が100%をまたぎます。実績と検証の違いと、数字の読み方を解説します。</p></div></a>
+<a href="columns/column-26.html" data-category="重賞データ" class="col-card-wrap"><div class="column-card"><div class="col-card-meta"><span class="col-cat">重賞データ</span><span>2026年12月7日 更新</span><span>図2枚</span></div><h3>ジャパンカップ過去10年の傾向　1番人気の安定感と三連複の配当を振り返る</h3><p>ジャパンカップの過去10年を、1番人気の成績・勝ち馬の人気・三連複の配当から振り返ります。</p></div></a>
+<a href="columns/column-25.html" data-category="重賞データ" class="col-card-wrap"><div class="column-card"><div class="col-card-meta"><span class="col-cat">重賞データ</span><span>2026年12月7日 更新</span><span>図3枚</span></div><h3>秋華賞・エリザベス女王杯 過去10年の配当と勝ち馬の人気を振り返る</h3><p>秋華賞・エリザベス女王杯の過去10年を、1番人気の成績・万馬券の回数・勝ち馬の人気から振り返ります。</p></div></a>
+<a href="columns/column-24.html" data-category="AIのしくみ" class="col-card-wrap"><div class="column-card"><div class="col-card-meta"><span class="col-cat">AIのしくみ</span><span>2026年12月7日 更新</span><span>図2枚</span></div><h3>競馬データを「時間の順」で分けて確かめる理由</h3><p>ランダムに分ける交差検証の落とし穴と、学習より後の期間だけで確かめる理由を、年ごとの万馬券率の動きとあわせて紹介します。</p></div></a>
+<a href="columns/column-23.html" data-category="データ分析" class="col-card-wrap"><div class="column-card"><div class="col-card-meta"><span class="col-cat">データ分析</span><span>2026年12月7日 更新</span><span>図2枚</span></div><h3>新馬から重賞まで、クラスで万馬券の出やすさは変わるか</h3><p>クラスごとの万馬券率を比べると、重賞と1勝クラスは全体より高く、未勝利は低い結果でした。新馬と2勝クラスははっきりした差は見えません。</p></div></a>
+<a href="columns/column-21.html" data-category="馬券の基礎" class="col-card-wrap"><div class="column-card"><div class="col-card-meta"><span class="col-cat">馬券の基礎</span><span>2026年12月7日 更新</span><span>図2枚</span></div><h3>芝1600mの人気別3着以内率と単勝の回収率を比べる</h3><p>芝1600mで、人気ごとの3着以内率と単勝の回収率を集計。人気が下がるほど3着以内率は下がり、どの人気も単勝の回収率は100%に届きませんでした。</p></div></a>
+<a href="columns/column-19.html" data-category="重賞データ" class="col-card-wrap"><div class="column-card"><div class="col-card-meta"><span class="col-cat">重賞データ</span><span>2026年12月7日 更新</span><span>図2枚</span></div><h3>大阪杯の過去10年の傾向：配当と勝ち馬の人気を振り返る</h3><p>大阪杯の過去10年を、三連複の配当・勝ち馬の人気・1番人気の着順から振り返ります。順当な年と荒れた年の両方がありました。</p></div></a>
+<a href="columns/column-18.html" data-category="重賞データ" class="col-card-wrap"><div class="column-card"><div class="col-card-meta"><span class="col-cat">重賞データ</span><span>2026年12月7日 更新</span><span>図2枚</span></div><h3>高松宮記念の過去10年　三連複の配当と勝ち馬の人気をデータで見る</h3><p>高松宮記念の過去10年を集計しました。万馬券は10回中7回、1番人気の3着以内は4回でした。</p></div></a>
+<a href="columns/column-15.html" data-category="重賞データ" class="col-card-wrap"><div class="column-card"><div class="col-card-meta"><span class="col-cat">重賞データ</span><span>2026年12月7日 更新</span><span>図2枚</span></div><h3>有馬記念の過去10年　勝ち馬の人気と万馬券の回数を振り返る</h3><p>有馬記念の過去10年を、勝ち馬の人気・1番人気の着順・三連複の配当から振り返ります。</p></div></a>
+<a href="columns/column-13.html" data-category="重賞データ" class="col-card-wrap"><div class="column-card"><div class="col-card-meta"><span class="col-cat">重賞データ</span><span>2026年12月7日 更新</span><span>図3枚</span></div><h3>天皇賞（秋）と菊花賞、過去10年の人気と配当をデータで見る</h3><p>天皇賞（秋）と菊花賞の過去10年を、1番人気の成績・三連複の配当・勝ち馬の人気で振り返ります。回数が少なく、たまたまの可能性も大きいデータです。</p></div></a>
+<a href="columns/column-12.html" data-category="重賞データ" class="col-card-wrap"><div class="column-card"><div class="col-card-meta"><span class="col-cat">重賞データ</span><span>2026年12月7日 更新</span><span>図3枚</span></div><h3>神戸新聞杯とセントライト記念、過去10年の配当と人気を振り返る</h3><p>秋のG2、神戸新聞杯とセントライト記念の過去10年を、万馬券の回数・1番人気の成績・勝ち馬の人気で見比べます。</p></div></a>
+<a href="columns/column-10.html" data-category="データ分析" class="col-card-wrap"><div class="column-card"><div class="col-card-meta"><span class="col-cat">データ分析</span><span>2026年12月7日 更新</span><span>図2枚</span></div><h3>夏競馬は本当に荒れる？月ごとの万馬券率をデータで確かめる</h3><p>月ごとの万馬券率を比べると、7・8月を含め多くの月で全体とのはっきりした差は見えませんでした。目立ったのは10月の低さです。</p></div></a>
+<a href="columns/column-09.html" data-category="重賞データ" class="col-card-wrap"><div class="column-card"><div class="col-card-meta"><span class="col-cat">重賞データ</span><span>2026年12月7日 更新</span><span>図3枚</span></div><h3>安田記念とマイルCS、過去10年の人気と配当を振り返る</h3><p>芝1600mのG1、安田記念とマイルチャンピオンシップの過去10年について、万馬券の回数と勝ち馬の人気をデータで見ます。</p></div></a>
+<a href="columns/column-07.html" data-category="重賞データ" class="col-card-wrap"><div class="column-card"><div class="col-card-meta"><span class="col-cat">重賞データ</span><span>2026年12月7日 更新</span><span>図3枚</span></div><h3>桜花賞・皐月賞の過去10年 人気馬と三連複の配当を振り返る</h3><p>春のクラシック初戦、桜花賞と皐月賞の過去10年を振り返ります。一番人気の成績と万馬券になった回数を、回数のまま並べました。</p></div></a>
+<a href="columns/column-06.html" data-category="データ分析" class="col-card-wrap"><div class="column-card"><div class="col-card-meta"><span class="col-cat">データ分析</span><span>2026年12月7日 更新</span><span>図2枚</span></div><h3>芝1200mは頭数で荒れ方が変わる？出走頭数と三連複の配当を調べました</h3><p>芝1200mのレースを出走頭数で分け、万馬券率と三連複の配当の真ん中の値を比べました。少頭数と多頭数の違いを、たまたまのぶれも含めて確かめます。</p></div></a>
+<a href="columns/column-05.html" data-category="AIのしくみ" class="col-card-wrap"><div class="column-card"><div class="col-card-meta"><span class="col-cat">AIのしくみ</span><span>2026年12月7日 更新</span><span>図2枚</span></div><h3>バックテストとは何か、成績のぶれをどう読むか</h3><p>検証の回収率は107.7%でしたが、ぶれの幅は77.0〜138.9%で100%をまたぎます。数字の読み方を順に見ます。</p></div></a>
+<a href="columns/column-04.html" data-category="データ分析" class="col-card-wrap"><div class="column-card"><div class="col-card-meta"><span class="col-cat">データ分析</span><span>2026年12月7日 更新</span><span>図3枚</span></div><h3>1番人気が3着を外すのはどんなとき？オッズ・頭数・馬場で見る</h3><p>1番人気の3着以内率を単勝オッズ・出走頭数・馬場状態ごとに集計し、はっきりした差がある条件と差が見えない条件を分けて紹介します。</p></div></a>
+<a href="columns/column-03.html" data-category="AIのしくみ" class="col-card-wrap"><div class="column-card"><div class="col-card-meta"><span class="col-cat">AIのしくみ</span><span>2026年12月7日 更新</span><span>図2枚</span></div><h3>AIは何を見て「荒れる」と判断するのか、材料の効き方を読む</h3><p>「荒れるか」を判断するAIのしくみと、出走頭数・オッズのばらつきなど効いている材料を図で解説します。</p></div></a>
+<a href="columns/column-01.html" data-category="データ分析" class="col-card-wrap"><div class="column-card"><div class="col-card-meta"><span class="col-cat">データ分析</span><span>2026年12月7日 更新</span><span>図2枚</span></div><h3>出走頭数で三連複の荒れ方はどう変わる？全レースで確かめました</h3><p>出走頭数ごとに三連複の万馬券率と配当の真ん中の値を集計。少頭数ははっきり低く、多頭数ははっきり高い結果でした。</p></div></a><!--/S:col-list--></div>
 
     <!-- 関連ページへの誘導 -->
     <div style="margin-top:32px;padding:24px;background:linear-gradient(135deg,#f0f4ff,#f8f9fc);border-radius:12px;border:1px solid var(--border);">
@@ -435,10 +124,10 @@
           <div style="font-size:1rem;font-weight:bold;color:var(--text);margin-bottom:4px;">バックテスト成績・月次回収率</div>
           <div style="font-size:.82rem;color:var(--muted);">AIの過去成績を月次で公開。学習に使っていない期間の回収率の根拠も確認できます。</div>
         </a>
-        <a href="about.html" style="flex:1;min-width:200px;display:block;background:#fff;border:2px solid #10b981;border-radius:10px;padding:14px 18px;text-decoration:none;color:inherit;transition:box-shadow .2s;">
-          <div style="font-size:.78rem;color:#059669;font-weight:bold;margin-bottom:4px;">予測ロジック</div>
+        <a href="about.html" style="flex:1;min-width:200px;display:block;background:#fff;border:2px solid var(--primary);border-radius:10px;padding:14px 18px;text-decoration:none;color:inherit;transition:box-shadow .2s;">
+          <div style="font-size:.78rem;color:var(--primary);font-weight:bold;margin-bottom:4px;">予測ロジック</div>
           <div style="font-size:1rem;font-weight:bold;color:var(--text);margin-bottom:4px;">LightGBM AIの仕組みを解説</div>
-          <div style="font-size:.82rem;color:var(--muted);">特徴量・データリーク防止・モデル精度（AUC 0.75）の仕組みを公開。</div>
+          <div style="font-size:.82rem;color:var(--muted);">特徴量・データリーク防止・モデルの精度の確かめ方を公開。</div>
         </a>
       </div>
     </div>

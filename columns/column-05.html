@@ -3,56 +3,66 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>バックテストとは？競馬AI予測の信頼性を確かめる方法 | DarkHorse AI</title>
-  <meta name="description" content="競馬AIのバックテストとは何か？なぜ必要なのか？どう解釈すべきかを初心者向けにわかりやすく解説。回収率・的中率・最大ドローダウンの見方も説明します。">
-  <meta property="og:title" content="バックテストとは？競馬AI予測の信頼性を確かめる方法 | DarkHorse AI">
+  <title>バックテストとは何か、成績のぶれをどう読むか | DarkHorse AI コラム</title>
+  <meta name="description" content="学習に使っていない期間のレースで確かめるバックテストの考え方と、回収率のぶれの幅・前半と後半の違い・大当たりの影響の読み方を、DarkHorse AI の検証の数字で解説します。">
+  <meta property="og:title" content="バックテストとは何か、成績のぶれをどう読むか | DarkHorse AI">
   <meta property="og:type" content="article">
+  <link rel="canonical" href="https://darkhorse-ai-jp.github.io/columns/column-05.html">
   <link rel="stylesheet" href="../css/style.css">
   <style>
-    .article-body { max-width: 720px; }
-    .article-body h2 { font-size: 1.2rem; color: var(--primary); border-bottom: 2px solid var(--accent); padding-bottom: 6px; margin: 32px 0 14px; }
-    .article-body p { margin-bottom: 14px; line-height: 1.8; }
-    .article-body ul, .article-body ol { margin: 10px 0 16px 20px; line-height: 2; }
-    .point-box { background: #f0f4f8; border-left: 4px solid var(--accent); padding: 16px 20px; border-radius: 4px; margin: 20px 0; }
-    .caution-box { background: #fff8e1; border: 1px solid var(--accent); padding: 16px 20px; border-radius: 8px; margin: 20px 0; }
-    .caution-box strong { color: var(--accent); }
-    .metric-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin: 20px 0; }
-    .metric-item { background: var(--card-bg); border: 1px solid var(--border); border-radius: 8px; padding: 14px; text-align: center; }
-    .metric-item .metric-name { font-size: .8rem; color: var(--muted); margin-bottom: 4px; }
-    .metric-item .metric-val { font-size: 1.3rem; font-weight: bold; color: var(--primary); }
-  </style>
-  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4265350416312017"
-     crossorigin="anonymous">
-  </script>
+.article-body { max-width: 720px; }
+.article-body h2 { font-size: 1.15rem; color: #0f2540; border-bottom: 2px solid #0f2540; padding-bottom: 6px; margin: 32px 0 14px; }
+.article-body p { margin-bottom: 14px; line-height: 1.85; }
+.col-meta { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-bottom: 10px; font-size: .78rem; color: #475569; }
+.col-cat { display: inline-block; background: #0f2540; color: #fff; font-size: .74rem; font-weight: 700; padding: 1px 8px; border-radius: 4px; }
+.col-points { background: #f1f5f9; border-left: 4px solid #0f2540; border-radius: 6px; padding: 12px 16px; margin: 8px 0 24px; }
+.col-points b { display: block; color: #0f2540; margin-bottom: 4px; }
+.col-points ul { margin: 0 0 0 1.2em; line-height: 1.8; }
+.col-fig { margin: 18px -8px 22px; padding: 10px 4px 10px; border: 1px solid #e2e8f0; border-radius: 10px; background: #fff; }
+.col-fig svg { display: block; max-width: 560px; margin: 0 auto; }
+.col-fig figcaption { font-size: .8rem; color: #334155; margin-top: 6px; line-height: 1.6; }
+.col-fig figcaption b { color: #0f2540; margin-right: 4px; }
+.col-src { display: block; color: #64748b; font-size: .74rem; }
+.col-data summary { cursor: pointer; font-size: .8rem; color: #1a3a5c; font-weight: 600; min-height: 44px; display: flex; align-items: center; }
+.col-table-wrap { overflow-x: auto; }
+.col-table { border-collapse: collapse; width: 100%; font-size: .78rem; }
+.col-table th { background: #0f2540; color: #fff; padding: 5px 6px; text-align: left; white-space: nowrap; font-weight: 600; }
+.col-table td { padding: 5px 6px; border-bottom: 1px solid #e2e8f0; }
+.col-table td.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.col-about { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px 14px; font-size: .82rem; color: #334155; line-height: 1.75; margin-top: 28px; }
+.col-about b { color: #0f2540; }
+.col-revised { font-size: .78rem; color: #475569; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 8px 10px; }
+.col-related a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
+</style>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4265350416312017" crossorigin="anonymous"></script>
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "BlogPosting",
-    "headline": "バックテストとは？競馬AI予測の信頼性を確かめる方法",
-    "description": "競馬AIのバックテストとは何か？なぜ必要なのか？どう解釈すべきかを初心者向けにわかりやすく解説。回収率・的中率・最大ドローダウンの見方も説明します。",
-    "datePublished": "2026-05-01",
-    "dateModified": "2026-05-01",
-    "url": "https://darkhorse-ai-jp.github.io/columns/column-05.html",
-    "inLanguage": "ja",
-    "author": {
-      "@type": "Organization",
-      "name": "DarkHorse AI"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "DarkHorse AI",
-      "url": "https://darkhorse-ai-jp.github.io/"
-    },
-    "articleSection": "コラム",
-    "mainEntityOfPage": {
-      "@type": "WebPage",
-      "@id": "https://darkhorse-ai-jp.github.io/columns/column-05.html"
-    }
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "バックテストとは何か、成績のぶれをどう読むか",
+  "description": "学習に使っていない期間のレースで確かめるバックテストの考え方と、回収率のぶれの幅・前半と後半の違い・大当たりの影響の読み方を、DarkHorse AI の検証の数字で解説します。",
+  "datePublished": "2026-05-01",
+  "dateModified": "2026-12-07",
+  "url": "https://darkhorse-ai-jp.github.io/columns/column-05.html",
+  "inLanguage": "ja",
+  "author": {
+    "@type": "Organization",
+    "name": "DarkHorse AI"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "DarkHorse AI",
+    "url": "https://darkhorse-ai-jp.github.io/"
+  },
+  "articleSection": "AIのしくみ",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://darkhorse-ai-jp.github.io/columns/column-05.html"
   }
+}
   </script>
 </head>
 <body>
-
 <header>
   <div class="header-inner">
     <a class="logo" href="../index.html"><img class="logo-mark" src="../images/brand/logo-mark.svg" width="32" height="32" alt="">DarkHorse <span>AI</span></a>
@@ -81,206 +91,53 @@
     <a href="../contact.html">お問い合わせ</a>
   </div>
 </header>
-
 <main>
   <div class="container">
-    <div class="article-body" style="padding:32px 0;">
-
-      <p style="font-size:.85rem;color:var(--muted);margin-bottom:8px;"><a href="../column.html">コラム</a> &gt; AI解説</p>
-      <div style="display:inline-block;background:#e8eaf6;color:#3949ab;font-size:.8rem;padding:2px 10px;border-radius:10px;margin-bottom:12px;">AI解説</div>
-      <h1 style="font-size:1.6rem;color:var(--primary);margin-bottom:8px;line-height:1.4;">
-        バックテストとは？<br>競馬AI予測の信頼性を確かめる方法
-      </h1>
-      <p style="color:var(--muted);font-size:.85rem;margin-bottom:24px;">2026年5月 | DarkHorse AI編集部</p>
-
-      <p>
-        「AIが競馬を予測する」という話を聞いても、「本当に儲かるのか？」と疑問に思う方は多いでしょう。
-        その答えを出すために欠かせないのが「バックテスト」です。
-        この記事では、バックテストとは何か・なぜ重要なのか・どう解釈すべきかをわかりやすく解説します。
-      </p>
-
-      <h2>バックテストとは「過去のシミュレーション」</h2>
-      <p>
-        バックテストとは、AIモデルを使って「過去のレースで実際に馬券を買っていたら
-        どうなっていたか」をシミュレーションすることです。
-      </p>
-      <p>
-        たとえば、2020〜2022年のデータでAIを学習させ、
-        2023年のレースに対してそのAIで予測・馬券購入をシミュレートします。
-        このとき、2023年のデータはAIが「見ていない」状態なので、
-        実際の予測に近い評価ができます。
-      </p>
-
-      <div class="caution-box">
-        <strong>重要：「学習に使ったデータ」でバックテストをするな</strong><br>
-        AIが学習に使ったデータで成績を評価すると、必ず良い結果が出ます。
-        試験の解答を見ながら解いたのと同じで、意味がありません。
-        必ず「学習に使っていない未来のデータ」でテストすることが不可欠です。
-        これを「時系列分割」と呼びます。
+    <article class="article-body" style="padding:32px 0;">
+      <p style="font-size:.85rem;color:var(--muted);margin-bottom:8px;"><a href="../column.html">コラム</a> &gt; AIのしくみ</p>
+      <div class="col-meta"><span class="col-cat">AIのしくみ</span><span>2026年12月7日 更新（初出 2026年5月）</span><span>図2枚</span></div>
+      <h1 style="font-size:1.5rem;line-height:1.45;margin-bottom:16px;">バックテストとは何か、成績のぶれをどう読むか</h1>
+      <p class="col-revised">この記事は2026年12月に、手元のレースデータの集計とグラフで全面的に書き直しました。前の版は数字の裏付けが不十分でした。</p>
+      <div class="col-points"><b>この記事の要点</b><ul><li>検証は学習に使っていない後の期間（2025年10月〜2026年12月）のレース380レースで行い、回収率は107.7%でした</li><li>回収率のぶれの幅は77.0〜138.9%で100%をまたぐため、黒字とは言い切れません</li><li>基準を決めたあとの確かめになっているのは後半（122.7%）だけで、前半（92.2%）は基準選びに使った数字です</li></ul></div>
+<h2>バックテストは「学習に使っていない期間」で確かめること</h2>
+<p>バックテストとは、過去のレースを使って「もしこの予測のとおりに買い目を出していたら、どうなっていたか」を後から計算することです。ただし、AI が答えを覚えたレースで確かめても意味がありません。そこで DarkHorse AI では、AI が学ぶ期間と、確かめる期間をはっきり分けています。</p>
+<p>学習に使ったのは2022年01月〜2025年10月のレース、検証に使ったのはそのあとの2025年10月〜2026年12月のレースです。検証の期間は学習より後だけで、学習には一度も使っていません。実際の運用でも、AI は過去から学んで未来のレースを予測するので、それに近い形で確かめていることになります。</p>
+<p>なお、ここでの数字はすべて後から計算したもので、実際に馬券を買った記録ではありません。</p>
+<figure class="col-fig" id="fig1"><svg viewBox="0 0 360 150" width="100%" style="max-width:560px;display:block;margin:0 auto;" role="img" aria-label="過去のデータを時間順に分け、2022年01月〜2025年10月で学習し、2025年10月〜2026年12月の成績で確かめる。" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans','Noto Sans JP',sans-serif"><text x="10" y="18" font-size="12" fill="#475569">古い</text><text x="350" y="18" font-size="12" fill="#475569" text-anchor="end">新しい</text><rect x="10" y="26" width="262" height="34" rx="6" fill="#1a3a5c"/><rect x="276" y="26" width="74" height="34" rx="6" fill="#94a3b8" stroke="#1a3a5c" stroke-dasharray="4 3"/><text x="141" y="48" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">学習に使う</text><text x="313" y="48" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">成績を測る</text><text x="10" y="80" font-size="12" fill="#475569">2022年01月〜2025年10月</text><text x="350" y="80" font-size="12" fill="#475569" text-anchor="end">2025年10月〜2026年12月</text><text x="10" y="108" font-size="12.5" fill="#2d2d2d">・成績は、AIが一度も見ていない右側の期間だけで計算</text><text x="10" y="130" font-size="12.5" fill="#2d2d2d">・騎手や馬の成績は、そのレースの日より前の結果だけ</text></svg><figcaption><b>図1</b>学習と検証の期間（検証は学習に使っていない、後の期間だけ）<span class="col-src">学習 2022年01月〜2025年10月・検証 2025年10月〜2026年12月</span></figcaption></figure>
+<h2>検証の成績と「ぶれの幅」</h2>
+<p>検証の期間で買い目を出したレースは380レース、的中は35回、回収率は107.7%でした。回収率は、買った額に対して払戻がどれだけ戻ったかの割合で、100%なら買った額と同じだけ戻ったことを表します。</p>
+<p>ここで大事なのが「ぶれの幅」です。万馬券（三連複の配当が100円あたり1万円以上）を狙う買い方は、当たりの回数が少なく、当たったときの配当が大きいため、たまたまの当たり外れで回収率が大きく動きます。同じ力の予測でも、別の期間で確かめれば違う数字が出ていた可能性があります。その動きうる範囲を計算したものが、ぶれの幅で、今回は77.0〜138.9%でした。</p>
+<p>この幅は100%をまたいでいます。つまり、検証の回収率が100%を上回っていても、それが実力なのか、たまたまなのかは区別できません。黒字の仕組みだとは言い切れない、というのが正直な読み方です。</p>
+<h2>前半と後半、大当たりを除いたとき</h2>
+<p>検証の期間を前後に分けると、前半は187レースで回収率92.2%、後半は193レースで回収率122.7%でした。ここで注意が要るのは、買い目を出す基準（波乱確率）を2026年12月3日に、前半の成績を見て決めたことです。前半の数字は基準選びに使ったので、甘めに出ている可能性があります。基準を決めたあとの確かめになっているのは後半だけです。</p>
+<p>後半の回収率は前半より高く出ましたが、後半もレースの数は多くないため、ぶれの影響を受けていることが考えられます。期間によって成績がこれだけ動くこと自体が、ぶれの大きさを示しているとも言えます。</p>
+<p>もうひとつの見方が、いちばん大きな当たりを除いたときの回収率です。これを除くと101.3%になりました。成績が少数の大当たりに支えられていると、その当たりが来なかった期間は数字が大きく下がります。全体の回収率だけでなく、こうした数字も並べて見ることが大切です。</p>
+<figure class="col-fig" id="fig2"><svg class="col-chart" data-kind="hbar" viewBox="0 0 360 158" width="100%" role="img" aria-label="検証の前半 92.2%、検証の後半 122.7%、検証の全体 107.7%、大当たり1回を除く 101.3%" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif"><line x1="131.0" y1="8" x2="131.0" y2="136" stroke="#e2e8f0"/><text x="131.0" y="152" font-size="12" fill="#475569" text-anchor="middle">0%</text><line x1="169.8" y1="8" x2="169.8" y2="136" stroke="#e2e8f0"/><text x="169.8" y="152" font-size="12" fill="#475569" text-anchor="middle">50%</text><line x1="208.5" y1="8" x2="208.5" y2="136" stroke="#e2e8f0"/><line x1="247.2" y1="8" x2="247.2" y2="136" stroke="#e2e8f0"/><text x="247.2" y="152" font-size="12" fill="#475569" text-anchor="middle">150%</text><line x1="286.0" y1="8" x2="286.0" y2="136" stroke="#e2e8f0"/><text x="286.0" y="152" font-size="12" fill="#475569" text-anchor="middle">200%</text><text x="125" y="27" font-size="13" fill="#0f172a" text-anchor="end">検証の前半</text><rect x="131" y="14" width="71.5" height="18" rx="3" fill="#476685"><title>検証の前半：92.2%</title></rect><text x="206.5" y="27" font-size="13" fill="#0f172a">92.2%</text><text x="125" y="59" font-size="13" fill="#0f172a" text-anchor="end">検証の後半</text><rect x="131" y="46" width="95.1" height="18" rx="3" fill="#476685"><title>検証の後半：122.7%</title></rect><text x="230.1" y="59" font-size="13" fill="#0f172a">122.7%</text><text x="125" y="91" font-size="13" fill="#0f172a" text-anchor="end">検証の全体</text><rect x="131" y="78" width="83.5" height="18" rx="3" fill="#476685"><title>検証の全体：107.7%</title></rect><line x1="190.7" y1="87" x2="238.6" y2="87" stroke="#0f172a" stroke-width="1.5"/><line x1="190.7" y1="82" x2="190.7" y2="92" stroke="#0f172a" stroke-width="1.5"/><line x1="238.6" y1="82" x2="238.6" y2="92" stroke="#0f172a" stroke-width="1.5"/><text x="242.6" y="91" font-size="13" fill="#0f172a">107.7%</text><text x="125" y="123" font-size="13" fill="#0f172a" text-anchor="end">大当たり1回を除く</text><rect x="131" y="110" width="78.5" height="18" rx="3" fill="#476685"><title>大当たり1回を除く：101.3%</title></rect><text x="213.5" y="123" font-size="13" fill="#0f172a">101.3%</text><line x1="208.5" y1="4" x2="208.5" y2="136" stroke="#0f172a" stroke-dasharray="4 3"/><text x="208.5" y="152" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle">100%</text></svg><figcaption><b>図2</b>検証の回収率：前半・後半・全体・大当たりを除いたとき（点線＝100%）<span class="col-src">学習 2022年01月〜2025年10月・検証 2025年10月〜2026年12月</span></figcaption></figure>
+<h2>最大ドローダウンで「途中の苦しさ」を見る</h2>
+<p>回収率は最後の結果だけを表すので、途中の動きは分かりません。そこで使うのが最大ドローダウンです。これは、手元のお金がそれまでの最高からいちばん減った割合で、今回の検証では13.5%でした。</p>
+<p>最終的な回収率が同じでも、途中で大きく減る時期があると、続けるのは難しくなります。当たりが少ない買い方ほど、外れが続く時期が出やすいことが考えられます。検証の数字を見るときは、回収率と最大ドローダウンをあわせて見ると、成績の姿がつかみやすくなります。</p>
+<h2>まとめ</h2>
+<p>バックテストは、学習に使っていない後の期間で、予測を後から確かめる方法です。DarkHorse AI の検証の回収率は107.7%でしたが、ぶれの幅は77.0〜138.9%で100%をまたいでおり、黒字とは言い切れません。基準を決めたあとの確かめになっているのは後半の122.7%だけで、いちばん大きな当たりを除くと101.3%になります。</p>
+<p>検証の期間は2025年10月〜2026年12月と長くはなく、レースの数も限られています。数字にはたまたまの部分が含まれている可能性があり、これからのレースで同じ成績になることを約束するものではありません。馬券の購入をすすめるものでもありません。ひとつの数字だけで判断せず、ぶれの幅や途中の減り方とあわせて読んでいただければと思います。</p>
+      <div class="col-about"><b>データについて</b><br>検証の数字は、学習に使っていない期間のレースで後から計算したものです（実際に買った記録ではありません）。<br>※本記事は過去のデータの集計で、馬券の購入を勧めるものではありません。</div>
+      <p class="col-related"><a href="../about.html">予測ロジック（AIのしくみ）を見る ›</a><br><a href="../results.html">AIの成績（検証と実績）を見る ›</a><br><a href="../prediction.html">今週の予測を見る ›</a></p>
+      <div style="margin-top:32px;padding-top:20px;border-top:1px solid var(--border);">
+        <a href="../column.html" style="color:var(--primary);font-size:.9rem;">&larr; コラム一覧に戻る</a>
       </div>
-
-      <h2>バックテストで見るべき3つの指標</h2>
-
-      <div class="metric-grid">
-        <div class="metric-item">
-          <div class="metric-name">回収率</div>
-          <div class="metric-val">ROI</div>
-        </div>
-        <div class="metric-item">
-          <div class="metric-name">的中率</div>
-          <div class="metric-val">Hit%</div>
-        </div>
-        <div class="metric-item">
-          <div class="metric-name">最大ドローダウン</div>
-          <div class="metric-val">MDD</div>
-        </div>
-      </div>
-
-      <h2>指標1：回収率（ROI）</h2>
-      <p>
-        投資した金額に対して、どれだけ回収できたかを示します。
-        「1,000円かけて900円戻ってきた」なら回収率90%。
-        競馬の控除率（JRAの取り分）は約25%なので、
-        <strong>回収率100%超えが「黒字」の基準</strong>です。
-      </p>
-      <ul>
-        <li>100%未満：赤字（長期的に資金が減っていく）</li>
-        <li>100〜110%：微益（現実的なゴール）</li>
-        <li>110%以上：高収益（過学習・偶然の可能性を疑う）</li>
-      </ul>
-
-      <h2>指標2：的中率</h2>
-      <p>
-        「波乱あり」と予測したレースのうち、実際に万馬券が出た割合です。
-        三連複5頭ボックスでの万馬券的中率は、
-        「波乱確率を閾値で絞り込む」ことで向上させることができます。
-      </p>
-      <p>
-        ただし、的中率が高くても配当が低ければ回収率は改善しません。
-        DarkHorse AIが「三連複10,000円以上」にフォーカスするのは、
-        低配当の的中では5頭ボックスのコスト（1,000円）を回収できないからです。
-      </p>
-
-      <h2>指標3：最大ドローダウン（MDD）</h2>
-      <p>
-        連敗が続いたときの「最大損失幅」を示します。
-        たとえば最大ドローダウンが「-50,000円」なら、
-        最悪の時期に5万円の赤字になった時期があるということです。
-      </p>
-      <p>
-        回収率が100%超えでも、最大ドローダウンが大きいと
-        精神的・資金的に耐えられずに途中でやめてしまうリスクがあります。
-        バックテストで最大ドローダウンを把握しておくことが重要です。
-      </p>
-
-      <h2>DarkHorseAIのバックテスト設計</h2>
-      <p>
-        DarkHorse AIでは以下のルールでバックテストを実施しています：
-      </p>
-      <ol>
-        <li><strong>時系列分割</strong>：学習データ（2018〜2022年）とテストデータ（2023年）を時系列で分割</li>
-        <li><strong>5頭ボックス固定</strong>：人気順1〜5番の三連複5頭ボックスを1レース1,000円で購入</li>
-        <li><strong>波乱確率フィルター</strong>：AIが「波乱確率50%以上」と判定したレースのみ参加</li>
-        <li><strong>評価指標</strong>：年間ROI・月次ROI・最大ドローダウン・参加レース数を計算</li>
-      </ol>
-
-      <div class="point-box">
-        <strong>バックテストの結果をどう見るか？</strong>
-        <ul style="margin:8px 0 0 0;">
-          <li>年間ROIが100%超えなら「有望なストラテジー」の証拠</li>
-          <li>月次ROIが大きくブレているなら、サンプル数が少ない可能性</li>
-          <li>最大ドローダウンが自分の許容範囲内かを必ず確認する</li>
-          <li>バックテスト成績が良くても、実運用では3ヶ月ペーパートレードを推奨</li>
-        </ul>
-      </div>
-
-      <p style="font-size:.85rem;color:var(--muted);margin-top:32px;padding-top:16px;border-top:1px solid var(--border);">
-        ※本記事は参考情報です。馬券の購入は自己責任でお願いします。<a href="../disclaimer.html">免責事項</a>
-      </p>
-
-      <!-- AdSense広告：記事本文下（審査通過後にコメント解除） -->
-      <!-- ================================================
-      <div class="ad-unit ad-col-inline" data-label="スポンサー">
-        <ins class="adsbygoogle"
-             style="display:block"
-             data-ad-client="ca-pub-4265350416312017"
-             data-ad-slot="XXXXXXXXXX"
-             data-ad-format="auto"
-             data-full-width-responsive="true"></ins>
-        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-      </div>
-      ================================================ -->
-
-      <div class="share-buttons">
-        <span class="share-label">この記事をシェア：</span>
-        <a class="share-btn share-btn-x" href="https://x.com/intent/tweet?text=バックテストとは？競馬AI予測の信頼性を確かめる方法%20%7C%20DarkHorse%20AI&url=https://darkhorse-ai-jp.github.io/columns/column-05.html" target="_blank" rel="noopener">𝕏 でシェア</a>
-        <a class="share-btn share-btn-line" href="https://social-plugins.line.me/lineit/share?url=https://darkhorse-ai-jp.github.io/columns/column-05.html" target="_blank" rel="noopener">LINE でシェア</a>
-        <button class="share-btn share-btn-copy" onclick="navigator.clipboard.writeText(location.href).then(()=>{this.textContent='コピーしました！';setTimeout(()=>{this.textContent='URLをコピー'},2000)})">URLをコピー</button>
-      </div>
-
-      <div class="related-articles">
-        <div class="rel-title">関連記事</div>
-        <ul>
-          <li><span class="rel-tag">AI解説</span><a href="column-03.html">競馬予測にAIを使うとはどういうことか？LightGBMをわかりやすく解説</a></li>
-          <li><span class="rel-tag">AI解説</span><a href="column-24.html">交差検証の正しい使い方：競馬AIで陥りやすい評価の罠</a></li>
-          <li><span class="rel-tag">AI解説</span><a href="column-28.html">2026年の競馬AI予測：最新AI技術と競馬データ分析の融合可能性</a></li>
-        </ul>
-      </div>
-
-    </div>
+    </article>
   </div>
 </main>
-
-<footer>
-  <div class="footer-links">
-    <a href="../disclaimer.html">免責事項</a>
-    <a href="../privacy.html">プライバシーポリシー</a>
-    <a href="../contact.html">お問い合わせ</a>
+<footer style="background:var(--card-bg);border-top:1px solid var(--border);padding:32px 20px;margin-top:60px;text-align:center;color:var(--muted);font-size:.82rem;">
+  <div class="container">
+    <p style="margin-bottom:8px;"><a href="../index.html" style="color:var(--primary);font-weight:bold;">DarkHorse AI</a></p>
+    <p style="margin-bottom:12px;">AIが分析する競馬万馬券予測サイト</p>
+    <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-bottom:12px;">
+      <a href="../disclaimer.html" style="color:var(--muted);">免責事項</a>
+      <a href="../privacy.html" style="color:var(--muted);">プライバシーポリシー</a>
+      <a href="../contact.html" style="color:var(--muted);">お問い合わせ</a>
+    </div>
+    <p>&copy; 2026 DarkHorse AI. All rights reserved.</p>
   </div>
-  <p>&copy; 2026 DarkHorse AI. All rights reserved.</p>
 </footer>
-<button id="back-to-top" aria-label="ページトップへ">&#8679;</button>
-
-
-<script>
-  // ① 現在ページのナビリンクをアクティブ表示
-  (function() {
-    const page = location.pathname.split('/').pop() || 'index.html';
-    document.querySelectorAll('nav a, .mobile-nav a').forEach(a => {
-      if (a.getAttribute('href') === page) a.setAttribute('aria-current', 'page');
-    });
-  })();
-
-  // ② ハンバーガーメニュー開放時に背景スクロールを無効化
-  (function() {
-    const btn = document.getElementById('hamburger-btn');
-    const nav = document.getElementById('mobile-nav');
-    if (!btn || !nav) return;
-    // onclickに追加（元のonclickを上書きせず補完）
-    const origClick = btn.onclick;
-    btn.onclick = function(e) {
-      if (origClick) origClick.call(this, e);
-      document.body.classList.toggle('menu-open', nav.classList.contains('open'));
-    };
-    // ナビリンクをタップしたらメニューを閉じてスクロール解除
-    nav.querySelectorAll('a').forEach(a => {
-      a.addEventListener('click', () => {
-        nav.classList.remove('open');
-        btn.setAttribute('aria-expanded', 'false');
-        document.body.classList.remove('menu-open');
-      });
-    });
-  })();
-
-  // ③ ページトップへ戻るボタン
-  (function() {
-    const btn = document.getElementById('back-to-top');
-    if (!btn) return;
-    window.addEventListener('scroll', () => {
-      btn.classList.toggle('visible', window.scrollY > 300);
-    }, { passive: true });
-    btn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
-  })();
-</script>
 </body>
 </html>

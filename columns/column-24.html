@@ -3,46 +3,63 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>交差検証の正しい使い方：競馬AIで陥りやすい評価の罠 | DarkHorse AI コラム</title>
-  <meta name="description" content="機械学習の精度評価に使う「交差検証」を競馬データに適用する際の注意点を解説。時系列データ特有の問題と、正しい評価設計の方法を初心者向けに説明します。">
-  <meta property="og:title" content="交差検証の正しい使い方：競馬AIで陥りやすい評価の罠 | DarkHorse AI">
+  <title>競馬データを「時間の順」で分けて確かめる理由 | DarkHorse AI コラム</title>
+  <meta name="description" content="AIの成績を確かめるとき、レースをランダムに分けると実際より良く見えることがあります。DarkHorse AIが学習と検証を時間の順で分けている理由を、年ごとの万馬券率と合わせてデータで解説します。">
+  <meta property="og:title" content="競馬データを「時間の順」で分けて確かめる理由 | DarkHorse AI">
   <meta property="og:type" content="article">
+  <link rel="canonical" href="https://darkhorse-ai-jp.github.io/columns/column-24.html">
   <link rel="stylesheet" href="../css/style.css">
   <style>
-    .article-body { max-width: 720px; }
-    .article-body h2 { font-size: 1.2rem; color: var(--primary); border-bottom: 2px solid var(--accent); padding-bottom: 6px; margin: 32px 0 14px; }
-    .article-body p { margin-bottom: 14px; line-height: 1.8; }
-    .article-body ul, .article-body ol { margin: 10px 0 16px 20px; line-height: 2; }
-    .point-box { background: #f0f4f8; border-left: 4px solid var(--accent); padding: 16px 20px; border-radius: 4px; margin: 20px 0; }
-    .point-box strong { display: block; margin-bottom: 6px; }
-    .data-highlight { background: var(--primary); color: #fff; display: inline-block; padding: 2px 10px; border-radius: 4px; font-size: .9rem; font-weight: bold; }
-  </style>
+.article-body { max-width: 720px; }
+.article-body h2 { font-size: 1.15rem; color: #0f2540; border-bottom: 2px solid #0f2540; padding-bottom: 6px; margin: 32px 0 14px; }
+.article-body p { margin-bottom: 14px; line-height: 1.85; }
+.col-meta { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin-bottom: 10px; font-size: .78rem; color: #475569; }
+.col-cat { display: inline-block; background: #0f2540; color: #fff; font-size: .74rem; font-weight: 700; padding: 1px 8px; border-radius: 4px; }
+.col-points { background: #f1f5f9; border-left: 4px solid #0f2540; border-radius: 6px; padding: 12px 16px; margin: 8px 0 24px; }
+.col-points b { display: block; color: #0f2540; margin-bottom: 4px; }
+.col-points ul { margin: 0 0 0 1.2em; line-height: 1.8; }
+.col-fig { margin: 18px -8px 22px; padding: 10px 4px 10px; border: 1px solid #e2e8f0; border-radius: 10px; background: #fff; }
+.col-fig svg { display: block; max-width: 560px; margin: 0 auto; }
+.col-fig figcaption { font-size: .8rem; color: #334155; margin-top: 6px; line-height: 1.6; }
+.col-fig figcaption b { color: #0f2540; margin-right: 4px; }
+.col-src { display: block; color: #64748b; font-size: .74rem; }
+.col-data summary { cursor: pointer; font-size: .8rem; color: #1a3a5c; font-weight: 600; min-height: 44px; display: flex; align-items: center; }
+.col-table-wrap { overflow-x: auto; }
+.col-table { border-collapse: collapse; width: 100%; font-size: .78rem; }
+.col-table th { background: #0f2540; color: #fff; padding: 5px 6px; text-align: left; white-space: nowrap; font-weight: 600; }
+.col-table td { padding: 5px 6px; border-bottom: 1px solid #e2e8f0; }
+.col-table td.n { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.col-about { background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 8px; padding: 12px 14px; font-size: .82rem; color: #334155; line-height: 1.75; margin-top: 28px; }
+.col-about b { color: #0f2540; }
+.col-revised { font-size: .78rem; color: #475569; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 8px 10px; }
+.col-related a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; }
+</style>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4265350416312017" crossorigin="anonymous"></script>
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "BlogPosting",
-    "headline": "交差検証の正しい使い方：競馬AIで陥りやすい評価の罠",
-    "description": "機械学習の精度評価に使う「交差検証」を競馬データに適用する際の注意点を解説。時系列データ特有の問題と、正しい評価設計の方法を初心者向けに説明します。",
-    "datePublished": "2026-05-01",
-    "dateModified": "2026-05-01",
-    "url": "https://darkhorse-ai-jp.github.io/columns/column-24.html",
-    "inLanguage": "ja",
-    "author": {
-      "@type": "Organization",
-      "name": "DarkHorse AI"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "DarkHorse AI",
-      "url": "https://darkhorse-ai-jp.github.io/"
-    },
-    "articleSection": "コラム",
-    "mainEntityOfPage": {
-      "@type": "WebPage",
-      "@id": "https://darkhorse-ai-jp.github.io/columns/column-24.html"
-    }
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "headline": "競馬データを「時間の順」で分けて確かめる理由",
+  "description": "AIの成績を確かめるとき、レースをランダムに分けると実際より良く見えることがあります。DarkHorse AIが学習と検証を時間の順で分けている理由を、年ごとの万馬券率と合わせてデータで解説します。",
+  "datePublished": "2026-05-01",
+  "dateModified": "2026-12-07",
+  "url": "https://darkhorse-ai-jp.github.io/columns/column-24.html",
+  "inLanguage": "ja",
+  "author": {
+    "@type": "Organization",
+    "name": "DarkHorse AI"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "DarkHorse AI",
+    "url": "https://darkhorse-ai-jp.github.io/"
+  },
+  "articleSection": "AIのしくみ",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://darkhorse-ai-jp.github.io/columns/column-24.html"
   }
+}
   </script>
 </head>
 <body>
@@ -76,133 +93,51 @@
 </header>
 <main>
   <div class="container">
-    <div class="article-body" style="padding:32px 0;">
-      <p style="font-size:.85rem;color:var(--muted);margin-bottom:8px;"><a href="../column.html">コラム</a> &gt; AI解説</p>
-      <div style="display:inline-block;background:#e8eaf6;color:#3949ab;font-size:.8rem;padding:2px 10px;border-radius:10px;margin-bottom:12px;">AI解説</div>
-      <h1 style="font-size:1.6rem;color:var(--primary);margin-bottom:8px;line-height:1.4;">交差検証の正しい使い方：競馬AIで陥りやすい評価の罠</h1>
-      <p style="color:var(--muted);font-size:.85rem;margin-bottom:24px;">2026年5月 | DarkHorse AI編集部</p>
-      <p>
-        機械学習モデルの評価方法として一般的な「交差検証（クロスバリデーション）」は、競馬データには注意して使わないと誤った評価結果を生みます。9月は夏の予測結果を振り返りながら、評価方法そのものを見直す時期として、正しい交差検証の使い方を解説します。
-      </p>
-
-      <h2>一般的な交差検証が競馬では使えない理由</h2>
-      <p>
-        scikit-learnなどのライブラリが提供する標準的なK分割交差検証（KFold）は、データをランダムに分割して評価します。しかし競馬のような時系列データでは、これが深刻な問題を起こします。
-      </p>
-      <p>
-        たとえば2023年6月のレースを評価するのに、2023年7月〜12月のデータを「学習データ」として使ってしまう可能性があります。これはデータリークそのものであり、バックテスト成績が実際より良く見えてしまいます。
-      </p>
-
-      <h2>時系列分割クロスバリデーション（TimeSeriesSplit）</h2>
-      <p>
-        競馬データに適した評価方法が「時系列分割交差検証（TimeSeriesSplit）」です。これは「過去データで学習し、必ず未来データで評価する」という制約を守りながら、複数の評価期間でモデルをテストします。
-      </p>
-      <p>
-        具体的には「2018〜2020年で学習→2021年で評価」「2018〜2021年で学習→2022年で評価」「2018〜2022年で学習→2023年で評価」という3回の評価を実施し、AUCの平均と標準偏差を記録します。この方法で評価の信頼性が格段に上がります。
-      </p>
-      <ul>
-        <li>常に過去データで学習・未来データで評価</li>
-        <li>複数の評価期間でAUCを計測し安定性を確認</li>
-        <li>評価期間を年単位で設定（月単位は不安定）</li>
-        <li>学習データと評価データの間に1ヶ月以上の空白期間を設ける</li>
-      </ul>
-
-      <h2>評価結果の解釈：AUCの適切な読み方</h2>
-      <p>
-        競馬の波乱予測でAUCが<span class="data-highlight">0.75以上</span>なら「有望なモデル」と判断できます。ランダム予測がAUC=0.50なので、0.75は「ランダムよりかなり優秀」という水準です。
-      </p>
-      <p>
-        ただしAUCが高くても回収率が100%超えになるとは限りません。AUCは「相対的なランキング精度」を示すものであり、実際の馬券収益はオッズとの関係で決まります。AUCとROIを両方確認することが重要です。
-      </p>
-
-      <div class="point-box">
-        <strong>まとめ：競馬AIの正しい評価設計</strong>
-        <ul style="margin:8px 0 0 0;">
-          <li>KFoldはデータリークを起こすため競馬には不適</li>
-          <li>TimeSeriesSpitで「必ず未来で評価」を担保する</li>
-          <li>AUC 0.75以上が有望モデルの目安</li>
-          <li>AUCとROIを両方確認してはじめて実用性が判断できる</li>
-        </ul>
+    <article class="article-body" style="padding:32px 0;">
+      <p style="font-size:.85rem;color:var(--muted);margin-bottom:8px;"><a href="../column.html">コラム</a> &gt; AIのしくみ</p>
+      <div class="col-meta"><span class="col-cat">AIのしくみ</span><span>2026年12月7日 更新（初出 2026年5月）</span><span>図2枚</span></div>
+      <h1 style="font-size:1.5rem;line-height:1.45;margin-bottom:16px;">競馬データを「時間の順」で分けて確かめる理由</h1>
+      <p class="col-revised">この記事は2026年12月に、手元のレースデータの集計とグラフで全面的に書き直しました。前の版は数字の裏付けが不十分でした。</p>
+      <div class="col-points"><b>この記事の要点</b><ul><li>レースをランダムに分けると、同じ日の別のレースや後の時期の情報が学習に混ざり、成績が実際より良く見えるおそれがあります</li><li>DarkHorse AIは2022年01月〜2025年10月を学習に、それより後の2025年10月〜2026年12月を検証に使い、未来を知らない状態で確かめています</li><li>年ごとの万馬券率は31.5%から33.0%のあいだで動いており、未来が過去とまったく同じとは限りません</li></ul></div>
+<h2>ランダムに分ける「交差検証」の落とし穴</h2>
+<p>AIの予測がどれくらい当たるかを確かめるとき、よく使われるのが交差検証という方法です。手元のデータをいくつかの組に分け、ある組で学習し、残りの組で答え合わせをします。写真の分類などでは、データをランダムに分けるのがふつうです。</p>
+<p>ところが競馬のように時間の流れがあるデータでは、ランダムに分けると困ったことが起きます。たとえば同じ開催日のレースが学習側と検証側に分かれると、その日の馬場の傾向をAIが学習側のレースから先に知ってしまうかもしれません。さらに、検証するレースより後の時期のレースが学習に混ざれば、AIは「未来の情報」を使って過去を当てることになります。</p>
+<p>こうした混ざり込みはデータリークと呼ばれ、成績が実際より良く見える原因になります。本番では未来のレースを先に見ることはできないので、確かめ方も本番と同じ条件にそろえる必要があります。</p>
+<h2>学習は過去、検証はその後の期間だけ</h2>
+<p>DarkHorse AIでは、集計した2022年1月5日〜2026年12月6日の14,580レースを、時間の順で前と後ろに分けています。前の2022年01月〜2025年10月の11,133レースを学習に使い、その後の2025年10月〜2026年12月の3,447レースを検証に使います。</p>
+<p>図のように、検証の期間は学習の期間より必ず後ろに置かれています。こうすると、AIは検証するレースの時点では知りえない情報を使えません。「予測を作った時点では、ここまでしか分からなかった」という本番の状況を、過去のデータの上で再現していることになります。</p>
+<p>あわせて、同じ開催日が学習と検証の両方にまたがらないようにしています。日付ではなく番号の順で並べると時間の順にならないこともあるため、並べ方そのものも確かめる必要があります。</p>
+<figure class="col-fig" id="fig1"><svg viewBox="0 0 360 150" width="100%" style="max-width:560px;display:block;margin:0 auto;" role="img" aria-label="過去のデータを時間順に分け、2022年01月〜2025年10月で学習し、2025年10月〜2026年12月の成績で確かめる。" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans','Noto Sans JP',sans-serif"><text x="10" y="18" font-size="12" fill="#475569">古い</text><text x="350" y="18" font-size="12" fill="#475569" text-anchor="end">新しい</text><rect x="10" y="26" width="262" height="34" rx="6" fill="#1a3a5c"/><rect x="276" y="26" width="74" height="34" rx="6" fill="#94a3b8" stroke="#1a3a5c" stroke-dasharray="4 3"/><text x="141" y="48" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">学習に使う</text><text x="313" y="48" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">成績を測る</text><text x="10" y="80" font-size="12" fill="#475569">2022年01月〜2025年10月</text><text x="350" y="80" font-size="12" fill="#475569" text-anchor="end">2025年10月〜2026年12月</text><text x="10" y="108" font-size="12.5" fill="#2d2d2d">・成績は、AIが一度も見ていない右側の期間だけで計算</text><text x="10" y="130" font-size="12.5" fill="#2d2d2d">・騎手や馬の成績は、そのレースの日より前の結果だけ</text></svg><figcaption><b>図1</b>学習と検証の期間（検証は学習より後の期間だけ）<span class="col-src">2022年1月5日〜2026年12月6日（2023年8月・2023年9月は手元にデータがありません）・14,580レース（障害・新馬を除く）</span></figcaption></figure>
+<h2>年ごとの万馬券率は少しずつ動いている</h2>
+<p>時間の順で分けることが大事なもうひとつの理由は、レースの傾向が年によって動くことです。万馬券率は、2022年が31.5%、2023年が32.8%、2024年が30.7%、2025年が33.0%、2026年が31.2%でした。</p>
+<p>図の細い線は95%の幅で、年どうしの幅は重なっているところが多く、この数字だけでは年ごとにはっきりした差があるとは言えません。それでも、毎年まったく同じ値ではなく、ゆれながら動いていることは見て取れます。</p>
+<p>未来は過去と同じとは限りません。過去のデータでうまくいったやり方が、その後の期間でも通じるかどうかは、後ろの期間で確かめてはじめて分かります。ランダムに分けると、この時間による変化が見えにくくなることが考えられます。</p>
+<figure class="col-fig" id="fig2"><svg class="col-chart" data-kind="vbar" viewBox="0 0 360 214" width="100%" role="img" aria-label="2022 31.5%、2023 32.8%、2024 30.7%、2025 33.0%、2026 31.2%" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif"><text x="36" y="12" font-size="12" fill="#475569" text-anchor="end">（%）</text><line x1="40" y1="190.0" x2="352" y2="190.0" stroke="#e2e8f0"/><text x="36" y="194.0" font-size="12" fill="#475569" text-anchor="end">0%</text><line x1="40" y1="156.4" x2="352" y2="156.4" stroke="#e2e8f0"/><text x="36" y="160.4" font-size="12" fill="#475569" text-anchor="end">10%</text><line x1="40" y1="122.8" x2="352" y2="122.8" stroke="#e2e8f0"/><text x="36" y="126.8" font-size="12" fill="#475569" text-anchor="end">20%</text><line x1="40" y1="89.2" x2="352" y2="89.2" stroke="#e2e8f0"/><text x="36" y="93.2" font-size="12" fill="#475569" text-anchor="end">30%</text><line x1="40" y1="55.6" x2="352" y2="55.6" stroke="#e2e8f0"/><text x="36" y="59.6" font-size="12" fill="#475569" text-anchor="end">40%</text><line x1="40" y1="22.0" x2="352" y2="22.0" stroke="#e2e8f0"/><text x="36" y="26.0" font-size="12" fill="#475569" text-anchor="end">50%</text><rect x="51.2" y="84.2" width="40.0" height="105.8" rx="3" fill="#476685"><title>2022：31.5%</title></rect><text x="71.2" y="80.2" font-size="12" fill="#0f172a" text-anchor="middle">31.5</text><text x="71.2" y="205" font-size="12" fill="#0f172a" text-anchor="middle">2022</text><rect x="113.6" y="79.8" width="40.0" height="110.2" rx="3" fill="#476685"><title>2023：32.8%</title></rect><text x="133.6" y="75.8" font-size="12" fill="#0f172a" text-anchor="middle">32.8</text><text x="133.6" y="205" font-size="12" fill="#0f172a" text-anchor="middle">2023</text><rect x="176.0" y="86.8" width="40.0" height="103.2" rx="3" fill="#476685"><title>2024：30.7%</title></rect><text x="196.0" y="82.8" font-size="12" fill="#0f172a" text-anchor="middle">30.7</text><text x="196.0" y="205" font-size="12" fill="#0f172a" text-anchor="middle">2024</text><rect x="238.4" y="79.1" width="40.0" height="110.9" rx="3" fill="#476685"><title>2025：33.0%</title></rect><text x="258.4" y="75.1" font-size="12" fill="#0f172a" text-anchor="middle">33.0</text><text x="258.4" y="205" font-size="12" fill="#0f172a" text-anchor="middle">2025</text><rect x="300.8" y="85.2" width="40.0" height="104.8" rx="3" fill="#476685"><title>2026：31.2%</title></rect><text x="320.8" y="81.2" font-size="12" fill="#0f172a" text-anchor="middle">31.2</text><text x="320.8" y="205" font-size="12" fill="#0f172a" text-anchor="middle">2026</text></svg><figcaption><b>図2</b>年ごとの万馬券率（年によって傾向が少し動く＝未来は過去と同じではない）<span class="col-src">2022年1月5日〜2026年12月6日（2023年8月・2023年9月は手元にデータがありません）・14,580レース（障害・新馬を除く）</span></figcaption></figure>
+<h2>サイトのAIの成績はこの分け方で出しています</h2>
+<p>サイトに載せているAIの検証の成績は、すべて学習より後の期間のレースだけで計算したものです。検証の期間では、買った額を上回る払い戻しになる結果でしたが、これは過去の一定の期間の集計です。期間や条件が変われば結果も変わるかもしれず、次のレースの結果を約束するものではありません。</p>
+<p>また、参加したレースの数は多くはなく、たまたまの当たり外れで成績が大きく動くこともあります。数字はひとつの目安として見ていただければと思います。</p>
+<h2>まとめ</h2>
+<p>競馬のように時間の流れがあるデータでは、ランダムに分けて確かめると、同じ日の情報や後の時期の情報が学習に混ざり、成績が実際より良く見えるおそれがあります。DarkHorse AIは、学習を過去、検証をその後の期間に分けて、本番に近い条件で確かめています。</p>
+<p>ただし、今回の集計は2022年1月5日〜2026年12月6日の中央競馬に限られ、2023年8月と2023年9月は手元にデータがありません。年ごとの万馬券率の動きも、たまたまのぶれを含んでいる可能性があります。過去の集計から分かることには限りがあることを前提に、データを読んでいただければ幸いです。</p>
+      <div class="col-about"><b>データについて</b><br>集計したのは2022年1月5日〜2026年12月6日の中央競馬（JRA）の14,580レースです（障害・新馬を除く）。（2023年8月・2023年9月は手元にデータがありません）万馬券は三連複の配当が100円あたり1万円以上のレース。率の横の細い線は95%の幅（たまたまのぶれの大きさの目安）で、幅が重なる差ははっきりした差とは言えません。<br>※本記事は過去のデータの集計で、馬券の購入を勧めるものではありません。</div>
+      <p class="col-related"><a href="../about.html">予測ロジック（AIのしくみ）を見る ›</a><br><a href="../results.html">AIの成績（検証と実績）を見る ›</a><br><a href="../prediction.html">今週の予測を見る ›</a></p>
+      <div style="margin-top:32px;padding-top:20px;border-top:1px solid var(--border);">
+        <a href="../column.html" style="color:var(--primary);font-size:.9rem;">&larr; コラム一覧に戻る</a>
       </div>
-
-      <p style="font-size:.85rem;color:var(--muted);margin-top:32px;padding-top:16px;border-top:1px solid var(--border);">
-        ※本記事はDarkHorse AIのデータ分析に基づく参考情報です。馬券の購入は自己責任でお願いします。
-        詳細は<a href="../disclaimer.html">免責事項</a>をご確認ください。
-      </p>
-
-      <!-- AdSense広告：記事本文下（審査通過後にコメント解除） -->
-      <!-- ================================================
-      <div class="ad-unit ad-col-inline" data-label="スポンサー">
-        <ins class="adsbygoogle"
-             style="display:block"
-             data-ad-client="ca-pub-4265350416312017"
-             data-ad-slot="XXXXXXXXXX"
-             data-ad-format="auto"
-             data-full-width-responsive="true"></ins>
-        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
-      </div>
-      ================================================ -->
-
-      <div class="share-buttons">
-        <span class="share-label">この記事をシェア：</span>
-        <a class="share-btn share-btn-x" href="https://x.com/intent/tweet?text=交差検証の正しい使い方：競馬AIで陥りやすい評価の罠%20%7C%20DarkHorse%20AI&url=https://mspj0123.github.io/darkhorse-site/column-24.html" target="_blank" rel="noopener">𝕏 でシェア</a>
-        <a class="share-btn share-btn-line" href="https://social-plugins.line.me/lineit/share?url=https://mspj0123.github.io/darkhorse-site/column-24.html" target="_blank" rel="noopener">LINE でシェア</a>
-        <button class="share-btn share-btn-copy" onclick="navigator.clipboard.writeText(location.href).then(()=>{this.textContent='コピーしました！';setTimeout(()=>{this.textContent='URLをコピー'},2000)})">URLをコピー</button>
-      </div>
-
-      <div class="related-articles">
-        <div class="rel-title">関連記事</div>
-        <ul>
-          <li><span class="rel-tag">AI解説</span><a href="column-03.html">競馬予測にAIを使うとはどういうことか？LightGBMをわかりやすく解説</a></li>
-          <li><span class="rel-tag">AI解説</span><a href="column-05.html">バックテストとは？競馬AI予測の信頼性を確かめる方法</a></li>
-          <li><span class="rel-tag">AI解説</span><a href="column-28.html">2026年の競馬AI予測：最新AI技術と競馬データ分析の融合可能性</a></li>
-        </ul>
-      </div>
-
-    </div>
+    </article>
   </div>
 </main>
-<footer>
-  <div class="footer-links">
-    <a href="../disclaimer.html">免責事項</a>
-    <a href="../privacy.html">プライバシーポリシー</a>
-    <a href="../contact.html">お問い合わせ</a>
+<footer style="background:var(--card-bg);border-top:1px solid var(--border);padding:32px 20px;margin-top:60px;text-align:center;color:var(--muted);font-size:.82rem;">
+  <div class="container">
+    <p style="margin-bottom:8px;"><a href="../index.html" style="color:var(--primary);font-weight:bold;">DarkHorse AI</a></p>
+    <p style="margin-bottom:12px;">AIが分析する競馬万馬券予測サイト</p>
+    <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-bottom:12px;">
+      <a href="../disclaimer.html" style="color:var(--muted);">免責事項</a>
+      <a href="../privacy.html" style="color:var(--muted);">プライバシーポリシー</a>
+      <a href="../contact.html" style="color:var(--muted);">お問い合わせ</a>
+    </div>
+    <p>&copy; 2026 DarkHorse AI. All rights reserved.</p>
   </div>
-  <p>&copy; 2026 DarkHorse AI. All rights reserved.</p>
 </footer>
-<button id="back-to-top" aria-label="ページトップへ">&#8679;</button>
-<script>
-  (function() {
-    const page = location.pathname.split('/').pop() || 'index.html';
-    document.querySelectorAll('nav a, .mobile-nav a').forEach(a => {
-      if (a.getAttribute('href') === page) a.setAttribute('aria-current', 'page');
-    });
-  })();
-  (function() {
-    const btn = document.getElementById('hamburger-btn');
-    const nav = document.getElementById('mobile-nav');
-    if (!btn || !nav) return;
-    const origClick = btn.onclick;
-    btn.onclick = function(e) {
-      if (origClick) origClick.call(this, e);
-      document.body.classList.toggle('menu-open', nav.classList.contains('open'));
-    };
-    nav.querySelectorAll('a').forEach(a => {
-      a.addEventListener('click', () => {
-        nav.classList.remove('open');
-        btn.setAttribute('aria-expanded', 'false');
-        document.body.classList.remove('menu-open');
-      });
-    });
-  })();
-  (function() {
-    const btn = document.getElementById('back-to-top');
-    if (!btn) return;
-    window.addEventListener('scroll', () => {
-      btn.classList.toggle('visible', window.scrollY > 300);
-    }, { passive: true });
-    btn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
-  })();
-</script>
 </body>
 </html>
