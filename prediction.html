@@ -145,6 +145,10 @@
     .rc-foot { font-size: .7rem; color: #94a3b8; margin-top: 6px; }
     @media (min-width: 700px) { .rc-row { grid-template-columns: 26px 30px 22px 1fr 70px 56px 230px; grid-template-areas: "w n m main odds ai past"; } .rc-past { padding-left: 0; } }
     .runners { margin-top: 14px; }
+    .course-mini { margin: 12px 0 4px; padding: 8px 8px 6px; border: 1px solid var(--border); border-radius: 10px; background: #fff; }
+    .course-mini img { display: block; width: 100%; max-width: 420px; height: auto; margin: 0 auto; }
+    .course-mini p { font-size: .8rem; line-height: 1.6; color: #334155; margin: 4px 2px 0; }
+    .course-mini a { display: inline-flex; align-items: center; min-height: 40px; font-size: .84rem; font-weight: bold; }
     .runners-title { font-weight: bold; font-size: .9rem; color: var(--primary); margin-bottom: 6px; }
     .runners-title span { font-weight: normal; font-size: .76rem; color: var(--muted); }
     .runners-loading, .runners-note { font-size: .78rem; color: var(--muted); margin: 2px 0 6px; }
@@ -346,6 +350,7 @@
       <a href="results.html">AIの成績</a>
       <a href="races.html">レース結果</a>
       <a href="calendar.html">重賞カレンダー</a>
+      <a href="courses.html">コース</a>
       <a href="about.html">予測ロジック</a>
       <a href="column.html">コラム</a>
       <a href="faq.html">FAQ</a>
@@ -360,6 +365,7 @@
     <a href="results.html">AIの成績</a>
     <a href="races.html">レース結果</a>
     <a href="calendar.html">重賞カレンダー</a>
+    <a href="courses.html">コース</a>
     <a href="about.html">予測ロジック</a>
     <a href="column.html">コラム</a>
     <a href="faq.html">FAQ</a>
@@ -438,6 +444,7 @@
       <a href="results.html">AIの成績</a>
       <a href="races.html">レース結果</a>
       <a href="calendar.html">重賞カレンダー</a>
+      <a href="courses.html">コース</a>
       <a href="about.html">予測ロジック</a>
       <a href="column.html">コラム</a>
       <a href="faq.html">FAQ</a>
@@ -548,6 +555,18 @@ function applyFilters() {
   });
   document.getElementById('js-count').textContent = `${visible} レース表示中`;
   updateFilterCount();
+}
+
+// コース図（2026-12-13）。course_key は予測データの中（出馬表の内外から。読めないレースは null で図を出さない）
+const COURSE_SLUG = {'01':'sapporo','02':'hakodate','03':'fukushima','04':'niigata','05':'tokyo','06':'nakayama','07':'chukyo','08':'kyoto','09':'hanshin','10':'kokura'};
+function courseBox(r) {
+  const key = r.course_key;
+  if (!key || !/^\d{2}-(turf|dirt)-\d{3,4}(-[a-z_]+)?$/.test(key)) return '';
+  const slug = COURSE_SLUG[key.slice(0, 2)];
+  if (!slug) return '';
+  const desc = esc(r.course_desc || '');
+  return `<figure class="course-mini" data-course="${key}"><img src="data/course_maps/${key}.svg" alt="${desc}" loading="lazy" width="640" height="300" onerror="this.closest('figure').remove()">`
+    + `<p>${desc}（模式図）</p><a href="courses/${slug}.html#${key.slice(3)}">このコースの成績と大きい図 &rarr;</a></figure>`;
 }
 
 function toggleRow(raceId) {
@@ -720,7 +739,7 @@ function buildRaceDetail(r) {
   const levelColor = '#0f2540';   // 赤は赤字・注意だけに使う（2026-12-04 色の決まり）
   const isConfirmed = (r.horses || []).some(h => h.popularity != null || h.odds != null);
 
-  const runnersBox = `<div class="runners" id="runners-${r.race_id}"></div>`;
+  const runnersBox = courseBox(r) + `<div class="runners" id="runners-${r.race_id}"></div>`;
   if (r.status === 'excluded') {
     return raceStatusLine(r) + `<div class="detail-excluded">対象外：新馬戦・障害レースはAIが学習していないため、波乱確率と買い目を出していません。</div>` + runnersBox;
   }
