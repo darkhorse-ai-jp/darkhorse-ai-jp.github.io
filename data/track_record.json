@@ -806,5 +806,31 @@
    18
   ],
   "status": "pending"
+ },
+ {
+  "race_id": "202607040307",
+  "race_date": "2026-12-12",
+  "venue": "07",
+  "race_number": 7,
+  "race_name": "3歳以上1勝クラス",
+  "post_time": "13:25",
+  "prob": 68.7,
+  "buy_str": "軸11 ／ 中穴14・13 ／ 穴12・18・8",
+  "bet_per_point": 300,
+  "bet_amount": 1800,
+  "predicted_at": "2026-12-12 13:00",
+  "axis": [
+   11
+  ],
+  "mid": [
+   14,
+   13
+  ],
+  "upset": [
+   12,
+   18,
+   8
+  ],
+  "status": "pending"
  }
 ]
