@@ -1288,7 +1288,7 @@ details.fold[open] > summary { margin-bottom: 12px; }
 .pbar > b { position: absolute; top: -4px; bottom: -4px; width: 2px; background: var(--ink); opacity: .55; }
 /* レースの一生 */
 .lifecycle { border: 1px solid var(--line); border-radius: 12px; padding: 8px 6px; background: #fff; }
-.lc-row { display: grid; grid-template-columns: 54px repeat(5, 1fr); align-items: stretch; }
+.lc-row { display: grid; grid-template-columns: 54px repeat(4, 1fr); align-items: stretch; }
 .lc-head > div { text-align: center; font-size: .78rem; font-weight: bold; color: var(--sub); padding-bottom: 4px; }
 .lc-head .we { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
 .lc-lane { border-top: 1px solid var(--line); padding: 10px 0; }

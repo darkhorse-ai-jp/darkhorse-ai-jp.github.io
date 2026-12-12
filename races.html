@@ -17,7 +17,7 @@
   <meta name="twitter:title" content="レース結果（2022年〜の全レース） | DarkHorse AI – AI競馬予測">
   <meta name="twitter:description" content="2022年からのJRAの全レースの着順・払戻・天候・馬場。日付と競馬場を選んで、1レースずつの結果とAIの予測の答え合わせを見られます。">
 
-    <link rel="stylesheet" href="css/style.css?v=1be70df918">
+    <link rel="stylesheet" href="css/style.css?v=b466632e3b">
   <link rel="canonical" href="https://darkhorse-ai-jp.github.io/races.html">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4265350416312017"
      crossorigin="anonymous"></script>
@@ -96,7 +96,7 @@
       <a href="index.html">トップ</a><span class="sep">›</span><span>レース結果</span>
     </nav>
     <h1 style="font-size:1.4rem;margin:8px 0 4px;">レース結果</h1>
-    <p class="ra-note">2022年からのJRAの全レースの着順・払戻・天候・馬場です（地方・海外は入っていません）。土日のレースの結果は月曜の朝に入ります。AIが予測を出したレースには、そのときの予測と当たり外れも載せています。</p>
+    <p class="ra-note">2022年からのJRAの全レースの着順・払戻・天候・馬場です（地方・海外は入っていません）。土日のレースの結果は、その日の夜（18時半ごろ）に入ります。AIが予測を出したレースには、そのときの予測と当たり外れも載せています。</p>
     <div class="ra-pick">
       <label class="ra-note" for="ra-month">月を選ぶ</label>
       <select id="ra-month"></select>
@@ -183,7 +183,7 @@
   function aiBox(r) {
     if (!r.ai) return '';
     const a = r.ai;
-    let res = '答え合わせはこれから（月曜の朝）';
+    let res = '答え合わせはこれから（レース当日の夜）';
     if (a.status === 'settled') res = a.hit ? `<b>的中</b>（${(a.bet || 0).toLocaleString()}円 → ${(a.payout || 0).toLocaleString()}円）` : `外れ（${(a.bet || 0).toLocaleString()}円）`;
     else if (a.status === 'no_numbers') res = '馬番が決まる前の予測のため、答え合わせの対象外';
     return `<div class="ai-box">AIはこのレースを公開していました：波乱確率 <b>${a.prob}%</b>・買い目 ${esc(a.buy_str || '')}<br>${res}</div>`;
