@@ -154,7 +154,7 @@
         "popularity": 7,
         "odds": 16.2,
         "role": "upset",
-        "top3_pct": 18.4
+        "top3_pct": 18.6
       },
       {
         "num": 2,
@@ -165,7 +165,7 @@
         "popularity": 8,
         "odds": 23.1,
         "role": "upset",
-        "top3_pct": 16.2
+        "top3_pct": 16.3
       }
     ],
     "buy_str": "軸15 ／ 中穴6・13 ／ 穴12・3・2",
@@ -252,7 +252,7 @@
         "popularity": 8,
         "odds": 14.5,
         "role": "upset",
-        "top3_pct": 20.6
+        "top3_pct": 20.7
       }
     ],
     "buy_str": "軸6 ／ 中穴7・15 ／ 穴14・9・1",
@@ -513,7 +513,7 @@
         "popularity": 8,
         "odds": 14.4,
         "role": "upset",
-        "top3_pct": 19.6
+        "top3_pct": 19.7
       }
     ],
     "buy_str": "軸7 ／ 中穴16・10 ／ 穴14・2・15",
@@ -1078,7 +1078,7 @@
         "popularity": 3,
         "odds": 8.4,
         "role": "mid",
-        "top3_pct": 31.3
+        "top3_pct": 31.1
       },
       {
         "num": 9,
