@@ -17,7 +17,7 @@
   <meta name="twitter:title" content="重賞カレンダー（JRAの重賞の年間予定と過去10年の成績） | DarkHorse AI – AI競馬予測">
   <meta name="twitter:description" content="JRAの重賞（G1〜G3・障害）の年間予定を月ごとに。レースを押すと、過去10年の1〜3着・人気・三連複の配当・天候と馬場が見られます。">
 
-    <link rel="stylesheet" href="css/style.css?v=1be70df918">
+    <link rel="stylesheet" href="css/style.css?v=b466632e3b">
   <link rel="canonical" href="https://darkhorse-ai-jp.github.io/calendar.html">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4265350416312017"
      crossorigin="anonymous"></script>
@@ -363,7 +363,7 @@
       if (u.res && u.res.top.length) {
         const t = u.res.top[0];
         res = `<span class="gc-res">1着 ${esc(t[2])}（${t[3] != null ? t[3] + '番人気' : '—'}）・三連複 ${yen(u.res.sanren)}${u.res.sanren >= 10000 ? ' <span class="ra-man">万馬券</span>' : ''}</span>`;
-      } else if (past) res = '<span class="gc-res">結果は月曜の朝に入ります</span>';
+      } else if (past) res = '<span class="gc-res">結果はレース当日の夜に入ります</span>';
       h += `<button type="button" class="gc-row${past ? ' past' : ''}${isNext ? ' next' : ''}" data-key="${u.key}">
         <span class="gc-date">${isNext ? '<span class="gc-next">次</span>' : ''}<b>${d}</b><small>${wd}曜</small></span>
         <span class="gc-body"><span class="gc-name"><span class="grade ${gcls(u.grade)}">${esc(u.grade)}</span>${esc(u.name)}</span>
