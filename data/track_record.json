@@ -779,7 +779,17 @@
    11,
    4
   ],
-  "status": "pending"
+  "status": "settled",
+  "hit": false,
+  "bet": 1800,
+  "payout": 0,
+  "refund_points": 0,
+  "result": [
+   [
+    "3-6-7",
+    2660
+   ]
+  ]
  },
  {
   "race_id": "202606050304",
@@ -805,7 +815,17 @@
    13,
    18
   ],
-  "status": "pending"
+  "status": "settled",
+  "hit": true,
+  "bet": 1800,
+  "payout": 10920,
+  "refund_points": 0,
+  "result": [
+   [
+    "2-6-14",
+    3640
+   ]
+  ]
  },
  {
   "race_id": "202607040307",
@@ -831,7 +851,17 @@
    18,
    8
   ],
-  "status": "pending"
+  "status": "settled",
+  "hit": false,
+  "bet": 1800,
+  "payout": 0,
+  "refund_points": 0,
+  "result": [
+   [
+    "6-8-12",
+    12730
+   ]
+  ]
  },
  {
   "race_id": "202606050310",
@@ -857,6 +887,160 @@
    7,
    6
   ],
-  "status": "pending"
+  "status": "settled",
+  "hit": false,
+  "bet": 1800,
+  "payout": 0,
+  "refund_points": 0,
+  "result": [
+   [
+    "3-5-8",
+    7080
+   ]
+  ]
+ },
+ {
+  "race_id": "202609050311",
+  "race_date": "2026-12-12",
+  "venue": "09",
+  "race_number": 11,
+  "race_name": "リゲルS",
+  "post_time": "15:15",
+  "prob": 57.8,
+  "buy_str": "軸4 ／ 中穴15・8 ／ 穴12・10・11",
+  "bet_per_point": 300,
+  "bet_amount": 1800,
+  "predicted_at": "2026-12-12 15:00",
+  "axis": [
+   4
+  ],
+  "mid": [
+   15,
+   8
+  ],
+  "upset": [
+   12,
+   10,
+   11
+  ],
+  "status": "settled",
+  "hit": false,
+  "bet": 1800,
+  "payout": 0,
+  "refund_points": 0,
+  "result": [
+   [
+    "10-12-15",
+    15840
+   ]
+  ]
+ },
+ {
+  "race_id": "202606050311",
+  "race_date": "2026-12-12",
+  "venue": "06",
+  "race_number": 11,
+  "race_name": "常総S",
+  "post_time": "15:30",
+  "prob": 51.2,
+  "buy_str": "軸9 ／ 中穴1・13 ／ 穴10・12・11",
+  "bet_per_point": 300,
+  "bet_amount": 1800,
+  "predicted_at": "2026-12-12 15:00",
+  "axis": [
+   9
+  ],
+  "mid": [
+   1,
+   13
+  ],
+  "upset": [
+   10,
+   12,
+   11
+  ],
+  "status": "settled",
+  "hit": false,
+  "bet": 1800,
+  "payout": 0,
+  "refund_points": 0,
+  "result": [
+   [
+    "5-8-9",
+    2470
+   ]
+  ]
+ },
+ {
+  "race_id": "202607040311",
+  "race_date": "2026-12-12",
+  "venue": "07",
+  "race_number": 11,
+  "race_name": "中日新聞杯",
+  "post_time": "15:45",
+  "prob": 55.4,
+  "buy_str": "軸7 ／ 中穴17・6 ／ 穴2・11・3",
+  "bet_per_point": 300,
+  "bet_amount": 1800,
+  "predicted_at": "2026-12-12 15:00",
+  "axis": [
+   7
+  ],
+  "mid": [
+   17,
+   6
+  ],
+  "upset": [
+   2,
+   11,
+   3
+  ],
+  "status": "settled",
+  "hit": false,
+  "bet": 1800,
+  "payout": 0,
+  "refund_points": 0,
+  "result": [
+   [
+    "1-10-12",
+    234860
+   ]
+  ]
+ },
+ {
+  "race_id": "202607040312",
+  "race_date": "2026-12-12",
+  "venue": "07",
+  "race_number": 12,
+  "race_name": "3歳以上1勝クラス",
+  "post_time": "16:25",
+  "prob": 59.2,
+  "buy_str": "軸5 ／ 中穴14・15 ／ 穴2・10・9",
+  "bet_per_point": 300,
+  "bet_amount": 1800,
+  "predicted_at": "2026-12-12 15:00",
+  "axis": [
+   5
+  ],
+  "mid": [
+   14,
+   15
+  ],
+  "upset": [
+   2,
+   10,
+   9
+  ],
+  "status": "settled",
+  "hit": false,
+  "bet": 1800,
+  "payout": 0,
+  "refund_points": 0,
+  "result": [
+   [
+    "3-8-14",
+    14540
+   ]
+  ]
  }
 ]

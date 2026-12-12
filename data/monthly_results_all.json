@@ -457,10 +457,10 @@
   },
   {
     "year_month": "2026-12",
-    "total_bet": 9000,
+    "total_bet": 14400,
     "total_payout": 43980,
-    "n_races": 5,
+    "n_races": 8,
     "n_hit": 1,
-    "roi": 4.886666666666667
+    "roi": 3.0541666666666667
   }
 ]
