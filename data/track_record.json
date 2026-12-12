@@ -832,5 +832,31 @@
    8
   ],
   "status": "pending"
+ },
+ {
+  "race_id": "202606050310",
+  "race_date": "2026-12-12",
+  "venue": "06",
+  "race_number": 10,
+  "race_name": "アクアラインS",
+  "post_time": "14:50",
+  "prob": 60.4,
+  "buy_str": "軸14 ／ 中穴5・10 ／ 穴8・7・6",
+  "bet_per_point": 300,
+  "bet_amount": 1800,
+  "predicted_at": "2026-12-12 14:00",
+  "axis": [
+   14
+  ],
+  "mid": [
+   5,
+   10
+  ],
+  "upset": [
+   8,
+   7,
+   6
+  ],
+  "status": "pending"
  }
 ]
