@@ -1,9 +1,9 @@
 {
-  "total_races": 14610,
-  "upset_rate": 31.8,
-  "eval_races": 3477,
+  "total_races": 14543,
+  "upset_rate": 31.9,
+  "eval_races": 3462,
   "train_end_date": "2025-10-18",
-  "model_auc": 0.7163,
+  "model_auc": 0.7162,
   "backtest_roi": 106.8,
   "hit_rate": 9.1,
   "max_drawdown": 13.4,
@@ -19,10 +19,10 @@
     "2023-08",
     "2023-09"
   ],
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-13",
   "threshold_decided_on": "2026-12-03",
-  "all_period_roi": 87.6,
-  "all_period_races": 14610,
+  "all_period_roi": 87.7,
+  "all_period_races": 14543,
   "feature_importance_upset": [
     [
       "head_count",
@@ -139,17 +139,17 @@
     "train": {
       "from": "2022-01-05",
       "to": "2025-10-18",
-      "n_races": 11133
+      "n_races": 11081
     },
     "valid_first": {
       "from": "2025-10-19",
       "to": "2026-04-26",
-      "n_races": 1607
+      "n_races": 1600
     },
     "valid_second": {
       "from": "2026-05-02",
       "to": "2026-12-12",
-      "n_races": 1870
+      "n_races": 1862
     },
     "split": "2026-05-01"
   },
@@ -169,8 +169,8 @@
   "logic_facts": {
     "from": "2022-01-05",
     "to": "2026-12-12",
-    "n_races": 14575,
-    "n_upset": 4636,
+    "n_races": 14508,
+    "n_upset": 4621,
     "fav12_any_all": 85.1,
     "fav12_any_upset": 61.8,
     "fav12_both_all": 32.0,
@@ -190,7 +190,7 @@
       ],
       [
         "中穴+中穴+穴",
-        14.5
+        14.4
       ],
       [
         "穴+穴+穴",
@@ -220,11 +220,11 @@
       [
         3,
         27.6,
-        47.8
+        47.7
       ],
       [
         4,
-        28.3,
+        28.2,
         37.3
       ],
       [
@@ -234,13 +234,13 @@
       ],
       [
         6,
-        24.8,
-        19.9
+        24.7,
+        19.8
       ],
       [
         7,
         24.3,
-        12.9
+        13.0
       ],
       [
         8,
@@ -254,7 +254,7 @@
       ],
       [
         10,
-        17.1,
+        17.0,
         2.5
       ],
       [
@@ -264,7 +264,7 @@
       ],
       [
         12,
-        11.3,
+        11.4,
         0.6
       ]
     ],
@@ -272,31 +272,31 @@
   },
   "upset_check": {
     "threshold": 50,
-    "n_all": 3477,
+    "n_all": 3462,
     "rate_all": 31.8,
     "n_listed": 383,
     "rate_listed": 60.1,
-    "n_other": 3094,
-    "rate_other": 28.2,
+    "n_other": 3079,
+    "rate_other": 28.3,
     "bins": [
       {
         "lo": 0,
         "hi": 20,
-        "n": 610,
+        "n": 600,
         "predicted": 14.7,
-        "actual": 8.9
+        "actual": 8.8
       },
       {
         "lo": 20,
         "hi": 30,
-        "n": 952,
+        "n": 948,
         "predicted": 25.2,
-        "actual": 22.4
+        "actual": 22.3
       },
       {
         "lo": 30,
         "hi": 40,
-        "n": 903,
+        "n": 902,
         "predicted": 34.9,
         "actual": 33.9
       },
