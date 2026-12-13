@@ -1067,7 +1067,17 @@
    11,
    6
   ],
-  "status": "pending"
+  "status": "settled",
+  "hit": true,
+  "bet": 1800,
+  "payout": 11790,
+  "refund_points": 0,
+  "result": [
+   [
+    "6-7-12",
+    3930
+   ]
+  ]
  },
  {
   "race_id": "202606050401",
@@ -1093,7 +1103,17 @@
    1,
    11
   ],
-  "status": "pending"
+  "status": "settled",
+  "hit": false,
+  "bet": 1800,
+  "payout": 0,
+  "refund_points": 0,
+  "result": [
+   [
+    "5-9-13",
+    2210
+   ]
+  ]
  },
  {
   "race_id": "202606050402",
@@ -1119,7 +1139,17 @@
    7,
    11
   ],
-  "status": "pending"
+  "status": "settled",
+  "hit": false,
+  "bet": 1800,
+  "payout": 600,
+  "refund_points": 2,
+  "result": [
+   [
+    "1-9-10",
+    1690
+   ]
+  ]
  },
  {
   "race_id": "202607040403",
@@ -1145,7 +1175,17 @@
    13,
    3
   ],
-  "status": "pending"
+  "status": "settled",
+  "hit": false,
+  "bet": 1800,
+  "payout": 0,
+  "refund_points": 0,
+  "result": [
+   [
+    "4-10-13",
+    3350
+   ]
+  ]
  },
  {
   "race_id": "202609050407",
@@ -1171,7 +1211,17 @@
    5,
    6
   ],
-  "status": "pending"
+  "status": "settled",
+  "hit": false,
+  "bet": 1800,
+  "payout": 0,
+  "refund_points": 0,
+  "result": [
+   [
+    "7-12-17",
+    6930
+   ]
+  ]
  },
  {
   "race_id": "202607040408",
@@ -1197,7 +1247,17 @@
    16,
    3
   ],
-  "status": "pending"
+  "status": "settled",
+  "hit": false,
+  "bet": 1800,
+  "payout": 0,
+  "refund_points": 0,
+  "result": [
+   [
+    "2-6-14",
+    8920
+   ]
+  ]
  },
  {
   "race_id": "202609050408",
@@ -1223,7 +1283,17 @@
    8,
    12
   ],
-  "status": "pending"
+  "status": "settled",
+  "hit": false,
+  "bet": 1800,
+  "payout": 0,
+  "refund_points": 0,
+  "result": [
+   [
+    "8-11-15",
+    42330
+   ]
+  ]
  },
  {
   "race_id": "202607040409",
@@ -1249,7 +1319,17 @@
    13,
    12
   ],
-  "status": "pending"
+  "status": "settled",
+  "hit": false,
+  "bet": 1800,
+  "payout": 0,
+  "refund_points": 0,
+  "result": [
+   [
+    "2-5-13",
+    8750
+   ]
+  ]
  },
  {
   "race_id": "202606050409",
@@ -1275,7 +1355,17 @@
    9,
    7
   ],
-  "status": "pending"
+  "status": "settled",
+  "hit": false,
+  "bet": 1800,
+  "payout": 0,
+  "refund_points": 0,
+  "result": [
+   [
+    "6-7-9",
+    26100
+   ]
+  ]
  },
  {
   "race_id": "202607040410",
@@ -1301,6 +1391,160 @@
    1,
    12
   ],
-  "status": "pending"
+  "status": "settled",
+  "hit": false,
+  "bet": 1800,
+  "payout": 0,
+  "refund_points": 0,
+  "result": [
+   [
+    "7-10-13",
+    950
+   ]
+  ]
+ },
+ {
+  "race_id": "202606050411",
+  "race_date": "2026-12-13",
+  "venue": "06",
+  "race_number": 11,
+  "race_name": "カペラS",
+  "post_time": "15:20",
+  "prob": 52.2,
+  "buy_str": "軸3 ／ 中穴10・9 ／ 穴11・5・16",
+  "bet_per_point": 300,
+  "bet_amount": 1800,
+  "predicted_at": "2026-12-13 15:00",
+  "axis": [
+   3
+  ],
+  "mid": [
+   10,
+   9
+  ],
+  "upset": [
+   11,
+   5,
+   16
+  ],
+  "status": "settled",
+  "hit": false,
+  "bet": 1800,
+  "payout": 0,
+  "refund_points": 0,
+  "result": [
+   [
+    "9-10-16",
+    11370
+   ]
+  ]
+ },
+ {
+  "race_id": "202609050411",
+  "race_date": "2026-12-13",
+  "venue": "09",
+  "race_number": 11,
+  "race_name": "阪神JF",
+  "post_time": "15:40",
+  "prob": 55.3,
+  "buy_str": "軸1 ／ 中穴17・7 ／ 穴3・13・5",
+  "bet_per_point": 300,
+  "bet_amount": 1800,
+  "predicted_at": "2026-12-13 15:00",
+  "axis": [
+   1
+  ],
+  "mid": [
+   17,
+   7
+  ],
+  "upset": [
+   3,
+   13,
+   5
+  ],
+  "status": "settled",
+  "hit": false,
+  "bet": 1800,
+  "payout": 0,
+  "refund_points": 0,
+  "result": [
+   [
+    "1-5-9",
+    2480
+   ]
+  ]
+ },
+ {
+  "race_id": "202607040412",
+  "race_date": "2026-12-13",
+  "venue": "07",
+  "race_number": 12,
+  "race_name": "3歳以上1勝クラス",
+  "post_time": "16:01",
+  "prob": 61.4,
+  "buy_str": "軸15 ／ 中穴2・8 ／ 穴3・5・9",
+  "bet_per_point": 300,
+  "bet_amount": 1800,
+  "predicted_at": "2026-12-13 15:00",
+  "axis": [
+   15
+  ],
+  "mid": [
+   2,
+   8
+  ],
+  "upset": [
+   3,
+   5,
+   9
+  ],
+  "status": "settled",
+  "hit": false,
+  "bet": 1800,
+  "payout": 0,
+  "refund_points": 0,
+  "result": [
+   [
+    "1-2-15",
+    1800
+   ]
+  ]
+ },
+ {
+  "race_id": "202606050412",
+  "race_date": "2026-12-13",
+  "venue": "06",
+  "race_number": 12,
+  "race_name": "3歳以上1勝クラス",
+  "post_time": "16:15",
+  "prob": 54.0,
+  "buy_str": "軸4 ／ 中穴6・14 ／ 穴10・2・3",
+  "bet_per_point": 300,
+  "bet_amount": 1800,
+  "predicted_at": "2026-12-13 15:00",
+  "axis": [
+   4
+  ],
+  "mid": [
+   6,
+   14
+  ],
+  "upset": [
+   10,
+   2,
+   3
+  ],
+  "status": "settled",
+  "hit": false,
+  "bet": 1800,
+  "payout": 0,
+  "refund_points": 0,
+  "result": [
+   [
+    "4-6-13",
+    4760
+   ]
+  ]
  }
 ]
