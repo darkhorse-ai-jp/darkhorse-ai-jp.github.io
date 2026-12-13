@@ -1042,5 +1042,57 @@
     14540
    ]
   ]
+ },
+ {
+  "race_id": "202607040401",
+  "race_date": "2026-12-13",
+  "venue": "07",
+  "race_number": 1,
+  "race_name": "2歳未勝利",
+  "post_time": "09:40",
+  "prob": 54.0,
+  "buy_str": "軸12 ／ 中穴2・7 ／ 穴13・11・6",
+  "bet_per_point": 300,
+  "bet_amount": 1800,
+  "predicted_at": "2026-12-13 08:30",
+  "axis": [
+   12
+  ],
+  "mid": [
+   2,
+   7
+  ],
+  "upset": [
+   13,
+   11,
+   6
+  ],
+  "status": "pending"
+ },
+ {
+  "race_id": "202606050401",
+  "race_date": "2026-12-13",
+  "venue": "06",
+  "race_number": 1,
+  "race_name": "2歳未勝利",
+  "post_time": "09:50",
+  "prob": 59.4,
+  "buy_str": "軸13 ／ 中穴9・7 ／ 穴14・1・11",
+  "bet_per_point": 300,
+  "bet_amount": 1800,
+  "predicted_at": "2026-12-13 08:30",
+  "axis": [
+   13
+  ],
+  "mid": [
+   9,
+   7
+  ],
+  "upset": [
+   14,
+   1,
+   11
+  ],
+  "status": "pending"
  }
 ]
