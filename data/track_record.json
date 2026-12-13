@@ -1146,5 +1146,109 @@
    3
   ],
   "status": "pending"
+ },
+ {
+  "race_id": "202609050407",
+  "race_date": "2026-12-13",
+  "venue": "09",
+  "race_number": 7,
+  "race_name": "3歳以上1勝クラス",
+  "post_time": "13:20",
+  "prob": 57.5,
+  "buy_str": "軸7 ／ 中穴16・12 ／ 穴13・5・6",
+  "bet_per_point": 300,
+  "bet_amount": 1800,
+  "predicted_at": "2026-12-13 13:00",
+  "axis": [
+   7
+  ],
+  "mid": [
+   16,
+   12
+  ],
+  "upset": [
+   13,
+   5,
+   6
+  ],
+  "status": "pending"
+ },
+ {
+  "race_id": "202607040408",
+  "race_date": "2026-12-13",
+  "venue": "07",
+  "race_number": 8,
+  "race_name": "3歳以上1勝クラス",
+  "post_time": "13:30",
+  "prob": 68.1,
+  "buy_str": "軸8 ／ 中穴2・14 ／ 穴6・16・3",
+  "bet_per_point": 300,
+  "bet_amount": 1800,
+  "predicted_at": "2026-12-13 13:00",
+  "axis": [
+   8
+  ],
+  "mid": [
+   2,
+   14
+  ],
+  "upset": [
+   6,
+   16,
+   3
+  ],
+  "status": "pending"
+ },
+ {
+  "race_id": "202609050408",
+  "race_date": "2026-12-13",
+  "venue": "09",
+  "race_number": 8,
+  "race_name": "3歳以上2勝クラス",
+  "post_time": "13:50",
+  "prob": 63.4,
+  "buy_str": "軸13 ／ 中穴2・14 ／ 穴3・8・12",
+  "bet_per_point": 300,
+  "bet_amount": 1800,
+  "predicted_at": "2026-12-13 13:00",
+  "axis": [
+   13
+  ],
+  "mid": [
+   2,
+   14
+  ],
+  "upset": [
+   3,
+   8,
+   12
+  ],
+  "status": "pending"
+ },
+ {
+  "race_id": "202607040409",
+  "race_date": "2026-12-13",
+  "venue": "07",
+  "race_number": 9,
+  "race_name": "西尾特別",
+  "post_time": "14:00",
+  "prob": 66.1,
+  "buy_str": "軸2 ／ 中穴9・1 ／ 穴3・13・12",
+  "bet_per_point": 300,
+  "bet_amount": 1800,
+  "predicted_at": "2026-12-13 13:00",
+  "axis": [
+   2
+  ],
+  "mid": [
+   9,
+   1
+  ],
+  "upset": [
+   3,
+   13,
+   12
+  ],
+  "status": "pending"
  }
 ]
