@@ -1,375 +1,5 @@
 [
   {
-    "race_id": "202607040409",
-    "race_date": "2026-12-13",
-    "venue": "07",
-    "race_number": 9,
-    "race_name": "西尾特別",
-    "grade": "",
-    "surface": "芝",
-    "distance": 2000,
-    "weather": "曇",
-    "track_cond": "良",
-    "head_count": 17,
-    "prob": 71.9,
-    "horses": [
-      {
-        "num": 2,
-        "post": 1,
-        "horse_id": "2023109106",
-        "name": "ダイチノナポリ",
-        "jockey": "高倉",
-        "popularity": 1,
-        "odds": 4.4,
-        "role": "anchor",
-        "score": 7.05,
-        "top3_rate": 0.7,
-        "reasons": [
-          "近走2.0人気上回り",
-          "最適間隔(49日)"
-        ],
-        "top3_pct": 47.9
-      },
-      {
-        "num": 9,
-        "post": 5,
-        "horse_id": "2023102906",
-        "name": "バースデイフライト",
-        "jockey": "松本",
-        "popularity": 3,
-        "odds": 7.8,
-        "role": "mid",
-        "score": -0.01,
-        "top3_rate": null,
-        "reasons": [
-          "最適間隔(56日)",
-          "前走激走(+4)"
-        ],
-        "top3_pct": 33.6
-      },
-      {
-        "num": 1,
-        "post": 1,
-        "horse_id": "2021105739",
-        "name": "オリーボーレン",
-        "jockey": "永島",
-        "popularity": 4,
-        "odds": 8.0,
-        "role": "mid",
-        "score": 5.81,
-        "top3_rate": null,
-        "reasons": [
-          "近走1.3人気上回り",
-          "前走激走(+4)"
-        ],
-        "top3_pct": 30.7
-      },
-      {
-        "num": 3,
-        "post": 2,
-        "horse_id": "2023102125",
-        "name": "サッポロイクコ",
-        "jockey": "菊沢",
-        "popularity": 6,
-        "odds": 9.6,
-        "role": "upset",
-        "score": 7.67,
-        "top3_rate": null,
-        "reasons": [
-          "近走2.3人気上回り",
-          "上昇トレンド",
-          "前走激走(+7)"
-        ],
-        "top3_pct": 27.2
-      },
-      {
-        "num": 13,
-        "post": 7,
-        "horse_id": "2023106887",
-        "name": "ストロベリーツリー",
-        "jockey": "角田和",
-        "popularity": 7,
-        "odds": 14.8,
-        "role": "upset",
-        "score": -6.0,
-        "top3_rate": null,
-        "reasons": [
-          "距離適性○(1.8着改善)",
-          "馬場適性○"
-        ],
-        "top3_pct": 17.8
-      },
-      {
-        "num": 12,
-        "post": 6,
-        "horse_id": "2022104187",
-        "name": "ムーンストラック",
-        "jockey": "丸田",
-        "popularity": 9,
-        "odds": 19.1,
-        "role": "upset",
-        "score": 2.65,
-        "top3_rate": null,
-        "reasons": [
-          "上昇トレンド"
-        ],
-        "top3_pct": 17.4
-      }
-    ],
-    "runners": [
-      {
-        "num": 1,
-        "post": 1,
-        "sex_age": "牝5",
-        "weight": 56.0,
-        "trainer": "藤岡健",
-        "horse_id": "2021105739",
-        "name": "オリーボーレン",
-        "jockey": "永島",
-        "popularity": 4,
-        "odds": 8.0,
-        "role": "mid",
-        "top3_pct": 30.7
-      },
-      {
-        "num": 2,
-        "post": 1,
-        "sex_age": "牝3",
-        "weight": 55.0,
-        "trainer": "畑端",
-        "horse_id": "2023109106",
-        "name": "ダイチノナポリ",
-        "jockey": "高倉",
-        "popularity": 1,
-        "odds": 4.4,
-        "role": "anchor",
-        "top3_pct": 47.9
-      },
-      {
-        "num": 3,
-        "post": 2,
-        "sex_age": "牝3",
-        "weight": 55.0,
-        "trainer": "加藤士",
-        "horse_id": "2023102125",
-        "name": "サッポロイクコ",
-        "jockey": "菊沢",
-        "popularity": 6,
-        "odds": 9.6,
-        "role": "upset",
-        "top3_pct": 27.2
-      },
-      {
-        "num": 4,
-        "post": 2,
-        "sex_age": "牝3",
-        "weight": 55.0,
-        "trainer": "今野",
-        "horse_id": "2023105484",
-        "name": "エイシンウィスパー",
-        "jockey": "鮫島駿",
-        "popularity": 5,
-        "odds": 8.9,
-        "role": null,
-        "top3_pct": 25.7
-      },
-      {
-        "num": 5,
-        "post": 3,
-        "sex_age": "牝5",
-        "weight": 56.0,
-        "trainer": "井上",
-        "horse_id": "2021105857",
-        "name": "ウィンターガーデン",
-        "jockey": "丸山",
-        "popularity": 2,
-        "odds": 7.7,
-        "role": null,
-        "top3_pct": 30.7
-      },
-      {
-        "num": 6,
-        "post": 3,
-        "sex_age": "牝3",
-        "weight": 55.0,
-        "trainer": "小手川",
-        "horse_id": "2023106416",
-        "name": "ゼータレティクル",
-        "jockey": "国分優",
-        "popularity": 17,
-        "odds": 88.0,
-        "role": null,
-        "top3_pct": 5.5
-      },
-      {
-        "num": 7,
-        "post": 4,
-        "sex_age": "牝3",
-        "weight": 55.0,
-        "trainer": "奥村豊",
-        "horse_id": "2023103170",
-        "name": "サトノレクタス",
-        "jockey": "荻野琢",
-        "popularity": 10,
-        "odds": 19.9,
-        "role": null,
-        "top3_pct": 14.7
-      },
-      {
-        "num": 8,
-        "post": 4,
-        "sex_age": "牝3",
-        "weight": 55.0,
-        "trainer": "藤原",
-        "horse_id": "2023107144",
-        "name": "エイカイコバチ",
-        "jockey": "小崎",
-        "popularity": 12,
-        "odds": 22.2,
-        "role": null,
-        "top3_pct": 13.1
-      },
-      {
-        "num": 9,
-        "post": 5,
-        "sex_age": "牝3",
-        "weight": 55.0,
-        "trainer": "新谷",
-        "horse_id": "2023102906",
-        "name": "バースデイフライト",
-        "jockey": "松本",
-        "popularity": 3,
-        "odds": 7.8,
-        "role": "mid",
-        "top3_pct": 33.6
-      },
-      {
-        "num": 10,
-        "post": 5,
-        "sex_age": "牝3",
-        "weight": 55.0,
-        "trainer": "中舘",
-        "horse_id": "2023105275",
-        "name": "ノーザンタイタン",
-        "jockey": "富田",
-        "popularity": 11,
-        "odds": 20.9,
-        "role": null,
-        "top3_pct": 16.6
-      },
-      {
-        "num": 11,
-        "post": 6,
-        "sex_age": "牝3",
-        "weight": 55.0,
-        "trainer": "宮本",
-        "horse_id": "2023103367",
-        "name": "カトマンズゴールド",
-        "jockey": "亀田",
-        "popularity": 8,
-        "odds": 18.0,
-        "role": null,
-        "top3_pct": 17.0
-      },
-      {
-        "num": 12,
-        "post": 6,
-        "sex_age": "牝4",
-        "weight": 56.0,
-        "trainer": "武市",
-        "horse_id": "2022104187",
-        "name": "ムーンストラック",
-        "jockey": "丸田",
-        "popularity": 9,
-        "odds": 19.1,
-        "role": "upset",
-        "top3_pct": 17.4
-      },
-      {
-        "num": 13,
-        "post": 7,
-        "sex_age": "牝3",
-        "weight": 55.0,
-        "trainer": "中内田",
-        "horse_id": "2023106887",
-        "name": "ストロベリーツリー",
-        "jockey": "角田和",
-        "popularity": 7,
-        "odds": 14.8,
-        "role": "upset",
-        "top3_pct": 17.8
-      },
-      {
-        "num": 14,
-        "post": 7,
-        "sex_age": "牝3",
-        "weight": 55.0,
-        "trainer": "柄崎",
-        "horse_id": "2023106418",
-        "name": "インテンスゲイズ",
-        "jockey": "石神道",
-        "popularity": 16,
-        "odds": 53.5,
-        "role": null,
-        "top3_pct": 7.5
-      },
-      {
-        "num": 15,
-        "post": 8,
-        "sex_age": "牝4",
-        "weight": 56.0,
-        "trainer": "柴田",
-        "horse_id": "2022104779",
-        "name": "リトルスカーレット",
-        "jockey": "酒井",
-        "popularity": 13,
-        "odds": 31.3,
-        "role": null,
-        "top3_pct": 10.8
-      },
-      {
-        "num": 16,
-        "post": 8,
-        "sex_age": "牝3",
-        "weight": 55.0,
-        "trainer": "笹田",
-        "horse_id": "2023102669",
-        "name": "ワダツミ",
-        "jockey": "西塚",
-        "popularity": 14,
-        "odds": 37.7,
-        "role": null,
-        "top3_pct": 9.5
-      },
-      {
-        "num": 17,
-        "post": 8,
-        "sex_age": "牝3",
-        "weight": 55.0,
-        "trainer": "和田郎",
-        "horse_id": "2023104254",
-        "name": "サウンドファミリエ",
-        "jockey": "河原田",
-        "popularity": 15,
-        "odds": 44.0,
-        "role": null,
-        "top3_pct": 9.5
-      }
-    ],
-    "buy_str": "軸2 ／ 中穴9・1 ／ 穴3・13・12",
-    "buy_points": 6,
-    "bet_amount": 1800,
-    "number_fixed": true,
-    "post_time": "14:00",
-    "updated_at": "2026-12-13 12:00",
-    "track_cond_announced": true,
-    "course_key": "07-turf-2000",
-    "course_desc": "中京 芝2000m。左回り。スタンド前からスタートし、ゴール前を1回通り過ぎて、もう1周してゴール",
-    "status": "listed",
-    "upset_level": "高",
-    "top1_odds": 4.4
-  },
-  {
     "race_id": "202607040403",
     "race_date": "2026-12-13",
     "venue": "07",
@@ -1098,7 +728,7 @@
     "weather": "曇",
     "track_cond": "良",
     "head_count": 18,
-    "prob": 67.8,
+    "prob": 68.1,
     "horses": [
       {
         "num": 8,
@@ -1107,7 +737,7 @@
         "name": "ロザーンジュ",
         "jockey": "◇今村",
         "popularity": 1,
-        "odds": 3.0,
+        "odds": 3.1,
         "role": "anchor",
         "score": -1.96,
         "top3_rate": 0.375,
@@ -1115,7 +745,7 @@
           "騎手強化(◇今村)",
           "最適間隔(56日)"
         ],
-        "top3_pct": 53.7
+        "top3_pct": 52.9
       },
       {
         "num": 2,
@@ -1124,7 +754,7 @@
         "name": "エバーシャンティ",
         "jockey": "△石神道",
         "popularity": 3,
-        "odds": 7.3,
+        "odds": 7.2,
         "role": "mid",
         "score": -0.78,
         "top3_rate": null,
@@ -1132,24 +762,25 @@
           "上昇トレンド",
           "前走激走(+3)"
         ],
-        "top3_pct": 31.1
+        "top3_pct": 31.5
       },
       {
-        "num": 12,
-        "post": 6,
-        "horse_id": "2021105113",
-        "name": "ダノンアトラス",
-        "jockey": "▲河原田",
+        "num": 14,
+        "post": 7,
+        "horse_id": "2021105687",
+        "name": "オーサムユニバンス",
+        "jockey": "鮫島駿",
         "popularity": 4,
-        "odds": 9.1,
+        "odds": 7.8,
         "role": "mid",
-        "score": 2.34,
+        "score": 4.36,
         "top3_rate": null,
         "reasons": [
           "上昇トレンド",
-          "最適間隔(49日)"
+          "騎手強化(鮫島駿)",
+          "前走激走(+4)"
         ],
-        "top3_pct": 28.1
+        "top3_pct": 27.3
       },
       {
         "num": 6,
@@ -1158,7 +789,7 @@
         "name": "カリドーラ",
         "jockey": "菊沢",
         "popularity": 6,
-        "odds": 11.5,
+        "odds": 12.5,
         "role": "upset",
         "score": 11.5,
         "top3_rate": null,
@@ -1168,7 +799,7 @@
           "最適間隔(57日)",
           "前走激走(+3)"
         ],
-        "top3_pct": 27.4
+        "top3_pct": 25.7
       },
       {
         "num": 16,
@@ -1177,30 +808,30 @@
         "name": "マイネルビスマルク",
         "jockey": "▲森田",
         "popularity": 7,
-        "odds": 18.6,
+        "odds": 18.4,
         "role": "upset",
         "score": 12.45,
         "top3_rate": null,
         "reasons": [
           "近走6.0人気上回り"
         ],
-        "top3_pct": 19.6
+        "top3_pct": 19.8
       },
       {
-        "num": 4,
+        "num": 3,
         "post": 2,
-        "horse_id": "2023104485",
-        "name": "マイネルリーヒム",
-        "jockey": "国分優",
-        "popularity": 8,
-        "odds": 22.2,
+        "horse_id": "2023101087",
+        "name": "ベストブラザーズ",
+        "jockey": "△石田",
+        "popularity": 9,
+        "odds": 23.8,
         "role": "upset",
-        "score": 3.23,
+        "score": -6.29,
         "top3_rate": null,
         "reasons": [
-          "近走1.7人気上回り"
+          "上昇トレンド"
         ],
-        "top3_pct": 14.3
+        "top3_pct": 14.6
       }
     ],
     "runners": [
@@ -1213,10 +844,10 @@
         "horse_id": "2023103743",
         "name": "シャリキモン",
         "jockey": "松本",
-        "popularity": 16,
-        "odds": 55.2,
+        "popularity": 15,
+        "odds": 59.2,
         "role": null,
-        "top3_pct": 7.5
+        "top3_pct": 7.1
       },
       {
         "num": 2,
@@ -1228,9 +859,9 @@
         "name": "エバーシャンティ",
         "jockey": "△石神道",
         "popularity": 3,
-        "odds": 7.3,
+        "odds": 7.2,
         "role": "mid",
-        "top3_pct": 31.1
+        "top3_pct": 31.5
       },
       {
         "num": 3,
@@ -1242,9 +873,9 @@
         "name": "ベストブラザーズ",
         "jockey": "△石田",
         "popularity": 9,
-        "odds": 27.3,
-        "role": null,
-        "top3_pct": 12.9
+        "odds": 23.8,
+        "role": "upset",
+        "top3_pct": 14.6
       },
       {
         "num": 4,
@@ -1257,8 +888,8 @@
         "jockey": "国分優",
         "popularity": 8,
         "odds": 22.2,
-        "role": "upset",
-        "top3_pct": 14.3
+        "role": null,
+        "top3_pct": 14.4
       },
       {
         "num": 5,
@@ -1269,10 +900,10 @@
         "horse_id": "2023103887",
         "name": "レイアン",
         "jockey": "富田",
-        "popularity": 13,
-        "odds": 50.3,
+        "popularity": 14,
+        "odds": 59.0,
         "role": null,
-        "top3_pct": 7.8
+        "top3_pct": 6.8
       },
       {
         "num": 6,
@@ -1284,9 +915,9 @@
         "name": "カリドーラ",
         "jockey": "菊沢",
         "popularity": 6,
-        "odds": 11.5,
+        "odds": 12.5,
         "role": "upset",
-        "top3_pct": 27.4
+        "top3_pct": 25.7
       },
       {
         "num": 7,
@@ -1297,10 +928,10 @@
         "horse_id": "2023101934",
         "name": "レットミーテイク",
         "jockey": "角田和",
-        "popularity": 15,
-        "odds": 54.0,
+        "popularity": 16,
+        "odds": 60.7,
         "role": null,
-        "top3_pct": 7.5
+        "top3_pct": 6.9
       },
       {
         "num": 8,
@@ -1312,9 +943,9 @@
         "name": "ロザーンジュ",
         "jockey": "◇今村",
         "popularity": 1,
-        "odds": 3.0,
+        "odds": 3.1,
         "role": "anchor",
-        "top3_pct": 53.7
+        "top3_pct": 52.9
       },
       {
         "num": 9,
@@ -1326,7 +957,7 @@
         "name": "インフィオラータ",
         "jockey": "酒井",
         "popularity": 11,
-        "odds": 36.6,
+        "odds": 36.8,
         "role": null,
         "top3_pct": 10.2
       },
@@ -1340,9 +971,9 @@
         "name": "アスクブームキセキ",
         "jockey": "西塚",
         "popularity": 2,
-        "odds": 5.7,
+        "odds": 6.1,
         "role": null,
-        "top3_pct": 34.0
+        "top3_pct": 32.5
       },
       {
         "num": 11,
@@ -1353,10 +984,10 @@
         "horse_id": "2023107406",
         "name": "クリスタルドレス",
         "jockey": "小林脩",
-        "popularity": 14,
-        "odds": 51.7,
+        "popularity": 13,
+        "odds": 46.0,
         "role": null,
-        "top3_pct": 8.2
+        "top3_pct": 9.1
       },
       {
         "num": 12,
@@ -1367,10 +998,10 @@
         "horse_id": "2021105113",
         "name": "ダノンアトラス",
         "jockey": "▲河原田",
-        "popularity": 4,
-        "odds": 9.1,
-        "role": "mid",
-        "top3_pct": 28.1
+        "popularity": 5,
+        "odds": 9.7,
+        "role": null,
+        "top3_pct": 26.9
       },
       {
         "num": 13,
@@ -1382,9 +1013,9 @@
         "name": "ハートチャン",
         "jockey": "◇永島",
         "popularity": 12,
-        "odds": 39.9,
+        "odds": 43.9,
         "role": null,
-        "top3_pct": 6.9
+        "top3_pct": 6.4
       },
       {
         "num": 14,
@@ -1395,10 +1026,10 @@
         "horse_id": "2021105687",
         "name": "オーサムユニバンス",
         "jockey": "鮫島駿",
-        "popularity": 5,
-        "odds": 10.2,
-        "role": null,
-        "top3_pct": 23.9
+        "popularity": 4,
+        "odds": 7.8,
+        "role": "mid",
+        "top3_pct": 27.3
       },
       {
         "num": 15,
@@ -1410,7 +1041,7 @@
         "name": "タイキジパング",
         "jockey": "△柴田裕",
         "popularity": 17,
-        "odds": 70.1,
+        "odds": 69.8,
         "role": null,
         "top3_pct": 5.3
       },
@@ -1424,9 +1055,9 @@
         "name": "マイネルビスマルク",
         "jockey": "▲森田",
         "popularity": 7,
-        "odds": 18.6,
+        "odds": 18.4,
         "role": "upset",
-        "top3_pct": 19.6
+        "top3_pct": 19.8
       },
       {
         "num": 17,
@@ -1438,9 +1069,9 @@
         "name": "フクチャンブラック",
         "jockey": "丸山",
         "popularity": 18,
-        "odds": 85.1,
+        "odds": 77.5,
         "role": null,
-        "top3_pct": 5.1
+        "top3_pct": 5.6
       },
       {
         "num": 18,
@@ -1452,710 +1083,390 @@
         "name": "ウインヘリオドール",
         "jockey": "小崎",
         "popularity": 10,
-        "odds": 30.3,
+        "odds": 32.1,
         "role": null,
-        "top3_pct": 10.3
+        "top3_pct": 9.9
       }
     ],
-    "buy_str": "軸8 ／ 中穴2・12 ／ 穴6・16・4",
+    "buy_str": "軸8 ／ 中穴2・14 ／ 穴6・16・3",
     "buy_points": 6,
     "bet_amount": 1800,
     "number_fixed": true,
     "post_time": "13:30",
-    "updated_at": "2026-12-13 12:00",
+    "updated_at": "2026-12-13 13:00",
     "track_cond_announced": true,
     "course_key": "07-turf-2200",
     "course_desc": "中京 芝2200m。左回り。4コーナー奥のポケットからスタートし、ゴール前を1回通り過ぎて、もう1周してゴール",
     "status": "listed",
     "upset_level": "高",
-    "top1_odds": 3.0
+    "top1_odds": 3.1
   },
   {
-    "race_id": "202606050409",
+    "race_id": "202607040409",
     "race_date": "2026-12-13",
-    "venue": "06",
+    "venue": "07",
     "race_number": 9,
-    "race_name": "霞ケ浦特別",
+    "race_name": "西尾特別",
     "grade": "",
     "surface": "芝",
-    "distance": 1800,
+    "distance": 2000,
     "weather": "曇",
     "track_cond": "良",
-    "head_count": 15,
-    "prob": 66.5,
+    "head_count": 17,
+    "prob": 66.1,
     "horses": [
       {
-        "num": 11,
-        "post": 6,
-        "horse_id": "2023103500",
-        "name": "ウェイクフィールド",
-        "jockey": "田辺",
+        "num": 2,
+        "post": 1,
+        "horse_id": "2023109106",
+        "name": "ダイチノナポリ",
+        "jockey": "高倉",
         "popularity": 1,
-        "odds": 5.4,
+        "odds": 3.8,
         "role": "anchor",
-        "score": -2.81,
-        "top3_rate": 0.25,
+        "score": 7.05,
+        "top3_rate": 0.7,
         "reasons": [
-          "上昇トレンド",
-          "距離適性○(2.0着改善)",
-          "最適間隔(36日)"
+          "近走2.0人気上回り",
+          "最適間隔(49日)"
         ],
-        "top3_pct": 40.0
-      },
-      {
-        "num": 14,
-        "post": 8,
-        "horse_id": "2023101382",
-        "name": "ドッグウッド",
-        "jockey": "マーカンド",
-        "popularity": 3,
-        "odds": 7.4,
-        "role": "mid",
-        "score": -1.33,
-        "top3_rate": null,
-        "reasons": [],
-        "top3_pct": 34.5
-      },
-      {
-        "num": 6,
-        "post": 4,
-        "horse_id": "2023101405",
-        "name": "カクウチ",
-        "jockey": "秋山稔",
-        "popularity": 4,
-        "odds": 7.8,
-        "role": "mid",
-        "score": 7.3,
-        "top3_rate": null,
-        "reasons": [
-          "近走2.7人気上回り",
-          "前走激走(+3)"
-        ],
-        "top3_pct": 33.0
-      },
-      {
-        "num": 10,
-        "post": 6,
-        "horse_id": "2017101772",
-        "name": "ヤマニンガラッシア",
-        "jockey": "大野",
-        "popularity": 6,
-        "odds": 10.1,
-        "role": "upset",
-        "score": 3.57,
-        "top3_rate": null,
-        "reasons": [
-          "上昇トレンド",
-          "前走激走(+6)"
-        ],
-        "top3_pct": 29.9
-      },
-      {
-        "num": 8,
-        "post": 5,
-        "horse_id": "2022105047",
-        "name": "メランジェ",
-        "jockey": "原",
-        "popularity": 8,
-        "odds": 15.2,
-        "role": "upset",
-        "score": 0.83,
-        "top3_rate": null,
-        "reasons": [
-          "上昇トレンド"
-        ],
-        "top3_pct": 25.2
+        "top3_pct": 51.9
       },
       {
         "num": 9,
         "post": 5,
-        "horse_id": "2018103560",
-        "name": "ワザモノ",
-        "jockey": "丹内",
-        "popularity": 7,
-        "odds": 12.0,
+        "horse_id": "2023102906",
+        "name": "バースデイフライト",
+        "jockey": "松本",
+        "popularity": 4,
+        "odds": 8.3,
+        "role": "mid",
+        "score": -0.01,
+        "top3_rate": null,
+        "reasons": [
+          "最適間隔(56日)",
+          "前走激走(+4)"
+        ],
+        "top3_pct": 32.2
+      },
+      {
+        "num": 1,
+        "post": 1,
+        "horse_id": "2021105739",
+        "name": "オリーボーレン",
+        "jockey": "永島",
+        "popularity": 5,
+        "odds": 8.6,
+        "role": "mid",
+        "score": 5.81,
+        "top3_rate": null,
+        "reasons": [
+          "近走1.3人気上回り",
+          "前走激走(+4)"
+        ],
+        "top3_pct": 29.1
+      },
+      {
+        "num": 3,
+        "post": 2,
+        "horse_id": "2023102125",
+        "name": "サッポロイクコ",
+        "jockey": "菊沢",
+        "popularity": 6,
+        "odds": 10.2,
         "role": "upset",
-        "score": 7.7,
+        "score": 7.67,
         "top3_rate": null,
         "reasons": [
           "近走2.3人気上回り",
           "上昇トレンド",
-          "前走激走(+3)"
+          "前走激走(+7)"
         ],
-        "top3_pct": 22.2
-      }
-    ],
-    "runners": [
-      {
-        "num": 1,
-        "post": 1,
-        "sex_age": "牝4",
-        "weight": 56.0,
-        "trainer": "金成",
-        "horse_id": "2022101272",
-        "name": "スタニングヴュー",
-        "jockey": "伊藤",
-        "popularity": 12,
-        "odds": 23.2,
-        "role": null,
-        "top3_pct": 17.6
+        "top3_pct": 27.7
       },
       {
-        "num": 2,
-        "post": 2,
-        "sex_age": "牡6",
-        "weight": 58.0,
-        "trainer": "金成",
-        "horse_id": "2020105809",
-        "name": "マイネルフォルツァ",
-        "jockey": "石橋脩",
-        "popularity": 11,
-        "odds": 21.3,
-        "role": null,
-        "top3_pct": 16.4
-      },
-      {
-        "num": 3,
-        "post": 2,
-        "sex_age": "牡4",
-        "weight": 58.0,
-        "trainer": "松山",
-        "horse_id": "2022106772",
-        "name": "バセリーナ",
-        "jockey": "柴田大",
-        "popularity": 14,
-        "odds": 52.9,
-        "role": null,
-        "top3_pct": 9.1
-      },
-      {
-        "num": 4,
-        "post": 3,
-        "sex_age": "牡4",
-        "weight": 58.0,
-        "trainer": "相沢",
-        "horse_id": "2022106150",
-        "name": "スワローシチー",
-        "jockey": "杉原",
-        "popularity": 10,
-        "odds": 17.9,
-        "role": null,
-        "top3_pct": 19.1
-      },
-      {
-        "num": 5,
-        "post": 3,
-        "sex_age": "セ4",
-        "weight": 58.0,
-        "trainer": "木村",
-        "horse_id": "2022104939",
-        "name": "ウィンターベル",
-        "jockey": "プーシャン",
-        "popularity": 5,
-        "odds": 9.5,
-        "role": null,
-        "top3_pct": 29.9
-      },
-      {
-        "num": 6,
-        "post": 4,
-        "sex_age": "牡3",
-        "weight": 57.0,
-        "trainer": "小崎",
-        "horse_id": "2023101405",
-        "name": "カクウチ",
-        "jockey": "秋山稔",
-        "popularity": 4,
-        "odds": 7.8,
-        "role": "mid",
-        "top3_pct": 33.0
-      },
-      {
-        "num": 7,
-        "post": 4,
-        "sex_age": "牡4",
-        "weight": 58.0,
-        "trainer": "松山",
-        "horse_id": "2022103308",
-        "name": "ミッドセンチュリー",
-        "jockey": "嶋田",
-        "popularity": 9,
-        "odds": 17.2,
-        "role": null,
-        "top3_pct": 20.6
-      },
-      {
-        "num": 8,
-        "post": 5,
-        "sex_age": "牝4",
-        "weight": 56.0,
-        "trainer": "田中剛",
-        "horse_id": "2022105047",
-        "name": "メランジェ",
-        "jockey": "原",
-        "popularity": 8,
-        "odds": 15.2,
-        "role": "upset",
-        "top3_pct": 25.2
-      },
-      {
-        "num": 9,
-        "post": 5,
-        "sex_age": "牡8",
-        "weight": 58.0,
-        "trainer": "尾関",
-        "horse_id": "2018103560",
-        "name": "ワザモノ",
-        "jockey": "丹内",
+        "num": 13,
+        "post": 7,
+        "horse_id": "2023106887",
+        "name": "ストロベリーツリー",
+        "jockey": "角田和",
         "popularity": 7,
-        "odds": 12.0,
+        "odds": 15.8,
         "role": "upset",
-        "top3_pct": 22.2
-      },
-      {
-        "num": 10,
-        "post": 6,
-        "sex_age": "牡9",
-        "weight": 58.0,
-        "trainer": "辻",
-        "horse_id": "2017101772",
-        "name": "ヤマニンガラッシア",
-        "jockey": "大野",
-        "popularity": 6,
-        "odds": 10.1,
-        "role": "upset",
-        "top3_pct": 29.9
-      },
-      {
-        "num": 11,
-        "post": 6,
-        "sex_age": "牡3",
-        "weight": 57.0,
-        "trainer": "嘉藤",
-        "horse_id": "2023103500",
-        "name": "ウェイクフィールド",
-        "jockey": "田辺",
-        "popularity": 1,
-        "odds": 5.4,
-        "role": "anchor",
-        "top3_pct": 40.0
+        "score": -6.0,
+        "top3_rate": null,
+        "reasons": [
+          "距離適性○(1.8着改善)",
+          "馬場適性○"
+        ],
+        "top3_pct": 17.0
       },
       {
         "num": 12,
-        "post": 7,
-        "sex_age": "セ5",
-        "weight": 58.0,
-        "trainer": "手塚久",
-        "horse_id": "2021105647",
-        "name": "ペッレグリーニ",
-        "jockey": "木幡巧",
-        "popularity": 13,
-        "odds": 28.2,
-        "role": null,
-        "top3_pct": 13.8
-      },
-      {
-        "num": 13,
-        "post": 7,
-        "sex_age": "牝3",
-        "weight": 55.0,
-        "trainer": "鈴木伸",
-        "horse_id": "2023105849",
-        "name": "フリーヤ",
-        "jockey": "横山武",
-        "popularity": 2,
-        "odds": 5.5,
-        "role": null,
-        "top3_pct": 35.3
-      },
-      {
-        "num": 14,
-        "post": 8,
-        "sex_age": "牡3",
-        "weight": 57.0,
-        "trainer": "斎藤誠",
-        "horse_id": "2023101382",
-        "name": "ドッグウッド",
-        "jockey": "マーカンド",
-        "popularity": 3,
-        "odds": 7.4,
-        "role": "mid",
-        "top3_pct": 34.5
-      },
-      {
-        "num": 15,
-        "post": 8,
-        "sex_age": "牡5",
-        "weight": 58.0,
-        "trainer": "青木",
-        "horse_id": "2021102561",
-        "name": "キーウェーブ",
-        "jockey": "古川吉",
-        "popularity": 15,
-        "odds": 70.6,
-        "role": null,
-        "top3_pct": 7.4
-      }
-    ],
-    "buy_str": "軸11 ／ 中穴14・6 ／ 穴10・8・9",
-    "buy_points": 6,
-    "bet_amount": 1800,
-    "number_fixed": true,
-    "post_time": "14:10",
-    "updated_at": "2026-12-13 12:00",
-    "track_cond_announced": true,
-    "course_key": "06-turf-1800-inner",
-    "course_desc": "中山 芝1800m 内回り。右回り。スタンド前からスタートし、ゴール前を1回通り過ぎて、もう1周してゴール",
-    "status": "listed",
-    "upset_level": "高",
-    "top1_odds": 5.4
-  },
-  {
-    "race_id": "202609050408",
-    "race_date": "2026-12-13",
-    "venue": "09",
-    "race_number": 8,
-    "race_name": "3歳以上2勝クラス",
-    "grade": "",
-    "surface": "ダート",
-    "distance": 1200,
-    "weather": "曇",
-    "track_cond": "良",
-    "head_count": 16,
-    "prob": 66.3,
-    "horses": [
-      {
-        "num": 13,
-        "post": 7,
-        "horse_id": "2023101157",
-        "name": "ゼロヴィジビリティ",
-        "jockey": "坂井",
-        "popularity": 1,
-        "odds": 3.8,
-        "role": "anchor",
-        "score": -6.93,
-        "top3_rate": 0.75,
-        "reasons": [],
-        "top3_pct": 45.2
-      },
-      {
-        "num": 2,
-        "post": 1,
-        "horse_id": "2023102051",
-        "name": "ゴールドアーチ",
-        "jockey": "津村",
-        "popularity": 3,
-        "odds": 6.6,
-        "role": "mid",
-        "score": -1.33,
-        "top3_rate": null,
-        "reasons": [],
-        "top3_pct": 33.2
-      },
-      {
-        "num": 14,
-        "post": 7,
-        "horse_id": "2021101121",
-        "name": "ミライテーラー",
-        "jockey": "キング",
-        "popularity": 4,
-        "odds": 10.1,
-        "role": "mid",
-        "score": -2.24,
-        "top3_rate": null,
-        "reasons": [
-          "上昇トレンド",
-          "騎手強化(キング)"
-        ],
-        "top3_pct": 28.8
-      },
-      {
-        "num": 3,
-        "post": 2,
-        "horse_id": "2023104805",
-        "name": "オプティモ",
-        "jockey": "松山",
-        "popularity": 6,
-        "odds": 12.2,
+        "post": 6,
+        "horse_id": "2022104187",
+        "name": "ムーンストラック",
+        "jockey": "丸田",
+        "popularity": 9,
+        "odds": 19.9,
         "role": "upset",
-        "score": 10.56,
-        "top3_rate": null,
-        "reasons": [
-          "近走4.0人気上回り",
-          "前走激走(+6)"
-        ],
-        "top3_pct": 24.9
-      },
-      {
-        "num": 8,
-        "post": 4,
-        "horse_id": "2023101900",
-        "name": "レッドレベンディス",
-        "jockey": "浜中",
-        "popularity": 7,
-        "odds": 15.3,
-        "role": "upset",
-        "score": 2.74,
+        "score": 2.65,
         "top3_rate": null,
         "reasons": [
           "上昇トレンド"
         ],
-        "top3_pct": 22.0
-      },
-      {
-        "num": 12,
-        "post": 6,
-        "horse_id": "2022103746",
-        "name": "マキシマムビスタ",
-        "jockey": "北村友",
-        "popularity": 8,
-        "odds": 17.5,
-        "role": "upset",
-        "score": -7.54,
-        "top3_rate": null,
-        "reasons": [
-          "上昇トレンド",
-          "騎手強化(北村友)",
-          "最適間隔(70日)"
-        ],
-        "top3_pct": 21.9
+        "top3_pct": 16.8
       }
     ],
     "runners": [
       {
         "num": 1,
         "post": 1,
-        "sex_age": "セ4",
-        "weight": 58.0,
-        "trainer": "嘉藤",
-        "horse_id": "2022103924",
-        "name": "ショウナンラリー",
-        "jockey": "池添",
-        "popularity": 16,
-        "odds": 63.5,
-        "role": null,
-        "top3_pct": 7.3
+        "sex_age": "牝5",
+        "weight": 56.0,
+        "trainer": "藤岡健",
+        "horse_id": "2021105739",
+        "name": "オリーボーレン",
+        "jockey": "永島",
+        "popularity": 5,
+        "odds": 8.6,
+        "role": "mid",
+        "top3_pct": 29.1
       },
       {
         "num": 2,
         "post": 1,
-        "sex_age": "牡3",
-        "weight": 57.0,
-        "trainer": "坂口",
-        "horse_id": "2023102051",
-        "name": "ゴールドアーチ",
-        "jockey": "津村",
-        "popularity": 3,
-        "odds": 6.6,
-        "role": "mid",
-        "top3_pct": 33.2
+        "sex_age": "牝3",
+        "weight": 55.0,
+        "trainer": "畑端",
+        "horse_id": "2023109106",
+        "name": "ダイチノナポリ",
+        "jockey": "高倉",
+        "popularity": 1,
+        "odds": 3.8,
+        "role": "anchor",
+        "top3_pct": 51.9
       },
       {
         "num": 3,
         "post": 2,
-        "sex_age": "牡3",
-        "weight": 57.0,
-        "trainer": "緒方",
-        "horse_id": "2023104805",
-        "name": "オプティモ",
-        "jockey": "松山",
+        "sex_age": "牝3",
+        "weight": 55.0,
+        "trainer": "加藤士",
+        "horse_id": "2023102125",
+        "name": "サッポロイクコ",
+        "jockey": "菊沢",
         "popularity": 6,
-        "odds": 12.2,
+        "odds": 10.2,
         "role": "upset",
-        "top3_pct": 24.9
+        "top3_pct": 27.7
       },
       {
         "num": 4,
         "post": 2,
-        "sex_age": "牡5",
-        "weight": 56.0,
-        "trainer": "須貝",
-        "horse_id": "2021105849",
-        "name": "オコタンペ",
-        "jockey": "◇小林美",
-        "popularity": 11,
-        "odds": 25.8,
+        "sex_age": "牝3",
+        "weight": 55.0,
+        "trainer": "今野",
+        "horse_id": "2023105484",
+        "name": "エイシンウィスパー",
+        "jockey": "鮫島駿",
+        "popularity": 3,
+        "odds": 8.2,
         "role": null,
-        "top3_pct": 15.4
+        "top3_pct": 27.3
       },
       {
         "num": 5,
         "post": 3,
-        "sex_age": "牡3",
-        "weight": 57.0,
-        "trainer": "栗田",
-        "horse_id": "2023102007",
-        "name": "ゼファーテソーロ",
-        "jockey": "佐々木",
-        "popularity": 5,
-        "odds": 10.4,
+        "sex_age": "牝5",
+        "weight": 56.0,
+        "trainer": "井上",
+        "horse_id": "2021105857",
+        "name": "ウィンターガーデン",
+        "jockey": "丸山",
+        "popularity": 2,
+        "odds": 7.5,
         "role": null,
-        "top3_pct": 26.6
+        "top3_pct": 31.3
       },
       {
         "num": 6,
         "post": 3,
-        "sex_age": "牝4",
+        "sex_age": "牝3",
         "weight": 55.0,
-        "trainer": "羽月",
-        "horse_id": "2022103078",
-        "name": "ナムラモモ",
-        "jockey": "☆田山",
-        "popularity": 10,
-        "odds": 24.2,
+        "trainer": "小手川",
+        "horse_id": "2023106416",
+        "name": "ゼータレティクル",
+        "jockey": "国分優",
+        "popularity": 17,
+        "odds": 99.0,
         "role": null,
-        "top3_pct": 14.6
+        "top3_pct": 5.0
       },
       {
         "num": 7,
         "post": 4,
         "sex_age": "牝3",
         "weight": 55.0,
-        "trainer": "小栗",
-        "horse_id": "2023105815",
-        "name": "エスカレイト",
-        "jockey": "西村淳",
-        "popularity": 15,
-        "odds": 44.5,
+        "trainer": "奥村豊",
+        "horse_id": "2023103170",
+        "name": "サトノレクタス",
+        "jockey": "荻野琢",
+        "popularity": 12,
+        "odds": 21.6,
         "role": null,
-        "top3_pct": 9.1
+        "top3_pct": 13.7
       },
       {
         "num": 8,
         "post": 4,
-        "sex_age": "牡3",
-        "weight": 57.0,
-        "trainer": "庄野",
-        "horse_id": "2023101900",
-        "name": "レッドレベンディス",
-        "jockey": "浜中",
-        "popularity": 7,
-        "odds": 15.3,
-        "role": "upset",
-        "top3_pct": 22.0
+        "sex_age": "牝3",
+        "weight": 55.0,
+        "trainer": "藤原",
+        "horse_id": "2023107144",
+        "name": "エイカイコバチ",
+        "jockey": "小崎",
+        "popularity": 10,
+        "odds": 20.9,
+        "role": null,
+        "top3_pct": 13.7
       },
       {
         "num": 9,
         "post": 5,
         "sex_age": "牝3",
         "weight": 55.0,
-        "trainer": "秋山",
-        "horse_id": "2023102567",
-        "name": "フェアリーライズ",
-        "jockey": "幸",
-        "popularity": 9,
-        "odds": 20.5,
-        "role": null,
-        "top3_pct": 19.2
+        "trainer": "新谷",
+        "horse_id": "2023102906",
+        "name": "バースデイフライト",
+        "jockey": "松本",
+        "popularity": 4,
+        "odds": 8.3,
+        "role": "mid",
+        "top3_pct": 32.2
       },
       {
         "num": 10,
         "post": 5,
-        "sex_age": "牡7",
-        "weight": 58.0,
-        "trainer": "室井",
-        "horse_id": "2019102321",
-        "name": "キングクー",
-        "jockey": "木幡初",
-        "popularity": 14,
-        "odds": 43.1,
+        "sex_age": "牝3",
+        "weight": 55.0,
+        "trainer": "中舘",
+        "horse_id": "2023105275",
+        "name": "ノーザンタイタン",
+        "jockey": "富田",
+        "popularity": 11,
+        "odds": 21.4,
         "role": null,
-        "top3_pct": 7.8
+        "top3_pct": 16.2
       },
       {
         "num": 11,
         "post": 6,
         "sex_age": "牝3",
         "weight": 55.0,
-        "trainer": "渡辺",
-        "horse_id": "2023104596",
-        "name": "ペルセポネ",
-        "jockey": "吉村",
-        "popularity": 13,
-        "odds": 35.2,
+        "trainer": "宮本",
+        "horse_id": "2023103367",
+        "name": "カトマンズゴールド",
+        "jockey": "亀田",
+        "popularity": 8,
+        "odds": 18.9,
         "role": null,
-        "top3_pct": 11.4
+        "top3_pct": 16.3
       },
       {
         "num": 12,
         "post": 6,
         "sex_age": "牝4",
         "weight": 56.0,
-        "trainer": "斉藤崇",
-        "horse_id": "2022103746",
-        "name": "マキシマムビスタ",
-        "jockey": "北村友",
-        "popularity": 8,
-        "odds": 17.5,
+        "trainer": "武市",
+        "horse_id": "2022104187",
+        "name": "ムーンストラック",
+        "jockey": "丸田",
+        "popularity": 9,
+        "odds": 19.9,
         "role": "upset",
-        "top3_pct": 21.9
+        "top3_pct": 16.8
       },
       {
         "num": 13,
         "post": 7,
-        "sex_age": "牡3",
-        "weight": 57.0,
-        "trainer": "寺島",
-        "horse_id": "2023101157",
-        "name": "ゼロヴィジビリティ",
-        "jockey": "坂井",
-        "popularity": 1,
-        "odds": 3.8,
-        "role": "anchor",
-        "top3_pct": 45.2
+        "sex_age": "牝3",
+        "weight": 55.0,
+        "trainer": "中内田",
+        "horse_id": "2023106887",
+        "name": "ストロベリーツリー",
+        "jockey": "角田和",
+        "popularity": 7,
+        "odds": 15.8,
+        "role": "upset",
+        "top3_pct": 17.0
       },
       {
         "num": 14,
         "post": 7,
-        "sex_age": "牝5",
-        "weight": 56.0,
-        "trainer": "緒方",
-        "horse_id": "2021101121",
-        "name": "ミライテーラー",
-        "jockey": "キング",
-        "popularity": 4,
-        "odds": 10.1,
-        "role": "mid",
-        "top3_pct": 28.8
+        "sex_age": "牝3",
+        "weight": 55.0,
+        "trainer": "柄崎",
+        "horse_id": "2023106418",
+        "name": "インテンスゲイズ",
+        "jockey": "石神道",
+        "popularity": 16,
+        "odds": 62.7,
+        "role": null,
+        "top3_pct": 6.5
       },
       {
         "num": 15,
         "post": 8,
-        "sex_age": "牡3",
-        "weight": 57.0,
-        "trainer": "千田",
-        "horse_id": "2023105024",
-        "name": "ダノンステート",
-        "jockey": "横山典",
-        "popularity": 2,
-        "odds": 5.1,
+        "sex_age": "牝4",
+        "weight": 56.0,
+        "trainer": "柴田",
+        "horse_id": "2022104779",
+        "name": "リトルスカーレット",
+        "jockey": "酒井",
+        "popularity": 13,
+        "odds": 36.6,
         "role": null,
-        "top3_pct": 40.0
+        "top3_pct": 9.4
       },
       {
         "num": 16,
         "post": 8,
-        "sex_age": "牝4",
-        "weight": 56.0,
-        "trainer": "角田",
-        "horse_id": "2022103195",
-        "name": "ヴェントインコーダ",
-        "jockey": "田口",
-        "popularity": 12,
-        "odds": 33.6,
+        "sex_age": "牝3",
+        "weight": 55.0,
+        "trainer": "笹田",
+        "horse_id": "2023102669",
+        "name": "ワダツミ",
+        "jockey": "西塚",
+        "popularity": 14,
+        "odds": 43.2,
         "role": null,
-        "top3_pct": 10.2
+        "top3_pct": 8.4
+      },
+      {
+        "num": 17,
+        "post": 8,
+        "sex_age": "牝3",
+        "weight": 55.0,
+        "trainer": "和田郎",
+        "horse_id": "2023104254",
+        "name": "サウンドファミリエ",
+        "jockey": "河原田",
+        "popularity": 15,
+        "odds": 51.8,
+        "role": null,
+        "top3_pct": 8.2
       }
     ],
-    "buy_str": "軸13 ／ 中穴2・14 ／ 穴3・8・12",
+    "buy_str": "軸2 ／ 中穴9・1 ／ 穴3・13・12",
     "buy_points": 6,
     "bet_amount": 1800,
     "number_fixed": true,
-    "post_time": "13:50",
-    "updated_at": "2026-12-13 12:00",
+    "post_time": "14:00",
+    "updated_at": "2026-12-13 13:00",
     "track_cond_announced": true,
-    "course_key": "09-dirt-1200",
-    "course_desc": "阪神 ダート1200m。右回り。向正面からスタートし、コースを1周せずにゴール",
+    "course_key": "07-turf-2000",
+    "course_desc": "中京 芝2000m。左回り。スタンド前からスタートし、ゴール前を1回通り過ぎて、もう1周してゴール",
     "status": "listed",
     "upset_level": "高",
     "top1_odds": 3.8
@@ -2180,7 +1491,7 @@
         "horse_id": "2023100145",
         "name": "アトモス",
         "jockey": "角田和",
-        "popularity": 2,
+        "popularity": 1,
         "odds": 4.1,
         "role": "anchor",
         "score": 2.21,
@@ -2197,7 +1508,7 @@
         "name": "ルーナディサングエ",
         "jockey": "菅原隆",
         "popularity": 3,
-        "odds": 7.2,
+        "odds": 6.6,
         "role": "mid",
         "score": 2.27,
         "top3_rate": null,
@@ -2205,7 +1516,7 @@
           "距離適性○(1.9着改善)",
           "最適間隔(50日)"
         ],
-        "top3_pct": 33.6
+        "top3_pct": 35.7
       },
       {
         "num": 6,
@@ -2214,14 +1525,14 @@
         "name": "ソウルアンドジャズ",
         "jockey": "川須",
         "popularity": 4,
-        "odds": 9.6,
+        "odds": 10.0,
         "role": "mid",
         "score": -2.45,
         "top3_rate": null,
         "reasons": [
           "最適間隔(50日)"
         ],
-        "top3_pct": 29.5
+        "top3_pct": 29.4
       },
       {
         "num": 3,
@@ -2229,8 +1540,8 @@
         "horse_id": "2023103919",
         "name": "オオツカ",
         "jockey": "小崎",
-        "popularity": 7,
-        "odds": 14.2,
+        "popularity": 6,
+        "odds": 13.7,
         "role": "upset",
         "score": 0.86,
         "top3_rate": null,
@@ -2238,7 +1549,7 @@
           "上昇トレンド",
           "馬場適性○"
         ],
-        "top3_pct": 23.1
+        "top3_pct": 23.8
       },
       {
         "num": 1,
@@ -2246,15 +1557,15 @@
         "horse_id": "2022102700",
         "name": "トゥーザムーン",
         "jockey": "丸山",
-        "popularity": 6,
-        "odds": 14.0,
+        "popularity": 7,
+        "odds": 13.9,
         "role": "upset",
         "score": 3.11,
         "top3_rate": null,
         "reasons": [
           "近走1.7人気上回り"
         ],
-        "top3_pct": 22.8
+        "top3_pct": 22.9
       },
       {
         "num": 4,
@@ -2263,7 +1574,7 @@
         "name": "リアライズオーラム",
         "jockey": "菊沢",
         "popularity": 8,
-        "odds": 16.1,
+        "odds": 16.5,
         "role": "upset",
         "score": 5.25,
         "top3_rate": null,
@@ -2271,7 +1582,7 @@
           "上昇トレンド",
           "最適間隔(50日)"
         ],
-        "top3_pct": 19.7
+        "top3_pct": 19.4
       }
     ],
     "runners": [
@@ -2284,10 +1595,10 @@
         "horse_id": "2022102700",
         "name": "トゥーザムーン",
         "jockey": "丸山",
-        "popularity": 6,
-        "odds": 14.0,
+        "popularity": 7,
+        "odds": 13.9,
         "role": "upset",
-        "top3_pct": 22.8
+        "top3_pct": 22.9
       },
       {
         "num": 2,
@@ -2299,9 +1610,9 @@
         "name": "ホウオウストライク",
         "jockey": "松本",
         "popularity": 5,
-        "odds": 11.5,
+        "odds": 10.7,
         "role": null,
-        "top3_pct": 25.9
+        "top3_pct": 27.3
       },
       {
         "num": 3,
@@ -2312,10 +1623,10 @@
         "horse_id": "2023103919",
         "name": "オオツカ",
         "jockey": "小崎",
-        "popularity": 7,
-        "odds": 14.2,
+        "popularity": 6,
+        "odds": 13.7,
         "role": "upset",
-        "top3_pct": 23.1
+        "top3_pct": 23.8
       },
       {
         "num": 4,
@@ -2327,9 +1638,9 @@
         "name": "リアライズオーラム",
         "jockey": "菊沢",
         "popularity": 8,
-        "odds": 16.1,
+        "odds": 16.5,
         "role": "upset",
-        "top3_pct": 19.7
+        "top3_pct": 19.4
       },
       {
         "num": 5,
@@ -2340,10 +1651,10 @@
         "horse_id": "2023107295",
         "name": "リヒトミューレ",
         "jockey": "亀田",
-        "popularity": 14,
-        "odds": 38.0,
+        "popularity": 12,
+        "odds": 35.4,
         "role": null,
-        "top3_pct": 10.0
+        "top3_pct": 10.7
       },
       {
         "num": 6,
@@ -2355,9 +1666,9 @@
         "name": "ソウルアンドジャズ",
         "jockey": "川須",
         "popularity": 4,
-        "odds": 9.6,
+        "odds": 10.0,
         "role": "mid",
-        "top3_pct": 29.5
+        "top3_pct": 29.4
       },
       {
         "num": 7,
@@ -2369,9 +1680,9 @@
         "name": "ルーナディサングエ",
         "jockey": "菅原隆",
         "popularity": 3,
-        "odds": 7.2,
+        "odds": 6.6,
         "role": "mid",
-        "top3_pct": 33.6
+        "top3_pct": 35.7
       },
       {
         "num": 8,
@@ -2382,10 +1693,10 @@
         "horse_id": "2022101490",
         "name": "スカイビート",
         "jockey": "西塚",
-        "popularity": 12,
-        "odds": 36.5,
+        "popularity": 14,
+        "odds": 40.6,
         "role": null,
-        "top3_pct": 11.1
+        "top3_pct": 10.2
       },
       {
         "num": 9,
@@ -2397,9 +1708,9 @@
         "name": "マシン",
         "jockey": "富田",
         "popularity": 10,
-        "odds": 21.4,
+        "odds": 23.1,
         "role": null,
-        "top3_pct": 18.1
+        "top3_pct": 17.0
       },
       {
         "num": 10,
@@ -2410,10 +1721,10 @@
         "horse_id": "2022102218",
         "name": "サンライズバレット",
         "jockey": "鮫島駿",
-        "popularity": 1,
-        "odds": 4.1,
+        "popularity": 2,
+        "odds": 4.2,
         "role": null,
-        "top3_pct": 45.3
+        "top3_pct": 44.7
       },
       {
         "num": 11,
@@ -2425,9 +1736,9 @@
         "name": "ヴァイヴァーイ",
         "jockey": "国分優",
         "popularity": 13,
-        "odds": 36.8,
+        "odds": 37.6,
         "role": null,
-        "top3_pct": 12.0
+        "top3_pct": 11.8
       },
       {
         "num": 12,
@@ -2439,9 +1750,9 @@
         "name": "テーオーライマン",
         "jockey": "長岡",
         "popularity": 11,
-        "odds": 23.9,
+        "odds": 25.7,
         "role": null,
-        "top3_pct": 18.0
+        "top3_pct": 17.0
       },
       {
         "num": 13,
@@ -2452,7 +1763,7 @@
         "horse_id": "2023100145",
         "name": "アトモス",
         "jockey": "角田和",
-        "popularity": 2,
+        "popularity": 1,
         "odds": 4.1,
         "role": "anchor",
         "top3_pct": 47.2
@@ -2467,9 +1778,9 @@
         "name": "ローゾフィア",
         "jockey": "荻野琢",
         "popularity": 9,
-        "odds": 20.7,
+        "odds": 21.6,
         "role": null,
-        "top3_pct": 15.1
+        "top3_pct": 14.6
       },
       {
         "num": 15,
@@ -2481,9 +1792,9 @@
         "name": "メイケイロゼッタ",
         "jockey": "酒井",
         "popularity": 15,
-        "odds": 51.6,
+        "odds": 56.5,
         "role": null,
-        "top3_pct": 7.2
+        "top3_pct": 6.7
       }
     ],
     "buy_str": "軸13 ／ 中穴7・6 ／ 穴3・1・4",
@@ -2491,7 +1802,7 @@
     "bet_amount": 1800,
     "number_fixed": true,
     "post_time": "14:35",
-    "updated_at": "2026-12-13 12:00",
+    "updated_at": "2026-12-13 13:00",
     "track_cond_announced": true,
     "course_key": "07-dirt-1800",
     "course_desc": "中京 ダート1800m。左回り。スタンド前からスタートし、ゴール前を1回通り過ぎて、もう1周してゴール",
@@ -2500,341 +1811,694 @@
     "top1_odds": 4.1
   },
   {
-    "race_id": "202606050407",
+    "race_id": "202606050409",
     "race_date": "2026-12-13",
     "venue": "06",
-    "race_number": 7,
-    "race_name": "2歳1勝クラス",
+    "race_number": 9,
+    "race_name": "霞ケ浦特別",
     "grade": "",
-    "surface": "ダート",
+    "surface": "芝",
     "distance": 1800,
     "weather": "曇",
-    "track_cond": "稍重",
+    "track_cond": "良",
     "head_count": 15,
-    "prob": 64.9,
+    "prob": 64.6,
     "horses": [
       {
-        "num": 10,
+        "num": 11,
         "post": 6,
-        "horse_id": "2024106700",
-        "name": "ウラノグラフィア",
-        "jockey": "マーカンド",
+        "horse_id": "2023103500",
+        "name": "ウェイクフィールド",
+        "jockey": "田辺",
         "popularity": 1,
-        "odds": 4.9,
+        "odds": 5.4,
         "role": "anchor",
-        "score": 0.0,
-        "top3_rate": 1.0,
+        "score": -2.81,
+        "top3_rate": 0.25,
+        "reasons": [
+          "上昇トレンド",
+          "距離適性○(2.0着改善)",
+          "最適間隔(36日)"
+        ],
+        "top3_pct": 39.9
+      },
+      {
+        "num": 14,
+        "post": 8,
+        "horse_id": "2023101382",
+        "name": "ドッグウッド",
+        "jockey": "マーカンド",
+        "popularity": 3,
+        "odds": 6.5,
+        "role": "mid",
+        "score": -1.33,
+        "top3_rate": null,
         "reasons": [],
-        "top3_pct": 43.9
+        "top3_pct": 37.6
       },
       {
         "num": 6,
         "post": 4,
-        "horse_id": "2024106146",
-        "name": "モルスリール",
-        "jockey": "戸崎圭",
+        "horse_id": "2023101405",
+        "name": "カクウチ",
+        "jockey": "秋山稔",
         "popularity": 4,
-        "odds": 7.2,
+        "odds": 7.9,
         "role": "mid",
-        "score": 1.0,
+        "score": 7.3,
         "top3_rate": null,
         "reasons": [
-          "最適間隔(78日)"
+          "近走2.7人気上回り",
+          "前走激走(+3)"
         ],
-        "top3_pct": 31.6
+        "top3_pct": 32.6
       },
       {
-        "num": 1,
-        "post": 1,
-        "horse_id": "2024106410",
-        "name": "ホウオウシュウ",
-        "jockey": "プーシャン",
-        "popularity": 5,
-        "odds": 7.6,
-        "role": "mid",
-        "score": 1.0,
-        "top3_rate": null,
-        "reasons": [
-          "最適間隔(43日)"
-        ],
-        "top3_pct": 31.4
-      },
-      {
-        "num": 2,
-        "post": 2,
-        "horse_id": "2024105929",
-        "name": "ヘイヴァイタヒチ",
-        "jockey": "横山和",
+        "num": 10,
+        "post": 6,
+        "horse_id": "2017101772",
+        "name": "ヤマニンガラッシア",
+        "jockey": "大野",
         "popularity": 6,
-        "odds": 8.4,
+        "odds": 10.8,
         "role": "upset",
-        "score": 3.0,
-        "top3_rate": null,
-        "reasons": [
-          "最適間隔(50日)"
-        ],
-        "top3_pct": 29.9
-      },
-      {
-        "num": 15,
-        "post": 8,
-        "horse_id": "2024106055",
-        "name": "テンユメノオーロラ",
-        "jockey": "田辺",
-        "popularity": 7,
-        "odds": 15.7,
-        "role": "upset",
-        "score": 2.5,
+        "score": 3.57,
         "top3_rate": null,
         "reasons": [
           "上昇トレンド",
-          "最適間隔(63日)"
+          "前走激走(+6)"
         ],
-        "top3_pct": 22.4
+        "top3_pct": 29.1
       },
       {
-        "num": 3,
-        "post": 2,
-        "horse_id": "2024104851",
-        "name": "ファブリック",
-        "jockey": "丹内",
+        "num": 8,
+        "post": 5,
+        "horse_id": "2022105047",
+        "name": "メランジェ",
+        "jockey": "原",
         "popularity": 9,
-        "odds": 19.6,
+        "odds": 16.3,
         "role": "upset",
-        "score": 10.5,
+        "score": 0.83,
         "top3_rate": null,
         "reasons": [
-          "近走4.0人気上回り",
-          "最適間隔(35日)",
-          "前走激走(+7)"
+          "上昇トレンド"
         ],
-        "top3_pct": 19.4
+        "top3_pct": 24.2
+      },
+      {
+        "num": 7,
+        "post": 4,
+        "horse_id": "2022103308",
+        "name": "ミッドセンチュリー",
+        "jockey": "嶋田",
+        "popularity": 8,
+        "odds": 15.0,
+        "role": "upset",
+        "score": 5.82,
+        "top3_rate": null,
+        "reasons": [
+          "近走1.3人気上回り",
+          "上昇トレンド",
+          "前走激走(+3)"
+        ],
+        "top3_pct": 22.6
       }
     ],
     "runners": [
       {
         "num": 1,
         "post": 1,
-        "sex_age": "牡2",
+        "sex_age": "牝4",
         "weight": 56.0,
-        "trainer": "田中博",
-        "horse_id": "2024106410",
-        "name": "ホウオウシュウ",
-        "jockey": "プーシャン",
-        "popularity": 5,
-        "odds": 7.6,
-        "role": "mid",
-        "top3_pct": 31.4
+        "trainer": "金成",
+        "horse_id": "2022101272",
+        "name": "スタニングヴュー",
+        "jockey": "伊藤",
+        "popularity": 12,
+        "odds": 23.9,
+        "role": null,
+        "top3_pct": 17.1
       },
       {
         "num": 2,
         "post": 2,
-        "sex_age": "牝2",
-        "weight": 55.0,
-        "trainer": "加藤征",
-        "horse_id": "2024105929",
-        "name": "ヘイヴァイタヒチ",
-        "jockey": "横山和",
-        "popularity": 6,
-        "odds": 8.4,
-        "role": "upset",
-        "top3_pct": 29.9
+        "sex_age": "牡6",
+        "weight": 58.0,
+        "trainer": "金成",
+        "horse_id": "2020105809",
+        "name": "マイネルフォルツァ",
+        "jockey": "石橋脩",
+        "popularity": 11,
+        "odds": 21.4,
+        "role": null,
+        "top3_pct": 16.3
       },
       {
         "num": 3,
         "post": 2,
-        "sex_age": "牡2",
-        "weight": 56.0,
-        "trainer": "武井",
-        "horse_id": "2024104851",
-        "name": "ファブリック",
-        "jockey": "丹内",
-        "popularity": 9,
-        "odds": 19.6,
-        "role": "upset",
-        "top3_pct": 19.4
+        "sex_age": "牡4",
+        "weight": 58.0,
+        "trainer": "松山",
+        "horse_id": "2022106772",
+        "name": "バセリーナ",
+        "jockey": "柴田大",
+        "popularity": 14,
+        "odds": 56.8,
+        "role": null,
+        "top3_pct": 8.7
       },
       {
         "num": 4,
         "post": 3,
-        "sex_age": "牡2",
-        "weight": 56.0,
-        "trainer": "田中勝",
-        "horse_id": "2024107168",
-        "name": "ガヤーズサムライ",
-        "jockey": "Ｍデムーロ",
+        "sex_age": "牡4",
+        "weight": 58.0,
+        "trainer": "相沢",
+        "horse_id": "2022106150",
+        "name": "スワローシチー",
+        "jockey": "杉原",
         "popularity": 10,
-        "odds": 20.9,
+        "odds": 17.1,
         "role": null,
-        "top3_pct": 15.5
+        "top3_pct": 19.8
       },
       {
         "num": 5,
         "post": 3,
-        "sex_age": "牡2",
-        "weight": 56.0,
-        "trainer": "稲垣",
-        "horse_id": "2024106596",
-        "name": "ホウオウマジカル",
-        "jockey": "横山武",
-        "popularity": 2,
-        "odds": 6.0,
+        "sex_age": "セ4",
+        "weight": 58.0,
+        "trainer": "木村",
+        "horse_id": "2022104939",
+        "name": "ウィンターベル",
+        "jockey": "プーシャン",
+        "popularity": 5,
+        "odds": 9.8,
         "role": null,
-        "top3_pct": 35.9
+        "top3_pct": 29.2
       },
       {
         "num": 6,
         "post": 4,
-        "sex_age": "牡2",
-        "weight": 56.0,
-        "trainer": "高木",
-        "horse_id": "2024106146",
-        "name": "モルスリール",
-        "jockey": "戸崎圭",
+        "sex_age": "牡3",
+        "weight": 57.0,
+        "trainer": "小崎",
+        "horse_id": "2023101405",
+        "name": "カクウチ",
+        "jockey": "秋山稔",
         "popularity": 4,
-        "odds": 7.2,
+        "odds": 7.9,
         "role": "mid",
-        "top3_pct": 31.6
+        "top3_pct": 32.6
       },
       {
         "num": 7,
         "post": 4,
-        "sex_age": "牡2",
-        "weight": 53.0,
-        "trainer": "相沢",
-        "horse_id": "2024101195",
-        "name": "サクセスボーイ",
-        "jockey": "▲佐藤",
-        "popularity": 13,
-        "odds": 55.2,
-        "role": null,
-        "top3_pct": 6.8
+        "sex_age": "牡4",
+        "weight": 58.0,
+        "trainer": "松山",
+        "horse_id": "2022103308",
+        "name": "ミッドセンチュリー",
+        "jockey": "嶋田",
+        "popularity": 8,
+        "odds": 15.0,
+        "role": "upset",
+        "top3_pct": 22.6
       },
       {
         "num": 8,
         "post": 5,
-        "sex_age": "牡2",
+        "sex_age": "牝4",
         "weight": 56.0,
-        "trainer": "池上",
-        "horse_id": "2024104618",
-        "name": "テールエメール",
-        "jockey": "石橋脩",
-        "popularity": 14,
-        "odds": 61.4,
-        "role": null,
-        "top3_pct": 6.7
+        "trainer": "田中剛",
+        "horse_id": "2022105047",
+        "name": "メランジェ",
+        "jockey": "原",
+        "popularity": 9,
+        "odds": 16.3,
+        "role": "upset",
+        "top3_pct": 24.2
       },
       {
         "num": 9,
         "post": 5,
-        "sex_age": "牡2",
-        "weight": 56.0,
-        "trainer": "斎藤誠",
-        "horse_id": "2024108228",
-        "name": "デミアン",
-        "jockey": "菅原明",
-        "popularity": 3,
-        "odds": 6.4,
+        "sex_age": "牡8",
+        "weight": 58.0,
+        "trainer": "尾関",
+        "horse_id": "2018103560",
+        "name": "ワザモノ",
+        "jockey": "丹内",
+        "popularity": 7,
+        "odds": 12.1,
         "role": null,
-        "top3_pct": 31.2
+        "top3_pct": 22.0
       },
       {
         "num": 10,
         "post": 6,
-        "sex_age": "牡2",
-        "weight": 56.0,
-        "trainer": "宮田",
-        "horse_id": "2024106700",
-        "name": "ウラノグラフィア",
-        "jockey": "マーカンド",
-        "popularity": 1,
-        "odds": 4.9,
-        "role": "anchor",
-        "top3_pct": 43.9
+        "sex_age": "牡9",
+        "weight": 58.0,
+        "trainer": "辻",
+        "horse_id": "2017101772",
+        "name": "ヤマニンガラッシア",
+        "jockey": "大野",
+        "popularity": 6,
+        "odds": 10.8,
+        "role": "upset",
+        "top3_pct": 29.1
       },
       {
         "num": 11,
         "post": 6,
-        "sex_age": "牝2",
-        "weight": 55.0,
-        "trainer": "杉浦",
-        "horse_id": "2024107403",
-        "name": "ハイビスカス",
-        "jockey": "大野",
-        "popularity": 12,
-        "odds": 37.3,
-        "role": null,
-        "top3_pct": 9.8
+        "sex_age": "牡3",
+        "weight": 57.0,
+        "trainer": "嘉藤",
+        "horse_id": "2023103500",
+        "name": "ウェイクフィールド",
+        "jockey": "田辺",
+        "popularity": 1,
+        "odds": 5.4,
+        "role": "anchor",
+        "top3_pct": 39.9
       },
       {
         "num": 12,
         "post": 7,
-        "sex_age": "牡2",
-        "weight": 53.0,
-        "trainer": "杉山晴",
-        "horse_id": "2024102516",
-        "name": "ベルウッドワタル",
-        "jockey": "▲和田陽",
-        "popularity": 8,
-        "odds": 17.4,
+        "sex_age": "セ5",
+        "weight": 58.0,
+        "trainer": "手塚久",
+        "horse_id": "2021105647",
+        "name": "ペッレグリーニ",
+        "jockey": "木幡巧",
+        "popularity": 13,
+        "odds": 31.3,
         "role": null,
-        "top3_pct": 15.8
+        "top3_pct": 12.7
       },
       {
         "num": 13,
         "post": 7,
-        "sex_age": "牡2",
-        "weight": 56.0,
-        "trainer": "加藤士",
-        "horse_id": "2024105462",
-        "name": "ヒゲキリ",
-        "jockey": "三浦",
-        "popularity": 11,
-        "odds": 22.1,
+        "sex_age": "牝3",
+        "weight": 55.0,
+        "trainer": "鈴木伸",
+        "horse_id": "2023105849",
+        "name": "フリーヤ",
+        "jockey": "横山武",
+        "popularity": 2,
+        "odds": 5.6,
         "role": null,
-        "top3_pct": 16.0
+        "top3_pct": 34.8
       },
       {
         "num": 14,
         "post": 8,
-        "sex_age": "牡2",
-        "weight": 56.0,
-        "trainer": "高橋文",
-        "horse_id": "2024102834",
-        "name": "マイセイバー",
-        "jockey": "嶋田",
-        "popularity": 15,
-        "odds": 68.8,
-        "role": null,
-        "top3_pct": 5.6
+        "sex_age": "牡3",
+        "weight": 57.0,
+        "trainer": "斎藤誠",
+        "horse_id": "2023101382",
+        "name": "ドッグウッド",
+        "jockey": "マーカンド",
+        "popularity": 3,
+        "odds": 6.5,
+        "role": "mid",
+        "top3_pct": 37.6
       },
       {
         "num": 15,
         "post": 8,
-        "sex_age": "牝2",
-        "weight": 55.0,
-        "trainer": "平岩",
-        "horse_id": "2024106055",
-        "name": "テンユメノオーロラ",
-        "jockey": "田辺",
-        "popularity": 7,
-        "odds": 15.7,
-        "role": "upset",
-        "top3_pct": 22.4
+        "sex_age": "牡5",
+        "weight": 58.0,
+        "trainer": "青木",
+        "horse_id": "2021102561",
+        "name": "キーウェーブ",
+        "jockey": "古川吉",
+        "popularity": 15,
+        "odds": 71.9,
+        "role": null,
+        "top3_pct": 7.3
       }
     ],
-    "buy_str": "軸10 ／ 中穴6・1 ／ 穴2・15・3",
+    "buy_str": "軸11 ／ 中穴14・6 ／ 穴10・8・7",
     "buy_points": 6,
     "bet_amount": 1800,
     "number_fixed": true,
-    "post_time": "13:10",
-    "updated_at": "2026-12-13 12:00",
+    "post_time": "14:10",
+    "updated_at": "2026-12-13 13:00",
     "track_cond_announced": true,
-    "course_key": "06-dirt-1800",
-    "course_desc": "中山 ダート1800m。右回り。スタンド前からスタートし、ゴール前を1回通り過ぎて、もう1周してゴール",
+    "course_key": "06-turf-1800-inner",
+    "course_desc": "中山 芝1800m 内回り。右回り。スタンド前からスタートし、ゴール前を1回通り過ぎて、もう1周してゴール",
     "status": "listed",
     "upset_level": "高",
-    "top1_odds": 4.9
+    "top1_odds": 5.4
+  },
+  {
+    "race_id": "202609050408",
+    "race_date": "2026-12-13",
+    "venue": "09",
+    "race_number": 8,
+    "race_name": "3歳以上2勝クラス",
+    "grade": "",
+    "surface": "ダート",
+    "distance": 1200,
+    "weather": "曇",
+    "track_cond": "良",
+    "head_count": 16,
+    "prob": 63.4,
+    "horses": [
+      {
+        "num": 13,
+        "post": 7,
+        "horse_id": "2023101157",
+        "name": "ゼロヴィジビリティ",
+        "jockey": "坂井",
+        "popularity": 1,
+        "odds": 3.6,
+        "role": "anchor",
+        "score": -6.93,
+        "top3_rate": 0.75,
+        "reasons": [],
+        "top3_pct": 46.5
+      },
+      {
+        "num": 2,
+        "post": 1,
+        "horse_id": "2023102051",
+        "name": "ゴールドアーチ",
+        "jockey": "津村",
+        "popularity": 3,
+        "odds": 6.1,
+        "role": "mid",
+        "score": -1.33,
+        "top3_rate": null,
+        "reasons": [],
+        "top3_pct": 34.9
+      },
+      {
+        "num": 14,
+        "post": 7,
+        "horse_id": "2021101121",
+        "name": "ミライテーラー",
+        "jockey": "キング",
+        "popularity": 4,
+        "odds": 10.5,
+        "role": "mid",
+        "score": -2.24,
+        "top3_rate": null,
+        "reasons": [
+          "上昇トレンド",
+          "騎手強化(キング)"
+        ],
+        "top3_pct": 28.0
+      },
+      {
+        "num": 3,
+        "post": 2,
+        "horse_id": "2023104805",
+        "name": "オプティモ",
+        "jockey": "松山",
+        "popularity": 6,
+        "odds": 11.6,
+        "role": "upset",
+        "score": 10.56,
+        "top3_rate": null,
+        "reasons": [
+          "近走4.0人気上回り",
+          "前走激走(+6)"
+        ],
+        "top3_pct": 25.8
+      },
+      {
+        "num": 8,
+        "post": 4,
+        "horse_id": "2023101900",
+        "name": "レッドレベンディス",
+        "jockey": "浜中",
+        "popularity": 7,
+        "odds": 17.0,
+        "role": "upset",
+        "score": 2.74,
+        "top3_rate": null,
+        "reasons": [
+          "上昇トレンド"
+        ],
+        "top3_pct": 20.9
+      },
+      {
+        "num": 12,
+        "post": 6,
+        "horse_id": "2022103746",
+        "name": "マキシマムビスタ",
+        "jockey": "北村友",
+        "popularity": 8,
+        "odds": 18.5,
+        "role": "upset",
+        "score": -7.54,
+        "top3_rate": null,
+        "reasons": [
+          "上昇トレンド",
+          "騎手強化(北村友)",
+          "最適間隔(70日)"
+        ],
+        "top3_pct": 20.9
+      }
+    ],
+    "runners": [
+      {
+        "num": 1,
+        "post": 1,
+        "sex_age": "セ4",
+        "weight": 58.0,
+        "trainer": "嘉藤",
+        "horse_id": "2022103924",
+        "name": "ショウナンラリー",
+        "jockey": "池添",
+        "popularity": 16,
+        "odds": 69.4,
+        "role": null,
+        "top3_pct": 6.8
+      },
+      {
+        "num": 2,
+        "post": 1,
+        "sex_age": "牡3",
+        "weight": 57.0,
+        "trainer": "坂口",
+        "horse_id": "2023102051",
+        "name": "ゴールドアーチ",
+        "jockey": "津村",
+        "popularity": 3,
+        "odds": 6.1,
+        "role": "mid",
+        "top3_pct": 34.9
+      },
+      {
+        "num": 3,
+        "post": 2,
+        "sex_age": "牡3",
+        "weight": 57.0,
+        "trainer": "緒方",
+        "horse_id": "2023104805",
+        "name": "オプティモ",
+        "jockey": "松山",
+        "popularity": 6,
+        "odds": 11.6,
+        "role": "upset",
+        "top3_pct": 25.8
+      },
+      {
+        "num": 4,
+        "post": 2,
+        "sex_age": "牡5",
+        "weight": 56.0,
+        "trainer": "須貝",
+        "horse_id": "2021105849",
+        "name": "オコタンペ",
+        "jockey": "◇小林美",
+        "popularity": 11,
+        "odds": 28.0,
+        "role": null,
+        "top3_pct": 14.4
+      },
+      {
+        "num": 5,
+        "post": 3,
+        "sex_age": "牡3",
+        "weight": 57.0,
+        "trainer": "栗田",
+        "horse_id": "2023102007",
+        "name": "ゼファーテソーロ",
+        "jockey": "佐々木",
+        "popularity": 5,
+        "odds": 11.2,
+        "role": null,
+        "top3_pct": 26.3
+      },
+      {
+        "num": 6,
+        "post": 3,
+        "sex_age": "牝4",
+        "weight": 55.0,
+        "trainer": "羽月",
+        "horse_id": "2022103078",
+        "name": "ナムラモモ",
+        "jockey": "☆田山",
+        "popularity": 10,
+        "odds": 26.8,
+        "role": null,
+        "top3_pct": 13.3
+      },
+      {
+        "num": 7,
+        "post": 4,
+        "sex_age": "牝3",
+        "weight": 55.0,
+        "trainer": "小栗",
+        "horse_id": "2023105815",
+        "name": "エスカレイト",
+        "jockey": "西村淳",
+        "popularity": 15,
+        "odds": 48.9,
+        "role": null,
+        "top3_pct": 8.4
+      },
+      {
+        "num": 8,
+        "post": 4,
+        "sex_age": "牡3",
+        "weight": 57.0,
+        "trainer": "庄野",
+        "horse_id": "2023101900",
+        "name": "レッドレベンディス",
+        "jockey": "浜中",
+        "popularity": 7,
+        "odds": 17.0,
+        "role": "upset",
+        "top3_pct": 20.9
+      },
+      {
+        "num": 9,
+        "post": 5,
+        "sex_age": "牝3",
+        "weight": 55.0,
+        "trainer": "秋山",
+        "horse_id": "2023102567",
+        "name": "フェアリーライズ",
+        "jockey": "幸",
+        "popularity": 9,
+        "odds": 19.1,
+        "role": null,
+        "top3_pct": 20.3
+      },
+      {
+        "num": 10,
+        "post": 5,
+        "sex_age": "牡7",
+        "weight": 58.0,
+        "trainer": "室井",
+        "horse_id": "2019102321",
+        "name": "キングクー",
+        "jockey": "木幡初",
+        "popularity": 14,
+        "odds": 47.6,
+        "role": null,
+        "top3_pct": 7.1
+      },
+      {
+        "num": 11,
+        "post": 6,
+        "sex_age": "牝3",
+        "weight": 55.0,
+        "trainer": "渡辺",
+        "horse_id": "2023104596",
+        "name": "ペルセポネ",
+        "jockey": "吉村",
+        "popularity": 12,
+        "odds": 38.5,
+        "role": null,
+        "top3_pct": 10.5
+      },
+      {
+        "num": 12,
+        "post": 6,
+        "sex_age": "牝4",
+        "weight": 56.0,
+        "trainer": "斉藤崇",
+        "horse_id": "2022103746",
+        "name": "マキシマムビスタ",
+        "jockey": "北村友",
+        "popularity": 8,
+        "odds": 18.5,
+        "role": "upset",
+        "top3_pct": 20.9
+      },
+      {
+        "num": 13,
+        "post": 7,
+        "sex_age": "牡3",
+        "weight": 57.0,
+        "trainer": "寺島",
+        "horse_id": "2023101157",
+        "name": "ゼロヴィジビリティ",
+        "jockey": "坂井",
+        "popularity": 1,
+        "odds": 3.6,
+        "role": "anchor",
+        "top3_pct": 46.5
+      },
+      {
+        "num": 14,
+        "post": 7,
+        "sex_age": "牝5",
+        "weight": 56.0,
+        "trainer": "緒方",
+        "horse_id": "2021101121",
+        "name": "ミライテーラー",
+        "jockey": "キング",
+        "popularity": 4,
+        "odds": 10.5,
+        "role": "mid",
+        "top3_pct": 28.0
+      },
+      {
+        "num": 15,
+        "post": 8,
+        "sex_age": "牡3",
+        "weight": 57.0,
+        "trainer": "千田",
+        "horse_id": "2023105024",
+        "name": "ダノンステート",
+        "jockey": "横山典",
+        "popularity": 2,
+        "odds": 4.9,
+        "role": null,
+        "top3_pct": 41.0
+      },
+      {
+        "num": 16,
+        "post": 8,
+        "sex_age": "牝4",
+        "weight": 56.0,
+        "trainer": "角田",
+        "horse_id": "2022103195",
+        "name": "ヴェントインコーダ",
+        "jockey": "田口",
+        "popularity": 13,
+        "odds": 38.5,
+        "role": null,
+        "top3_pct": 9.0
+      }
+    ],
+    "buy_str": "軸13 ／ 中穴2・14 ／ 穴3・8・12",
+    "buy_points": 6,
+    "bet_amount": 1800,
+    "number_fixed": true,
+    "post_time": "13:50",
+    "updated_at": "2026-12-13 13:00",
+    "track_cond_announced": true,
+    "course_key": "09-dirt-1200",
+    "course_desc": "阪神 ダート1200m。右回り。向正面からスタートし、コースを1周せずにゴール",
+    "status": "listed",
+    "upset_level": "高",
+    "top1_odds": 3.6
   },
   {
     "race_id": "202607040412",
@@ -2848,7 +2512,7 @@
     "weather": "曇",
     "track_cond": "良",
     "head_count": 15,
-    "prob": 62.3,
+    "prob": 61.7,
     "horses": [
       {
         "num": 15,
@@ -2867,13 +2531,29 @@
         "top3_pct": 54.8
       },
       {
+        "num": 8,
+        "post": 5,
+        "horse_id": "2022105817",
+        "name": "アルディスティーノ",
+        "jockey": "◇今村",
+        "popularity": 4,
+        "odds": 8.0,
+        "role": "mid",
+        "score": 2.01,
+        "top3_rate": null,
+        "reasons": [
+          "近走1.3人気上回り"
+        ],
+        "top3_pct": 33.6
+      },
+      {
         "num": 2,
         "post": 2,
         "horse_id": "2023102615",
         "name": "ホワイトオーキッド",
         "jockey": "西塚",
         "popularity": 3,
-        "odds": 7.0,
+        "odds": 7.6,
         "role": "mid",
         "score": 4.98,
         "top3_rate": null,
@@ -2881,23 +2561,7 @@
           "上昇トレンド",
           "前走激走(+5)"
         ],
-        "top3_pct": 34.7
-      },
-      {
-        "num": 8,
-        "post": 5,
-        "horse_id": "2022105817",
-        "name": "アルディスティーノ",
-        "jockey": "◇今村",
-        "popularity": 4,
-        "odds": 8.1,
-        "role": "mid",
-        "score": 2.01,
-        "top3_rate": null,
-        "reasons": [
-          "近走1.3人気上回り"
-        ],
-        "top3_pct": 33.4
+        "top3_pct": 32.6
       },
       {
         "num": 6,
@@ -2906,7 +2570,7 @@
         "name": "ショウナンダイン",
         "jockey": "丸山",
         "popularity": 6,
-        "odds": 9.4,
+        "odds": 9.3,
         "role": "upset",
         "score": 3.73,
         "top3_rate": null,
@@ -2914,7 +2578,7 @@
           "近走1.3人気上回り",
           "最適間隔(70日)"
         ],
-        "top3_pct": 26.8
+        "top3_pct": 27.0
       },
       {
         "num": 9,
@@ -2923,12 +2587,12 @@
         "name": "ゴーゴータカシ",
         "jockey": "△石神道",
         "popularity": 8,
-        "odds": 17.3,
+        "odds": 16.0,
         "role": "upset",
         "score": 0.89,
         "top3_rate": null,
         "reasons": [],
-        "top3_pct": 19.3
+        "top3_pct": 19.8
       },
       {
         "num": 5,
@@ -2937,14 +2601,14 @@
         "name": "ペカリーナ",
         "jockey": "長岡",
         "popularity": 7,
-        "odds": 14.7,
+        "odds": 13.7,
         "role": "upset",
         "score": 0.33,
         "top3_rate": null,
         "reasons": [
           "上昇トレンド"
         ],
-        "top3_pct": 17.4
+        "top3_pct": 18.5
       }
     ],
     "runners": [
@@ -2958,9 +2622,9 @@
         "name": "ショウナンマルチ",
         "jockey": "鮫島駿",
         "popularity": 2,
-        "odds": 6.0,
+        "odds": 5.9,
         "role": null,
-        "top3_pct": 35.9
+        "top3_pct": 36.3
       },
       {
         "num": 2,
@@ -2972,9 +2636,9 @@
         "name": "ホワイトオーキッド",
         "jockey": "西塚",
         "popularity": 3,
-        "odds": 7.0,
+        "odds": 7.6,
         "role": "mid",
-        "top3_pct": 34.7
+        "top3_pct": 32.6
       },
       {
         "num": 3,
@@ -2986,9 +2650,9 @@
         "name": "スリラーナイト",
         "jockey": "松本",
         "popularity": 5,
-        "odds": 8.4,
+        "odds": 8.5,
         "role": null,
-        "top3_pct": 28.7
+        "top3_pct": 28.5
       },
       {
         "num": 4,
@@ -2999,10 +2663,10 @@
         "horse_id": "2022101425",
         "name": "エナジーショット",
         "jockey": "富田",
-        "popularity": 13,
-        "odds": 48.5,
+        "popularity": 12,
+        "odds": 50.1,
         "role": null,
-        "top3_pct": 9.9
+        "top3_pct": 9.6
       },
       {
         "num": 5,
@@ -3014,9 +2678,9 @@
         "name": "ペカリーナ",
         "jockey": "長岡",
         "popularity": 7,
-        "odds": 14.7,
+        "odds": 13.7,
         "role": "upset",
-        "top3_pct": 17.4
+        "top3_pct": 18.5
       },
       {
         "num": 6,
@@ -3028,9 +2692,9 @@
         "name": "ショウナンダイン",
         "jockey": "丸山",
         "popularity": 6,
-        "odds": 9.4,
+        "odds": 9.3,
         "role": "upset",
-        "top3_pct": 26.8
+        "top3_pct": 27.0
       },
       {
         "num": 7,
@@ -3042,9 +2706,9 @@
         "name": "オタルグリーン",
         "jockey": "△柴田裕",
         "popularity": 15,
-        "odds": 73.0,
+        "odds": 63.2,
         "role": null,
-        "top3_pct": 6.6
+        "top3_pct": 7.6
       },
       {
         "num": 8,
@@ -3056,9 +2720,9 @@
         "name": "アルディスティーノ",
         "jockey": "◇今村",
         "popularity": 4,
-        "odds": 8.1,
+        "odds": 8.0,
         "role": "mid",
-        "top3_pct": 33.4
+        "top3_pct": 33.6
       },
       {
         "num": 9,
@@ -3070,9 +2734,9 @@
         "name": "ゴーゴータカシ",
         "jockey": "△石神道",
         "popularity": 8,
-        "odds": 17.3,
+        "odds": 16.0,
         "role": "upset",
-        "top3_pct": 19.3
+        "top3_pct": 19.8
       },
       {
         "num": 10,
@@ -3084,9 +2748,9 @@
         "name": "コスモレッド",
         "jockey": "酒井",
         "popularity": 11,
-        "odds": 31.8,
+        "odds": 33.5,
         "role": null,
-        "top3_pct": 11.9
+        "top3_pct": 11.3
       },
       {
         "num": 11,
@@ -3111,8 +2775,8 @@
         "horse_id": "2023106484",
         "name": "フェーダーローター",
         "jockey": "小崎",
-        "popularity": 14,
-        "odds": 50.6,
+        "popularity": 13,
+        "odds": 50.5,
         "role": null,
         "top3_pct": 6.3
       },
@@ -3139,10 +2803,10 @@
         "horse_id": "2022103327",
         "name": "バム",
         "jockey": "小林脩",
-        "popularity": 12,
-        "odds": 46.3,
+        "popularity": 14,
+        "odds": 50.5,
         "role": null,
-        "top3_pct": 9.7
+        "top3_pct": 8.9
       },
       {
         "num": 15,
@@ -3159,12 +2823,12 @@
         "top3_pct": 54.8
       }
     ],
-    "buy_str": "軸15 ／ 中穴2・8 ／ 穴6・9・5",
+    "buy_str": "軸15 ／ 中穴8・2 ／ 穴6・9・5",
     "buy_points": 6,
     "bet_amount": 1800,
     "number_fixed": true,
     "post_time": "16:01",
-    "updated_at": "2026-12-13 12:00",
+    "updated_at": "2026-12-13 13:00",
     "track_cond_announced": true,
     "course_key": "07-turf-1600",
     "course_desc": "中京 芝1600m。左回り。1〜2コーナーの引き込み線からスタートし、コースを1周せずにゴール",
@@ -4197,358 +3861,6 @@
     "top1_odds": 4.9
   },
   {
-    "race_id": "202606050411",
-    "race_date": "2026-12-13",
-    "venue": "06",
-    "race_number": 11,
-    "race_name": "カペラS",
-    "grade": "",
-    "surface": "ダート",
-    "distance": 1200,
-    "weather": "曇",
-    "track_cond": "稍重",
-    "head_count": 16,
-    "prob": 58.5,
-    "horses": [
-      {
-        "num": 3,
-        "post": 2,
-        "horse_id": "2022110137",
-        "name": "ドラゴンウェルズ",
-        "jockey": "戸崎圭",
-        "popularity": 1,
-        "odds": 3.0,
-        "role": "anchor",
-        "score": -3.88,
-        "top3_rate": 0.5,
-        "reasons": [],
-        "top3_pct": 48.5
-      },
-      {
-        "num": 10,
-        "post": 5,
-        "horse_id": "2023110090",
-        "name": "エコロレーヴ",
-        "jockey": "マーカンド",
-        "popularity": 3,
-        "odds": 6.2,
-        "role": "mid",
-        "score": 4.82,
-        "top3_rate": null,
-        "reasons": [
-          "近走1.3人気上回り",
-          "最適間隔(36日)"
-        ],
-        "top3_pct": 37.3
-      },
-      {
-        "num": 9,
-        "post": 5,
-        "horse_id": "2022105495",
-        "name": "マーゴットゲイン",
-        "jockey": "木幡巧",
-        "popularity": 4,
-        "odds": 6.5,
-        "role": "mid",
-        "score": 17.79,
-        "top3_rate": null,
-        "reasons": [
-          "近走7.0人気上回り",
-          "前走激走(+9)"
-        ],
-        "top3_pct": 32.8
-      },
-      {
-        "num": 11,
-        "post": 6,
-        "horse_id": "2021110164",
-        "name": "インビンシブルパパ",
-        "jockey": "小沢",
-        "popularity": 6,
-        "odds": 15.2,
-        "role": "upset",
-        "score": -5.77,
-        "top3_rate": null,
-        "reasons": [
-          "上昇トレンド",
-          "馬場適性○"
-        ],
-        "top3_pct": 24.0
-      },
-      {
-        "num": 16,
-        "post": 8,
-        "horse_id": "2020106006",
-        "name": "ドンアミティエ",
-        "jockey": "荻野極",
-        "popularity": 7,
-        "odds": 19.1,
-        "role": "upset",
-        "score": 0.46,
-        "top3_rate": null,
-        "reasons": [
-          "上昇トレンド"
-        ],
-        "top3_pct": 16.4
-      },
-      {
-        "num": 5,
-        "post": 3,
-        "horse_id": "2021104461",
-        "name": "ガビーズシスター",
-        "jockey": "吉田隼",
-        "popularity": 8,
-        "odds": 19.9,
-        "role": "upset",
-        "score": 4.12,
-        "top3_rate": null,
-        "reasons": [
-          "上昇トレンド",
-          "馬場適性○"
-        ],
-        "top3_pct": 15.4
-      }
-    ],
-    "runners": [
-      {
-        "num": 1,
-        "post": 1,
-        "sex_age": "牡7",
-        "weight": 57.0,
-        "trainer": "鈴木孝",
-        "horse_id": "2019101975",
-        "name": "ナムラフランク",
-        "jockey": "原",
-        "popularity": 15,
-        "odds": 80.2,
-        "role": null,
-        "top3_pct": 4.7
-      },
-      {
-        "num": 2,
-        "post": 1,
-        "sex_age": "牡7",
-        "weight": 57.0,
-        "trainer": "小林",
-        "horse_id": "2019101633",
-        "name": "サンライズアムール",
-        "jockey": "古川吉",
-        "popularity": 9,
-        "odds": 31.6,
-        "role": null,
-        "top3_pct": 12.2
-      },
-      {
-        "num": 3,
-        "post": 2,
-        "sex_age": "牡4",
-        "weight": 58.0,
-        "trainer": "藤原",
-        "horse_id": "2022110137",
-        "name": "ドラゴンウェルズ",
-        "jockey": "戸崎圭",
-        "popularity": 1,
-        "odds": 3.0,
-        "role": "anchor",
-        "top3_pct": 48.5
-      },
-      {
-        "num": 4,
-        "post": 2,
-        "sex_age": "牡4",
-        "weight": 57.0,
-        "trainer": "河嶋",
-        "horse_id": "2022106394",
-        "name": "クラスペディア",
-        "jockey": "川又",
-        "popularity": 13,
-        "odds": 44.9,
-        "role": null,
-        "top3_pct": 8.7
-      },
-      {
-        "num": 5,
-        "post": 3,
-        "sex_age": "牝5",
-        "weight": 55.0,
-        "trainer": "坂井英",
-        "horse_id": "2021104461",
-        "name": "ガビーズシスター",
-        "jockey": "吉田隼",
-        "popularity": 8,
-        "odds": 19.9,
-        "role": "upset",
-        "top3_pct": 15.4
-      },
-      {
-        "num": 6,
-        "post": 3,
-        "sex_age": "牝5",
-        "weight": 55.0,
-        "trainer": "中竹",
-        "horse_id": "2021100768",
-        "name": "ジョーローリット",
-        "jockey": "菅原明",
-        "popularity": 10,
-        "odds": 31.9,
-        "role": null,
-        "top3_pct": 12.7
-      },
-      {
-        "num": 7,
-        "post": 4,
-        "sex_age": "牡5",
-        "weight": 57.0,
-        "trainer": "伊坂",
-        "horse_id": "2021100114",
-        "name": "ブレーザー",
-        "jockey": "田辺",
-        "popularity": 12,
-        "odds": 44.0,
-        "role": null,
-        "top3_pct": 8.7
-      },
-      {
-        "num": 8,
-        "post": 4,
-        "sex_age": "牡4",
-        "weight": 58.0,
-        "trainer": "中村",
-        "horse_id": "2022106610",
-        "name": "ヤマニンチェルキ",
-        "jockey": "横山武",
-        "popularity": 5,
-        "odds": 12.2,
-        "role": null,
-        "top3_pct": 18.0
-      },
-      {
-        "num": 9,
-        "post": 5,
-        "sex_age": "牡4",
-        "weight": 57.0,
-        "trainer": "伊坂",
-        "horse_id": "2022105495",
-        "name": "マーゴットゲイン",
-        "jockey": "木幡巧",
-        "popularity": 4,
-        "odds": 6.5,
-        "role": "mid",
-        "top3_pct": 32.8
-      },
-      {
-        "num": 10,
-        "post": 5,
-        "sex_age": "牡3",
-        "weight": 56.0,
-        "trainer": "森秀",
-        "horse_id": "2023110090",
-        "name": "エコロレーヴ",
-        "jockey": "マーカンド",
-        "popularity": 3,
-        "odds": 6.2,
-        "role": "mid",
-        "top3_pct": 37.3
-      },
-      {
-        "num": 11,
-        "post": 6,
-        "sex_age": "牡5",
-        "weight": 57.0,
-        "trainer": "伊藤大",
-        "horse_id": "2021110164",
-        "name": "インビンシブルパパ",
-        "jockey": "小沢",
-        "popularity": 6,
-        "odds": 15.2,
-        "role": "upset",
-        "top3_pct": 24.0
-      },
-      {
-        "num": 12,
-        "post": 6,
-        "sex_age": "牡7",
-        "weight": 57.0,
-        "trainer": "岡田",
-        "horse_id": "2019102238",
-        "name": "クロジシジョー",
-        "jockey": "菱田",
-        "popularity": 14,
-        "odds": 54.1,
-        "role": null,
-        "top3_pct": 7.2
-      },
-      {
-        "num": 13,
-        "post": 7,
-        "sex_age": "牡6",
-        "weight": 57.0,
-        "trainer": "水野",
-        "horse_id": "2020103876",
-        "name": "モンドプリューム",
-        "jockey": "武藤",
-        "popularity": 11,
-        "odds": 33.6,
-        "role": null,
-        "top3_pct": 14.0
-      },
-      {
-        "num": 14,
-        "post": 7,
-        "sex_age": "牡3",
-        "weight": 57.0,
-        "trainer": "田中淳",
-        "horse_id": "2023100496",
-        "name": "ベストグリーン",
-        "jockey": "横山和",
-        "popularity": 2,
-        "odds": 5.7,
-        "role": null,
-        "top3_pct": 39.3
-      },
-      {
-        "num": 15,
-        "post": 8,
-        "sex_age": "牝4",
-        "weight": 55.0,
-        "trainer": "矢作",
-        "horse_id": "2022100490",
-        "name": "モズナナスター",
-        "jockey": "柴田大",
-        "popularity": 16,
-        "odds": 81.7,
-        "role": null,
-        "top3_pct": 4.5
-      },
-      {
-        "num": 16,
-        "post": 8,
-        "sex_age": "牡6",
-        "weight": 57.0,
-        "trainer": "今野",
-        "horse_id": "2020106006",
-        "name": "ドンアミティエ",
-        "jockey": "荻野極",
-        "popularity": 7,
-        "odds": 19.1,
-        "role": "upset",
-        "top3_pct": 16.4
-      }
-    ],
-    "buy_str": "軸3 ／ 中穴10・9 ／ 穴11・16・5",
-    "buy_points": 6,
-    "bet_amount": 1800,
-    "number_fixed": true,
-    "post_time": "15:20",
-    "updated_at": "2026-12-13 12:00",
-    "track_cond_announced": true,
-    "course_key": "06-dirt-1200",
-    "course_desc": "中山 ダート1200m。右回り。芝の引き込み線からスタートし（はじめは芝を走る）、コースを1周せずにゴール",
-    "status": "listed",
-    "upset_level": "中",
-    "top1_odds": 3.0
-  },
-  {
     "race_id": "202609050311",
     "race_date": "2026-12-12",
     "venue": "09",
@@ -4906,707 +4218,356 @@
     "top1_odds": 3.5
   },
   {
-    "race_id": "202606050410",
+    "race_id": "202606050411",
     "race_date": "2026-12-13",
     "venue": "06",
-    "race_number": 10,
-    "race_name": "師走S",
+    "race_number": 11,
+    "race_name": "カペラS",
     "grade": "",
     "surface": "ダート",
-    "distance": 1800,
+    "distance": 1200,
     "weather": "曇",
     "track_cond": "稍重",
     "head_count": 16,
     "prob": 57.8,
     "horses": [
       {
-        "num": 9,
-        "post": 5,
-        "horse_id": "2022104865",
-        "name": "ヘニーガイスト",
-        "jockey": "マーカンド",
+        "num": 3,
+        "post": 2,
+        "horse_id": "2022110137",
+        "name": "ドラゴンウェルズ",
+        "jockey": "戸崎圭",
         "popularity": 1,
         "odds": 2.9,
         "role": "anchor",
-        "score": -1.8,
-        "top3_rate": 0.714,
+        "score": -3.88,
+        "top3_rate": 0.5,
         "reasons": [],
-        "top3_pct": 54.6
-      },
-      {
-        "num": 1,
-        "post": 1,
-        "horse_id": "2022100394",
-        "name": "メリークリスマス",
-        "jockey": "三浦",
-        "popularity": 3,
-        "odds": 6.7,
-        "role": "mid",
-        "score": 3.33,
-        "top3_rate": null,
-        "reasons": [
-          "近走1.7人気上回り"
-        ],
-        "top3_pct": 36.9
-      },
-      {
-        "num": 12,
-        "post": 6,
-        "horse_id": "2022105225",
-        "name": "レディーフランシス",
-        "jockey": "大野",
-        "popularity": 4,
-        "odds": 8.6,
-        "role": "mid",
-        "score": 6.86,
-        "top3_rate": null,
-        "reasons": [
-          "上昇トレンド",
-          "最適間隔(82日)",
-          "前走激走(+6)"
-        ],
-        "top3_pct": 28.7
+        "top3_pct": 49.3
       },
       {
         "num": 10,
         "post": 5,
-        "horse_id": "2018102576",
-        "name": "ロードプレジール",
-        "jockey": "高杉",
-        "popularity": 7,
-        "odds": 21.4,
-        "role": "upset",
-        "score": 13.26,
+        "horse_id": "2023110090",
+        "name": "エコロレーヴ",
+        "jockey": "マーカンド",
+        "popularity": 3,
+        "odds": 6.1,
+        "role": "mid",
+        "score": 4.82,
         "top3_rate": null,
         "reasons": [
-          "近走4.7人気上回り",
-          "上昇トレンド",
-          "最適間隔(56日)",
-          "前走激走(+5)"
+          "近走1.3人気上回り",
+          "最適間隔(36日)"
         ],
-        "top3_pct": 17.0
+        "top3_pct": 37.6
       },
       {
-        "num": 4,
-        "post": 2,
-        "horse_id": "2022105979",
-        "name": "ピカピカサンダー",
-        "jockey": "荻野極",
-        "popularity": 6,
-        "odds": 17.5,
-        "role": "upset",
-        "score": -7.08,
+        "num": 9,
+        "post": 5,
+        "horse_id": "2022105495",
+        "name": "マーゴットゲイン",
+        "jockey": "木幡巧",
+        "popularity": 4,
+        "odds": 6.6,
+        "role": "mid",
+        "score": 17.79,
         "top3_rate": null,
         "reasons": [
-          "騎手強化(荻野極)",
-          "最適間隔(56日)"
+          "近走7.0人気上回り",
+          "前走激走(+9)"
         ],
-        "top3_pct": 16.7
+        "top3_pct": 32.3
       },
       {
         "num": 11,
         "post": 6,
-        "horse_id": "2022102493",
-        "name": "トリリオンボーイ",
-        "jockey": "吉田隼",
-        "popularity": 8,
-        "odds": 27.5,
+        "horse_id": "2021110164",
+        "name": "インビンシブルパパ",
+        "jockey": "小沢",
+        "popularity": 6,
+        "odds": 15.3,
         "role": "upset",
-        "score": 5.46,
+        "score": -5.77,
         "top3_rate": null,
         "reasons": [
-          "近走4.7人気上回り"
+          "上昇トレンド",
+          "馬場適性○"
         ],
-        "top3_pct": 14.8
-      }
-    ],
-    "runners": [
-      {
-        "num": 1,
-        "post": 1,
-        "sex_age": "牡4",
-        "weight": 56.0,
-        "trainer": "小手川",
-        "horse_id": "2022100394",
-        "name": "メリークリスマス",
-        "jockey": "三浦",
-        "popularity": 3,
-        "odds": 6.7,
-        "role": "mid",
-        "top3_pct": 36.9
-      },
-      {
-        "num": 2,
-        "post": 1,
-        "sex_age": "牡4",
-        "weight": 56.0,
-        "trainer": "栗田",
-        "horse_id": "2022102280",
-        "name": "チュウワクリスエス",
-        "jockey": "原田和",
-        "popularity": 9,
-        "odds": 30.4,
-        "role": null,
-        "top3_pct": 13.5
-      },
-      {
-        "num": 3,
-        "post": 2,
-        "sex_age": "牡4",
-        "weight": 54.0,
-        "trainer": "清水久",
-        "horse_id": "2022104745",
-        "name": "シャルクハフト",
-        "jockey": "原",
-        "popularity": 11,
-        "odds": 34.1,
-        "role": null,
-        "top3_pct": 11.1
-      },
-      {
-        "num": 4,
-        "post": 2,
-        "sex_age": "牡4",
-        "weight": 55.0,
-        "trainer": "鹿戸",
-        "horse_id": "2022105979",
-        "name": "ピカピカサンダー",
-        "jockey": "荻野極",
-        "popularity": 6,
-        "odds": 17.5,
-        "role": "upset",
-        "top3_pct": 16.7
+        "top3_pct": 23.8
       },
       {
         "num": 5,
         "post": 3,
-        "sex_age": "牡5",
-        "weight": 56.0,
-        "trainer": "竹内",
-        "horse_id": "2021107001",
-        "name": "ピュアキアン",
-        "jockey": "吉田豊",
-        "popularity": 15,
-        "odds": 66.6,
-        "role": null,
-        "top3_pct": 7.4
-      },
-      {
-        "num": 6,
-        "post": 3,
-        "sex_age": "セ5",
-        "weight": 56.0,
-        "trainer": "野中",
-        "horse_id": "2021103987",
-        "name": "スナークラファエロ",
-        "jockey": "木幡巧",
-        "popularity": 13,
-        "odds": 37.3,
-        "role": null,
-        "top3_pct": 13.0
-      },
-      {
-        "num": 7,
-        "post": 4,
-        "sex_age": "牡6",
-        "weight": 56.0,
-        "trainer": "矢作",
-        "horse_id": "2020105633",
-        "name": "リビアングラス",
-        "jockey": "Ｍデムーロ",
-        "popularity": 10,
-        "odds": 33.6,
-        "role": null,
-        "top3_pct": 10.8
-      },
-      {
-        "num": 8,
-        "post": 4,
-        "sex_age": "セ5",
-        "weight": 57.0,
-        "trainer": "佐藤悠",
-        "horse_id": "2021104416",
-        "name": "ワイドブリザード",
-        "jockey": "戸崎圭",
-        "popularity": 5,
-        "odds": 12.4,
-        "role": null,
-        "top3_pct": 17.5
-      },
-      {
-        "num": 9,
-        "post": 5,
-        "sex_age": "牡4",
-        "weight": 57.0,
-        "trainer": "加藤征",
-        "horse_id": "2022104865",
-        "name": "ヘニーガイスト",
-        "jockey": "マーカンド",
-        "popularity": 1,
-        "odds": 2.9,
-        "role": "anchor",
-        "top3_pct": 54.6
-      },
-      {
-        "num": 10,
-        "post": 5,
-        "sex_age": "牡8",
-        "weight": 56.0,
-        "trainer": "佐藤悠",
-        "horse_id": "2018102576",
-        "name": "ロードプレジール",
-        "jockey": "高杉",
-        "popularity": 7,
-        "odds": 21.4,
-        "role": "upset",
-        "top3_pct": 17.0
-      },
-      {
-        "num": 11,
-        "post": 6,
-        "sex_age": "セ4",
-        "weight": 54.0,
-        "trainer": "武井",
-        "horse_id": "2022102493",
-        "name": "トリリオンボーイ",
+        "horse_id": "2021104461",
+        "name": "ガビーズシスター",
         "jockey": "吉田隼",
-        "popularity": 8,
-        "odds": 27.5,
+        "popularity": 7,
+        "odds": 19.8,
         "role": "upset",
-        "top3_pct": 14.8
-      },
-      {
-        "num": 12,
-        "post": 6,
-        "sex_age": "牝4",
-        "weight": 53.0,
-        "trainer": "和田勇",
-        "horse_id": "2022105225",
-        "name": "レディーフランシス",
-        "jockey": "大野",
-        "popularity": 4,
-        "odds": 8.6,
-        "role": "mid",
-        "top3_pct": 28.7
-      },
-      {
-        "num": 13,
-        "post": 7,
-        "sex_age": "牡4",
-        "weight": 56.0,
-        "trainer": "鈴木慎",
-        "horse_id": "2022105823",
-        "name": "サムシャイン",
-        "jockey": "横山和",
-        "popularity": 2,
-        "odds": 4.3,
-        "role": null,
-        "top3_pct": 46.1
-      },
-      {
-        "num": 14,
-        "post": 7,
-        "sex_age": "牡4",
-        "weight": 56.0,
-        "trainer": "武英",
-        "horse_id": "2022103614",
-        "name": "ヒルノハンブルク",
-        "jockey": "プーシャン",
-        "popularity": 12,
-        "odds": 35.7,
-        "role": null,
-        "top3_pct": 10.9
-      },
-      {
-        "num": 15,
-        "post": 8,
-        "sex_age": "牝5",
-        "weight": 53.0,
-        "trainer": "相沢",
-        "horse_id": "2021100980",
-        "name": "オーケーバーディー",
-        "jockey": "横山琉",
-        "popularity": 14,
-        "odds": 40.6,
-        "role": null,
-        "top3_pct": 8.8
+        "score": 4.12,
+        "top3_rate": null,
+        "reasons": [
+          "上昇トレンド",
+          "馬場適性○"
+        ],
+        "top3_pct": 15.4
       },
       {
         "num": 16,
         "post": 8,
-        "sex_age": "牡8",
-        "weight": 55.0,
-        "trainer": "森秀",
-        "horse_id": "2018100830",
-        "name": "ダイシンピスケス",
-        "jockey": "江田照",
-        "popularity": 16,
-        "odds": 101.3,
-        "role": null,
-        "top3_pct": 3.8
-      }
-    ],
-    "buy_str": "軸9 ／ 中穴1・12 ／ 穴10・4・11",
-    "buy_points": 6,
-    "bet_amount": 1800,
-    "number_fixed": true,
-    "post_time": "14:45",
-    "updated_at": "2026-12-13 12:00",
-    "track_cond_announced": true,
-    "course_key": "06-dirt-1800",
-    "course_desc": "中山 ダート1800m。右回り。スタンド前からスタートし、ゴール前を1回通り過ぎて、もう1周してゴール",
-    "status": "listed",
-    "upset_level": "中",
-    "top1_odds": 2.9
-  },
-  {
-    "race_id": "202606050412",
-    "race_date": "2026-12-13",
-    "venue": "06",
-    "race_number": 12,
-    "race_name": "3歳以上1勝クラス",
-    "grade": "",
-    "surface": "芝",
-    "distance": 1800,
-    "weather": "曇",
-    "track_cond": "良",
-    "head_count": 16,
-    "prob": 57.5,
-    "horses": [
-      {
-        "num": 4,
-        "post": 2,
-        "horse_id": "2023105783",
-        "name": "ホールドザデイ",
-        "jockey": "横山和",
-        "popularity": 1,
-        "odds": 4.1,
-        "role": "anchor",
-        "score": -0.67,
-        "top3_rate": 0.375,
-        "reasons": [],
-        "top3_pct": 47.0
-      },
-      {
-        "num": 6,
-        "post": 3,
-        "horse_id": "2023107320",
-        "name": "リスレジャンデール",
-        "jockey": "三浦",
-        "popularity": 4,
-        "odds": 7.5,
-        "role": "mid",
-        "score": -1.13,
-        "top3_rate": null,
-        "reasons": [
-          "上昇トレンド",
-          "騎手強化(三浦)"
-        ],
-        "top3_pct": 29.5
-      },
-      {
-        "num": 14,
-        "post": 7,
-        "horse_id": "2022105182",
-        "name": "メリザンド",
-        "jockey": "マーカンド",
-        "popularity": 5,
-        "odds": 9.7,
-        "role": "mid",
-        "score": 3.01,
-        "top3_rate": null,
-        "reasons": [
-          "上昇トレンド",
-          "前走激走(+5)"
-        ],
-        "top3_pct": 26.9
-      },
-      {
-        "num": 10,
-        "post": 5,
-        "horse_id": "2023105239",
-        "name": "ゴバド",
-        "jockey": "菱田",
-        "popularity": 6,
-        "odds": 11.3,
-        "role": "upset",
-        "score": -0.2,
-        "top3_rate": null,
-        "reasons": [
-          "上昇トレンド",
-          "最適間隔(62日)"
-        ],
-        "top3_pct": 25.9
-      },
-      {
-        "num": 2,
-        "post": 1,
-        "horse_id": "2021102203",
-        "name": "トレベルオール",
-        "jockey": "大野",
-        "popularity": 7,
-        "odds": 14.9,
-        "role": "upset",
-        "score": -5.8,
-        "top3_rate": null,
-        "reasons": [
-          "最適間隔(36日)"
-        ],
-        "top3_pct": 19.2
-      },
-      {
-        "num": 3,
-        "post": 2,
-        "horse_id": "2023103298",
-        "name": "ダイユウアレグロ",
-        "jockey": "田辺",
+        "horse_id": "2020106006",
+        "name": "ドンアミティエ",
+        "jockey": "荻野極",
         "popularity": 8,
-        "odds": 14.9,
+        "odds": 20.5,
         "role": "upset",
-        "score": -12.1,
+        "score": 0.46,
         "top3_rate": null,
-        "reasons": [],
-        "top3_pct": 18.7
+        "reasons": [
+          "上昇トレンド"
+        ],
+        "top3_pct": 15.4
       }
     ],
     "runners": [
       {
         "num": 1,
         "post": 1,
-        "sex_age": "牝3",
+        "sex_age": "牡7",
+        "weight": 57.0,
+        "trainer": "鈴木孝",
+        "horse_id": "2019101975",
+        "name": "ナムラフランク",
+        "jockey": "原",
+        "popularity": 15,
+        "odds": 82.3,
+        "role": null,
+        "top3_pct": 4.6
+      },
+      {
+        "num": 2,
+        "post": 1,
+        "sex_age": "牡7",
+        "weight": 57.0,
+        "trainer": "小林",
+        "horse_id": "2019101633",
+        "name": "サンライズアムール",
+        "jockey": "古川吉",
+        "popularity": 11,
+        "odds": 34.5,
+        "role": null,
+        "top3_pct": 11.2
+      },
+      {
+        "num": 3,
+        "post": 2,
+        "sex_age": "牡4",
+        "weight": 58.0,
+        "trainer": "藤原",
+        "horse_id": "2022110137",
+        "name": "ドラゴンウェルズ",
+        "jockey": "戸崎圭",
+        "popularity": 1,
+        "odds": 2.9,
+        "role": "anchor",
+        "top3_pct": 49.3
+      },
+      {
+        "num": 4,
+        "post": 2,
+        "sex_age": "牡4",
+        "weight": 57.0,
+        "trainer": "河嶋",
+        "horse_id": "2022106394",
+        "name": "クラスペディア",
+        "jockey": "川又",
+        "popularity": 13,
+        "odds": 47.1,
+        "role": null,
+        "top3_pct": 8.3
+      },
+      {
+        "num": 5,
+        "post": 3,
+        "sex_age": "牝5",
         "weight": 55.0,
-        "trainer": "武井",
-        "horse_id": "2023105559",
-        "name": "サンヴィクトワール",
-        "jockey": "プーシャン",
+        "trainer": "坂井英",
+        "horse_id": "2021104461",
+        "name": "ガビーズシスター",
+        "jockey": "吉田隼",
+        "popularity": 7,
+        "odds": 19.8,
+        "role": "upset",
+        "top3_pct": 15.4
+      },
+      {
+        "num": 6,
+        "post": 3,
+        "sex_age": "牝5",
+        "weight": 55.0,
+        "trainer": "中竹",
+        "horse_id": "2021100768",
+        "name": "ジョーローリット",
+        "jockey": "菅原明",
+        "popularity": 10,
+        "odds": 33.5,
+        "role": null,
+        "top3_pct": 12.2
+      },
+      {
+        "num": 7,
+        "post": 4,
+        "sex_age": "牡5",
+        "weight": 57.0,
+        "trainer": "伊坂",
+        "horse_id": "2021100114",
+        "name": "ブレーザー",
+        "jockey": "田辺",
+        "popularity": 12,
+        "odds": 46.3,
+        "role": null,
+        "top3_pct": 8.4
+      },
+      {
+        "num": 8,
+        "post": 4,
+        "sex_age": "牡4",
+        "weight": 58.0,
+        "trainer": "中村",
+        "horse_id": "2022106610",
+        "name": "ヤマニンチェルキ",
+        "jockey": "横山武",
+        "popularity": 5,
+        "odds": 12.1,
+        "role": null,
+        "top3_pct": 18.0
+      },
+      {
+        "num": 9,
+        "post": 5,
+        "sex_age": "牡4",
+        "weight": 57.0,
+        "trainer": "伊坂",
+        "horse_id": "2022105495",
+        "name": "マーゴットゲイン",
+        "jockey": "木幡巧",
+        "popularity": 4,
+        "odds": 6.6,
+        "role": "mid",
+        "top3_pct": 32.3
+      },
+      {
+        "num": 10,
+        "post": 5,
+        "sex_age": "牡3",
+        "weight": 56.0,
+        "trainer": "森秀",
+        "horse_id": "2023110090",
+        "name": "エコロレーヴ",
+        "jockey": "マーカンド",
+        "popularity": 3,
+        "odds": 6.1,
+        "role": "mid",
+        "top3_pct": 37.6
+      },
+      {
+        "num": 11,
+        "post": 6,
+        "sex_age": "牡5",
+        "weight": 57.0,
+        "trainer": "伊藤大",
+        "horse_id": "2021110164",
+        "name": "インビンシブルパパ",
+        "jockey": "小沢",
+        "popularity": 6,
+        "odds": 15.3,
+        "role": "upset",
+        "top3_pct": 23.8
+      },
+      {
+        "num": 12,
+        "post": 6,
+        "sex_age": "牡7",
+        "weight": 57.0,
+        "trainer": "岡田",
+        "horse_id": "2019102238",
+        "name": "クロジシジョー",
+        "jockey": "菱田",
+        "popularity": 14,
+        "odds": 53.8,
+        "role": null,
+        "top3_pct": 7.3
+      },
+      {
+        "num": 13,
+        "post": 7,
+        "sex_age": "牡6",
+        "weight": 57.0,
+        "trainer": "水野",
+        "horse_id": "2020103876",
+        "name": "モンドプリューム",
+        "jockey": "武藤",
+        "popularity": 9,
+        "odds": 33.4,
+        "role": null,
+        "top3_pct": 14.1
+      },
+      {
+        "num": 14,
+        "post": 7,
+        "sex_age": "牡3",
+        "weight": 57.0,
+        "trainer": "田中淳",
+        "horse_id": "2023100496",
+        "name": "ベストグリーン",
+        "jockey": "横山和",
         "popularity": 2,
         "odds": 5.6,
         "role": null,
-        "top3_pct": 40.6
-      },
-      {
-        "num": 2,
-        "post": 1,
-        "sex_age": "牡5",
-        "weight": 58.0,
-        "trainer": "辻",
-        "horse_id": "2021102203",
-        "name": "トレベルオール",
-        "jockey": "大野",
-        "popularity": 7,
-        "odds": 14.9,
-        "role": "upset",
-        "top3_pct": 19.2
-      },
-      {
-        "num": 3,
-        "post": 2,
-        "sex_age": "牡3",
-        "weight": 57.0,
-        "trainer": "松永康",
-        "horse_id": "2023103298",
-        "name": "ダイユウアレグロ",
-        "jockey": "田辺",
-        "popularity": 8,
-        "odds": 14.9,
-        "role": "upset",
-        "top3_pct": 18.7
-      },
-      {
-        "num": 4,
-        "post": 2,
-        "sex_age": "牝3",
-        "weight": 55.0,
-        "trainer": "田中勝",
-        "horse_id": "2023105783",
-        "name": "ホールドザデイ",
-        "jockey": "横山和",
-        "popularity": 1,
-        "odds": 4.1,
-        "role": "anchor",
-        "top3_pct": 47.0
-      },
-      {
-        "num": 5,
-        "post": 3,
-        "sex_age": "牡4",
-        "weight": 58.0,
-        "trainer": "杉浦",
-        "horse_id": "2022103629",
-        "name": "ウーバーストロング",
-        "jockey": "木幡育",
-        "popularity": 16,
-        "odds": 138.1,
-        "role": null,
-        "top3_pct": 3.7
-      },
-      {
-        "num": 6,
-        "post": 3,
-        "sex_age": "牝3",
-        "weight": 55.0,
-        "trainer": "栗田",
-        "horse_id": "2023107320",
-        "name": "リスレジャンデール",
-        "jockey": "三浦",
-        "popularity": 4,
-        "odds": 7.5,
-        "role": "mid",
-        "top3_pct": 29.5
-      },
-      {
-        "num": 7,
-        "post": 4,
-        "sex_age": "牝4",
-        "weight": 56.0,
-        "trainer": "蛯名利",
-        "horse_id": "2022104851",
-        "name": "アレクレア",
-        "jockey": "松岡",
-        "popularity": 9,
-        "odds": 21.4,
-        "role": null,
-        "top3_pct": 16.6
-      },
-      {
-        "num": 8,
-        "post": 4,
-        "sex_age": "牡5",
-        "weight": 58.0,
-        "trainer": "水野",
-        "horse_id": "2021106199",
-        "name": "ウインドラート",
-        "jockey": "木幡巧",
-        "popularity": 10,
-        "odds": 24.1,
-        "role": null,
-        "top3_pct": 16.8
-      },
-      {
-        "num": 9,
-        "post": 5,
-        "sex_age": "牡4",
-        "weight": 55.0,
-        "trainer": "加藤和",
-        "horse_id": "2022101498",
-        "name": "クモヒトツナイ",
-        "jockey": "▲水沼",
-        "popularity": 14,
-        "odds": 66.2,
-        "role": null,
-        "top3_pct": 5.1
-      },
-      {
-        "num": 10,
-        "post": 5,
-        "sex_age": "牝3",
-        "weight": 55.0,
-        "trainer": "加藤征",
-        "horse_id": "2023105239",
-        "name": "ゴバド",
-        "jockey": "菱田",
-        "popularity": 6,
-        "odds": 11.3,
-        "role": "upset",
-        "top3_pct": 25.9
-      },
-      {
-        "num": 11,
-        "post": 6,
-        "sex_age": "牡3",
-        "weight": 57.0,
-        "trainer": "萱野",
-        "horse_id": "2023105662",
-        "name": "ドゥーニ",
-        "jockey": "原田和",
-        "popularity": 15,
-        "odds": 109.7,
-        "role": null,
-        "top3_pct": 3.9
-      },
-      {
-        "num": 12,
-        "post": 6,
-        "sex_age": "牡3",
-        "weight": 57.0,
-        "trainer": "黒岩",
-        "horse_id": "2023102504",
-        "name": "セーヌデローヴ",
-        "jockey": "石川",
-        "popularity": 11,
-        "odds": 25.9,
-        "role": null,
-        "top3_pct": 14.3
-      },
-      {
-        "num": 13,
-        "post": 7,
-        "sex_age": "牝3",
-        "weight": 55.0,
-        "trainer": "上原博",
-        "horse_id": "2023107148",
-        "name": "マカレイ",
-        "jockey": "戸崎圭",
-        "popularity": 3,
-        "odds": 6.8,
-        "role": null,
-        "top3_pct": 24.2
-      },
-      {
-        "num": 14,
-        "post": 7,
-        "sex_age": "牝4",
-        "weight": 56.0,
-        "trainer": "小手川",
-        "horse_id": "2022105182",
-        "name": "メリザンド",
-        "jockey": "マーカンド",
-        "popularity": 5,
-        "odds": 9.7,
-        "role": "mid",
-        "top3_pct": 26.9
+        "top3_pct": 39.6
       },
       {
         "num": 15,
         "post": 8,
-        "sex_age": "牝3",
-        "weight": 52.0,
-        "trainer": "伊藤伸",
-        "horse_id": "2023102737",
-        "name": "ポポラヴィスタ",
-        "jockey": "▲遠藤",
-        "popularity": 13,
-        "odds": 29.4,
+        "sex_age": "牝4",
+        "weight": 55.0,
+        "trainer": "矢作",
+        "horse_id": "2022100490",
+        "name": "モズナナスター",
+        "jockey": "柴田大",
+        "popularity": 16,
+        "odds": 87.9,
         "role": null,
-        "top3_pct": 13.9
+        "top3_pct": 4.1
       },
       {
         "num": 16,
         "post": 8,
-        "sex_age": "牡4",
-        "weight": 58.0,
-        "trainer": "戸田",
-        "horse_id": "2022102961",
-        "name": "シックスパック",
-        "jockey": "丹内",
-        "popularity": 12,
-        "odds": 28.8,
-        "role": null,
-        "top3_pct": 12.9
+        "sex_age": "牡6",
+        "weight": 57.0,
+        "trainer": "今野",
+        "horse_id": "2020106006",
+        "name": "ドンアミティエ",
+        "jockey": "荻野極",
+        "popularity": 8,
+        "odds": 20.5,
+        "role": "upset",
+        "top3_pct": 15.4
       }
     ],
-    "buy_str": "軸4 ／ 中穴6・14 ／ 穴10・2・3",
+    "buy_str": "軸3 ／ 中穴10・9 ／ 穴11・5・16",
     "buy_points": 6,
     "bet_amount": 1800,
     "number_fixed": true,
-    "post_time": "16:15",
-    "updated_at": "2026-12-13 12:00",
+    "post_time": "15:20",
+    "updated_at": "2026-12-13 13:00",
     "track_cond_announced": true,
-    "course_key": "06-turf-1800-inner",
-    "course_desc": "中山 芝1800m 内回り。右回り。スタンド前からスタートし、ゴール前を1回通り過ぎて、もう1周してゴール",
+    "course_key": "06-dirt-1200",
+    "course_desc": "中山 ダート1200m。右回り。芝の引き込み線からスタートし（はじめは芝を走る）、コースを1周せずにゴール",
     "status": "listed",
     "upset_level": "中",
-    "top1_odds": 4.1
+    "top1_odds": 2.9
   },
   {
     "race_id": "202609050407",
@@ -5620,7 +4581,7 @@
     "weather": "曇",
     "track_cond": "良",
     "head_count": 17,
-    "prob": 56.6,
+    "prob": 57.5,
     "horses": [
       {
         "num": 7,
@@ -5629,14 +4590,30 @@
         "name": "ペイジャー",
         "jockey": "川田",
         "popularity": 1,
-        "odds": 3.7,
+        "odds": 3.4,
         "role": "anchor",
         "score": 1.39,
         "top3_rate": 1.0,
         "reasons": [
           "騎手強化(川田)"
         ],
-        "top3_pct": 47.0
+        "top3_pct": 49.4
+      },
+      {
+        "num": 16,
+        "post": 8,
+        "horse_id": "2022104710",
+        "name": "ムーンライトラガー",
+        "jockey": "池添",
+        "popularity": 3,
+        "odds": 5.8,
+        "role": "mid",
+        "score": 3.08,
+        "top3_rate": null,
+        "reasons": [
+          "近走1.7人気上回り"
+        ],
+        "top3_pct": 38.9
       },
       {
         "num": 12,
@@ -5645,7 +4622,7 @@
         "name": "ロードレジェロ",
         "jockey": "松若",
         "popularity": 4,
-        "odds": 6.6,
+        "odds": 6.2,
         "role": "mid",
         "score": 3.54,
         "top3_rate": null,
@@ -5653,24 +4630,7 @@
           "近走1.3人気上回り",
           "上昇トレンド"
         ],
-        "top3_pct": 37.1
-      },
-      {
-        "num": 2,
-        "post": 1,
-        "horse_id": "2022105534",
-        "name": "シャンパンライフ",
-        "jockey": "松山",
-        "popularity": 3,
-        "odds": 6.1,
-        "role": "mid",
-        "score": 2.33,
-        "top3_rate": null,
-        "reasons": [
-          "上昇トレンド",
-          "前走激走(+3)"
-        ],
-        "top3_pct": 34.1
+        "top3_pct": 38.6
       },
       {
         "num": 13,
@@ -5679,7 +4639,7 @@
         "name": "エイズルブルーム",
         "jockey": "キング",
         "popularity": 6,
-        "odds": 12.4,
+        "odds": 12.8,
         "role": "upset",
         "score": 1.88,
         "top3_rate": null,
@@ -5687,24 +4647,7 @@
           "騎手強化(キング)",
           "最適間隔(43日)"
         ],
-        "top3_pct": 26.0
-      },
-      {
-        "num": 6,
-        "post": 3,
-        "horse_id": "2023103153",
-        "name": "ベルサンローラン",
-        "jockey": "吉村",
-        "popularity": 7,
-        "odds": 14.9,
-        "role": "upset",
-        "score": -4.17,
-        "top3_rate": null,
-        "reasons": [
-          "上昇トレンド",
-          "最適間隔(83日)"
-        ],
-        "top3_pct": 21.6
+        "top3_pct": 25.4
       },
       {
         "num": 5,
@@ -5712,13 +4655,30 @@
         "horse_id": "2022105470",
         "name": "コスモグローリー",
         "jockey": "幸",
-        "popularity": 8,
-        "odds": 15.7,
+        "popularity": 7,
+        "odds": 14.0,
         "role": "upset",
         "score": -2.82,
         "top3_rate": null,
         "reasons": [],
-        "top3_pct": 21.5
+        "top3_pct": 23.3
+      },
+      {
+        "num": 6,
+        "post": 3,
+        "horse_id": "2023103153",
+        "name": "ベルサンローラン",
+        "jockey": "吉村",
+        "popularity": 8,
+        "odds": 15.6,
+        "role": "upset",
+        "score": -4.17,
+        "top3_rate": null,
+        "reasons": [
+          "上昇トレンド",
+          "最適間隔(83日)"
+        ],
+        "top3_pct": 21.1
       }
     ],
     "runners": [
@@ -5731,10 +4691,10 @@
         "horse_id": "2023101577",
         "name": "フレイムスター",
         "jockey": "津村",
-        "popularity": 11,
-        "odds": 38.2,
+        "popularity": 10,
+        "odds": 42.2,
         "role": null,
-        "top3_pct": 10.7
+        "top3_pct": 9.9
       },
       {
         "num": 2,
@@ -5745,10 +4705,10 @@
         "horse_id": "2022105534",
         "name": "シャンパンライフ",
         "jockey": "松山",
-        "popularity": 3,
-        "odds": 6.1,
-        "role": "mid",
-        "top3_pct": 34.1
+        "popularity": 2,
+        "odds": 5.7,
+        "role": null,
+        "top3_pct": 35.7
       },
       {
         "num": 3,
@@ -5760,9 +4720,9 @@
         "name": "ドラリズム",
         "jockey": "佐々木",
         "popularity": 16,
-        "odds": 96.6,
+        "odds": 115.0,
         "role": null,
-        "top3_pct": 4.6
+        "top3_pct": 4.0
       },
       {
         "num": 4,
@@ -5774,9 +4734,9 @@
         "name": "アームアンフルール",
         "jockey": "太宰",
         "popularity": 17,
-        "odds": 149.1,
+        "odds": 158.5,
         "role": null,
-        "top3_pct": 2.8
+        "top3_pct": 2.7
       },
       {
         "num": 5,
@@ -5787,10 +4747,10 @@
         "horse_id": "2022105470",
         "name": "コスモグローリー",
         "jockey": "幸",
-        "popularity": 8,
-        "odds": 15.7,
+        "popularity": 7,
+        "odds": 14.0,
         "role": "upset",
-        "top3_pct": 21.5
+        "top3_pct": 23.3
       },
       {
         "num": 6,
@@ -5801,10 +4761,10 @@
         "horse_id": "2023103153",
         "name": "ベルサンローラン",
         "jockey": "吉村",
-        "popularity": 7,
-        "odds": 14.9,
+        "popularity": 8,
+        "odds": 15.6,
         "role": "upset",
-        "top3_pct": 21.6
+        "top3_pct": 21.1
       },
       {
         "num": 7,
@@ -5816,9 +4776,9 @@
         "name": "ペイジャー",
         "jockey": "川田",
         "popularity": 1,
-        "odds": 3.7,
+        "odds": 3.4,
         "role": "anchor",
-        "top3_pct": 47.0
+        "top3_pct": 49.4
       },
       {
         "num": 8,
@@ -5830,9 +4790,9 @@
         "name": "ジーティーシップ",
         "jockey": "◇小林美",
         "popularity": 13,
-        "odds": 43.2,
+        "odds": 69.6,
         "role": null,
-        "top3_pct": 7.1
+        "top3_pct": 4.6
       },
       {
         "num": 9,
@@ -5844,9 +4804,9 @@
         "name": "ゴールドブレス",
         "jockey": "国分恭",
         "popularity": 9,
-        "odds": 25.1,
+        "odds": 30.3,
         "role": null,
-        "top3_pct": 16.9
+        "top3_pct": 14.5
       },
       {
         "num": 10,
@@ -5857,10 +4817,10 @@
         "horse_id": "2023102542",
         "name": "ミルトベスト",
         "jockey": "藤懸",
-        "popularity": 10,
-        "odds": 35.7,
+        "popularity": 11,
+        "odds": 42.7,
         "role": null,
-        "top3_pct": 8.4
+        "top3_pct": 7.1
       },
       {
         "num": 11,
@@ -5872,9 +4832,9 @@
         "name": "コスモクラシック",
         "jockey": "斎藤",
         "popularity": 14,
-        "odds": 68.9,
+        "odds": 75.0,
         "role": null,
-        "top3_pct": 5.7
+        "top3_pct": 5.3
       },
       {
         "num": 12,
@@ -5886,9 +4846,9 @@
         "name": "ロードレジェロ",
         "jockey": "松若",
         "popularity": 4,
-        "odds": 6.6,
+        "odds": 6.2,
         "role": "mid",
-        "top3_pct": 37.1
+        "top3_pct": 38.6
       },
       {
         "num": 13,
@@ -5900,9 +4860,9 @@
         "name": "エイズルブルーム",
         "jockey": "キング",
         "popularity": 6,
-        "odds": 12.4,
+        "odds": 12.8,
         "role": "upset",
-        "top3_pct": 26.0
+        "top3_pct": 25.4
       },
       {
         "num": 14,
@@ -5914,9 +4874,9 @@
         "name": "レイワノキセキ",
         "jockey": "浜中",
         "popularity": 12,
-        "odds": 40.9,
+        "odds": 55.1,
         "role": null,
-        "top3_pct": 9.2
+        "top3_pct": 7.1
       },
       {
         "num": 15,
@@ -5928,9 +4888,9 @@
         "name": "マサハヤモーブ",
         "jockey": "☆田山",
         "popularity": 15,
-        "odds": 84.7,
+        "odds": 85.8,
         "role": null,
-        "top3_pct": 3.4
+        "top3_pct": 3.3
       },
       {
         "num": 16,
@@ -5941,10 +4901,10 @@
         "horse_id": "2022104710",
         "name": "ムーンライトラガー",
         "jockey": "池添",
-        "popularity": 2,
-        "odds": 6.0,
-        "role": null,
-        "top3_pct": 38.1
+        "popularity": 3,
+        "odds": 5.8,
+        "role": "mid",
+        "top3_pct": 38.9
       },
       {
         "num": 17,
@@ -5956,23 +4916,23 @@
         "name": "パラディオン",
         "jockey": "田口",
         "popularity": 5,
-        "odds": 9.1,
+        "odds": 11.2,
         "role": null,
-        "top3_pct": 29.1
+        "top3_pct": 26.2
       }
     ],
-    "buy_str": "軸7 ／ 中穴12・2 ／ 穴13・6・5",
+    "buy_str": "軸7 ／ 中穴16・12 ／ 穴13・5・6",
     "buy_points": 6,
     "bet_amount": 1800,
     "number_fixed": true,
     "post_time": "13:20",
-    "updated_at": "2026-12-13 12:00",
+    "updated_at": "2026-12-13 13:00",
     "track_cond_announced": true,
     "course_key": "09-turf-1600-outer",
     "course_desc": "阪神 芝1600m 外回り。右回り。向正面からスタートし、コースを1周せずにゴール",
     "status": "listed",
     "upset_level": "中",
-    "top1_odds": 3.7
+    "top1_odds": 3.4
   },
   {
     "race_id": "202607040311",
@@ -6372,18 +5332,20 @@
     "prob": 55.3,
     "horses": [
       {
-        "num": 1,
-        "post": 1,
-        "horse_id": "2024107165",
-        "name": "ジーティーマイカ",
-        "jockey": "松山",
-        "popularity": 1,
-        "odds": 3.0,
+        "num": 9,
+        "post": 5,
+        "horse_id": "2024106287",
+        "name": "プルヴィナル",
+        "jockey": "ルメール",
+        "popularity": 2,
+        "odds": 3.1,
         "role": "anchor",
-        "score": 0.0,
+        "score": 1.0,
         "top3_rate": 1.0,
-        "reasons": [],
-        "top3_pct": 51.4
+        "reasons": [
+          "最適間隔(50日)"
+        ],
+        "top3_pct": 51.3
       },
       {
         "num": 17,
@@ -6400,7 +5362,7 @@
           "近走1.3人気上回り",
           "最適間隔(50日)"
         ],
-        "top3_pct": 27.9
+        "top3_pct": 27.8
       },
       {
         "num": 7,
@@ -6409,12 +5371,12 @@
         "name": "ルークウォーム",
         "jockey": "津村",
         "popularity": 3,
-        "odds": 7.6,
+        "odds": 7.7,
         "role": "mid",
         "score": 0.0,
         "top3_rate": null,
         "reasons": [],
-        "top3_pct": 25.1
+        "top3_pct": 24.8
       },
       {
         "num": 3,
@@ -6423,7 +5385,7 @@
         "name": "ローズサルーテ",
         "jockey": "小林美",
         "popularity": 6,
-        "odds": 15.2,
+        "odds": 15.4,
         "role": "upset",
         "score": 12.5,
         "top3_rate": null,
@@ -6432,7 +5394,7 @@
           "最適間隔(50日)",
           "前走激走(+8)"
         ],
-        "top3_pct": 20.1
+        "top3_pct": 19.8
       },
       {
         "num": 13,
@@ -6441,7 +5403,7 @@
         "name": "フェリチタ",
         "jockey": "キング",
         "popularity": 8,
-        "odds": 20.3,
+        "odds": 20.4,
         "role": "upset",
         "score": 11.17,
         "top3_rate": null,
@@ -6450,7 +5412,7 @@
           "最適間隔(43日)",
           "前走激走(+3)"
         ],
-        "top3_pct": 16.0
+        "top3_pct": 15.8
       },
       {
         "num": 5,
@@ -6467,7 +5429,7 @@
           "近走1.5人気上回り",
           "最適間隔(77日)"
         ],
-        "top3_pct": 15.3
+        "top3_pct": 15.2
       }
     ],
     "runners": [
@@ -6482,8 +5444,8 @@
         "jockey": "松山",
         "popularity": 1,
         "odds": 3.0,
-        "role": "anchor",
-        "top3_pct": 51.4
+        "role": null,
+        "top3_pct": 51.2
       },
       {
         "num": 2,
@@ -6495,7 +5457,7 @@
         "name": "ラプチュラス",
         "jockey": "国分恭",
         "popularity": 16,
-        "odds": 112.0,
+        "odds": 111.2,
         "role": null,
         "top3_pct": 3.7
       },
@@ -6509,9 +5471,9 @@
         "name": "ローズサルーテ",
         "jockey": "小林美",
         "popularity": 6,
-        "odds": 15.2,
+        "odds": 15.4,
         "role": "upset",
-        "top3_pct": 20.1
+        "top3_pct": 19.8
       },
       {
         "num": 4,
@@ -6523,9 +5485,9 @@
         "name": "タンタフェリチア",
         "jockey": "吉村",
         "popularity": 15,
-        "odds": 98.4,
+        "odds": 99.5,
         "role": null,
-        "top3_pct": 4.0
+        "top3_pct": 3.9
       },
       {
         "num": 5,
@@ -6539,7 +5501,7 @@
         "popularity": 7,
         "odds": 18.9,
         "role": "upset",
-        "top3_pct": 15.3
+        "top3_pct": 15.2
       },
       {
         "num": 6,
@@ -6551,9 +5513,9 @@
         "name": "レイクイーン",
         "jockey": "藤懸",
         "popularity": 11,
-        "odds": 49.2,
+        "odds": 49.5,
         "role": null,
-        "top3_pct": 7.6
+        "top3_pct": 7.5
       },
       {
         "num": 7,
@@ -6565,9 +5527,9 @@
         "name": "ルークウォーム",
         "jockey": "津村",
         "popularity": 3,
-        "odds": 7.6,
+        "odds": 7.7,
         "role": "mid",
-        "top3_pct": 25.1
+        "top3_pct": 24.8
       },
       {
         "num": 8,
@@ -6579,9 +5541,9 @@
         "name": "イモージェン",
         "jockey": "北村友",
         "popularity": 13,
-        "odds": 63.1,
+        "odds": 62.3,
         "role": null,
-        "top3_pct": 6.1
+        "top3_pct": 6.2
       },
       {
         "num": 9,
@@ -6593,9 +5555,9 @@
         "name": "プルヴィナル",
         "jockey": "ルメール",
         "popularity": 2,
-        "odds": 3.2,
-        "role": null,
-        "top3_pct": 50.6
+        "odds": 3.1,
+        "role": "anchor",
+        "top3_pct": 51.3
       },
       {
         "num": 10,
@@ -6607,7 +5569,7 @@
         "name": "タプティ",
         "jockey": "池添",
         "popularity": 18,
-        "odds": 223.2,
+        "odds": 226.9,
         "role": null,
         "top3_pct": 1.6
       },
@@ -6621,7 +5583,7 @@
         "name": "サルーミアモール",
         "jockey": "幸",
         "popularity": 17,
-        "odds": 149.9,
+        "odds": 149.4,
         "role": null,
         "top3_pct": 2.6
       },
@@ -6635,9 +5597,9 @@
         "name": "リサナウト",
         "jockey": "坂井",
         "popularity": 5,
-        "odds": 12.5,
+        "odds": 12.4,
         "role": null,
-        "top3_pct": 21.6
+        "top3_pct": 21.7
       },
       {
         "num": 13,
@@ -6649,9 +5611,9 @@
         "name": "フェリチタ",
         "jockey": "キング",
         "popularity": 8,
-        "odds": 20.3,
+        "odds": 20.4,
         "role": "upset",
-        "top3_pct": 16.0
+        "top3_pct": 15.8
       },
       {
         "num": 14,
@@ -6663,9 +5625,9 @@
         "name": "コスモハナミズキ",
         "jockey": "佐々木",
         "popularity": 14,
-        "odds": 96.0,
+        "odds": 98.3,
         "role": null,
-        "top3_pct": 4.5
+        "top3_pct": 4.4
       },
       {
         "num": 15,
@@ -6677,7 +5639,7 @@
         "name": "ラムラベイ",
         "jockey": "松若",
         "popularity": 9,
-        "odds": 41.7,
+        "odds": 41.8,
         "role": null,
         "top3_pct": 8.5
       },
@@ -6691,9 +5653,9 @@
         "name": "ビップヴィーナス",
         "jockey": "西村淳",
         "popularity": 10,
-        "odds": 48.6,
+        "odds": 48.9,
         "role": null,
-        "top3_pct": 8.1
+        "top3_pct": 8.0
       },
       {
         "num": 17,
@@ -6707,7 +5669,7 @@
         "popularity": 4,
         "odds": 11.0,
         "role": "mid",
-        "top3_pct": 27.9
+        "top3_pct": 27.8
       },
       {
         "num": 18,
@@ -6719,17 +5681,17 @@
         "name": "ワンダフルワールド",
         "jockey": "斎藤",
         "popularity": 12,
-        "odds": 56.0,
+        "odds": 57.2,
         "role": null,
-        "top3_pct": 6.5
+        "top3_pct": 6.3
       }
     ],
-    "buy_str": "軸1 ／ 中穴17・7 ／ 穴3・13・5",
+    "buy_str": "軸9 ／ 中穴17・7 ／ 穴3・13・5",
     "buy_points": 6,
     "bet_amount": 1800,
     "number_fixed": true,
     "post_time": "15:40",
-    "updated_at": "2026-12-13 12:00",
+    "updated_at": "2026-12-13 13:00",
     "track_cond_announced": true,
     "course_key": "09-turf-1600-outer",
     "course_desc": "阪神 芝1600m 外回り。右回り。向正面からスタートし、コースを1周せずにゴール",
@@ -7406,6 +6368,355 @@
     "status": "listed",
     "upset_level": "中",
     "top1_odds": 2.9
+  },
+  {
+    "race_id": "202606050412",
+    "race_date": "2026-12-13",
+    "venue": "06",
+    "race_number": 12,
+    "race_name": "3歳以上1勝クラス",
+    "grade": "",
+    "surface": "芝",
+    "distance": 1800,
+    "weather": "曇",
+    "track_cond": "良",
+    "head_count": 16,
+    "prob": 54.2,
+    "horses": [
+      {
+        "num": 4,
+        "post": 2,
+        "horse_id": "2023105783",
+        "name": "ホールドザデイ",
+        "jockey": "横山和",
+        "popularity": 1,
+        "odds": 3.8,
+        "role": "anchor",
+        "score": -0.67,
+        "top3_rate": 0.375,
+        "reasons": [],
+        "top3_pct": 49.0
+      },
+      {
+        "num": 6,
+        "post": 3,
+        "horse_id": "2023107320",
+        "name": "リスレジャンデール",
+        "jockey": "三浦",
+        "popularity": 4,
+        "odds": 7.7,
+        "role": "mid",
+        "score": -1.13,
+        "top3_rate": null,
+        "reasons": [
+          "上昇トレンド",
+          "騎手強化(三浦)"
+        ],
+        "top3_pct": 28.9
+      },
+      {
+        "num": 14,
+        "post": 7,
+        "horse_id": "2022105182",
+        "name": "メリザンド",
+        "jockey": "マーカンド",
+        "popularity": 5,
+        "odds": 9.7,
+        "role": "mid",
+        "score": 3.01,
+        "top3_rate": null,
+        "reasons": [
+          "上昇トレンド",
+          "前走激走(+5)"
+        ],
+        "top3_pct": 26.8
+      },
+      {
+        "num": 10,
+        "post": 5,
+        "horse_id": "2023105239",
+        "name": "ゴバド",
+        "jockey": "菱田",
+        "popularity": 6,
+        "odds": 11.3,
+        "role": "upset",
+        "score": -0.2,
+        "top3_rate": null,
+        "reasons": [
+          "上昇トレンド",
+          "最適間隔(62日)"
+        ],
+        "top3_pct": 25.8
+      },
+      {
+        "num": 2,
+        "post": 1,
+        "horse_id": "2021102203",
+        "name": "トレベルオール",
+        "jockey": "大野",
+        "popularity": 7,
+        "odds": 15.5,
+        "role": "upset",
+        "score": -5.8,
+        "top3_rate": null,
+        "reasons": [
+          "最適間隔(36日)"
+        ],
+        "top3_pct": 18.7
+      },
+      {
+        "num": 3,
+        "post": 2,
+        "horse_id": "2023103298",
+        "name": "ダイユウアレグロ",
+        "jockey": "田辺",
+        "popularity": 8,
+        "odds": 15.5,
+        "role": "upset",
+        "score": -12.1,
+        "top3_rate": null,
+        "reasons": [],
+        "top3_pct": 18.1
+      }
+    ],
+    "runners": [
+      {
+        "num": 1,
+        "post": 1,
+        "sex_age": "牝3",
+        "weight": 55.0,
+        "trainer": "武井",
+        "horse_id": "2023105559",
+        "name": "サンヴィクトワール",
+        "jockey": "プーシャン",
+        "popularity": 2,
+        "odds": 5.8,
+        "role": null,
+        "top3_pct": 39.7
+      },
+      {
+        "num": 2,
+        "post": 1,
+        "sex_age": "牡5",
+        "weight": 58.0,
+        "trainer": "辻",
+        "horse_id": "2021102203",
+        "name": "トレベルオール",
+        "jockey": "大野",
+        "popularity": 7,
+        "odds": 15.5,
+        "role": "upset",
+        "top3_pct": 18.7
+      },
+      {
+        "num": 3,
+        "post": 2,
+        "sex_age": "牡3",
+        "weight": 57.0,
+        "trainer": "松永康",
+        "horse_id": "2023103298",
+        "name": "ダイユウアレグロ",
+        "jockey": "田辺",
+        "popularity": 8,
+        "odds": 15.5,
+        "role": "upset",
+        "top3_pct": 18.1
+      },
+      {
+        "num": 4,
+        "post": 2,
+        "sex_age": "牝3",
+        "weight": 55.0,
+        "trainer": "田中勝",
+        "horse_id": "2023105783",
+        "name": "ホールドザデイ",
+        "jockey": "横山和",
+        "popularity": 1,
+        "odds": 3.8,
+        "role": "anchor",
+        "top3_pct": 49.0
+      },
+      {
+        "num": 5,
+        "post": 3,
+        "sex_age": "牡4",
+        "weight": 58.0,
+        "trainer": "杉浦",
+        "horse_id": "2022103629",
+        "name": "ウーバーストロング",
+        "jockey": "木幡育",
+        "popularity": 16,
+        "odds": 141.1,
+        "role": null,
+        "top3_pct": 3.5
+      },
+      {
+        "num": 6,
+        "post": 3,
+        "sex_age": "牝3",
+        "weight": 55.0,
+        "trainer": "栗田",
+        "horse_id": "2023107320",
+        "name": "リスレジャンデール",
+        "jockey": "三浦",
+        "popularity": 4,
+        "odds": 7.7,
+        "role": "mid",
+        "top3_pct": 28.9
+      },
+      {
+        "num": 7,
+        "post": 4,
+        "sex_age": "牝4",
+        "weight": 56.0,
+        "trainer": "蛯名利",
+        "horse_id": "2022104851",
+        "name": "アレクレア",
+        "jockey": "松岡",
+        "popularity": 9,
+        "odds": 22.0,
+        "role": null,
+        "top3_pct": 16.2
+      },
+      {
+        "num": 8,
+        "post": 4,
+        "sex_age": "牡5",
+        "weight": 58.0,
+        "trainer": "水野",
+        "horse_id": "2021106199",
+        "name": "ウインドラート",
+        "jockey": "木幡巧",
+        "popularity": 10,
+        "odds": 24.6,
+        "role": null,
+        "top3_pct": 16.5
+      },
+      {
+        "num": 9,
+        "post": 5,
+        "sex_age": "牡4",
+        "weight": 55.0,
+        "trainer": "加藤和",
+        "horse_id": "2022101498",
+        "name": "クモヒトツナイ",
+        "jockey": "▲水沼",
+        "popularity": 14,
+        "odds": 64.4,
+        "role": null,
+        "top3_pct": 5.2
+      },
+      {
+        "num": 10,
+        "post": 5,
+        "sex_age": "牝3",
+        "weight": 55.0,
+        "trainer": "加藤征",
+        "horse_id": "2023105239",
+        "name": "ゴバド",
+        "jockey": "菱田",
+        "popularity": 6,
+        "odds": 11.3,
+        "role": "upset",
+        "top3_pct": 25.8
+      },
+      {
+        "num": 11,
+        "post": 6,
+        "sex_age": "牡3",
+        "weight": 57.0,
+        "trainer": "萱野",
+        "horse_id": "2023105662",
+        "name": "ドゥーニ",
+        "jockey": "原田和",
+        "popularity": 15,
+        "odds": 102.0,
+        "role": null,
+        "top3_pct": 4.2
+      },
+      {
+        "num": 12,
+        "post": 6,
+        "sex_age": "牡3",
+        "weight": 57.0,
+        "trainer": "黒岩",
+        "horse_id": "2023102504",
+        "name": "セーヌデローヴ",
+        "jockey": "石川",
+        "popularity": 11,
+        "odds": 27.0,
+        "role": null,
+        "top3_pct": 13.8
+      },
+      {
+        "num": 13,
+        "post": 7,
+        "sex_age": "牝3",
+        "weight": 55.0,
+        "trainer": "上原博",
+        "horse_id": "2023107148",
+        "name": "マカレイ",
+        "jockey": "戸崎圭",
+        "popularity": 3,
+        "odds": 6.6,
+        "role": null,
+        "top3_pct": 24.7
+      },
+      {
+        "num": 14,
+        "post": 7,
+        "sex_age": "牝4",
+        "weight": 56.0,
+        "trainer": "小手川",
+        "horse_id": "2022105182",
+        "name": "メリザンド",
+        "jockey": "マーカンド",
+        "popularity": 5,
+        "odds": 9.7,
+        "role": "mid",
+        "top3_pct": 26.8
+      },
+      {
+        "num": 15,
+        "post": 8,
+        "sex_age": "牝3",
+        "weight": 52.0,
+        "trainer": "伊藤伸",
+        "horse_id": "2023102737",
+        "name": "ポポラヴィスタ",
+        "jockey": "▲遠藤",
+        "popularity": 13,
+        "odds": 31.0,
+        "role": null,
+        "top3_pct": 13.3
+      },
+      {
+        "num": 16,
+        "post": 8,
+        "sex_age": "牡4",
+        "weight": 58.0,
+        "trainer": "戸田",
+        "horse_id": "2022102961",
+        "name": "シックスパック",
+        "jockey": "丹内",
+        "popularity": 12,
+        "odds": 29.8,
+        "role": null,
+        "top3_pct": 12.5
+      }
+    ],
+    "buy_str": "軸4 ／ 中穴6・14 ／ 穴10・2・3",
+    "buy_points": 6,
+    "bet_amount": 1800,
+    "number_fixed": true,
+    "post_time": "16:15",
+    "updated_at": "2026-12-13 13:00",
+    "track_cond_announced": true,
+    "course_key": "06-turf-1800-inner",
+    "course_desc": "中山 芝1800m 内回り。右回り。スタンド前からスタートし、ゴール前を1回通り過ぎて、もう1周してゴール",
+    "status": "listed",
+    "upset_level": "中",
+    "top1_odds": 3.8
   },
   {
     "race_id": "202607040401",
@@ -8692,6 +8003,258 @@
     "upset_level": "中"
   },
   {
+    "race_id": "202606050410",
+    "race_date": "2026-12-13",
+    "venue": "06",
+    "race_number": 10,
+    "race_name": "師走S",
+    "grade": "",
+    "surface": "ダート",
+    "distance": 1800,
+    "weather": "曇",
+    "track_cond": "稍重",
+    "head_count": 16,
+    "prob": 48.4,
+    "horses": [],
+    "runners": [
+      {
+        "num": 1,
+        "post": 1,
+        "sex_age": "牡4",
+        "weight": 56.0,
+        "trainer": "小手川",
+        "horse_id": "2022100394",
+        "name": "メリークリスマス",
+        "jockey": "三浦",
+        "popularity": 3,
+        "odds": 6.8,
+        "role": null,
+        "top3_pct": 36.7
+      },
+      {
+        "num": 2,
+        "post": 1,
+        "sex_age": "牡4",
+        "weight": 56.0,
+        "trainer": "栗田",
+        "horse_id": "2022102280",
+        "name": "チュウワクリスエス",
+        "jockey": "原田和",
+        "popularity": 10,
+        "odds": 33.5,
+        "role": null,
+        "top3_pct": 12.6
+      },
+      {
+        "num": 3,
+        "post": 2,
+        "sex_age": "牡4",
+        "weight": 54.0,
+        "trainer": "清水久",
+        "horse_id": "2022104745",
+        "name": "シャルクハフト",
+        "jockey": "原",
+        "popularity": 11,
+        "odds": 36.4,
+        "role": null,
+        "top3_pct": 10.6
+      },
+      {
+        "num": 4,
+        "post": 2,
+        "sex_age": "牡4",
+        "weight": 55.0,
+        "trainer": "鹿戸",
+        "horse_id": "2022105979",
+        "name": "ピカピカサンダー",
+        "jockey": "荻野極",
+        "popularity": 6,
+        "odds": 19.3,
+        "role": null,
+        "top3_pct": 15.4
+      },
+      {
+        "num": 5,
+        "post": 3,
+        "sex_age": "牡5",
+        "weight": 56.0,
+        "trainer": "竹内",
+        "horse_id": "2021107001",
+        "name": "ピュアキアン",
+        "jockey": "吉田豊",
+        "popularity": 15,
+        "odds": 69.8,
+        "role": null,
+        "top3_pct": 7.2
+      },
+      {
+        "num": 6,
+        "post": 3,
+        "sex_age": "セ5",
+        "weight": 56.0,
+        "trainer": "野中",
+        "horse_id": "2021103987",
+        "name": "スナークラファエロ",
+        "jockey": "木幡巧",
+        "popularity": 12,
+        "odds": 39.5,
+        "role": null,
+        "top3_pct": 12.4
+      },
+      {
+        "num": 7,
+        "post": 4,
+        "sex_age": "牡6",
+        "weight": 56.0,
+        "trainer": "矢作",
+        "horse_id": "2020105633",
+        "name": "リビアングラス",
+        "jockey": "Ｍデムーロ",
+        "popularity": 9,
+        "odds": 32.6,
+        "role": null,
+        "top3_pct": 11.2
+      },
+      {
+        "num": 8,
+        "post": 4,
+        "sex_age": "セ5",
+        "weight": 57.0,
+        "trainer": "佐藤悠",
+        "horse_id": "2021104416",
+        "name": "ワイドブリザード",
+        "jockey": "戸崎圭",
+        "popularity": 5,
+        "odds": 12.8,
+        "role": null,
+        "top3_pct": 17.1
+      },
+      {
+        "num": 9,
+        "post": 5,
+        "sex_age": "牡4",
+        "weight": 57.0,
+        "trainer": "加藤征",
+        "horse_id": "2022104865",
+        "name": "ヘニーガイスト",
+        "jockey": "マーカンド",
+        "popularity": 1,
+        "odds": 2.7,
+        "role": null,
+        "top3_pct": 56.9
+      },
+      {
+        "num": 10,
+        "post": 5,
+        "sex_age": "牡8",
+        "weight": 56.0,
+        "trainer": "佐藤悠",
+        "horse_id": "2018102576",
+        "name": "ロードプレジール",
+        "jockey": "高杉",
+        "popularity": 7,
+        "odds": 23.8,
+        "role": null,
+        "top3_pct": 15.6
+      },
+      {
+        "num": 11,
+        "post": 6,
+        "sex_age": "セ4",
+        "weight": 54.0,
+        "trainer": "武井",
+        "horse_id": "2022102493",
+        "name": "トリリオンボーイ",
+        "jockey": "吉田隼",
+        "popularity": 8,
+        "odds": 27.7,
+        "role": null,
+        "top3_pct": 14.7
+      },
+      {
+        "num": 12,
+        "post": 6,
+        "sex_age": "牝4",
+        "weight": 53.0,
+        "trainer": "和田勇",
+        "horse_id": "2022105225",
+        "name": "レディーフランシス",
+        "jockey": "大野",
+        "popularity": 4,
+        "odds": 9.1,
+        "role": null,
+        "top3_pct": 27.6
+      },
+      {
+        "num": 13,
+        "post": 7,
+        "sex_age": "牡4",
+        "weight": 56.0,
+        "trainer": "鈴木慎",
+        "horse_id": "2022105823",
+        "name": "サムシャイン",
+        "jockey": "横山和",
+        "popularity": 2,
+        "odds": 4.3,
+        "role": null,
+        "top3_pct": 46.2
+      },
+      {
+        "num": 14,
+        "post": 7,
+        "sex_age": "牡4",
+        "weight": 56.0,
+        "trainer": "武英",
+        "horse_id": "2022103614",
+        "name": "ヒルノハンブルク",
+        "jockey": "プーシャン",
+        "popularity": 13,
+        "odds": 39.6,
+        "role": null,
+        "top3_pct": 10.0
+      },
+      {
+        "num": 15,
+        "post": 8,
+        "sex_age": "牝5",
+        "weight": 53.0,
+        "trainer": "相沢",
+        "horse_id": "2021100980",
+        "name": "オーケーバーディー",
+        "jockey": "横山琉",
+        "popularity": 14,
+        "odds": 41.7,
+        "role": null,
+        "top3_pct": 8.6
+      },
+      {
+        "num": 16,
+        "post": 8,
+        "sex_age": "牡8",
+        "weight": 55.0,
+        "trainer": "森秀",
+        "horse_id": "2018100830",
+        "name": "ダイシンピスケス",
+        "jockey": "江田照",
+        "popularity": 16,
+        "odds": 102.9,
+        "role": null,
+        "top3_pct": 3.8
+      }
+    ],
+    "buy_str": "—",
+    "buy_points": 0,
+    "bet_amount": 0,
+    "number_fixed": true,
+    "post_time": "14:45",
+    "updated_at": "2026-12-13 13:00",
+    "track_cond_announced": true,
+    "course_key": "06-dirt-1800",
+    "course_desc": "中山 ダート1800m。右回り。スタンド前からスタートし、ゴール前を1回通り過ぎて、もう1周してゴール",
+    "status": "below",
+    "upset_level": "中"
+  },
+  {
     "race_id": "202606050308",
     "race_date": "2026-12-12",
     "venue": "06",
@@ -9132,6 +8695,244 @@
     "post_time": "10:25",
     "updated_at": "2026-12-12 10:00",
     "track_cond_announced": true,
+    "status": "below",
+    "upset_level": "中"
+  },
+  {
+    "race_id": "202606050407",
+    "race_date": "2026-12-13",
+    "venue": "06",
+    "race_number": 7,
+    "race_name": "2歳1勝クラス",
+    "grade": "",
+    "surface": "ダート",
+    "distance": 1800,
+    "weather": "曇",
+    "track_cond": "稍重",
+    "head_count": 15,
+    "prob": 47.4,
+    "horses": [],
+    "runners": [
+      {
+        "num": 1,
+        "post": 1,
+        "sex_age": "牡2",
+        "weight": 56.0,
+        "trainer": "田中博",
+        "horse_id": "2024106410",
+        "name": "ホウオウシュウ",
+        "jockey": "プーシャン",
+        "popularity": 5,
+        "odds": 8.0,
+        "role": null,
+        "top3_pct": 30.3
+      },
+      {
+        "num": 2,
+        "post": 2,
+        "sex_age": "牝2",
+        "weight": 55.0,
+        "trainer": "加藤征",
+        "horse_id": "2024105929",
+        "name": "ヘイヴァイタヒチ",
+        "jockey": "横山和",
+        "popularity": 6,
+        "odds": 11.2,
+        "role": null,
+        "top3_pct": 25.9
+      },
+      {
+        "num": 3,
+        "post": 2,
+        "sex_age": "牡2",
+        "weight": 56.0,
+        "trainer": "武井",
+        "horse_id": "2024104851",
+        "name": "ファブリック",
+        "jockey": "丹内",
+        "popularity": 8,
+        "odds": 23.8,
+        "role": null,
+        "top3_pct": 16.7
+      },
+      {
+        "num": 4,
+        "post": 3,
+        "sex_age": "牡2",
+        "weight": 56.0,
+        "trainer": "田中勝",
+        "horse_id": "2024107168",
+        "name": "ガヤーズサムライ",
+        "jockey": "Ｍデムーロ",
+        "popularity": 10,
+        "odds": 30.8,
+        "role": null,
+        "top3_pct": 11.1
+      },
+      {
+        "num": 5,
+        "post": 3,
+        "sex_age": "牡2",
+        "weight": 56.0,
+        "trainer": "稲垣",
+        "horse_id": "2024106596",
+        "name": "ホウオウマジカル",
+        "jockey": "横山武",
+        "popularity": 1,
+        "odds": 4.0,
+        "role": null,
+        "top3_pct": 46.5
+      },
+      {
+        "num": 6,
+        "post": 4,
+        "sex_age": "牡2",
+        "weight": 56.0,
+        "trainer": "高木",
+        "horse_id": "2024106146",
+        "name": "モルスリール",
+        "jockey": "戸崎圭",
+        "popularity": 2,
+        "odds": 4.8,
+        "role": null,
+        "top3_pct": 41.5
+      },
+      {
+        "num": 7,
+        "post": 4,
+        "sex_age": "牡2",
+        "weight": 53.0,
+        "trainer": "相沢",
+        "horse_id": "2024101195",
+        "name": "サクセスボーイ",
+        "jockey": "▲佐藤",
+        "popularity": 13,
+        "odds": 73.5,
+        "role": null,
+        "top3_pct": 5.2
+      },
+      {
+        "num": 8,
+        "post": 5,
+        "sex_age": "牡2",
+        "weight": 56.0,
+        "trainer": "池上",
+        "horse_id": "2024104618",
+        "name": "テールエメール",
+        "jockey": "石橋脩",
+        "popularity": 14,
+        "odds": 103.4,
+        "role": null,
+        "top3_pct": 4.1
+      },
+      {
+        "num": 9,
+        "post": 5,
+        "sex_age": "牡2",
+        "weight": 56.0,
+        "trainer": "斎藤誠",
+        "horse_id": "2024108228",
+        "name": "デミアン",
+        "jockey": "菅原明",
+        "popularity": 4,
+        "odds": 6.2,
+        "role": null,
+        "top3_pct": 31.9
+      },
+      {
+        "num": 10,
+        "post": 6,
+        "sex_age": "牡2",
+        "weight": 56.0,
+        "trainer": "宮田",
+        "horse_id": "2024106700",
+        "name": "ウラノグラフィア",
+        "jockey": "マーカンド",
+        "popularity": 3,
+        "odds": 5.5,
+        "role": null,
+        "top3_pct": 40.7
+      },
+      {
+        "num": 11,
+        "post": 6,
+        "sex_age": "牝2",
+        "weight": 55.0,
+        "trainer": "杉浦",
+        "horse_id": "2024107403",
+        "name": "ハイビスカス",
+        "jockey": "大野",
+        "popularity": 12,
+        "odds": 51.2,
+        "role": null,
+        "top3_pct": 7.4
+      },
+      {
+        "num": 12,
+        "post": 7,
+        "sex_age": "牡2",
+        "weight": 53.0,
+        "trainer": "杉山晴",
+        "horse_id": "2024102516",
+        "name": "ベルウッドワタル",
+        "jockey": "▲和田陽",
+        "popularity": 11,
+        "odds": 31.6,
+        "role": null,
+        "top3_pct": 9.5
+      },
+      {
+        "num": 13,
+        "post": 7,
+        "sex_age": "牡2",
+        "weight": 56.0,
+        "trainer": "加藤士",
+        "horse_id": "2024105462",
+        "name": "ヒゲキリ",
+        "jockey": "三浦",
+        "popularity": 9,
+        "odds": 25.8,
+        "role": null,
+        "top3_pct": 14.0
+      },
+      {
+        "num": 14,
+        "post": 8,
+        "sex_age": "牡2",
+        "weight": 56.0,
+        "trainer": "高橋文",
+        "horse_id": "2024102834",
+        "name": "マイセイバー",
+        "jockey": "嶋田",
+        "popularity": 15,
+        "odds": 113.2,
+        "role": null,
+        "top3_pct": 3.6
+      },
+      {
+        "num": 15,
+        "post": 8,
+        "sex_age": "牝2",
+        "weight": 55.0,
+        "trainer": "平岩",
+        "horse_id": "2024106055",
+        "name": "テンユメノオーロラ",
+        "jockey": "田辺",
+        "popularity": 7,
+        "odds": 20.8,
+        "role": null,
+        "top3_pct": 18.0
+      }
+    ],
+    "buy_str": "—",
+    "buy_points": 0,
+    "bet_amount": 0,
+    "number_fixed": true,
+    "post_time": "13:10",
+    "updated_at": "2026-12-13 13:00",
+    "track_cond_announced": true,
+    "course_key": "06-dirt-1800",
+    "course_desc": "中山 ダート1800m。右回り。スタンド前からスタートし、ゴール前を1回通り過ぎて、もう1周してゴール",
     "status": "below",
     "upset_level": "中"
   },
@@ -10830,9 +10631,9 @@
         "name": "ルミノメテオール",
         "jockey": "石神道",
         "popularity": 9,
-        "odds": 26.1,
+        "odds": 22.9,
         "role": null,
-        "top3_pct": 15.9
+        "top3_pct": 17.8
       },
       {
         "num": 2,
@@ -10844,9 +10645,9 @@
         "name": "トールキン",
         "jockey": "亀田",
         "popularity": 11,
-        "odds": 33.4,
+        "odds": 33.2,
         "role": null,
-        "top3_pct": 15.8
+        "top3_pct": 15.9
       },
       {
         "num": 3,
@@ -10858,9 +10659,9 @@
         "name": "メイショウピース",
         "jockey": "丸山",
         "popularity": 6,
-        "odds": 9.9,
+        "odds": 9.7,
         "role": null,
-        "top3_pct": 28.5
+        "top3_pct": 28.0
       },
       {
         "num": 4,
@@ -10872,9 +10673,9 @@
         "name": "コスモアディラート",
         "jockey": "国分優",
         "popularity": 7,
-        "odds": 19.3,
+        "odds": 19.9,
         "role": null,
-        "top3_pct": 19.1
+        "top3_pct": 18.7
       },
       {
         "num": 5,
@@ -10885,10 +10686,10 @@
         "horse_id": "2022104197",
         "name": "カウンターセブン",
         "jockey": "河原田",
-        "popularity": 3,
-        "odds": 5.9,
+        "popularity": 5,
+        "odds": 6.2,
         "role": null,
-        "top3_pct": 42.3
+        "top3_pct": 41.1
       },
       {
         "num": 6,
@@ -10900,9 +10701,9 @@
         "name": "エイムフォーエース",
         "jockey": "酒井",
         "popularity": 10,
-        "odds": 27.8,
+        "odds": 27.3,
         "role": null,
-        "top3_pct": 13.6
+        "top3_pct": 13.9
       },
       {
         "num": 7,
@@ -10914,9 +10715,9 @@
         "name": "クロナ",
         "jockey": "長岡",
         "popularity": 8,
-        "odds": 23.6,
+        "odds": 22.2,
         "role": null,
-        "top3_pct": 18.5
+        "top3_pct": 19.5
       },
       {
         "num": 8,
@@ -10930,7 +10731,7 @@
         "popularity": 1,
         "odds": 4.3,
         "role": null,
-        "top3_pct": 48.9
+        "top3_pct": 49.0
       },
       {
         "num": 9,
@@ -10944,7 +10745,7 @@
         "popularity": 2,
         "odds": 4.5,
         "role": null,
-        "top3_pct": 50.5
+        "top3_pct": 50.6
       },
       {
         "num": 10,
@@ -10955,10 +10756,10 @@
         "horse_id": "2022105381",
         "name": "エイプリルインパリ",
         "jockey": "小崎",
-        "popularity": 4,
-        "odds": 5.9,
+        "popularity": 3,
+        "odds": 6.0,
         "role": null,
-        "top3_pct": 46.7
+        "top3_pct": 46.4
       },
       {
         "num": 11,
@@ -10969,10 +10770,10 @@
         "horse_id": "2021104401",
         "name": "ヴェサリウス",
         "jockey": "菊沢",
-        "popularity": 5,
-        "odds": 5.9,
+        "popularity": 4,
+        "odds": 6.0,
         "role": null,
-        "top3_pct": 40.7
+        "top3_pct": 40.3
       }
     ],
     "buy_str": "—",
@@ -10980,7 +10781,7 @@
     "bet_amount": 0,
     "number_fixed": true,
     "post_time": "15:11",
-    "updated_at": "2026-12-13 12:00",
+    "updated_at": "2026-12-13 13:00",
     "track_cond_announced": true,
     "course_key": "07-turf-1200",
     "course_desc": "中京 芝1200m。左回り。向正面からスタートし、コースを1周せずにゴール",
@@ -11668,9 +11469,9 @@
         "name": "スピードリッチ",
         "jockey": "佐々木",
         "popularity": 8,
-        "odds": 25.8,
+        "odds": 24.1,
         "role": null,
-        "top3_pct": 16.4
+        "top3_pct": 17.3
       },
       {
         "num": 2,
@@ -11682,7 +11483,7 @@
         "name": "ハギノコラソン",
         "jockey": "坂井",
         "popularity": 12,
-        "odds": 46.4,
+        "odds": 45.5,
         "role": null,
         "top3_pct": 9.7
       },
@@ -11696,9 +11497,9 @@
         "name": "インジケーター",
         "jockey": "松若",
         "popularity": 11,
-        "odds": 46.3,
+        "odds": 45.3,
         "role": null,
-        "top3_pct": 10.6
+        "top3_pct": 10.7
       },
       {
         "num": 4,
@@ -11710,9 +11511,9 @@
         "name": "ダンツシタン",
         "jockey": "松山",
         "popularity": 5,
-        "odds": 8.0,
+        "odds": 7.9,
         "role": null,
-        "top3_pct": 34.0
+        "top3_pct": 34.2
       },
       {
         "num": 5,
@@ -11724,9 +11525,9 @@
         "name": "システマソラー",
         "jockey": "川田",
         "popularity": 3,
-        "odds": 4.6,
+        "odds": 4.5,
         "role": null,
-        "top3_pct": 47.5
+        "top3_pct": 48.0
       },
       {
         "num": 6,
@@ -11737,7 +11538,7 @@
         "horse_id": "2022104267",
         "name": "レヴァンテシチー",
         "jockey": "吉村",
-        "popularity": 7,
+        "popularity": 6,
         "odds": 15.7,
         "role": null,
         "top3_pct": 25.1
@@ -11752,9 +11553,9 @@
         "name": "サンライズオスカー",
         "jockey": "藤懸",
         "popularity": 4,
-        "odds": 7.2,
+        "odds": 7.7,
         "role": null,
-        "top3_pct": 36.7
+        "top3_pct": 34.8
       },
       {
         "num": 8,
@@ -11765,10 +11566,10 @@
         "horse_id": "2022102383",
         "name": "ニヒトツーゼーア",
         "jockey": "キング",
-        "popularity": 6,
-        "odds": 15.6,
+        "popularity": 7,
+        "odds": 15.9,
         "role": null,
-        "top3_pct": 22.8
+        "top3_pct": 22.4
       },
       {
         "num": 9,
@@ -11794,9 +11595,9 @@
         "name": "ボクマダネムイヨ",
         "jockey": "西村淳",
         "popularity": 2,
-        "odds": 4.2,
+        "odds": 4.1,
         "role": null,
-        "top3_pct": 51.3
+        "top3_pct": 51.9
       },
       {
         "num": 11,
@@ -11808,9 +11609,9 @@
         "name": "アークドール",
         "jockey": "浜中",
         "popularity": 10,
-        "odds": 35.8,
+        "odds": 36.5,
         "role": null,
-        "top3_pct": 11.5
+        "top3_pct": 11.2
       },
       {
         "num": 12,
@@ -11822,9 +11623,9 @@
         "name": "ポルポラジール",
         "jockey": "田山",
         "popularity": 9,
-        "odds": 29.4,
+        "odds": 31.3,
         "role": null,
-        "top3_pct": 12.9
+        "top3_pct": 12.3
       }
     ],
     "buy_str": "—",
@@ -11832,7 +11633,7 @@
     "bet_amount": 0,
     "number_fixed": true,
     "post_time": "15:01",
-    "updated_at": "2026-12-13 12:00",
+    "updated_at": "2026-12-13 13:00",
     "track_cond_announced": true,
     "course_key": "09-dirt-2000",
     "course_desc": "阪神 ダート2000m。右回り。芝の引き込み線からスタートし（はじめは芝を走る）、ゴール前を1回通り過ぎて、もう1周してゴール",
@@ -12478,216 +12279,6 @@
     "upset_level": "低"
   },
   {
-    "race_id": "202606050408",
-    "race_date": "2026-12-13",
-    "venue": "06",
-    "race_number": 8,
-    "race_name": "3歳以上1勝クラス",
-    "grade": "",
-    "surface": "ダート",
-    "distance": 2500,
-    "weather": "曇",
-    "track_cond": "稍重",
-    "head_count": 13,
-    "prob": 31.9,
-    "horses": [],
-    "runners": [
-      {
-        "num": 1,
-        "post": 1,
-        "sex_age": "牝3",
-        "weight": 54.0,
-        "trainer": "新谷",
-        "horse_id": "2023103568",
-        "name": "シャフメラン",
-        "jockey": "Ｍデムーロ",
-        "popularity": 9,
-        "odds": 26.6,
-        "role": null,
-        "top3_pct": 14.4
-      },
-      {
-        "num": 2,
-        "post": 2,
-        "sex_age": "牝3",
-        "weight": 54.0,
-        "trainer": "新開",
-        "horse_id": "2023106847",
-        "name": "ヴァレンティーニ",
-        "jockey": "杉原",
-        "popularity": 6,
-        "odds": 13.5,
-        "role": null,
-        "top3_pct": 29.0
-      },
-      {
-        "num": 3,
-        "post": 3,
-        "sex_age": "牝3",
-        "weight": 54.0,
-        "trainer": "鈴木慎",
-        "horse_id": "2023104508",
-        "name": "ゴールドビリーヴ",
-        "jockey": "野中",
-        "popularity": 11,
-        "odds": 65.2,
-        "role": null,
-        "top3_pct": 6.0
-      },
-      {
-        "num": 4,
-        "post": 4,
-        "sex_age": "牡4",
-        "weight": 58.0,
-        "trainer": "池上",
-        "horse_id": "2022104691",
-        "name": "トライゴーニック",
-        "jockey": "マーカンド",
-        "popularity": 2,
-        "odds": 4.1,
-        "role": null,
-        "top3_pct": 45.5
-      },
-      {
-        "num": 5,
-        "post": 4,
-        "sex_age": "牝5",
-        "weight": 56.0,
-        "trainer": "深山",
-        "horse_id": "2021103504",
-        "name": "スノーディーヴァ",
-        "jockey": "戸崎圭",
-        "popularity": 3,
-        "odds": 5.2,
-        "role": null,
-        "top3_pct": 41.0
-      },
-      {
-        "num": 6,
-        "post": 5,
-        "sex_age": "牡4",
-        "weight": 58.0,
-        "trainer": "和田雄",
-        "horse_id": "2022102991",
-        "name": "カイトヴィント",
-        "jockey": "柴田大",
-        "popularity": 12,
-        "odds": 70.1,
-        "role": null,
-        "top3_pct": 7.2
-      },
-      {
-        "num": 7,
-        "post": 5,
-        "sex_age": "牡3",
-        "weight": 56.0,
-        "trainer": "矢野",
-        "horse_id": "2023104958",
-        "name": "ターフクリスタル",
-        "jockey": "木幡巧",
-        "popularity": 1,
-        "odds": 3.1,
-        "role": null,
-        "top3_pct": 61.5
-      },
-      {
-        "num": 8,
-        "post": 6,
-        "sex_age": "牡3",
-        "weight": 56.0,
-        "trainer": "中村",
-        "horse_id": "2023106516",
-        "name": "ミスターエメラルド",
-        "jockey": "荻野極",
-        "popularity": 5,
-        "odds": 10.4,
-        "role": null,
-        "top3_pct": 26.1
-      },
-      {
-        "num": 9,
-        "post": 6,
-        "sex_age": "牡3",
-        "weight": 55.0,
-        "trainer": "奥平",
-        "horse_id": "2023102084",
-        "name": "アイアムジャイアン",
-        "jockey": "☆長浜",
-        "popularity": 4,
-        "odds": 7.9,
-        "role": null,
-        "top3_pct": 31.7
-      },
-      {
-        "num": 10,
-        "post": 7,
-        "sex_age": "セ6",
-        "weight": 58.0,
-        "trainer": "戸田",
-        "horse_id": "2020101916",
-        "name": "ペネトレイトゴー",
-        "jockey": "丹内",
-        "popularity": 8,
-        "odds": 23.3,
-        "role": null,
-        "top3_pct": 17.3
-      },
-      {
-        "num": 11,
-        "post": 7,
-        "sex_age": "牡4",
-        "weight": 58.0,
-        "trainer": "加藤征",
-        "horse_id": "2022105598",
-        "name": "リアルショット",
-        "jockey": "菱田",
-        "popularity": 13,
-        "odds": 90.2,
-        "role": null,
-        "top3_pct": 4.6
-      },
-      {
-        "num": 12,
-        "post": 8,
-        "sex_age": "牡3",
-        "weight": 56.0,
-        "trainer": "竹内",
-        "horse_id": "2023103521",
-        "name": "ウインターブレス",
-        "jockey": "原",
-        "popularity": 10,
-        "odds": 42.2,
-        "role": null,
-        "top3_pct": 11.8
-      },
-      {
-        "num": 13,
-        "post": 8,
-        "sex_age": "牡3",
-        "weight": 56.0,
-        "trainer": "秋本",
-        "horse_id": "2023106956",
-        "name": "サングラント",
-        "jockey": "三浦",
-        "popularity": 7,
-        "odds": 16.3,
-        "role": null,
-        "top3_pct": 23.1
-      }
-    ],
-    "buy_str": "—",
-    "buy_points": 0,
-    "bet_amount": 0,
-    "number_fixed": true,
-    "post_time": "13:40",
-    "updated_at": "2026-12-13 12:00",
-    "track_cond_announced": true,
-    "course_key": "06-dirt-2500",
-    "course_desc": "中山 ダート2500m。右回り。向正面からスタートし、ゴール前を1回通り過ぎて、もう1周してゴール",
-    "status": "below",
-    "upset_level": "低"
-  },
-  {
     "race_id": "202609050309",
     "race_date": "2026-12-12",
     "venue": "09",
@@ -12864,6 +12455,216 @@
     "post_time": "14:05",
     "updated_at": "2026-12-12 14:00",
     "track_cond_announced": true,
+    "status": "below",
+    "upset_level": "低"
+  },
+  {
+    "race_id": "202606050408",
+    "race_date": "2026-12-13",
+    "venue": "06",
+    "race_number": 8,
+    "race_name": "3歳以上1勝クラス",
+    "grade": "",
+    "surface": "ダート",
+    "distance": 2500,
+    "weather": "曇",
+    "track_cond": "稍重",
+    "head_count": 13,
+    "prob": 29.7,
+    "horses": [],
+    "runners": [
+      {
+        "num": 1,
+        "post": 1,
+        "sex_age": "牝3",
+        "weight": 54.0,
+        "trainer": "新谷",
+        "horse_id": "2023103568",
+        "name": "シャフメラン",
+        "jockey": "Ｍデムーロ",
+        "popularity": 9,
+        "odds": 34.7,
+        "role": null,
+        "top3_pct": 11.6
+      },
+      {
+        "num": 2,
+        "post": 2,
+        "sex_age": "牝3",
+        "weight": 54.0,
+        "trainer": "新開",
+        "horse_id": "2023106847",
+        "name": "ヴァレンティーニ",
+        "jockey": "杉原",
+        "popularity": 6,
+        "odds": 17.9,
+        "role": null,
+        "top3_pct": 24.2
+      },
+      {
+        "num": 3,
+        "post": 3,
+        "sex_age": "牝3",
+        "weight": 54.0,
+        "trainer": "鈴木慎",
+        "horse_id": "2023104508",
+        "name": "ゴールドビリーヴ",
+        "jockey": "野中",
+        "popularity": 11,
+        "odds": 84.8,
+        "role": null,
+        "top3_pct": 4.7
+      },
+      {
+        "num": 4,
+        "post": 4,
+        "sex_age": "牡4",
+        "weight": 58.0,
+        "trainer": "池上",
+        "horse_id": "2022104691",
+        "name": "トライゴーニック",
+        "jockey": "マーカンド",
+        "popularity": 2,
+        "odds": 3.9,
+        "role": null,
+        "top3_pct": 47.0
+      },
+      {
+        "num": 5,
+        "post": 4,
+        "sex_age": "牝5",
+        "weight": 56.0,
+        "trainer": "深山",
+        "horse_id": "2021103504",
+        "name": "スノーディーヴァ",
+        "jockey": "戸崎圭",
+        "popularity": 3,
+        "odds": 5.7,
+        "role": null,
+        "top3_pct": 38.6
+      },
+      {
+        "num": 6,
+        "post": 5,
+        "sex_age": "牡4",
+        "weight": 58.0,
+        "trainer": "和田雄",
+        "horse_id": "2022102991",
+        "name": "カイトヴィント",
+        "jockey": "柴田大",
+        "popularity": 12,
+        "odds": 100.4,
+        "role": null,
+        "top3_pct": 5.1
+      },
+      {
+        "num": 7,
+        "post": 5,
+        "sex_age": "牡3",
+        "weight": 56.0,
+        "trainer": "矢野",
+        "horse_id": "2023104958",
+        "name": "ターフクリスタル",
+        "jockey": "木幡巧",
+        "popularity": 1,
+        "odds": 2.2,
+        "role": null,
+        "top3_pct": 70.5
+      },
+      {
+        "num": 8,
+        "post": 6,
+        "sex_age": "牡3",
+        "weight": 56.0,
+        "trainer": "中村",
+        "horse_id": "2023106516",
+        "name": "ミスターエメラルド",
+        "jockey": "荻野極",
+        "popularity": 5,
+        "odds": 14.2,
+        "role": null,
+        "top3_pct": 20.9
+      },
+      {
+        "num": 9,
+        "post": 6,
+        "sex_age": "牡3",
+        "weight": 55.0,
+        "trainer": "奥平",
+        "horse_id": "2023102084",
+        "name": "アイアムジャイアン",
+        "jockey": "☆長浜",
+        "popularity": 4,
+        "odds": 11.0,
+        "role": null,
+        "top3_pct": 25.1
+      },
+      {
+        "num": 10,
+        "post": 7,
+        "sex_age": "セ6",
+        "weight": 58.0,
+        "trainer": "戸田",
+        "horse_id": "2020101916",
+        "name": "ペネトレイトゴー",
+        "jockey": "丹内",
+        "popularity": 8,
+        "odds": 32.6,
+        "role": null,
+        "top3_pct": 13.2
+      },
+      {
+        "num": 11,
+        "post": 7,
+        "sex_age": "牡4",
+        "weight": 58.0,
+        "trainer": "加藤征",
+        "horse_id": "2022105598",
+        "name": "リアルショット",
+        "jockey": "菱田",
+        "popularity": 13,
+        "odds": 130.5,
+        "role": null,
+        "top3_pct": 3.1
+      },
+      {
+        "num": 12,
+        "post": 8,
+        "sex_age": "牡3",
+        "weight": 56.0,
+        "trainer": "竹内",
+        "horse_id": "2023103521",
+        "name": "ウインターブレス",
+        "jockey": "原",
+        "popularity": 10,
+        "odds": 49.9,
+        "role": null,
+        "top3_pct": 10.2
+      },
+      {
+        "num": 13,
+        "post": 8,
+        "sex_age": "牡3",
+        "weight": 56.0,
+        "trainer": "秋本",
+        "horse_id": "2023106956",
+        "name": "サングラント",
+        "jockey": "三浦",
+        "popularity": 7,
+        "odds": 19.3,
+        "role": null,
+        "top3_pct": 20.7
+      }
+    ],
+    "buy_str": "—",
+    "buy_points": 0,
+    "bet_amount": 0,
+    "number_fixed": true,
+    "post_time": "13:40",
+    "updated_at": "2026-12-13 13:00",
+    "track_cond_announced": true,
+    "course_key": "06-dirt-2500",
+    "course_desc": "中山 ダート2500m。右回り。向正面からスタートし、ゴール前を1回通り過ぎて、もう1周してゴール",
     "status": "below",
     "upset_level": "低"
   },
@@ -13920,9 +13721,9 @@
         "name": "メイショウミリオレ",
         "jockey": "田口",
         "popularity": 7,
-        "odds": 14.2,
+        "odds": 14.6,
         "role": null,
-        "top3_pct": 29.3
+        "top3_pct": 28.7
       },
       {
         "num": 2,
@@ -13934,9 +13735,9 @@
         "name": "モアニ",
         "jockey": "田山",
         "popularity": 5,
-        "odds": 11.3,
+        "odds": 11.6,
         "role": null,
-        "top3_pct": 30.1
+        "top3_pct": 29.6
       },
       {
         "num": 3,
@@ -13962,9 +13763,9 @@
         "name": "クイックバイオ",
         "jockey": "幸",
         "popularity": 6,
-        "odds": 14.1,
+        "odds": 13.5,
         "role": null,
-        "top3_pct": 27.7
+        "top3_pct": 28.5
       },
       {
         "num": 5,
@@ -13976,9 +13777,9 @@
         "name": "コルテオソレイユ",
         "jockey": "浜中",
         "popularity": 3,
-        "odds": 5.0,
+        "odds": 5.1,
         "role": null,
-        "top3_pct": 51.3
+        "top3_pct": 50.9
       },
       {
         "num": 6,
@@ -13990,9 +13791,9 @@
         "name": "アイガーリー",
         "jockey": "ルメール",
         "popularity": 2,
-        "odds": 4.2,
+        "odds": 4.1,
         "role": null,
-        "top3_pct": 53.2
+        "top3_pct": 53.9
       },
       {
         "num": 7,
@@ -14004,9 +13805,9 @@
         "name": "レッドフェルメール",
         "jockey": "西村淳",
         "popularity": 4,
-        "odds": 7.4,
+        "odds": 7.5,
         "role": null,
-        "top3_pct": 32.6
+        "top3_pct": 32.3
       },
       {
         "num": 8,
@@ -14018,9 +13819,9 @@
         "name": "アンヘリータス",
         "jockey": "藤懸",
         "popularity": 10,
-        "odds": 33.6,
+        "odds": 35.4,
         "role": null,
-        "top3_pct": 13.2
+        "top3_pct": 12.6
       },
       {
         "num": 9,
@@ -14032,9 +13833,9 @@
         "name": "オックスアイ",
         "jockey": "吉村",
         "popularity": 8,
-        "odds": 15.9,
+        "odds": 15.4,
         "role": null,
-        "top3_pct": 25.2
+        "top3_pct": 25.6
       },
       {
         "num": 10,
@@ -14046,9 +13847,9 @@
         "name": "タナブイハチターボ",
         "jockey": "斎藤",
         "popularity": 9,
-        "odds": 16.4,
+        "odds": 16.9,
         "role": null,
-        "top3_pct": 26.2
+        "top3_pct": 26.0
       }
     ],
     "buy_str": "—",
@@ -14056,7 +13857,7 @@
     "bet_amount": 0,
     "number_fixed": true,
     "post_time": "16:25",
-    "updated_at": "2026-12-13 12:00",
+    "updated_at": "2026-12-13 13:00",
     "track_cond_announced": true,
     "course_key": "09-turf-1600-outer",
     "course_desc": "阪神 芝1600m 外回り。右回り。向正面からスタートし、コースを1周せずにゴール",
@@ -15506,9 +15307,9 @@
         "name": "チェルヴァーラ",
         "jockey": "西村淳",
         "popularity": 1,
-        "odds": 1.6,
+        "odds": 1.5,
         "role": null,
-        "top3_pct": 85.0
+        "top3_pct": 87.9
       },
       {
         "num": 2,
@@ -15520,9 +15321,9 @@
         "name": "ショウナンサムデイ",
         "jockey": "池添",
         "popularity": 4,
-        "odds": 18.1,
+        "odds": 18.9,
         "role": null,
-        "top3_pct": 25.5
+        "top3_pct": 24.7
       },
       {
         "num": 3,
@@ -15534,9 +15335,9 @@
         "name": "キントリヒ",
         "jockey": "田口",
         "popularity": 7,
-        "odds": 30.1,
+        "odds": 33.2,
         "role": null,
-        "top3_pct": 17.1
+        "top3_pct": 15.8
       },
       {
         "num": 4,
@@ -15548,9 +15349,9 @@
         "name": "サトノソティラス",
         "jockey": "松山",
         "popularity": 5,
-        "odds": 19.9,
+        "odds": 20.1,
         "role": null,
-        "top3_pct": 18.7
+        "top3_pct": 18.5
       },
       {
         "num": 5,
@@ -15562,9 +15363,9 @@
         "name": "カエルム",
         "jockey": "津村",
         "popularity": 8,
-        "odds": 40.8,
+        "odds": 48.1,
         "role": null,
-        "top3_pct": 10.3
+        "top3_pct": 9.0
       },
       {
         "num": 6,
@@ -15576,9 +15377,9 @@
         "name": "ブラックオリンピア",
         "jockey": "川田",
         "popularity": 2,
-        "odds": 2.6,
+        "odds": 2.8,
         "role": null,
-        "top3_pct": 66.4
+        "top3_pct": 64.2
       },
       {
         "num": 7,
@@ -15590,9 +15391,9 @@
         "name": "ピンクジン",
         "jockey": "佐々木",
         "popularity": 9,
-        "odds": 44.8,
+        "odds": 48.3,
         "role": null,
-        "top3_pct": 10.2
+        "top3_pct": 9.6
       },
       {
         "num": 8,
@@ -15604,9 +15405,9 @@
         "name": "ボンドロア",
         "jockey": "横山典",
         "popularity": 6,
-        "odds": 28.7,
+        "odds": 31.8,
         "role": null,
-        "top3_pct": 18.0
+        "top3_pct": 16.6
       },
       {
         "num": 9,
@@ -15618,9 +15419,9 @@
         "name": "サダムオプシス",
         "jockey": "幸",
         "popularity": 3,
-        "odds": 16.9,
+        "odds": 17.4,
         "role": null,
-        "top3_pct": 23.9
+        "top3_pct": 23.4
       }
     ],
     "buy_str": "—",
@@ -15628,7 +15429,7 @@
     "bet_amount": 0,
     "number_fixed": true,
     "post_time": "14:20",
-    "updated_at": "2026-12-13 12:00",
+    "updated_at": "2026-12-13 13:00",
     "track_cond_announced": true,
     "course_key": "09-turf-2200-inner",
     "course_desc": "阪神 芝2200m 内回り。右回り。4コーナー奥のポケットからスタートし、ゴール前を1回通り過ぎて、もう1周してゴール",
