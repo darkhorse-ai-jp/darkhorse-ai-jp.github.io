@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19 02:34",
+ "generated_at": "2026-12-19 08:40",
  "threshold_pct": 50,
  "bet_per_point": 300,
  "odds_fav": 2.0,
@@ -19,26 +19,24 @@
    "surface": "ダート",
    "distance": 1200,
    "post_time": "10:05",
-   "prob": 30.1,
+   "prob": 28.9,
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": false,
    "no_prev_jra": 1,
    "kind": "flow",
    "axis": {
     "role": "axis",
-    "name": "ダノンマローネ",
-    "num": 14,
-    "popularity": 1,
-    "odds": 2.0,
-    "jockey": "横山典",
-    "points": 4,
+    "name": "サンクレセント",
+    "num": 9,
+    "popularity": 4,
+    "odds": 13.3,
+    "jockey": "▲佐藤",
+    "points": 1,
     "items": [
-     "中山⇔東京（前走好走）",
-     "坂の型で好走なし",
-     "回りで好走なし"
+     "冬の牝馬・夏の牡馬"
     ]
    },
    "partners": [
@@ -46,8 +44,8 @@
      "role": "mid",
      "name": "ヤマニンスペッキオ",
      "num": 15,
-     "popularity": 7,
-     "odds": 31.6,
+     "popularity": 6,
+     "odds": 22.7,
      "jockey": "江田照",
      "points": 6,
      "items": [
@@ -59,23 +57,11 @@
      ]
     },
     {
-     "role": "mid",
-     "name": "サンクレセント",
-     "num": 9,
-     "popularity": 6,
-     "odds": 30.6,
-     "jockey": "▲佐藤",
-     "points": 2,
-     "items": [
-      "大敗続きから着差が縮んだ"
-     ]
-    },
-    {
      "role": "big",
      "name": "マイトレーヤー",
      "num": 1,
-     "popularity": 11,
-     "odds": 85.6,
+     "popularity": 8,
+     "odds": 26.1,
      "jockey": "◇小林美",
      "points": 6,
      "items": [
@@ -90,11 +76,25 @@
      "name": "カゼノセイレイ",
      "num": 3,
      "popularity": 15,
-     "odds": 228.9,
+     "odds": 141.8,
      "jockey": "的場",
      "points": 4,
      "items": [
       "初ダート",
+      "中山⇔東京（前走大敗）"
+     ]
+    },
+    {
+     "role": "big",
+     "name": "サノノベリー",
+     "num": 13,
+     "popularity": 9,
+     "odds": 66.5,
+     "jockey": "丹内",
+     "points": 3,
+     "items": [
+      "有利な枠",
+      "好走した回りへ",
       "中山⇔東京（前走大敗）"
      ]
     }
@@ -112,11 +112,11 @@
    "surface": "ダート",
    "distance": 1800,
    "post_time": "10:35",
-   "prob": 41.0,
+   "prob": 33.0,
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": false,
    "no_prev_jra": 2,
    "kind": "flow",
@@ -125,7 +125,7 @@
     "name": "ラルコ",
     "num": 4,
     "popularity": 3,
-    "odds": 8.0,
+    "odds": 7.8,
     "jockey": "佐々木",
     "points": 2,
     "items": [
@@ -139,7 +139,7 @@
      "name": "フジセイフウ",
      "num": 8,
      "popularity": 7,
-     "odds": 26.0,
+     "odds": 45.2,
      "jockey": "菅原明",
      "points": 4,
      "items": [
@@ -149,24 +149,10 @@
     },
     {
      "role": "big",
-     "name": "スミダコンジャク",
-     "num": 16,
-     "popularity": 11,
-     "odds": 80.3,
-     "jockey": "的場",
-     "points": 5,
-     "items": [
-      "初ダート",
-      "有利な枠",
-      "中山⇔東京（前走大敗）"
-     ]
-    },
-    {
-     "role": "big",
      "name": "ヘヴンリーワールド",
      "num": 15,
-     "popularity": 16,
-     "odds": 187.0,
+     "popularity": 9,
+     "odds": 52.1,
      "jockey": "◇小林美",
      "points": 5,
      "items": [
@@ -178,10 +164,24 @@
     },
     {
      "role": "big",
+     "name": "スミダコンジャク",
+     "num": 16,
+     "popularity": 15,
+     "odds": 124.5,
+     "jockey": "的場",
+     "points": 5,
+     "items": [
+      "初ダート",
+      "有利な枠",
+      "中山⇔東京（前走大敗）"
+     ]
+    },
+    {
+     "role": "big",
      "name": "イタリアンキッス",
      "num": 13,
-     "popularity": 14,
-     "odds": 83.5,
+     "popularity": 10,
+     "odds": 59.3,
      "jockey": "田口",
      "points": 4,
      "items": [
@@ -204,15 +204,86 @@
    "surface": "芝",
    "distance": 1800,
    "post_time": "11:05",
-   "prob": 39.1,
+   "prob": 32.6,
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": false,
    "no_prev_jra": 0,
-   "kind": null,
-   "note": "人気がそろっていない（出走取消・オッズ未発表など）ので予想できません"
+   "kind": "flow",
+   "axis": {
+    "role": "axis",
+    "name": "メイダイ",
+    "num": 14,
+    "popularity": 2,
+    "odds": 4.5,
+    "jockey": "プーシャン",
+    "points": 2,
+    "items": [
+     "不利な枠",
+     "冬の牝馬・夏の牡馬"
+    ]
+   },
+   "partners": [
+    {
+     "role": "mid",
+     "name": "サトノエスパーダ",
+     "num": 2,
+     "popularity": 4,
+     "odds": 7.7,
+     "jockey": "横山和",
+     "points": 2,
+     "items": [
+      "有利な枠",
+      "夏の牝馬・冬の牡馬"
+     ]
+    },
+    {
+     "role": "mid",
+     "name": "ガガインフェルノ",
+     "num": 10,
+     "popularity": 5,
+     "odds": 10.3,
+     "jockey": "武豊",
+     "points": 2,
+     "items": [
+      "夏の牝馬・冬の牡馬",
+      "中山⇔東京（前走大敗）"
+     ]
+    },
+    {
+     "role": "big",
+     "name": "マイネルヘルリッヒ",
+     "num": 3,
+     "popularity": 8,
+     "odds": 19.9,
+     "jockey": "丹内",
+     "points": 5,
+     "items": [
+      "大敗続きから着差が縮んだ",
+      "有利な枠",
+      "前走馬体重±10kgで敗退",
+      "夏の牝馬・冬の牡馬"
+     ]
+    },
+    {
+     "role": "big",
+     "name": "ロードキャピタル",
+     "num": 9,
+     "popularity": 9,
+     "odds": 33.4,
+     "jockey": "西村淳",
+     "points": 3,
+     "items": [
+      "上位騎手・好走騎手へ乗替",
+      "夏の牝馬・冬の牡馬",
+      "中山⇔東京（前走大敗）"
+     ]
+    }
+   ],
+   "points": 6,
+   "amount": 0
   },
   {
    "race_id": "202606050507",
@@ -224,11 +295,11 @@
    "surface": "ダート",
    "distance": 1800,
    "post_time": "13:25",
-   "prob": 30.4,
+   "prob": 35.3,
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": false,
    "no_prev_jra": 6,
    "kind": "flow",
@@ -237,7 +308,7 @@
     "name": "インヴィディア",
     "num": 8,
     "popularity": 2,
-    "odds": 4.9,
+    "odds": 7.3,
     "jockey": "マーカンド",
     "points": 0,
     "items": []
@@ -247,8 +318,8 @@
      "role": "mid",
      "name": "ケープルグラン",
      "num": 16,
-     "popularity": 6,
-     "odds": 17.2,
+     "popularity": 5,
+     "odds": 16.4,
      "jockey": "武藤",
      "points": 6,
      "items": [
@@ -260,15 +331,15 @@
     },
     {
      "role": "mid",
-     "name": "エプリダルジャン",
-     "num": 3,
-     "popularity": 5,
-     "odds": 15.0,
-     "jockey": "菅原明",
-     "points": 2,
+     "name": "コルシカ",
+     "num": 12,
+     "popularity": 4,
+     "odds": 11.0,
+     "jockey": "内田博",
+     "points": 4,
      "items": [
-      "夏の牝馬・冬の牡馬",
-      "中山⇔東京（前走大敗）"
+      "初ダート",
+      "夏の牝馬・冬の牡馬"
      ]
     },
     {
@@ -276,7 +347,7 @@
      "name": "マイネルクロカータ",
      "num": 7,
      "popularity": 14,
-     "odds": 173.5,
+     "odds": 73.7,
      "jockey": "津村",
      "points": 5,
      "items": [
@@ -290,8 +361,8 @@
      "role": "big",
      "name": "ナムラダックス",
      "num": 14,
-     "popularity": 8,
-     "odds": 28.6,
+     "popularity": 9,
+     "odds": 26.0,
      "jockey": "杉原",
      "points": 4,
      "items": [
@@ -315,33 +386,31 @@
    "surface": "ダート",
    "distance": 1200,
    "post_time": "13:55",
-   "prob": 53.9,
+   "prob": 62.6,
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": true,
    "no_prev_jra": 2,
    "kind": "flow",
    "axis": {
     "role": "axis",
-    "name": "ブーケドリス",
-    "num": 6,
-    "popularity": 1,
-    "odds": 3.5,
-    "jockey": "三浦",
-    "points": 1,
-    "items": [
-     "冬の牝馬・夏の牡馬"
-    ]
+    "name": "チケットトゥヘブン",
+    "num": 16,
+    "popularity": 3,
+    "odds": 6.0,
+    "jockey": "▲佐藤",
+    "points": 0,
+    "items": []
    },
    "partners": [
     {
      "role": "mid",
      "name": "パープルガーネット",
      "num": 15,
-     "popularity": 4,
-     "odds": 7.5,
+     "popularity": 7,
+     "odds": 17.5,
      "jockey": "プーシャン",
      "points": 8,
      "items": [
@@ -352,27 +421,11 @@
      ]
     },
     {
-     "role": "mid",
-     "name": "チケットトゥヘブン",
-     "num": 16,
-     "popularity": 5,
-     "odds": 11.1,
-     "jockey": "▲佐藤",
-     "points": 6,
-     "items": [
-      "昇級2〜3戦目（前走昇級で大敗）",
-      "休み明け2〜3戦目",
-      "有利な枠",
-      "斤量2kg以上減",
-      "夏の牝馬・冬の牡馬"
-     ]
-    },
-    {
      "role": "big",
      "name": "ネクストブレイク",
      "num": 14,
-     "popularity": 16,
-     "odds": 198.4,
+     "popularity": 14,
+     "odds": 51.8,
      "jockey": "武藤",
      "points": 7,
      "items": [
@@ -384,17 +437,32 @@
     },
     {
      "role": "big",
-     "name": "マイネルステラート",
-     "num": 9,
-     "popularity": 9,
-     "odds": 18.3,
-     "jockey": "矢野貴",
-     "points": 6,
+     "name": "パシーヴ",
+     "num": 1,
+     "popularity": 10,
+     "odds": 26.3,
+     "jockey": "石橋脩",
+     "points": 5,
      "items": [
-      "初ダート",
-      "休み明け2〜3戦目",
+      "距離400m以上の変更",
       "好走した競馬場へ",
+      "上位騎手・好走騎手へ乗替",
       "夏の牝馬・冬の牡馬"
+     ]
+    },
+    {
+     "role": "big",
+     "name": "ハニーオーケストラ",
+     "num": 4,
+     "popularity": 13,
+     "odds": 33.9,
+     "jockey": "永野猛",
+     "points": 5,
+     "items": [
+      "距離400m以上の変更",
+      "好走した競馬場へ",
+      "好走した回りへ",
+      "中山⇔東京（前走大敗）"
      ]
     }
    ],
@@ -410,12 +478,12 @@
    "grade": "",
    "surface": "芝",
    "distance": 1600,
-   "post_time": "14:30",
-   "prob": 9.9,
+   "post_time": "14:31",
+   "prob": 10.5,
    "number_fixed": true,
    "class_known": true,
    "head_count": 8,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": false,
    "no_prev_jra": 0,
    "kind": "fav",
@@ -424,7 +492,7 @@
     "name": "フィリオソラーレ",
     "num": 4,
     "popularity": 1,
-    "odds": 1.5,
+    "odds": 1.7,
     "jockey": "ルメール",
     "points": 4,
     "items": [
@@ -439,7 +507,7 @@
      "name": "アヴィアトーレ",
      "num": 1,
      "popularity": 7,
-     "odds": 39.9,
+     "odds": 20.1,
      "jockey": "津村",
      "points": 6,
      "items": [
@@ -454,7 +522,7 @@
      "name": "モンビスキュイ",
      "num": 2,
      "popularity": 8,
-     "odds": 291.7,
+     "odds": 51.1,
      "jockey": "矢野貴",
      "points": 5,
      "items": [
@@ -477,11 +545,11 @@
    "surface": "ダート",
    "distance": 2400,
    "post_time": "15:05",
-   "prob": 15.7,
+   "prob": 19.2,
    "number_fixed": true,
    "class_known": true,
    "head_count": 9,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": false,
    "no_prev_jra": 0,
    "kind": "flow",
@@ -490,7 +558,7 @@
     "name": "ホークライト",
     "num": 9,
     "popularity": 3,
-    "odds": 5.2,
+    "odds": 9.4,
     "jockey": "佐々木",
     "points": 2,
     "items": [
@@ -500,25 +568,10 @@
    "partners": [
     {
      "role": "mid",
-     "name": "スカイドゥエラー",
-     "num": 8,
-     "popularity": 7,
-     "odds": 38.7,
-     "jockey": "田口",
-     "points": 5,
-     "items": [
-      "距離400m以上の変更",
-      "休み明け2〜3戦目",
-      "有利な枠",
-      "夏の牝馬・冬の牡馬"
-     ]
-    },
-    {
-     "role": "mid",
      "name": "トクシースタローン",
      "num": 4,
-     "popularity": 4,
-     "odds": 12.0,
+     "popularity": 5,
+     "odds": 13.8,
      "jockey": "Ｍデムーロ",
      "points": 4,
      "items": [
@@ -530,16 +583,17 @@
     },
     {
      "role": "big",
-     "name": "エンマ",
-     "num": 2,
+     "name": "スカイドゥエラー",
+     "num": 8,
      "popularity": 8,
-     "odds": 58.4,
-     "jockey": "石橋脩",
-     "points": 3,
+     "odds": 24.1,
+     "jockey": "田口",
+     "points": 5,
      "items": [
-      "好走した回りへ",
-      "夏の牝馬・冬の牡馬",
-      "中山⇔東京（前走大敗）"
+      "距離400m以上の変更",
+      "休み明け2〜3戦目",
+      "有利な枠",
+      "夏の牝馬・冬の牡馬"
      ]
     },
     {
@@ -547,7 +601,7 @@
      "name": "エーデル",
      "num": 3,
      "popularity": 9,
-     "odds": 68.5,
+     "odds": 33.9,
      "jockey": "丹内",
      "points": 3,
      "items": [
@@ -557,7 +611,7 @@
      ]
     }
    ],
-   "points": 6,
+   "points": 3,
    "amount": 0
   },
   {
@@ -570,11 +624,11 @@
    "surface": "芝",
    "distance": 1600,
    "post_time": "15:45",
-   "prob": 55.6,
+   "prob": 54.4,
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": true,
    "no_prev_jra": 0,
    "kind": "flow",
@@ -583,7 +637,7 @@
     "name": "タイセイボーグ",
     "num": 4,
     "popularity": 4,
-    "odds": 8.9,
+    "odds": 11.4,
     "jockey": "西村淳",
     "points": 1,
     "items": [
@@ -596,7 +650,7 @@
      "name": "マスターソアラ",
      "num": 14,
      "popularity": 3,
-     "odds": 7.3,
+     "odds": 10.5,
      "jockey": "大野",
      "points": 5,
      "items": [
@@ -610,8 +664,8 @@
      "role": "big",
      "name": "ワタシマツワ",
      "num": 15,
-     "popularity": 15,
-     "odds": 88.8,
+     "popularity": 12,
+     "odds": 41.5,
      "jockey": "小林美",
      "points": 5,
      "items": [
@@ -623,28 +677,28 @@
     },
     {
      "role": "big",
-     "name": "セフィロ",
-     "num": 8,
-     "popularity": 9,
-     "odds": 27.7,
-     "jockey": "三浦",
-     "points": 2,
-     "items": [
-      "上位騎手・好走騎手へ乗替",
-      "好走した回りへ"
-     ]
-    },
-    {
-     "role": "big",
      "name": "マピュース",
      "num": 10,
-     "popularity": 11,
-     "odds": 35.7,
+     "popularity": 8,
+     "odds": 21.2,
      "jockey": "戸崎圭",
      "points": 2,
      "items": [
       "上位騎手・好走騎手へ乗替",
       "中山⇔東京（前走大敗）"
+     ]
+    },
+    {
+     "role": "big",
+     "name": "セフィロ",
+     "num": 8,
+     "popularity": 11,
+     "odds": 27.6,
+     "jockey": "三浦",
+     "points": 2,
+     "items": [
+      "上位騎手・好走騎手へ乗替",
+      "好走した回りへ"
      ]
     }
    ],
@@ -661,12 +715,12 @@
    "surface": "ダート",
    "distance": 1200,
    "post_time": "16:20",
-   "prob": 30.0,
+   "prob": 55.9,
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-19 02:35",
-   "buy": false,
+   "updated_at": "2026-12-19 08:40",
+   "buy": true,
    "no_prev_jra": 1,
    "kind": "flow",
    "axis": {
@@ -674,7 +728,7 @@
     "name": "タイセイディアマン",
     "num": 7,
     "popularity": 2,
-    "odds": 5.5,
+    "odds": 4.3,
     "jockey": "田口",
     "points": 0,
     "items": []
@@ -682,26 +736,25 @@
    "partners": [
     {
      "role": "mid",
-     "name": "フィールマイプラン",
-     "num": 15,
+     "name": "チャロ",
+     "num": 9,
      "popularity": 5,
-     "odds": 14.4,
-     "jockey": "横山武",
-     "points": 6,
+     "odds": 14.3,
+     "jockey": "菅原明",
+     "points": 5,
      "items": [
       "昇級2〜3戦目（前走昇級で大敗）",
-      "有利な枠",
       "好走した競馬場へ",
-      "好走した回りへ",
-      "夏の牝馬・冬の牡馬"
+      "上位騎手・好走騎手へ乗替",
+      "好走した回りへ"
      ]
     },
     {
      "role": "mid",
      "name": "ビップムーラン",
      "num": 13,
-     "popularity": 3,
-     "odds": 9.9,
+     "popularity": 4,
+     "odds": 12.6,
      "jockey": "戸崎圭",
      "points": 4,
      "items": [
@@ -713,10 +766,26 @@
     },
     {
      "role": "big",
+     "name": "フィールマイプラン",
+     "num": 15,
+     "popularity": 10,
+     "odds": 31.9,
+     "jockey": "横山武",
+     "points": 6,
+     "items": [
+      "昇級2〜3戦目（前走昇級で大敗）",
+      "有利な枠",
+      "好走した競馬場へ",
+      "好走した回りへ",
+      "夏の牝馬・冬の牡馬"
+     ]
+    },
+    {
+     "role": "big",
      "name": "ニシノクードクール",
      "num": 14,
-     "popularity": 15,
-     "odds": 336.9,
+     "popularity": 14,
+     "odds": 57.3,
      "jockey": "武藤",
      "points": 6,
      "items": [
@@ -727,25 +796,10 @@
       "好走した回りへ",
       "中山⇔東京（前走大敗）"
      ]
-    },
-    {
-     "role": "big",
-     "name": "チャロ",
-     "num": 9,
-     "popularity": 9,
-     "odds": 50.3,
-     "jockey": "菅原明",
-     "points": 5,
-     "items": [
-      "昇級2〜3戦目（前走昇級で大敗）",
-      "好走した競馬場へ",
-      "上位騎手・好走騎手へ乗替",
-      "好走した回りへ"
-     ]
     }
    ],
    "points": 6,
-   "amount": 0
+   "amount": 1800
   },
   {
    "race_id": "202607040501",
@@ -757,15 +811,84 @@
    "surface": "ダート",
    "distance": 1400,
    "post_time": "09:45",
-   "prob": 38.5,
+   "prob": 47.3,
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": false,
-   "no_prev_jra": 0,
-   "kind": null,
-   "note": "人気がそろっていない（出走取消・オッズ未発表など）ので予想できません"
+   "no_prev_jra": 2,
+   "kind": "flow",
+   "axis": {
+    "role": "axis",
+    "name": "ナムラアラバイ",
+    "num": 12,
+    "popularity": 2,
+    "odds": 3.7,
+    "jockey": "丸田",
+    "points": 1,
+    "items": [
+     "坂の型で好走なし"
+    ]
+   },
+   "partners": [
+    {
+     "role": "mid",
+     "name": "フレイムオブキング",
+     "num": 15,
+     "popularity": 5,
+     "odds": 13.6,
+     "jockey": "◇今村",
+     "points": 3,
+     "items": [
+      "有利な枠",
+      "斤量2kg以上減",
+      "夏の牝馬・冬の牡馬"
+     ]
+    },
+    {
+     "role": "mid",
+     "name": "ユイノキャッツアイ",
+     "num": 4,
+     "popularity": 4,
+     "odds": 6.9,
+     "jockey": "長岡",
+     "points": 2,
+     "items": [
+      "前走馬体重±10kgで敗退",
+      "夏の牝馬・冬の牡馬"
+     ]
+    },
+    {
+     "role": "big",
+     "name": "エーオープリマ",
+     "num": 10,
+     "popularity": 14,
+     "odds": 92.7,
+     "jockey": "△石神道",
+     "points": 5,
+     "items": [
+      "初ダート",
+      "斤量2kg以上減",
+      "前走馬体重±10kgで敗退"
+     ]
+    },
+    {
+     "role": "big",
+     "name": "ルクスマグナ",
+     "num": 7,
+     "popularity": 9,
+     "odds": 34.4,
+     "jockey": "☆長浜",
+     "points": 4,
+     "items": [
+      "初ダート",
+      "夏の牝馬・冬の牡馬"
+     ]
+    }
+   ],
+   "points": 6,
+   "amount": 0
   },
   {
    "race_id": "202607040502",
@@ -777,20 +900,20 @@
    "surface": "ダート",
    "distance": 1800,
    "post_time": "10:15",
-   "prob": 40.8,
+   "prob": 51.2,
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-19 02:35",
-   "buy": false,
+   "updated_at": "2026-12-19 08:40",
+   "buy": true,
    "no_prev_jra": 7,
    "kind": "flow",
    "axis": {
     "role": "axis",
     "name": "ケイアイアマゾン",
     "num": 9,
-    "popularity": 3,
-    "odds": 5.6,
+    "popularity": 1,
+    "odds": 3.3,
     "jockey": "藤懸",
     "points": 0,
     "items": []
@@ -800,8 +923,8 @@
      "role": "mid",
      "name": "リバーソニック",
      "num": 6,
-     "popularity": 7,
-     "odds": 12.2,
+     "popularity": 6,
+     "odds": 11.9,
      "jockey": "斎藤",
      "points": 7,
      "items": [
@@ -817,7 +940,7 @@
      "name": "ゴンタ",
      "num": 2,
      "popularity": 5,
-     "odds": 9.6,
+     "odds": 9.0,
      "jockey": "秋山稔",
      "points": 3,
      "items": [
@@ -829,8 +952,8 @@
      "role": "big",
      "name": "ホットゥトロット",
      "num": 15,
-     "popularity": 11,
-     "odds": 44.4,
+     "popularity": 10,
+     "odds": 35.3,
      "jockey": "原田和",
      "points": 7,
      "items": [
@@ -845,7 +968,7 @@
      "name": "サトノロザリー",
      "num": 1,
      "popularity": 8,
-     "odds": 17.4,
+     "odds": 20.9,
      "jockey": "亀田",
      "points": 4,
      "items": [
@@ -855,7 +978,7 @@
     }
    ],
    "points": 6,
-   "amount": 0
+   "amount": 1800
   },
   {
    "race_id": "202607040503",
@@ -867,11 +990,11 @@
    "surface": "ダート",
    "distance": 1200,
    "post_time": "10:45",
-   "prob": 58.4,
+   "prob": 64.8,
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": true,
    "no_prev_jra": 6,
    "kind": "flow",
@@ -879,8 +1002,8 @@
     "role": "axis",
     "name": "ビスケットアソート",
     "num": 8,
-    "popularity": 1,
-    "odds": 3.5,
+    "popularity": 2,
+    "odds": 5.7,
     "jockey": "富田",
     "points": 0,
     "items": []
@@ -890,8 +1013,8 @@
      "role": "mid",
      "name": "メイショウハッケイ",
      "num": 2,
-     "popularity": 7,
-     "odds": 13.5,
+     "popularity": 5,
+     "odds": 9.4,
      "jockey": "高倉",
      "points": 6,
      "items": [
@@ -905,8 +1028,8 @@
      "role": "mid",
      "name": "グランデスフィーダ",
      "num": 7,
-     "popularity": 4,
-     "odds": 9.1,
+     "popularity": 3,
+     "odds": 6.4,
      "jockey": "吉原寛",
      "points": 5,
      "items": [
@@ -920,8 +1043,8 @@
      "role": "big",
      "name": "ミスターバッドガイ",
      "num": 9,
-     "popularity": 14,
-     "odds": 39.7,
+     "popularity": 10,
+     "odds": 17.7,
      "jockey": "丸山",
      "points": 7,
      "items": [
@@ -937,7 +1060,7 @@
      "name": "レオナルドスター",
      "num": 5,
      "popularity": 15,
-     "odds": 66.5,
+     "odds": 46.6,
      "jockey": "荻野琢",
      "points": 5,
      "items": [
@@ -961,15 +1084,78 @@
    "surface": "芝",
    "distance": 1600,
    "post_time": "11:15",
-   "prob": 40.7,
+   "prob": 71.5,
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-19 02:35",
-   "buy": false,
-   "no_prev_jra": 0,
-   "kind": null,
-   "note": "人気がそろっていない（出走取消・オッズ未発表など）ので予想できません"
+   "updated_at": "2026-12-19 08:40",
+   "buy": true,
+   "no_prev_jra": 2,
+   "kind": "flow",
+   "axis": {
+    "role": "axis",
+    "name": "アニエーネ",
+    "num": 6,
+    "popularity": 1,
+    "odds": 3.9,
+    "jockey": "吉原寛",
+    "points": 1,
+    "items": [
+     "冬の牝馬・夏の牡馬"
+    ]
+   },
+   "partners": [
+    {
+     "role": "mid",
+     "name": "イグナイトフィール",
+     "num": 10,
+     "popularity": 3,
+     "odds": 7.1,
+     "jockey": "☆田山",
+     "points": 1,
+     "items": [
+      "上位騎手・好走騎手へ乗替"
+     ]
+    },
+    {
+     "role": "mid",
+     "name": "モンシャルム",
+     "num": 8,
+     "popularity": 4,
+     "odds": 10.4,
+     "jockey": "△柴田裕",
+     "points": 1,
+     "items": [
+      "斤量2kg以上減"
+     ]
+    },
+    {
+     "role": "big",
+     "name": "グラスクインビー",
+     "num": 9,
+     "popularity": 8,
+     "odds": 17.6,
+     "jockey": "◇永島",
+     "points": 2,
+     "items": [
+      "距離400m以上の変更"
+     ]
+    },
+    {
+     "role": "big",
+     "name": "エデンヴァレー",
+     "num": 3,
+     "popularity": 10,
+     "odds": 20.1,
+     "jockey": "亀田",
+     "points": 1,
+     "items": [
+      "有利な枠"
+     ]
+    }
+   ],
+   "points": 6,
+   "amount": 1800
   },
   {
    "race_id": "202607040506",
@@ -981,15 +1167,83 @@
    "surface": "芝",
    "distance": 2000,
    "post_time": "12:35",
-   "prob": 41.9,
+   "prob": 64.7,
    "number_fixed": true,
    "class_known": true,
    "head_count": 18,
-   "updated_at": "2026-12-19 02:35",
-   "buy": false,
-   "no_prev_jra": 0,
-   "kind": null,
-   "note": "人気がそろっていない（出走取消・オッズ未発表など）ので予想できません"
+   "updated_at": "2026-12-19 08:40",
+   "buy": true,
+   "no_prev_jra": 3,
+   "kind": "flow",
+   "axis": {
+    "role": "axis",
+    "name": "スロノス",
+    "num": 6,
+    "popularity": 2,
+    "odds": 7.4,
+    "jockey": "▲河原田",
+    "points": 0,
+    "items": []
+   },
+   "partners": [
+    {
+     "role": "mid",
+     "name": "ナイトインチュニス",
+     "num": 3,
+     "popularity": 6,
+     "odds": 10.4,
+     "jockey": "富田",
+     "points": 5,
+     "items": [
+      "距離400m以上の変更",
+      "有利な枠",
+      "前走馬体重±10kgで敗退",
+      "夏の牝馬・冬の牡馬"
+     ]
+    },
+    {
+     "role": "mid",
+     "name": "ヴェルソドルチェ",
+     "num": 1,
+     "popularity": 4,
+     "odds": 9.2,
+     "jockey": "松本",
+     "points": 3,
+     "items": [
+      "距離400m以上の変更",
+      "有利な枠"
+     ]
+    },
+    {
+     "role": "big",
+     "name": "トウシンシーザー",
+     "num": 14,
+     "popularity": 16,
+     "odds": 72.6,
+     "jockey": "▲遠藤",
+     "points": 4,
+     "items": [
+      "距離400m以上の変更",
+      "斤量2kg以上減",
+      "夏の牝馬・冬の牡馬"
+     ]
+    },
+    {
+     "role": "big",
+     "name": "ローザベッラ",
+     "num": 18,
+     "popularity": 12,
+     "odds": 31.4,
+     "jockey": "△柴田裕",
+     "points": 3,
+     "items": [
+      "距離400m以上の変更",
+      "斤量2kg以上減"
+     ]
+    }
+   ],
+   "points": 6,
+   "amount": 1800
   },
   {
    "race_id": "202607040507",
@@ -1001,15 +1255,85 @@
    "surface": "ダート",
    "distance": 1800,
    "post_time": "13:05",
-   "prob": 36.8,
+   "prob": 60.0,
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-19 02:35",
-   "buy": false,
-   "no_prev_jra": 0,
-   "kind": null,
-   "note": "人気がそろっていない（出走取消・オッズ未発表など）ので予想できません"
+   "updated_at": "2026-12-19 08:40",
+   "buy": true,
+   "no_prev_jra": 6,
+   "kind": "flow",
+   "axis": {
+    "role": "axis",
+    "name": "エコロストーム",
+    "num": 3,
+    "popularity": 3,
+    "odds": 7.4,
+    "jockey": "斎藤",
+    "points": 2,
+    "items": [
+     "不利な枠",
+     "冬の牝馬・夏の牡馬"
+    ]
+   },
+   "partners": [
+    {
+     "role": "mid",
+     "name": "サルワールカミーズ",
+     "num": 2,
+     "popularity": 6,
+     "odds": 8.4,
+     "jockey": "丸山",
+     "points": 6,
+     "items": [
+      "初ダート",
+      "昇級2〜3戦目（前走昇級で大敗）",
+      "前走馬体重±10kgで敗退"
+     ]
+    },
+    {
+     "role": "mid",
+     "name": "ギンケイ",
+     "num": 7,
+     "popularity": 4,
+     "odds": 7.9,
+     "jockey": "西塚",
+     "points": 2,
+     "items": [
+      "昇級2〜3戦目（前走昇級で大敗）"
+     ]
+    },
+    {
+     "role": "big",
+     "name": "サリーチェ",
+     "num": 16,
+     "popularity": 10,
+     "odds": 23.7,
+     "jockey": "亀田",
+     "points": 4,
+     "items": [
+      "距離400m以上の変更",
+      "有利な枠",
+      "好走した競馬場へ"
+     ]
+    },
+    {
+     "role": "big",
+     "name": "メイショウバスク",
+     "num": 14,
+     "popularity": 16,
+     "odds": 114.0,
+     "jockey": "☆近藤翔",
+     "points": 3,
+     "items": [
+      "休み明け2〜3戦目",
+      "有利な枠",
+      "前走馬体重±10kgで敗退"
+     ]
+    }
+   ],
+   "points": 6,
+   "amount": 1800
   },
   {
    "race_id": "202607040508",
@@ -1021,34 +1345,48 @@
    "surface": "芝",
    "distance": 2000,
    "post_time": "13:35",
-   "prob": 47.4,
+   "prob": 65.0,
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-19 02:35",
-   "buy": false,
+   "updated_at": "2026-12-19 08:40",
+   "buy": true,
    "no_prev_jra": 7,
    "kind": "flow",
    "axis": {
     "role": "axis",
-    "name": "ブリガンティン",
-    "num": 11,
-    "popularity": 2,
-    "odds": 3.9,
-    "jockey": "長谷蓮",
+    "name": "レッドレグルス",
+    "num": 4,
+    "popularity": 1,
+    "odds": 3.6,
+    "jockey": "長浜",
     "points": 2,
     "items": [
-     "5ヶ月以上の休み明け",
-     "坂の型で好走なし"
+     "坂の型で好走なし",
+     "回りで好走なし"
     ]
    },
    "partners": [
     {
      "role": "mid",
+     "name": "ブリガンティン",
+     "num": 11,
+     "popularity": 3,
+     "odds": 9.1,
+     "jockey": "長谷蓮",
+     "points": 5,
+     "items": [
+      "格上・重賞からの戻り",
+      "好走した回りへ",
+      "夏の牝馬・冬の牡馬"
+     ]
+    },
+    {
+     "role": "mid",
      "name": "ウルフマン",
      "num": 14,
-     "popularity": 4,
-     "odds": 9.4,
+     "popularity": 7,
+     "odds": 15.6,
      "jockey": "遠藤",
      "points": 5,
      "items": [
@@ -1058,25 +1396,11 @@
      ]
     },
     {
-     "role": "mid",
-     "name": "ジェゼロ",
-     "num": 12,
-     "popularity": 5,
-     "odds": 12.8,
-     "jockey": "田山",
-     "points": 4,
-     "items": [
-      "距離400m以上の変更",
-      "好走した競馬場へ",
-      "夏の牝馬・冬の牡馬"
-     ]
-    },
-    {
      "role": "big",
      "name": "カフェブーケット",
      "num": 15,
-     "popularity": 11,
-     "odds": 51.6,
+     "popularity": 14,
+     "odds": 61.3,
      "jockey": "近藤翔",
      "points": 4,
      "items": [
@@ -1087,21 +1411,21 @@
     },
     {
      "role": "big",
-     "name": "コレデヨカロウ",
-     "num": 3,
-     "popularity": 9,
-     "odds": 22.9,
-     "jockey": "松本一",
+     "name": "ウインヘリオドール",
+     "num": 1,
+     "popularity": 8,
+     "odds": 17.0,
+     "jockey": "河原田",
      "points": 3,
      "items": [
-      "休み明け2〜3戦目",
       "有利な枠",
+      "前走馬体重±10kgで敗退",
       "夏の牝馬・冬の牡馬"
      ]
     }
    ],
    "points": 6,
-   "amount": 0
+   "amount": 1800
   },
   {
    "race_id": "202607040509",
@@ -1113,11 +1437,11 @@
    "surface": "芝",
    "distance": 1200,
    "post_time": "14:10",
-   "prob": 17.8,
+   "prob": 29.5,
    "number_fixed": true,
    "class_known": true,
    "head_count": 11,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": false,
    "no_prev_jra": 3,
    "kind": "flow",
@@ -1126,7 +1450,7 @@
     "name": "ダイシンドラゴン",
     "num": 7,
     "popularity": 3,
-    "odds": 5.0,
+    "odds": 5.1,
     "jockey": "斎藤",
     "points": 1,
     "items": [
@@ -1139,7 +1463,7 @@
      "name": "タイフーンナイン",
      "num": 1,
      "popularity": 6,
-     "odds": 11.5,
+     "odds": 16.7,
      "jockey": "酒井",
      "points": 3,
      "items": [
@@ -1152,7 +1476,7 @@
      "name": "ショウナンカノア",
      "num": 4,
      "popularity": 5,
-     "odds": 11.3,
+     "odds": 12.3,
      "jockey": "田山",
      "points": 2,
      "items": [
@@ -1164,7 +1488,7 @@
      "name": "ダイメイビッグボス",
      "num": 2,
      "popularity": 8,
-     "odds": 36.6,
+     "odds": 34.2,
      "jockey": "石神道",
      "points": 3,
      "items": [
@@ -1178,7 +1502,7 @@
      "name": "タナコクシテンホウ",
      "num": 8,
      "popularity": 10,
-     "odds": 123.2,
+     "odds": 68.9,
      "jockey": "国分優",
      "points": 3,
      "items": [
@@ -1200,45 +1524,31 @@
    "surface": "ダート",
    "distance": 1400,
    "post_time": "14:45",
-   "prob": 52.3,
+   "prob": 60.3,
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": true,
    "no_prev_jra": 5,
    "kind": "flow",
    "axis": {
     "role": "axis",
-    "name": "ダイシンリンク",
-    "num": 16,
-    "popularity": 1,
-    "odds": 3.5,
-    "jockey": "大久保",
+    "name": "ショコラキュイ",
+    "num": 15,
+    "popularity": 2,
+    "odds": 6.5,
+    "jockey": "松本一",
     "points": 0,
     "items": []
    },
    "partners": [
     {
      "role": "mid",
-     "name": "ショコラキュイ",
-     "num": 15,
-     "popularity": 4,
-     "odds": 9.5,
-     "jockey": "松本一",
-     "points": 4,
-     "items": [
-      "昇級2〜3戦目（前走昇級で大敗）",
-      "有利な枠",
-      "夏の牝馬・冬の牡馬"
-     ]
-    },
-    {
-     "role": "mid",
      "name": "セレーノ",
      "num": 7,
-     "popularity": 5,
-     "odds": 10.2,
+     "popularity": 7,
+     "odds": 14.3,
      "jockey": "遠藤",
      "points": 4,
      "items": [
@@ -1247,11 +1557,25 @@
      ]
     },
     {
+     "role": "mid",
+     "name": "ダイシンリンク",
+     "num": 16,
+     "popularity": 3,
+     "odds": 8.9,
+     "jockey": "大久保",
+     "points": 3,
+     "items": [
+      "有利な枠",
+      "好走した競馬場へ",
+      "夏の牝馬・冬の牡馬"
+     ]
+    },
+    {
      "role": "big",
      "name": "フォーワンセルフ",
      "num": 2,
-     "popularity": 15,
-     "odds": 136.3,
+     "popularity": 14,
+     "odds": 54.7,
      "jockey": "石神道",
      "points": 7,
      "items": [
@@ -1266,8 +1590,8 @@
      "role": "big",
      "name": "ザハント",
      "num": 13,
-     "popularity": 12,
-     "odds": 48.0,
+     "popularity": 11,
+     "odds": 21.5,
      "jockey": "長浜",
      "points": 5,
      "items": [
@@ -1291,11 +1615,11 @@
    "surface": "ダート",
    "distance": 1800,
    "post_time": "15:20",
-   "prob": 45.0,
+   "prob": 39.3,
    "number_fixed": true,
    "class_known": true,
    "head_count": 12,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": false,
    "no_prev_jra": 2,
    "kind": "flow",
@@ -1303,8 +1627,8 @@
     "role": "axis",
     "name": "ショウサンジョージ",
     "num": 10,
-    "popularity": 2,
-    "odds": 7.2,
+    "popularity": 3,
+    "odds": 8.6,
     "jockey": "国分優",
     "points": 0,
     "items": []
@@ -1312,10 +1636,24 @@
    "partners": [
     {
      "role": "mid",
+     "name": "ジョータルマエ",
+     "num": 8,
+     "popularity": 5,
+     "odds": 11.3,
+     "jockey": "鮫島良",
+     "points": 4,
+     "items": [
+      "昇級2〜3戦目（前走昇級で大敗）",
+      "好走した競馬場へ",
+      "好走した回りへ"
+     ]
+    },
+    {
+     "role": "big",
      "name": "ドラゴン",
      "num": 9,
-     "popularity": 5,
-     "odds": 8.9,
+     "popularity": 9,
+     "odds": 18.7,
      "jockey": "松本",
      "points": 6,
      "items": [
@@ -1327,26 +1665,11 @@
      ]
     },
     {
-     "role": "mid",
-     "name": "ロカヒ",
-     "num": 7,
-     "popularity": 4,
-     "odds": 7.9,
-     "jockey": "酒井",
-     "points": 4,
-     "items": [
-      "好走した競馬場へ",
-      "上位騎手・好走騎手へ乗替",
-      "好走した回りへ",
-      "夏の牝馬・冬の牡馬"
-     ]
-    },
-    {
      "role": "big",
      "name": "ミスタージーティー",
      "num": 2,
-     "popularity": 10,
-     "odds": 17.7,
+     "popularity": 8,
+     "odds": 13.3,
      "jockey": "富田",
      "points": 5,
      "items": [
@@ -1360,7 +1683,7 @@
      "name": "メイショウシナノ",
      "num": 11,
      "popularity": 12,
-     "odds": 74.7,
+     "odds": 48.1,
      "jockey": "西塚",
      "points": 5,
      "items": [
@@ -1384,61 +1707,58 @@
    "grade": "",
    "surface": "芝",
    "distance": 1400,
-   "post_time": "16:00",
-   "prob": 59.5,
+   "post_time": "16:01",
+   "prob": 71.8,
    "number_fixed": true,
    "class_known": true,
    "head_count": 18,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": true,
    "no_prev_jra": 4,
    "kind": "flow",
    "axis": {
     "role": "axis",
-    "name": "ペールノエル",
-    "num": 10,
+    "name": "ヤマニンアレシス",
+    "num": 4,
     "popularity": 2,
-    "odds": 5.2,
-    "jockey": "亀田",
+    "odds": 7.4,
+    "jockey": "鮫島良",
     "points": 0,
     "items": []
    },
    "partners": [
     {
      "role": "mid",
-     "name": "ヤマニンアレシス",
-     "num": 4,
-     "popularity": 4,
-     "odds": 8.4,
-     "jockey": "鮫島良",
-     "points": 4,
+     "name": "ソリスディエス",
+     "num": 15,
+     "popularity": 5,
+     "odds": 11.9,
+     "jockey": "富田",
+     "points": 3,
      "items": [
-      "有利な枠",
-      "好走した競馬場へ",
-      "上位騎手・好走騎手へ乗替",
+      "大敗続きから着差が縮んだ",
       "夏の牝馬・冬の牡馬"
      ]
     },
     {
      "role": "mid",
-     "name": "ペプチドドリーム",
-     "num": 2,
+     "name": "ラプランセス",
+     "num": 6,
      "popularity": 6,
-     "odds": 13.0,
-     "jockey": "丸山",
-     "points": 4,
+     "odds": 12.2,
+     "jockey": "丸田",
+     "points": 2,
      "items": [
-      "大敗続きから着差が縮んだ",
-      "有利な枠",
-      "夏の牝馬・冬の牡馬"
+      "好走した競馬場へ",
+      "好走した回りへ"
      ]
     },
     {
      "role": "big",
      "name": "セクシーマージュ",
      "num": 3,
-     "popularity": 10,
-     "odds": 22.3,
+     "popularity": 15,
+     "odds": 39.2,
      "jockey": "酒井",
      "points": 5,
      "items": [
@@ -1450,15 +1770,15 @@
     },
     {
      "role": "big",
-     "name": "ベイリークロア",
-     "num": 17,
-     "popularity": 14,
-     "odds": 49.7,
-     "jockey": "荻野琢",
-     "points": 3,
+     "name": "ペプチドドリーム",
+     "num": 2,
+     "popularity": 11,
+     "odds": 17.8,
+     "jockey": "丸山",
+     "points": 4,
      "items": [
-      "好走した競馬場へ",
-      "前走馬体重±10kgで敗退",
+      "大敗続きから着差が縮んだ",
+      "有利な枠",
       "夏の牝馬・冬の牡馬"
      ]
     }
@@ -1476,15 +1796,82 @@
    "surface": "ダート",
    "distance": 1400,
    "post_time": "09:55",
-   "prob": 34.8,
+   "prob": 46.5,
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": false,
    "no_prev_jra": 0,
-   "kind": null,
-   "note": "人気がそろっていない（出走取消・オッズ未発表など）ので予想できません"
+   "kind": "flow",
+   "axis": {
+    "role": "axis",
+    "name": "テーオーダーウィン",
+    "num": 12,
+    "popularity": 3,
+    "odds": 7.8,
+    "jockey": "菱田",
+    "points": 0,
+    "items": []
+   },
+   "partners": [
+    {
+     "role": "mid",
+     "name": "フィオッコローザ",
+     "num": 16,
+     "popularity": 4,
+     "odds": 7.8,
+     "jockey": "浜中",
+     "points": 5,
+     "items": [
+      "初ダート",
+      "有利な枠",
+      "上位騎手・好走騎手へ乗替"
+     ]
+    },
+    {
+     "role": "big",
+     "name": "ユウスカイ",
+     "num": 15,
+     "popularity": 11,
+     "odds": 58.7,
+     "jockey": "池添",
+     "points": 5,
+     "items": [
+      "初ダート",
+      "有利な枠",
+      "夏の牝馬・冬の牡馬"
+     ]
+    },
+    {
+     "role": "big",
+     "name": "ルクスラモン",
+     "num": 11,
+     "popularity": 13,
+     "odds": 71.6,
+     "jockey": "◇古川奈",
+     "points": 4,
+     "items": [
+      "初ダート",
+      "夏の牝馬・冬の牡馬"
+     ]
+    },
+    {
+     "role": "big",
+     "name": "テンカ",
+     "num": 2,
+     "popularity": 14,
+     "odds": 82.1,
+     "jockey": "国分恭",
+     "points": 4,
+     "items": [
+      "初ダート",
+      "京都⇔阪神（前走大敗）"
+     ]
+    }
+   ],
+   "points": 6,
+   "amount": 0
   },
   {
    "race_id": "202609050502",
@@ -1496,25 +1883,25 @@
    "surface": "芝",
    "distance": 1200,
    "post_time": "10:25",
-   "prob": 57.9,
+   "prob": 72.4,
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": true,
    "no_prev_jra": 4,
    "kind": "flow",
    "axis": {
     "role": "axis",
-    "name": "フライウィズユー",
-    "num": 13,
+    "name": "インワンズブラッド",
+    "num": 4,
     "popularity": 1,
-    "odds": 2.6,
-    "jockey": "岩田望",
+    "odds": 4.1,
+    "jockey": "◇古川奈",
     "points": 2,
     "items": [
-     "不利な枠",
-     "冬の牝馬・夏の牡馬"
+     "坂の型で好走なし",
+     "回りで好走なし"
     ]
    },
    "partners": [
@@ -1523,7 +1910,7 @@
      "name": "アレオクール",
      "num": 14,
      "popularity": 3,
-     "odds": 7.1,
+     "odds": 7.0,
      "jockey": "松山",
      "points": 3,
      "items": [
@@ -1533,15 +1920,13 @@
     },
     {
      "role": "mid",
-     "name": "インワンズブラッド",
-     "num": 4,
-     "popularity": 5,
-     "odds": 12.7,
-     "jockey": "◇古川奈",
-     "points": 3,
+     "name": "ヴィシュヌ",
+     "num": 9,
+     "popularity": 4,
+     "odds": 7.8,
+     "jockey": "小崎",
+     "points": 1,
      "items": [
-      "有利な枠",
-      "斤量2kg以上減",
       "夏の牝馬・冬の牡馬"
      ]
     },
@@ -1550,7 +1935,7 @@
      "name": "ロンリーマン",
      "num": 10,
      "popularity": 10,
-     "odds": 28.8,
+     "odds": 27.0,
      "jockey": "吉田隼",
      "points": 3,
      "items": [
@@ -1563,7 +1948,7 @@
      "name": "ワンダープレマ",
      "num": 1,
      "popularity": 15,
-     "odds": 74.9,
+     "odds": 68.4,
      "jockey": "太宰",
      "points": 2,
      "items": [
@@ -1585,21 +1970,21 @@
    "surface": "ダート",
    "distance": 1800,
    "post_time": "10:55",
-   "prob": 43.0,
+   "prob": 59.5,
    "number_fixed": true,
    "class_known": true,
    "head_count": 15,
-   "updated_at": "2026-12-19 02:35",
-   "buy": false,
+   "updated_at": "2026-12-19 08:40",
+   "buy": true,
    "no_prev_jra": 6,
    "kind": "flow",
    "axis": {
     "role": "axis",
-    "name": "リベロスピリット",
-    "num": 8,
+    "name": "キタノライコウ",
+    "num": 4,
     "popularity": 3,
-    "odds": 5.5,
-    "jockey": "川田",
+    "odds": 6.7,
+    "jockey": "古川吉",
     "points": 0,
     "items": []
    },
@@ -1608,8 +1993,8 @@
      "role": "mid",
      "name": "ジェントル",
      "num": 3,
-     "popularity": 5,
-     "odds": 15.1,
+     "popularity": 6,
+     "odds": 12.1,
      "jockey": "松山",
      "points": 5,
      "items": [
@@ -1619,25 +2004,26 @@
      ]
     },
     {
-     "role": "big",
-     "name": "ローザセレステ",
-     "num": 10,
-     "popularity": 8,
-     "odds": 21.6,
-     "jockey": "小沢",
+     "role": "mid",
+     "name": "リベロスピリット",
+     "num": 8,
+     "popularity": 4,
+     "odds": 8.1,
+     "jockey": "川田",
      "points": 3,
      "items": [
-      "距離400m以上の変更",
-      "夏の牝馬・冬の牡馬"
+      "上位騎手・好走騎手へ乗替",
+      "夏の牝馬・冬の牡馬",
+      "京都⇔阪神（前走大敗）"
      ]
     },
     {
      "role": "big",
-     "name": "ダルマパワー",
-     "num": 12,
-     "popularity": 9,
-     "odds": 21.7,
-     "jockey": "幸",
+     "name": "アルギエバ",
+     "num": 13,
+     "popularity": 8,
+     "odds": 14.1,
+     "jockey": "浜中",
      "points": 3,
      "items": [
       "有利な枠",
@@ -1647,20 +2033,21 @@
     },
     {
      "role": "big",
-     "name": "ウィモウェ",
-     "num": 11,
-     "popularity": 10,
-     "odds": 24.2,
-     "jockey": "菱田",
-     "points": 2,
+     "name": "ダルマパワー",
+     "num": 12,
+     "popularity": 9,
+     "odds": 20.1,
+     "jockey": "幸",
+     "points": 3,
      "items": [
+      "有利な枠",
       "夏の牝馬・冬の牡馬",
       "京都⇔阪神（前走大敗）"
      ]
     }
    ],
    "points": 6,
-   "amount": 0
+   "amount": 1800
   },
   {
    "race_id": "202609050507",
@@ -1672,15 +2059,83 @@
    "surface": "芝",
    "distance": 1800,
    "post_time": "13:15",
-   "prob": 34.6,
+   "prob": 40.8,
    "number_fixed": true,
    "class_known": true,
    "head_count": 18,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": false,
-   "no_prev_jra": 0,
-   "kind": null,
-   "note": "人気がそろっていない（出走取消・オッズ未発表など）ので予想できません"
+   "no_prev_jra": 3,
+   "kind": "flow",
+   "axis": {
+    "role": "axis",
+    "name": "ゼヴィウス",
+    "num": 6,
+    "popularity": 1,
+    "odds": 2.4,
+    "jockey": "川田",
+    "points": 0,
+    "items": []
+   },
+   "partners": [
+    {
+     "role": "mid",
+     "name": "ドナズエクリプス",
+     "num": 8,
+     "popularity": 6,
+     "odds": 18.6,
+     "jockey": "吉村",
+     "points": 4,
+     "items": [
+      "前走の出遅れ・不利",
+      "前走馬体重±10kgで敗退",
+      "夏の牝馬・冬の牡馬"
+     ]
+    },
+    {
+     "role": "mid",
+     "name": "エイカイコールマン",
+     "num": 11,
+     "popularity": 3,
+     "odds": 9.5,
+     "jockey": "坂井",
+     "points": 2,
+     "items": [
+      "上位騎手・好走騎手へ乗替",
+      "夏の牝馬・冬の牡馬"
+     ]
+    },
+    {
+     "role": "big",
+     "name": "タガノフリアン",
+     "num": 2,
+     "popularity": 10,
+     "odds": 66.9,
+     "jockey": "角田和",
+     "points": 4,
+     "items": [
+      "有利な枠",
+      "好走した競馬場へ",
+      "夏の牝馬・冬の牡馬",
+      "京都⇔阪神（前走大敗）"
+     ]
+    },
+    {
+     "role": "big",
+     "name": "セブンサークル",
+     "num": 3,
+     "popularity": 9,
+     "odds": 56.4,
+     "jockey": "松若",
+     "points": 2,
+     "items": [
+      "有利な枠",
+      "夏の牝馬・冬の牡馬"
+     ]
+    }
+   ],
+   "points": 6,
+   "amount": 0
   },
   {
    "race_id": "202609050508",
@@ -1692,11 +2147,11 @@
    "surface": "ダート",
    "distance": 1800,
    "post_time": "13:45",
-   "prob": 16.8,
+   "prob": 28.2,
    "number_fixed": true,
    "class_known": true,
    "head_count": 10,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": false,
    "no_prev_jra": 6,
    "kind": "flow",
@@ -1705,7 +2160,7 @@
     "name": "エチゴドラゴン",
     "num": 10,
     "popularity": 4,
-    "odds": 7.4,
+    "odds": 6.2,
     "jockey": "松若",
     "points": 0,
     "items": []
@@ -1713,16 +2168,16 @@
    "partners": [
     {
      "role": "mid",
-     "name": "ココロヅヨサ",
-     "num": 5,
+     "name": "アメリカンバー",
+     "num": 4,
      "popularity": 3,
-     "odds": 7.0,
-     "jockey": "浜中",
+     "odds": 6.0,
+     "jockey": "松山",
      "points": 4,
      "items": [
+      "休み明け2〜3戦目",
       "好走した競馬場へ",
       "上位騎手・好走騎手へ乗替",
-      "好走した回りへ",
       "夏の牝馬・冬の牡馬"
      ]
     },
@@ -1730,8 +2185,8 @@
      "role": "big",
      "name": "インターポーザー",
      "num": 3,
-     "popularity": 9,
-     "odds": 151.8,
+     "popularity": 8,
+     "odds": 22.4,
      "jockey": "北村友",
      "points": 6,
      "items": [
@@ -1745,8 +2200,8 @@
      "role": "big",
      "name": "チェイスザウィンド",
      "num": 6,
-     "popularity": 10,
-     "odds": 226.8,
+     "popularity": 9,
+     "odds": 36.5,
      "jockey": "木幡初",
      "points": 3,
      "items": [
@@ -1759,8 +2214,8 @@
      "role": "big",
      "name": "レッドホット",
      "num": 2,
-     "popularity": 8,
-     "odds": 109.2,
+     "popularity": 10,
+     "odds": 40.7,
      "jockey": "鮫島駿",
      "points": 1,
      "items": [
@@ -1781,11 +2236,11 @@
    "surface": "ダート",
    "distance": 1800,
    "post_time": "14:20",
-   "prob": 38.0,
+   "prob": 42.8,
    "number_fixed": true,
    "class_known": true,
    "head_count": 12,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": false,
    "no_prev_jra": 1,
    "kind": "flow",
@@ -1793,8 +2248,8 @@
     "role": "axis",
     "name": "エピドゥブレ",
     "num": 8,
-    "popularity": 4,
-    "odds": 7.3,
+    "popularity": 1,
+    "odds": 3.3,
     "jockey": "北村友",
     "points": 4,
     "items": [
@@ -1805,10 +2260,39 @@
    "partners": [
     {
      "role": "mid",
+     "name": "リーチツモドライチ",
+     "num": 6,
+     "popularity": 7,
+     "odds": 14.0,
+     "jockey": "川田",
+     "points": 4,
+     "items": [
+      "好走した競馬場へ",
+      "上位騎手・好走騎手へ乗替",
+      "好走した回りへ",
+      "夏の牝馬・冬の牡馬"
+     ]
+    },
+    {
+     "role": "mid",
+     "name": "ユイノリュウギ",
+     "num": 12,
+     "popularity": 4,
+     "odds": 8.8,
+     "jockey": "木幡初",
+     "points": 3,
+     "items": [
+      "有利な枠",
+      "好走した回りへ",
+      "夏の牝馬・冬の牡馬"
+     ]
+    },
+    {
+     "role": "big",
      "name": "ヤマニンガルブ",
      "num": 9,
-     "popularity": 6,
-     "odds": 12.2,
+     "popularity": 8,
+     "odds": 14.1,
      "jockey": "坂井",
      "points": 4,
      "items": [
@@ -1820,42 +2304,14 @@
     },
     {
      "role": "big",
-     "name": "リーチツモドライチ",
-     "num": 6,
-     "popularity": 8,
-     "odds": 14.9,
-     "jockey": "川田",
-     "points": 4,
-     "items": [
-      "好走した競馬場へ",
-      "上位騎手・好走騎手へ乗替",
-      "好走した回りへ",
-      "夏の牝馬・冬の牡馬"
-     ]
-    },
-    {
-     "role": "big",
      "name": "ニシノマサムネ",
      "num": 3,
-     "popularity": 11,
-     "odds": 54.8,
+     "popularity": 10,
+     "odds": 22.0,
      "jockey": "高杉",
      "points": 4,
      "items": [
       "昇級2〜3戦目（前走昇級で大敗）",
-      "好走した回りへ",
-      "夏の牝馬・冬の牡馬"
-     ]
-    },
-    {
-     "role": "big",
-     "name": "エコロヴァルド",
-     "num": 7,
-     "popularity": 10,
-     "odds": 33.6,
-     "jockey": "菱田",
-     "points": 2,
-     "items": [
       "好走した回りへ",
       "夏の牝馬・冬の牡馬"
      ]
@@ -1874,11 +2330,11 @@
    "surface": "芝",
    "distance": 2400,
    "post_time": "14:55",
-   "prob": 14.1,
+   "prob": 17.2,
    "number_fixed": true,
    "class_known": true,
    "head_count": 9,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": false,
    "no_prev_jra": 1,
    "kind": "flow",
@@ -1887,7 +2343,7 @@
     "name": "メディテラニアン",
     "num": 3,
     "popularity": 2,
-    "odds": 3.0,
+    "odds": 4.4,
     "jockey": "松山",
     "points": 0,
     "items": []
@@ -1897,8 +2353,8 @@
      "role": "mid",
      "name": "シホノペルフェット",
      "num": 2,
-     "popularity": 6,
-     "odds": 56.0,
+     "popularity": 5,
+     "odds": 8.8,
      "jockey": "高杉",
      "points": 6,
      "items": [
@@ -1911,38 +2367,38 @@
     },
     {
      "role": "mid",
-     "name": "ニュークレド",
-     "num": 1,
+     "name": "メイショウナルカミ",
+     "num": 9,
      "popularity": 3,
-     "odds": 5.1,
-     "jockey": "川田",
+     "odds": 6.5,
+     "jockey": "幸",
      "points": 4,
      "items": [
-      "有利な枠",
+      "好走した競馬場へ",
       "上位騎手・好走騎手へ乗替",
-      "好走した回りへ",
-      "夏の牝馬・冬の牡馬"
+      "夏の牝馬・冬の牡馬",
+      "京都⇔阪神（前走大敗）"
      ]
     },
     {
      "role": "big",
-     "name": "ハイディージェン",
-     "num": 6,
-     "popularity": 9,
-     "odds": 164.3,
-     "jockey": "松若",
-     "points": 4,
+     "name": "ライフセービング",
+     "num": 8,
+     "popularity": 8,
+     "odds": 39.2,
+     "jockey": "古川吉",
+     "points": 2,
      "items": [
-      "大敗続きから着差が縮んだ",
-      "距離400m以上の変更"
+      "好走した競馬場へ",
+      "夏の牝馬・冬の牡馬"
      ]
     },
     {
      "role": "big",
      "name": "アルベリック",
      "num": 5,
-     "popularity": 8,
-     "odds": 91.3,
+     "popularity": 9,
+     "odds": 99.4,
      "jockey": "角田和",
      "points": 2,
      "items": [
@@ -1964,55 +2420,52 @@
    "surface": "芝",
    "distance": 1200,
    "post_time": "15:30",
-   "prob": 57.3,
+   "prob": 58.2,
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": true,
    "no_prev_jra": 0,
    "kind": "flow",
    "axis": {
     "role": "axis",
-    "name": "サンアントワーヌ",
-    "num": 12,
-    "popularity": 2,
-    "odds": 3.5,
-    "jockey": "松山",
-    "points": 3,
-    "items": [
-     "ローカルから中央",
-     "冬の牝馬・夏の牡馬"
-    ]
+    "name": "ティニア",
+    "num": 3,
+    "popularity": 3,
+    "odds": 10.8,
+    "jockey": "松若",
+    "points": 0,
+    "items": []
    },
    "partners": [
     {
      "role": "mid",
-     "name": "メイショウソラフネ",
-     "num": 10,
+     "name": "プロトポロス",
+     "num": 1,
      "popularity": 5,
-     "odds": 12.6,
-     "jockey": "幸",
+     "odds": 11.6,
+     "jockey": "北村友",
      "points": 4,
      "items": [
-      "休み明け2〜3戦目",
-      "好走した競馬場へ",
-      "夏の牝馬・冬の牡馬",
-      "京都⇔阪神（前走大敗）"
+      "有利な枠",
+      "斤量2kg以上減",
+      "上位騎手・好走騎手へ乗替",
+      "夏の牝馬・冬の牡馬"
      ]
     },
     {
      "role": "mid",
-     "name": "ナムラローズマリー",
-     "num": 13,
-     "popularity": 3,
-     "odds": 11.8,
-     "jockey": "吉田隼",
+     "name": "ウイングレイテスト",
+     "num": 9,
+     "popularity": 6,
+     "odds": 11.9,
+     "jockey": "松岡",
      "points": 3,
      "items": [
       "好走した競馬場へ",
-      "前走馬体重±10kgで敗退",
-      "好走した回りへ"
+      "好走した回りへ",
+      "夏の牝馬・冬の牡馬"
      ]
     },
     {
@@ -2020,7 +2473,7 @@
      "name": "ブーケファロス",
      "num": 4,
      "popularity": 16,
-     "odds": 166.5,
+     "odds": 102.8,
      "jockey": "木幡初",
      "points": 5,
      "items": [
@@ -2035,8 +2488,8 @@
      "role": "big",
      "name": "シュタールヴィント",
      "num": 6,
-     "popularity": 8,
-     "odds": 21.4,
+     "popularity": 10,
+     "odds": 25.4,
      "jockey": "坂井",
      "points": 4,
      "items": [
@@ -2060,47 +2513,61 @@
    "surface": "芝",
    "distance": 1200,
    "post_time": "16:10",
-   "prob": 56.7,
+   "prob": 64.5,
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": true,
    "no_prev_jra": 2,
    "kind": "flow",
    "axis": {
     "role": "axis",
-    "name": "デイトナチャンプ",
-    "num": 4,
-    "popularity": 3,
-    "odds": 7.5,
-    "jockey": "吉村",
-    "points": 0,
-    "items": []
+    "name": "メランコリニスタ",
+    "num": 3,
+    "popularity": 1,
+    "odds": 4.4,
+    "jockey": "岩田望",
+    "points": 2,
+    "items": [
+     "5ヶ月以上の休み明け",
+     "冬の牝馬・夏の牡馬"
+    ]
    },
    "partners": [
     {
      "role": "mid",
-     "name": "メランコリニスタ",
-     "num": 3,
-     "popularity": 4,
-     "odds": 7.8,
-     "jockey": "岩田望",
-     "points": 7,
+     "name": "デイトナチャンプ",
+     "num": 4,
+     "popularity": 7,
+     "odds": 13.1,
+     "jockey": "吉村",
+     "points": 3,
      "items": [
-      "格上・重賞からの戻り",
       "有利な枠",
+      "好走した回りへ",
+      "夏の牝馬・冬の牡馬"
+     ]
+    },
+    {
+     "role": "mid",
+     "name": "スウィッチインラヴ",
+     "num": 14,
+     "popularity": 4,
+     "odds": 6.9,
+     "jockey": "北村友",
+     "points": 2,
+     "items": [
       "好走した競馬場へ",
-      "上位騎手・好走騎手へ乗替",
-      "京都⇔阪神（前走大敗）"
+      "上位騎手・好走騎手へ乗替"
      ]
     },
     {
      "role": "big",
      "name": "パリコレジェンヌ",
      "num": 16,
-     "popularity": 11,
-     "odds": 43.7,
+     "popularity": 10,
+     "odds": 27.8,
      "jockey": "松山",
      "points": 3,
      "items": [
@@ -2113,26 +2580,13 @@
      "role": "big",
      "name": "ミキノバカラ",
      "num": 9,
-     "popularity": 15,
-     "odds": 77.1,
+     "popularity": 16,
+     "odds": 84.6,
      "jockey": "太宰",
      "points": 3,
      "items": [
       "前走の出遅れ・不利",
       "夏の牝馬・冬の牡馬"
-     ]
-    },
-    {
-     "role": "big",
-     "name": "クイーンズデイ",
-     "num": 1,
-     "popularity": 8,
-     "odds": 15.3,
-     "jockey": "国分恭",
-     "points": 2,
-     "items": [
-      "休み明け2〜3戦目",
-      "有利な枠"
      ]
     }
    ],
@@ -2153,7 +2607,7 @@
    "number_fixed": false,
    "class_known": false,
    "head_count": 16,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": false,
    "no_prev_jra": 3,
    "kind": "flow",
@@ -2239,7 +2693,7 @@
    "number_fixed": false,
    "class_known": false,
    "head_count": 16,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": false,
    "no_prev_jra": 7,
    "kind": "flow",
@@ -2327,7 +2781,7 @@
    "number_fixed": false,
    "class_known": false,
    "head_count": 16,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": false,
    "no_prev_jra": 0,
    "kind": "flow",
@@ -2414,7 +2868,7 @@
    "number_fixed": false,
    "class_known": false,
    "head_count": 16,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": true,
    "no_prev_jra": 0,
    "kind": "flow",
@@ -2501,7 +2955,7 @@
    "number_fixed": false,
    "class_known": false,
    "head_count": 16,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": true,
    "no_prev_jra": 0,
    "kind": "flow",
@@ -2535,7 +2989,7 @@
      "name": "ジオストラテジー",
      "num": null,
      "popularity": 10,
-     "odds": 36.6,
+     "odds": 36.7,
      "jockey": "木幡巧",
      "points": 6,
      "items": [
@@ -2590,7 +3044,7 @@
    "number_fixed": false,
    "class_known": true,
    "head_count": 18,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": false,
    "no_prev_jra": 0,
    "kind": "flow",
@@ -2642,7 +3096,7 @@
      "name": "ブラックルビー",
      "num": null,
      "popularity": 18,
-     "odds": 186.2,
+     "odds": 186.3,
      "jockey": "小林美",
      "points": 3,
      "items": [
@@ -2682,7 +3136,7 @@
    "number_fixed": false,
    "class_known": true,
    "head_count": 10,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": false,
    "no_prev_jra": 0,
    "kind": "flow",
@@ -2777,7 +3231,7 @@
    "number_fixed": false,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": true,
    "no_prev_jra": 1,
    "kind": "flow",
@@ -2815,7 +3269,7 @@
      "name": "ラーンザロープス",
      "num": null,
      "popularity": 5,
-     "odds": 12.7,
+     "odds": 12.6,
      "jockey": "石川",
      "points": 4,
      "items": [
@@ -2844,7 +3298,7 @@
      "name": "ビーアストニッシド",
      "num": null,
      "popularity": 16,
-     "odds": 121.9,
+     "odds": 121.7,
      "jockey": "原田和",
      "points": 5,
      "items": [
@@ -2873,7 +3327,7 @@
    "number_fixed": false,
    "class_known": false,
    "head_count": 16,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": true,
    "no_prev_jra": 2,
    "kind": "flow",
@@ -2921,7 +3375,7 @@
      "name": "コスモオピニオン",
      "num": null,
      "popularity": 13,
-     "odds": 74.3,
+     "odds": 74.1,
      "jockey": "木幡巧",
      "points": 5,
      "items": [
@@ -2964,7 +3418,7 @@
    "number_fixed": false,
    "class_known": false,
    "head_count": 14,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": false,
    "no_prev_jra": 4,
    "kind": "fav",
@@ -3055,7 +3509,7 @@
    "number_fixed": false,
    "class_known": false,
    "head_count": 16,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": true,
    "no_prev_jra": 2,
    "kind": "flow",
@@ -3141,7 +3595,7 @@
    "number_fixed": false,
    "class_known": false,
    "head_count": 16,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": true,
    "no_prev_jra": 5,
    "kind": "flow",
@@ -3228,7 +3682,7 @@
    "number_fixed": false,
    "class_known": false,
    "head_count": 18,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": true,
    "no_prev_jra": 0,
    "kind": "flow",
@@ -3315,7 +3769,7 @@
    "number_fixed": false,
    "class_known": false,
    "head_count": 16,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": false,
    "no_prev_jra": 8,
    "kind": "flow",
@@ -3408,7 +3862,7 @@
    "number_fixed": false,
    "class_known": false,
    "head_count": 16,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": true,
    "no_prev_jra": 4,
    "kind": "flow",
@@ -3499,7 +3953,7 @@
    "number_fixed": false,
    "class_known": false,
    "head_count": 16,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": true,
    "no_prev_jra": 4,
    "kind": "flow",
@@ -3585,7 +4039,7 @@
    "number_fixed": false,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": true,
    "no_prev_jra": 1,
    "kind": "flow",
@@ -3673,7 +4127,7 @@
    "number_fixed": false,
    "class_known": true,
    "head_count": 14,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": false,
    "no_prev_jra": 2,
    "kind": "flow",
@@ -3760,7 +4214,7 @@
    "number_fixed": false,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": true,
    "no_prev_jra": 0,
    "kind": "flow",
@@ -3852,7 +4306,7 @@
    "number_fixed": false,
    "class_known": true,
    "head_count": 18,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": true,
    "no_prev_jra": 6,
    "kind": "flow",
@@ -3944,7 +4398,7 @@
    "number_fixed": false,
    "class_known": false,
    "head_count": 10,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": false,
    "no_prev_jra": 4,
    "kind": "flow",
@@ -4004,7 +4458,7 @@
      "name": "ソーハッピー",
      "num": null,
      "popularity": 10,
-     "odds": 94.1,
+     "odds": 94.0,
      "jockey": "◇永島",
      "points": 3,
      "items": [
@@ -4030,7 +4484,7 @@
    "number_fixed": false,
    "class_known": false,
    "head_count": 16,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": false,
    "no_prev_jra": 7,
    "kind": "flow",
@@ -4063,7 +4517,7 @@
      "name": "トップエンドパワー",
      "num": null,
      "popularity": 5,
-     "odds": 12.2,
+     "odds": 12.3,
      "jockey": "松山",
      "points": 3,
      "items": [
@@ -4091,7 +4545,7 @@
      "name": "タマコイファルコン",
      "num": null,
      "popularity": 13,
-     "odds": 108.6,
+     "odds": 108.5,
      "jockey": "◇永島",
      "points": 3,
      "items": [
@@ -4118,7 +4572,7 @@
    "number_fixed": false,
    "class_known": false,
    "head_count": 18,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": false,
    "no_prev_jra": 8,
    "kind": "flow",
@@ -4203,7 +4657,7 @@
    "number_fixed": false,
    "class_known": false,
    "head_count": 10,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": false,
    "no_prev_jra": 4,
    "kind": "flow",
@@ -4294,7 +4748,7 @@
    "number_fixed": false,
    "class_known": false,
    "head_count": 18,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": true,
    "no_prev_jra": 7,
    "kind": "flow",
@@ -4386,7 +4840,7 @@
    "number_fixed": false,
    "class_known": false,
    "head_count": 13,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": false,
    "no_prev_jra": 3,
    "kind": "flow",
@@ -4451,7 +4905,7 @@
      "name": "ショウナンハウル",
      "num": null,
      "popularity": 13,
-     "odds": 134.1,
+     "odds": 134.2,
      "jockey": "池添",
      "points": 4,
      "items": [
@@ -4478,7 +4932,7 @@
    "number_fixed": false,
    "class_known": true,
    "head_count": 12,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": false,
    "no_prev_jra": 2,
    "kind": "flow",
@@ -4548,7 +5002,7 @@
      "name": "ウナギノボリ",
      "num": null,
      "popularity": 12,
-     "odds": 456.0,
+     "odds": 455.7,
      "jockey": "永島",
      "points": 5,
      "items": [
@@ -4572,21 +5026,21 @@
    "surface": "ダート",
    "distance": 1800,
    "post_time": "15:00",
-   "prob": 59.0,
+   "prob": 59.9,
    "number_fixed": false,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": true,
    "no_prev_jra": 1,
    "kind": "flow",
    "axis": {
     "role": "axis",
-    "name": "ショウナンバンライ",
+    "name": "ゴールデンクラウド",
     "num": null,
     "popularity": 1,
     "odds": 4.5,
-    "jockey": "池添",
+    "jockey": "ルメール",
     "points": 0,
     "items": []
    },
@@ -4596,7 +5050,7 @@
      "name": "ソーニーイシュー",
      "num": null,
      "popularity": 6,
-     "odds": 13.5,
+     "odds": 13.4,
      "jockey": "武豊",
      "points": 8,
      "items": [
@@ -4614,7 +5068,7 @@
      "name": "トリポリタニア",
      "num": null,
      "popularity": 3,
-     "odds": 6.7,
+     "odds": 7.1,
      "jockey": "西村淳",
      "points": 4,
      "items": [
@@ -4629,7 +5083,7 @@
      "name": "リアライズカミオン",
      "num": null,
      "popularity": 8,
-     "odds": 17.1,
+     "odds": 17.0,
      "jockey": "坂井",
      "points": 7,
      "items": [
@@ -4646,7 +5100,7 @@
      "name": "キングスコール",
      "num": null,
      "popularity": 13,
-     "odds": 33.2,
+     "odds": 33.1,
      "jockey": "横山武",
      "points": 7,
      "items": [
@@ -4671,20 +5125,20 @@
    "surface": "芝",
    "distance": 1600,
    "post_time": "15:40",
-   "prob": 19.8,
+   "prob": 54.2,
    "number_fixed": true,
    "class_known": true,
    "head_count": 18,
-   "updated_at": "2026-12-19 02:35",
-   "buy": false,
+   "updated_at": "2026-12-19 08:40",
+   "buy": true,
    "no_prev_jra": 1,
-   "kind": "fav",
+   "kind": "flow",
    "axis": {
     "role": "axis",
     "name": "サトノハクマイ",
     "num": 4,
-    "popularity": 1,
-    "odds": 1.1,
+    "popularity": 2,
+    "odds": 5.8,
     "jockey": "戸崎圭",
     "points": 0,
     "items": []
@@ -4694,8 +5148,8 @@
      "role": "mid",
      "name": "ブルージェイ",
      "num": 2,
-     "popularity": 5,
-     "odds": 76.8,
+     "popularity": 3,
+     "odds": 6.0,
      "jockey": "ルメール",
      "points": 3,
      "items": [
@@ -4705,11 +5159,24 @@
      ]
     },
     {
+     "role": "mid",
+     "name": "シェフザーデ",
+     "num": 13,
+     "popularity": 4,
+     "odds": 7.8,
+     "jockey": "岩田望",
+     "points": 2,
+     "items": [
+      "上位騎手・好走騎手へ乗替",
+      "夏の牝馬・冬の牡馬"
+     ]
+    },
+    {
      "role": "big",
      "name": "ニシノフランケン",
      "num": 1,
-     "popularity": 8,
-     "odds": 844.8,
+     "popularity": 13,
+     "odds": 86.6,
      "jockey": "幸",
      "points": 6,
      "items": [
@@ -4724,8 +5191,8 @@
      "role": "big",
      "name": "レゾルーティオ",
      "num": 3,
-     "popularity": 9,
-     "odds": 844.8,
+     "popularity": 16,
+     "odds": 137.5,
      "jockey": "西村淳",
      "points": 4,
      "items": [
@@ -4734,24 +5201,10 @@
       "好走した回りへ",
       "夏の牝馬・冬の牡馬"
      ]
-    },
-    {
-     "role": "big",
-     "name": "ロンドンガーズ",
-     "num": 6,
-     "popularity": 11,
-     "odds": 844.8,
-     "jockey": "斎藤",
-     "points": 3,
-     "items": [
-      "好走した競馬場へ",
-      "好走した回りへ",
-      "夏の牝馬・冬の牡馬"
-     ]
     }
    ],
    "points": 6,
-   "amount": 0
+   "amount": 1800
   },
   {
    "race_id": "202609050612",
@@ -4767,7 +5220,7 @@
    "number_fixed": false,
    "class_known": true,
    "head_count": 18,
-   "updated_at": "2026-12-19 02:35",
+   "updated_at": "2026-12-19 08:40",
    "buy": true,
    "no_prev_jra": 0,
    "kind": "flow",
