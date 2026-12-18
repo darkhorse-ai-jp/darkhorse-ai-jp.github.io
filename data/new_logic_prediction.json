@@ -1,12 +1,11 @@
 {
- "generated_at": "2026-12-18 18:53",
+ "generated_at": "2026-12-19 02:34",
  "threshold_pct": 50,
  "bet_per_point": 300,
  "odds_fav": 2.0,
  "not_counted": [
   "馬体重±15kg以上",
-  "初ブリンカー",
-  "前走の出遅れ・不利"
+  "初ブリンカー"
  ],
  "excluded": 13,
  "races": [
@@ -24,8 +23,9 @@
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": false,
+   "no_prev_jra": 1,
    "kind": "flow",
    "axis": {
     "role": "axis",
@@ -116,8 +116,9 @@
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": false,
+   "no_prev_jra": 2,
    "kind": "flow",
    "axis": {
     "role": "axis",
@@ -207,8 +208,9 @@
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": false,
+   "no_prev_jra": 0,
    "kind": null,
    "note": "人気がそろっていない（出走取消・オッズ未発表など）ので予想できません"
   },
@@ -226,8 +228,9 @@
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": false,
+   "no_prev_jra": 6,
    "kind": "flow",
    "axis": {
     "role": "axis",
@@ -316,8 +319,9 @@
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": true,
+   "no_prev_jra": 2,
    "kind": "flow",
    "axis": {
     "role": "axis",
@@ -411,8 +415,9 @@
    "number_fixed": true,
    "class_known": true,
    "head_count": 8,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": false,
+   "no_prev_jra": 0,
    "kind": "fav",
    "axis": {
     "role": "axis",
@@ -476,8 +481,9 @@
    "number_fixed": true,
    "class_known": true,
    "head_count": 9,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": false,
+   "no_prev_jra": 0,
    "kind": "flow",
    "axis": {
     "role": "axis",
@@ -568,8 +574,9 @@
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": true,
+   "no_prev_jra": 0,
    "kind": "flow",
    "axis": {
     "role": "axis",
@@ -658,8 +665,9 @@
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": false,
+   "no_prev_jra": 1,
    "kind": "flow",
    "axis": {
     "role": "axis",
@@ -753,8 +761,9 @@
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": false,
+   "no_prev_jra": 0,
    "kind": null,
    "note": "人気がそろっていない（出走取消・オッズ未発表など）ので予想できません"
   },
@@ -772,8 +781,9 @@
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": false,
+   "no_prev_jra": 7,
    "kind": "flow",
    "axis": {
     "role": "axis",
@@ -793,11 +803,25 @@
      "popularity": 7,
      "odds": 12.2,
      "jockey": "斎藤",
-     "points": 5,
+     "points": 7,
      "items": [
       "距離400m以上の変更",
+      "前走の出遅れ・不利",
       "好走した競馬場へ",
       "好走した回りへ",
+      "夏の牝馬・冬の牡馬"
+     ]
+    },
+    {
+     "role": "mid",
+     "name": "ゴンタ",
+     "num": 2,
+     "popularity": 5,
+     "odds": 9.6,
+     "jockey": "秋山稔",
+     "points": 3,
+     "items": [
+      "前走の出遅れ・不利",
       "夏の牝馬・冬の牡馬"
      ]
     },
@@ -828,20 +852,6 @@
       "昇級2〜3戦目（前走昇級で大敗）",
       "距離400m以上の変更"
      ]
-    },
-    {
-     "role": "big",
-     "name": "タナハシ",
-     "num": 16,
-     "popularity": 10,
-     "odds": 36.0,
-     "jockey": "国分優",
-     "points": 4,
-     "items": [
-      "距離400m以上の変更",
-      "有利な枠",
-      "夏の牝馬・冬の牡馬"
-     ]
     }
    ],
    "points": 6,
@@ -861,8 +871,9 @@
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": true,
+   "no_prev_jra": 6,
    "kind": "flow",
    "axis": {
     "role": "axis",
@@ -897,8 +908,9 @@
      "popularity": 4,
      "odds": 9.1,
      "jockey": "吉原寛",
-     "points": 3,
+     "points": 5,
      "items": [
+      "前走の出遅れ・不利",
       "好走した競馬場へ",
       "好走した回りへ",
       "夏の牝馬・冬の牡馬"
@@ -922,16 +934,17 @@
     },
     {
      "role": "big",
-     "name": "アイアンナックル",
-     "num": 15,
-     "popularity": 8,
-     "odds": 18.3,
-     "jockey": "▲森田",
-     "points": 3,
+     "name": "レオナルドスター",
+     "num": 5,
+     "popularity": 15,
+     "odds": 66.5,
+     "jockey": "荻野琢",
+     "points": 5,
      "items": [
-      "有利な枠",
-      "前走馬体重±10kgで敗退",
-      "夏の牝馬・冬の牡馬"
+      "前走の出遅れ・不利",
+      "好走した競馬場へ",
+      "上位騎手・好走騎手へ乗替",
+      "好走した回りへ"
      ]
     }
    ],
@@ -952,8 +965,9 @@
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": false,
+   "no_prev_jra": 0,
    "kind": null,
    "note": "人気がそろっていない（出走取消・オッズ未発表など）ので予想できません"
   },
@@ -971,8 +985,9 @@
    "number_fixed": true,
    "class_known": true,
    "head_count": 18,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": false,
+   "no_prev_jra": 0,
    "kind": null,
    "note": "人気がそろっていない（出走取消・オッズ未発表など）ので予想できません"
   },
@@ -990,8 +1005,9 @@
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": false,
+   "no_prev_jra": 0,
    "kind": null,
    "note": "人気がそろっていない（出走取消・オッズ未発表など）ので予想できません"
   },
@@ -1009,8 +1025,9 @@
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": false,
+   "no_prev_jra": 7,
    "kind": "flow",
    "axis": {
     "role": "axis",
@@ -1100,8 +1117,9 @@
    "number_fixed": true,
    "class_known": true,
    "head_count": 11,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": false,
+   "no_prev_jra": 3,
    "kind": "flow",
    "axis": {
     "role": "axis",
@@ -1186,8 +1204,9 @@
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": true,
+   "no_prev_jra": 5,
    "kind": "flow",
    "axis": {
     "role": "axis",
@@ -1276,8 +1295,9 @@
    "number_fixed": true,
    "class_known": true,
    "head_count": 12,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": false,
+   "no_prev_jra": 2,
    "kind": "flow",
    "axis": {
     "role": "axis",
@@ -1369,8 +1389,9 @@
    "number_fixed": true,
    "class_known": true,
    "head_count": 18,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": true,
+   "no_prev_jra": 4,
    "kind": "flow",
    "axis": {
     "role": "axis",
@@ -1419,8 +1440,9 @@
      "popularity": 10,
      "odds": 22.3,
      "jockey": "酒井",
-     "points": 3,
+     "points": 5,
      "items": [
+      "前走の出遅れ・不利",
       "有利な枠",
       "好走した競馬場へ",
       "前走馬体重±10kgで敗退"
@@ -1458,8 +1480,9 @@
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": false,
+   "no_prev_jra": 0,
    "kind": null,
    "note": "人気がそろっていない（出走取消・オッズ未発表など）ので予想できません"
   },
@@ -1477,8 +1500,9 @@
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": true,
+   "no_prev_jra": 4,
    "kind": "flow",
    "axis": {
     "role": "axis",
@@ -1565,8 +1589,9 @@
    "number_fixed": true,
    "class_known": true,
    "head_count": 15,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": false,
+   "no_prev_jra": 6,
    "kind": "flow",
    "axis": {
     "role": "axis",
@@ -1651,8 +1676,9 @@
    "number_fixed": true,
    "class_known": true,
    "head_count": 18,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": false,
+   "no_prev_jra": 0,
    "kind": null,
    "note": "人気がそろっていない（出走取消・オッズ未発表など）ので予想できません"
   },
@@ -1670,8 +1696,9 @@
    "number_fixed": true,
    "class_known": true,
    "head_count": 10,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": false,
+   "no_prev_jra": 6,
    "kind": "flow",
    "axis": {
     "role": "axis",
@@ -1758,8 +1785,9 @@
    "number_fixed": true,
    "class_known": true,
    "head_count": 12,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": false,
+   "no_prev_jra": 1,
    "kind": "flow",
    "axis": {
     "role": "axis",
@@ -1850,8 +1878,9 @@
    "number_fixed": true,
    "class_known": true,
    "head_count": 9,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": false,
+   "no_prev_jra": 1,
    "kind": "flow",
    "axis": {
     "role": "axis",
@@ -1939,8 +1968,9 @@
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": true,
+   "no_prev_jra": 0,
    "kind": "flow",
    "axis": {
     "role": "axis",
@@ -2034,8 +2064,9 @@
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": true,
+   "no_prev_jra": 2,
    "kind": "flow",
    "axis": {
     "role": "axis",
@@ -2080,6 +2111,19 @@
     },
     {
      "role": "big",
+     "name": "ミキノバカラ",
+     "num": 9,
+     "popularity": 15,
+     "odds": 77.1,
+     "jockey": "太宰",
+     "points": 3,
+     "items": [
+      "前走の出遅れ・不利",
+      "夏の牝馬・冬の牡馬"
+     ]
+    },
+    {
+     "role": "big",
      "name": "クイーンズデイ",
      "num": 1,
      "popularity": 8,
@@ -2089,19 +2133,6 @@
      "items": [
       "休み明け2〜3戦目",
       "有利な枠"
-     ]
-    },
-    {
-     "role": "big",
-     "name": "シーグルロス",
-     "num": 5,
-     "popularity": 10,
-     "odds": 30.5,
-     "jockey": "◇古川奈",
-     "points": 2,
-     "items": [
-      "斤量2kg以上減",
-      "好走した回りへ"
      ]
     }
    ],
@@ -2122,8 +2153,9 @@
    "number_fixed": false,
    "class_known": false,
    "head_count": 16,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": false,
+   "no_prev_jra": 3,
    "kind": "flow",
    "axis": {
     "role": "axis",
@@ -2164,24 +2196,25 @@
     },
     {
      "role": "big",
+     "name": "ニシノムホウモノ",
+     "num": null,
+     "popularity": 9,
+     "odds": 26.9,
+     "jockey": "野中",
+     "points": 6,
+     "items": [
+      "初ダート",
+      "前走の出遅れ・不利",
+      "夏の牝馬・冬の牡馬"
+     ]
+    },
+    {
+     "role": "big",
      "name": "クロノスフィア",
      "num": null,
      "popularity": 8,
      "odds": 25.1,
      "jockey": "◇小林美",
-     "points": 5,
-     "items": [
-      "初ダート",
-      "距離400m以上の変更"
-     ]
-    },
-    {
-     "role": "big",
-     "name": "ジャストピーチー",
-     "num": null,
-     "popularity": 15,
-     "odds": 134.5,
-     "jockey": "杉原",
      "points": 5,
      "items": [
       "初ダート",
@@ -2206,8 +2239,9 @@
    "number_fixed": false,
    "class_known": false,
    "head_count": 16,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": false,
+   "no_prev_jra": 7,
    "kind": "flow",
    "axis": {
     "role": "axis",
@@ -2293,8 +2327,9 @@
    "number_fixed": false,
    "class_known": false,
    "head_count": 16,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": false,
+   "no_prev_jra": 0,
    "kind": "flow",
    "axis": {
     "role": "axis",
@@ -2312,14 +2347,14 @@
    "partners": [
     {
      "role": "mid",
-     "name": "エンポリアム",
+     "name": "ウィナーズチェック",
      "num": null,
-     "popularity": 5,
-     "odds": 9.7,
-     "jockey": "荻野極",
-     "points": 1,
+     "popularity": 6,
+     "odds": 11.2,
+     "jockey": "岩田康",
+     "points": 2,
      "items": [
-      "上位騎手・好走騎手へ乗替"
+      "前走の出遅れ・不利"
      ]
     },
     {
@@ -2379,8 +2414,9 @@
    "number_fixed": false,
    "class_known": false,
    "head_count": 16,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": true,
+   "no_prev_jra": 0,
    "kind": "flow",
    "axis": {
     "role": "axis",
@@ -2465,8 +2501,9 @@
    "number_fixed": false,
    "class_known": false,
    "head_count": 16,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": true,
+   "no_prev_jra": 0,
    "kind": "flow",
    "axis": {
     "role": "axis",
@@ -2553,8 +2590,9 @@
    "number_fixed": false,
    "class_known": true,
    "head_count": 18,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": false,
+   "no_prev_jra": 0,
    "kind": "flow",
    "axis": {
     "role": "axis",
@@ -2644,8 +2682,9 @@
    "number_fixed": false,
    "class_known": true,
    "head_count": 10,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": false,
+   "no_prev_jra": 0,
    "kind": "flow",
    "axis": {
     "role": "axis",
@@ -2738,8 +2777,9 @@
    "number_fixed": false,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": true,
+   "no_prev_jra": 1,
    "kind": "flow",
    "axis": {
     "role": "axis",
@@ -2833,8 +2873,9 @@
    "number_fixed": false,
    "class_known": false,
    "head_count": 16,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": true,
+   "no_prev_jra": 2,
    "kind": "flow",
    "axis": {
     "role": "axis",
@@ -2923,8 +2964,9 @@
    "number_fixed": false,
    "class_known": false,
    "head_count": 14,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": false,
+   "no_prev_jra": 4,
    "kind": "fav",
    "axis": {
     "role": "axis",
@@ -3013,8 +3055,9 @@
    "number_fixed": false,
    "class_known": false,
    "head_count": 16,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": true,
+   "no_prev_jra": 2,
    "kind": "flow",
    "axis": {
     "role": "axis",
@@ -3098,8 +3141,9 @@
    "number_fixed": false,
    "class_known": false,
    "head_count": 16,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": true,
+   "no_prev_jra": 5,
    "kind": "flow",
    "axis": {
     "role": "axis",
@@ -3184,8 +3228,9 @@
    "number_fixed": false,
    "class_known": false,
    "head_count": 18,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": true,
+   "no_prev_jra": 0,
    "kind": "flow",
    "axis": {
     "role": "axis",
@@ -3228,24 +3273,24 @@
     },
     {
      "role": "big",
-     "name": "ヘルズゲート",
+     "name": "ナリタライズ",
      "num": null,
-     "popularity": 9,
-     "odds": 16.3,
-     "jockey": "◇今村",
-     "points": 2,
+     "popularity": 15,
+     "odds": 76.7,
+     "jockey": "▲和田陽",
+     "points": 3,
      "items": [
-      "斤量2kg以上減",
+      "前走の出遅れ・不利",
       "夏の牝馬・冬の牡馬"
      ]
     },
     {
      "role": "big",
-     "name": "ニシノタカオ",
+     "name": "ヘルズゲート",
      "num": null,
-     "popularity": 18,
-     "odds": 143.2,
-     "jockey": "▲佐藤",
+     "popularity": 9,
+     "odds": 16.3,
+     "jockey": "◇今村",
      "points": 2,
      "items": [
       "斤量2kg以上減",
@@ -3270,8 +3315,9 @@
    "number_fixed": false,
    "class_known": false,
    "head_count": 16,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": false,
+   "no_prev_jra": 8,
    "kind": "flow",
    "axis": {
     "role": "axis",
@@ -3362,8 +3408,9 @@
    "number_fixed": false,
    "class_known": false,
    "head_count": 16,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": true,
+   "no_prev_jra": 4,
    "kind": "flow",
    "axis": {
     "role": "axis",
@@ -3452,8 +3499,9 @@
    "number_fixed": false,
    "class_known": false,
    "head_count": 16,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": true,
+   "no_prev_jra": 4,
    "kind": "flow",
    "axis": {
     "role": "axis",
@@ -3537,8 +3585,9 @@
    "number_fixed": false,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": true,
+   "no_prev_jra": 1,
    "kind": "flow",
    "axis": {
     "role": "axis",
@@ -3624,8 +3673,9 @@
    "number_fixed": false,
    "class_known": true,
    "head_count": 14,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": false,
+   "no_prev_jra": 2,
    "kind": "flow",
    "axis": {
     "role": "axis",
@@ -3710,8 +3760,9 @@
    "number_fixed": false,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": true,
+   "no_prev_jra": 0,
    "kind": "flow",
    "axis": {
     "role": "axis",
@@ -3801,8 +3852,9 @@
    "number_fixed": false,
    "class_known": true,
    "head_count": 18,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": true,
+   "no_prev_jra": 6,
    "kind": "flow",
    "axis": {
     "role": "axis",
@@ -3892,8 +3944,9 @@
    "number_fixed": false,
    "class_known": false,
    "head_count": 10,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": false,
+   "no_prev_jra": 4,
    "kind": "flow",
    "axis": {
     "role": "axis",
@@ -3977,8 +4030,9 @@
    "number_fixed": false,
    "class_known": false,
    "head_count": 16,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": false,
+   "no_prev_jra": 7,
    "kind": "flow",
    "axis": {
     "role": "axis",
@@ -4064,8 +4118,9 @@
    "number_fixed": false,
    "class_known": false,
    "head_count": 18,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": false,
+   "no_prev_jra": 8,
    "kind": "flow",
    "axis": {
     "role": "axis",
@@ -4119,16 +4174,15 @@
     },
     {
      "role": "big",
-     "name": "アシャカブラーヴ",
+     "name": "トルネードサンダー",
      "num": null,
-     "popularity": 11,
-     "odds": 46.8,
-     "jockey": "幸",
+     "popularity": 10,
+     "odds": 46.6,
+     "jockey": "西村淳",
      "points": 3,
      "items": [
-      "前走馬体重±10kgで敗退",
-      "夏の牝馬・冬の牡馬",
-      "京都⇔阪神（前走大敗）"
+      "前走の出遅れ・不利",
+      "上位騎手・好走騎手へ乗替"
      ]
     }
    ],
@@ -4149,8 +4203,9 @@
    "number_fixed": false,
    "class_known": false,
    "head_count": 10,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": false,
+   "no_prev_jra": 4,
    "kind": "flow",
    "axis": {
     "role": "axis",
@@ -4186,9 +4241,10 @@
      "popularity": 4,
      "odds": 8.2,
      "jockey": "西村淳",
-     "points": 4,
+     "points": 6,
      "items": [
       "大敗続きから着差が縮んだ",
+      "前走の出遅れ・不利",
       "上位騎手・好走騎手へ乗替",
       "夏の牝馬・冬の牡馬"
      ]
@@ -4238,8 +4294,9 @@
    "number_fixed": false,
    "class_known": false,
    "head_count": 18,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": true,
+   "no_prev_jra": 7,
    "kind": "flow",
    "axis": {
     "role": "axis",
@@ -4256,24 +4313,24 @@
    "partners": [
     {
      "role": "mid",
-     "name": "フィンガーレイクス",
+     "name": "コワンニシタガウ",
      "num": null,
-     "popularity": 3,
-     "odds": 6.2,
-     "jockey": "松山",
-     "points": 2,
+     "popularity": 7,
+     "odds": 18.6,
+     "jockey": "武豊",
+     "points": 3,
      "items": [
-      "上位騎手・好走騎手へ乗替",
+      "前走の出遅れ・不利",
       "夏の牝馬・冬の牡馬"
      ]
     },
     {
      "role": "mid",
-     "name": "パーヴォ",
+     "name": "フィンガーレイクス",
      "num": null,
-     "popularity": 6,
-     "odds": 18.3,
-     "jockey": "津村",
+     "popularity": 3,
+     "odds": 6.2,
+     "jockey": "松山",
      "points": 2,
      "items": [
       "上位騎手・好走騎手へ乗替",
@@ -4329,8 +4386,9 @@
    "number_fixed": false,
    "class_known": false,
    "head_count": 13,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": false,
+   "no_prev_jra": 3,
    "kind": "flow",
    "axis": {
     "role": "axis",
@@ -4420,8 +4478,9 @@
    "number_fixed": false,
    "class_known": true,
    "head_count": 12,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": false,
+   "no_prev_jra": 2,
    "kind": "flow",
    "axis": {
     "role": "axis",
@@ -4471,6 +4530,21 @@
     },
     {
      "role": "big",
+     "name": "モズカトレア",
+     "num": null,
+     "popularity": 9,
+     "odds": 79.2,
+     "jockey": "藤懸",
+     "points": 6,
+     "items": [
+      "大敗続きから着差が縮んだ",
+      "前走の出遅れ・不利",
+      "好走した競馬場へ",
+      "京都⇔阪神（前走大敗）"
+     ]
+    },
+    {
+     "role": "big",
      "name": "ウナギノボリ",
      "num": null,
      "popularity": 12,
@@ -4481,20 +4555,6 @@
       "大敗続きから着差が縮んだ",
       "好走した競馬場へ",
       "夏の牝馬・冬の牡馬",
-      "京都⇔阪神（前走大敗）"
-     ]
-    },
-    {
-     "role": "big",
-     "name": "モズカトレア",
-     "num": null,
-     "popularity": 9,
-     "odds": 79.2,
-     "jockey": "藤懸",
-     "points": 4,
-     "items": [
-      "大敗続きから着差が縮んだ",
-      "好走した競馬場へ",
       "京都⇔阪神（前走大敗）"
      ]
     }
@@ -4516,8 +4576,9 @@
    "number_fixed": false,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": true,
+   "no_prev_jra": 1,
    "kind": "flow",
    "axis": {
     "role": "axis",
@@ -4614,8 +4675,9 @@
    "number_fixed": true,
    "class_known": true,
    "head_count": 18,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": false,
+   "no_prev_jra": 1,
    "kind": "fav",
    "axis": {
     "role": "axis",
@@ -4705,8 +4767,9 @@
    "number_fixed": false,
    "class_known": true,
    "head_count": 18,
-   "updated_at": "2026-12-18 18:53",
+   "updated_at": "2026-12-19 02:35",
    "buy": true,
+   "no_prev_jra": 0,
    "kind": "flow",
    "axis": {
     "role": "axis",
