@@ -168,6 +168,10 @@ nav a {
   border-bottom: 2px solid transparent;
   transition: color .2s, border-color .2s;
 }
+/* 項目が10個になり（新ロジックの予想を足した。2026-12-18）、1024〜1200px で2行に折れ名前の途中でも切れた。
+   名前の途中では折らず間を詰め、1行に入らない 1099px 以下はスマホと同じ「≡」のメニューにする */
+nav a { white-space: nowrap; margin-left: 12px; font-size: .82rem; }
+/* 1099px 以下の切り替えは .hamburger の定義より後ろ（.mobile-nav.open の下）に置く */
 nav a:hover, nav a.active {
   color: var(--accent);
   text-decoration: none;
@@ -633,6 +637,11 @@ footer a:hover { color: #fff; background: rgba(255,255,255,.08); text-decoration
 }
 .mobile-nav a:hover { color: var(--accent); text-decoration: none; }
 .mobile-nav.open { display: block; }
+/* 項目が1行に入らない幅はスマホと同じ「≡」のメニュー（2026-12-18） */
+@media (max-width: 1099px) {
+  nav { display: none; }
+  .hamburger { display: flex; }
+}
 
 /* ===== 数字カウントアップアニメーション ===== */
 @keyframes fadeInUp {
