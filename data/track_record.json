@@ -1547,5 +1547,83 @@
     4760
    ]
   ]
+ },
+ {
+  "race_id": "202609050502",
+  "race_date": "2026-12-19",
+  "venue": "09",
+  "race_number": 2,
+  "race_name": "2歳未勝利",
+  "post_time": "10:25",
+  "prob": 64.2,
+  "buy_str": "軸4 ／ 中穴14・8 ／ 穴6・3・15",
+  "bet_per_point": 300,
+  "bet_amount": 1800,
+  "predicted_at": "2026-12-19 10:00",
+  "axis": [
+   4
+  ],
+  "mid": [
+   14,
+   8
+  ],
+  "upset": [
+   6,
+   3,
+   15
+  ],
+  "status": "pending"
+ },
+ {
+  "race_id": "202607040503",
+  "race_date": "2026-12-19",
+  "venue": "07",
+  "race_number": 3,
+  "race_name": "3歳以上1勝クラス",
+  "post_time": "10:45",
+  "prob": 70.5,
+  "buy_str": "軸8 ／ 中穴7・6 ／ 穴11・13・15",
+  "bet_per_point": 300,
+  "bet_amount": 1800,
+  "predicted_at": "2026-12-19 10:00",
+  "axis": [
+   8
+  ],
+  "mid": [
+   7,
+   6
+  ],
+  "upset": [
+   11,
+   13,
+   15
+  ],
+  "status": "pending"
+ },
+ {
+  "race_id": "202609050503",
+  "race_date": "2026-12-19",
+  "venue": "09",
+  "race_number": 3,
+  "race_name": "2歳未勝利",
+  "post_time": "10:55",
+  "prob": 55.1,
+  "buy_str": "軸14 ／ 中穴4・8 ／ 穴10・13・3",
+  "bet_per_point": 300,
+  "bet_amount": 1800,
+  "predicted_at": "2026-12-19 10:00",
+  "axis": [
+   14
+  ],
+  "mid": [
+   4,
+   8
+  ],
+  "upset": [
+   10,
+   13,
+   3
+  ],
+  "status": "pending"
  }
 ]
