@@ -1755,5 +1755,31 @@
    15
   ],
   "status": "pending"
+ },
+ {
+  "race_id": "202607040510",
+  "race_date": "2026-12-19",
+  "venue": "07",
+  "race_number": 10,
+  "race_name": "ヤングJSFR中京第2戦",
+  "post_time": "14:45",
+  "prob": 62.7,
+  "buy_str": "軸5 ／ 中穴15・9 ／ 穴12・7・13",
+  "bet_per_point": 300,
+  "bet_amount": 1800,
+  "predicted_at": "2026-12-19 14:00",
+  "axis": [
+   5
+  ],
+  "mid": [
+   15,
+   9
+  ],
+  "upset": [
+   12,
+   7,
+   13
+  ],
+  "status": "pending"
  }
 ]
