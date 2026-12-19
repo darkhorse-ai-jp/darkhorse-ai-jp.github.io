@@ -1,16 +1,16 @@
 {
-  "total_races": 14573,
+  "total_races": 14602,
   "upset_rate": 31.8,
-  "eval_races": 3492,
+  "eval_races": 3521,
   "train_end_date": "2025-10-18",
-  "model_auc": 0.7157,
-  "backtest_roi": 106.3,
-  "hit_rate": 9.1,
-  "max_drawdown": 13.3,
+  "model_auc": 0.7161,
+  "backtest_roi": 105.5,
+  "hit_rate": 9.0,
+  "max_drawdown": 13.2,
   "best_threshold": 0.5,
-  "participated_races": 385,
+  "participated_races": 388,
   "n_hit": 35,
-  "total_bet": 693000,
+  "total_bet": 698400,
   "total_payout": 736620,
   "train_period": "2022年01月〜2025年10月",
   "test_period": "2025年10月〜2026年12月",
@@ -19,10 +19,10 @@
     "2023-08",
     "2023-09"
   ],
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-19",
   "threshold_decided_on": "2026-12-03",
-  "all_period_roi": 87.5,
-  "all_period_races": 14573,
+  "all_period_roi": 87.4,
+  "all_period_races": 14602,
   "feature_importance_upset": [
     [
       "head_count",
@@ -105,17 +105,17 @@
   ],
   "hit_payout_median_per100": 6270,
   "roi_ci90": [
-    76.2,
-    136.4
+    76.0,
+    136.6
   ],
-  "roi_without_top": 99.9,
+  "roi_without_top": 99.2,
   "since_decision": {
     "decided_on": "2026-12-03",
-    "n_races": 10,
+    "n_races": 13,
     "n_hit": 1,
-    "total_bet": 18000,
+    "total_bet": 23400,
     "total_payout": 43980,
-    "roi": 244.3
+    "roi": 187.9
   },
   "roi_halves": [
     {
@@ -129,10 +129,10 @@
     {
       "label": "後半",
       "from": "2026-05-02",
-      "to": "2026-12-13",
-      "n": 198,
+      "to": "2026-12-19",
+      "n": 201,
       "hits": 19,
-      "roi": 119.6
+      "roi": 117.8
     }
   ],
   "data_split": {
@@ -148,33 +148,34 @@
     },
     "valid_second": {
       "from": "2026-05-02",
-      "to": "2026-12-13",
-      "n_races": 1892
+      "to": "2026-12-19",
+      "n_races": 1921
     },
     "split": "2026-05-01"
   },
   "track_record": {
-    "n_races": 43,
-    "n_hit": 3,
-    "total_bet": 77400,
-    "total_payout": 36690,
-    "roi": 47.4,
+    "n_races": 57,
+    "n_hit": 4,
+    "total_bet": 102600,
+    "total_payout": 59520,
+    "roi": 58.0,
     "n_pending": 0,
     "n_no_numbers": 0,
     "first_date": "2026-12-05",
-    "last_date": "2026-12-13",
-    "n_days": 4,
-    "n_weeks": 2
+    "last_date": "2026-12-19",
+    "n_days": 5,
+    "n_weeks": 3,
+    "n_noted": 1
   },
   "logic_facts": {
     "from": "2022-01-05",
-    "to": "2026-12-13",
-    "n_races": 14538,
-    "n_upset": 4628,
+    "to": "2026-12-19",
+    "n_races": 14567,
+    "n_upset": 4635,
     "fav12_any_all": 85.1,
     "fav12_any_upset": 61.8,
     "fav12_both_all": 32.0,
-    "fav12_both_upset": 4.3,
+    "fav12_both_upset": 4.4,
     "upset_patterns": [
       [
         "軸+中穴+穴",
@@ -198,7 +199,7 @@
       ],
       [
         "軸+軸+穴",
-        4.3
+        4.4
       ],
       [
         "そのほか",
@@ -229,7 +230,7 @@
       ],
       [
         5,
-        27.5,
+        27.4,
         26.2
       ],
       [
@@ -272,54 +273,54 @@
   },
   "upset_check": {
     "threshold": 50,
-    "n_all": 3492,
+    "n_all": 3521,
     "rate_all": 31.7,
-    "n_listed": 385,
-    "rate_listed": 60.0,
-    "n_other": 3107,
-    "rate_other": 28.2,
+    "n_listed": 388,
+    "rate_listed": 60.3,
+    "n_other": 3133,
+    "rate_other": 28.1,
     "bins": [
       {
         "lo": 0,
         "hi": 20,
-        "n": 603,
+        "n": 608,
         "predicted": 14.7,
-        "actual": 8.8
+        "actual": 8.7
       },
       {
         "lo": 20,
         "hi": 30,
-        "n": 955,
+        "n": 962,
         "predicted": 25.2,
-        "actual": 22.2
+        "actual": 22.1
       },
       {
         "lo": 30,
         "hi": 40,
-        "n": 913,
+        "n": 918,
         "predicted": 34.9,
-        "actual": 33.7
+        "actual": 33.6
       },
       {
         "lo": 40,
         "hi": 50,
-        "n": 636,
+        "n": 645,
         "predicted": 44.6,
-        "actual": 47.8
+        "actual": 47.6
       },
       {
         "lo": 50,
         "hi": 60,
-        "n": 309,
+        "n": 311,
         "predicted": 54.1,
-        "actual": 56.0
+        "actual": 56.3
       },
       {
         "lo": 60,
         "hi": 100,
-        "n": 76,
+        "n": 77,
         "predicted": 64.5,
-        "actual": 76.3
+        "actual": 76.6
       }
     ]
   }
