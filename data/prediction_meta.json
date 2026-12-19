@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19 11:00",
+  "generated_at": "2026-12-19 12:00",
   "target_dates": [
     "2026-12-19",
     "2026-12-20"
@@ -15,24 +15,24 @@
       "failed": 0,
       "cut_by_top": 0,
       "listed_before_numbers": 0,
-      "generated_at": "2026-12-19 11:00"
+      "generated_at": "2026-12-19 12:00"
     },
     "2026-12-20": {
       "total": 36,
       "excluded": 6,
-      "below_threshold": 14,
-      "listed": 16,
+      "below_threshold": 16,
+      "listed": 14,
       "pending": 0,
       "failed": 0,
       "cut_by_top": 0,
       "listed_before_numbers": 0,
-      "generated_at": "2026-12-19 11:00"
+      "generated_at": "2026-12-19 12:00"
     }
   },
   "total": 72,
   "excluded": 13,
-  "below_threshold": 31,
-  "listed": 28,
+  "below_threshold": 33,
+  "listed": 26,
   "pending": 0,
   "failed": 0,
   "cut_by_top": 0,
