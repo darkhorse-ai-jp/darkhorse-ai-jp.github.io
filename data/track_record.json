@@ -1651,5 +1651,31 @@
    7
   ],
   "status": "pending"
+ },
+ {
+  "race_id": "202607040506",
+  "race_date": "2026-12-19",
+  "venue": "07",
+  "race_number": 6,
+  "race_name": "2歳未勝利",
+  "post_time": "12:35",
+  "prob": 52.1,
+  "buy_str": "軸15 ／ 中穴6・17 ／ 穴2・9・7",
+  "bet_per_point": 300,
+  "bet_amount": 1800,
+  "predicted_at": "2026-12-19 12:00",
+  "axis": [
+   15
+  ],
+  "mid": [
+   6,
+   17
+  ],
+  "upset": [
+   2,
+   9,
+   7
+  ],
+  "status": "pending"
  }
 ]
