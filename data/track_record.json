@@ -1677,5 +1677,83 @@
    7
   ],
   "status": "pending"
+ },
+ {
+  "race_id": "202607040507",
+  "race_date": "2026-12-19",
+  "venue": "07",
+  "race_number": 7,
+  "race_name": "3歳以上1勝クラス",
+  "post_time": "13:05",
+  "prob": 61.9,
+  "buy_str": "軸7 ／ 中穴5・12 ／ 穴6・3・4",
+  "bet_per_point": 300,
+  "bet_amount": 1800,
+  "predicted_at": "2026-12-19 13:00",
+  "axis": [
+   7
+  ],
+  "mid": [
+   5,
+   12
+  ],
+  "upset": [
+   6,
+   3,
+   4
+  ],
+  "status": "pending"
+ },
+ {
+  "race_id": "202607040508",
+  "race_date": "2026-12-19",
+  "venue": "07",
+  "race_number": 8,
+  "race_name": "ヤングJSFR中京第1戦",
+  "post_time": "13:35",
+  "prob": 68.6,
+  "buy_str": "軸4 ／ 中穴12・11 ／ 穴14・7・16",
+  "bet_per_point": 300,
+  "bet_amount": 1800,
+  "predicted_at": "2026-12-19 13:00",
+  "axis": [
+   4
+  ],
+  "mid": [
+   12,
+   11
+  ],
+  "upset": [
+   14,
+   7,
+   16
+  ],
+  "status": "pending"
+ },
+ {
+  "race_id": "202606050508",
+  "race_date": "2026-12-19",
+  "venue": "06",
+  "race_number": 8,
+  "race_name": "3歳以上1勝クラス",
+  "post_time": "13:55",
+  "prob": 52.2,
+  "buy_str": "軸6 ／ 中穴16・7 ／ 穴9・2・15",
+  "bet_per_point": 300,
+  "bet_amount": 1800,
+  "predicted_at": "2026-12-19 13:00",
+  "axis": [
+   6
+  ],
+  "mid": [
+   16,
+   7
+  ],
+  "upset": [
+   9,
+   2,
+   15
+  ],
+  "status": "pending"
  }
 ]
