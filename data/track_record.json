@@ -2129,5 +2129,109 @@
    6
   ],
   "status": "pending"
+ },
+ {
+  "race_id": "202609050607",
+  "race_date": "2026-12-20",
+  "venue": "09",
+  "race_number": 7,
+  "race_name": "3歳以上1勝クラス",
+  "post_time": "13:20",
+  "prob": 61.6,
+  "buy_str": "軸6 ／ 中穴13・17 ／ 穴1・12・3",
+  "bet_per_point": 300,
+  "bet_amount": 1800,
+  "predicted_at": "2026-12-20 13:00",
+  "axis": [
+   6
+  ],
+  "mid": [
+   13,
+   17
+  ],
+  "upset": [
+   1,
+   12,
+   3
+  ],
+  "status": "pending"
+ },
+ {
+  "race_id": "202607040608",
+  "race_date": "2026-12-20",
+  "venue": "07",
+  "race_number": 8,
+  "race_name": "3歳以上1勝クラス",
+  "post_time": "13:30",
+  "prob": 54.5,
+  "buy_str": "軸14 ／ 中穴3・5 ／ 穴2・16・7",
+  "bet_per_point": 300,
+  "bet_amount": 1800,
+  "predicted_at": "2026-12-20 13:00",
+  "axis": [
+   14
+  ],
+  "mid": [
+   3,
+   5
+  ],
+  "upset": [
+   2,
+   16,
+   7
+  ],
+  "status": "pending"
+ },
+ {
+  "race_id": "202606050608",
+  "race_date": "2026-12-20",
+  "venue": "06",
+  "race_number": 8,
+  "race_name": "3歳以上1勝クラス",
+  "post_time": "13:40",
+  "prob": 51.9,
+  "buy_str": "軸3 ／ 中穴14・10 ／ 穴15・7・2",
+  "bet_per_point": 300,
+  "bet_amount": 1800,
+  "predicted_at": "2026-12-20 13:00",
+  "axis": [
+   3
+  ],
+  "mid": [
+   14,
+   10
+  ],
+  "upset": [
+   15,
+   7,
+   2
+  ],
+  "status": "pending"
+ },
+ {
+  "race_id": "202607040609",
+  "race_date": "2026-12-20",
+  "venue": "07",
+  "race_number": 9,
+  "race_name": "寒椿賞",
+  "post_time": "14:00",
+  "prob": 56.0,
+  "buy_str": "軸5 ／ 中穴12・10 ／ 穴11・9・14",
+  "bet_per_point": 300,
+  "bet_amount": 1800,
+  "predicted_at": "2026-12-20 13:00",
+  "axis": [
+   5
+  ],
+  "mid": [
+   12,
+   10
+  ],
+  "upset": [
+   11,
+   9,
+   14
+  ],
+  "status": "pending"
  }
 ]
