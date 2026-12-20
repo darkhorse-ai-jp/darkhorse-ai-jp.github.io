@@ -1,15 +1,16 @@
 {
   "dates": [
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-20"
   ],
   "threshold": 0.5,
   "bet_per_point": 300,
-  "n_races": 29,
-  "n_over_threshold": 3,
+  "n_races": 59,
+  "n_over_threshold": 8,
   "n_no_ticket": 0,
-  "n_participated": 3,
+  "n_participated": 8,
   "n_hit": 0,
-  "total_bet": 5400,
+  "total_bet": 14400,
   "total_payout": 0,
   "roi": 0.0,
   "races": [
@@ -88,6 +89,136 @@
         {
           "combo": "3-6-12",
           "payout": 10020
+        }
+      ]
+    },
+    {
+      "race_id": "202606050611",
+      "race_date": "2026-12-20",
+      "venue": "06",
+      "race_number": 11,
+      "race_name": "ディセンバーS",
+      "prob": 57.8,
+      "n_points": 6,
+      "tickets": [
+        "2-10-15",
+        "10-11-15",
+        "7-10-15",
+        "2-4-15",
+        "4-11-15",
+        "4-7-15"
+      ],
+      "hit": false,
+      "bet": 1800,
+      "payout": 0,
+      "result": [
+        {
+          "combo": "7-8-16",
+          "payout": 44610
+        }
+      ]
+    },
+    {
+      "race_id": "202606050612",
+      "race_date": "2026-12-20",
+      "venue": "06",
+      "race_number": 12,
+      "race_name": "3歳以上2勝クラス",
+      "prob": 53.5,
+      "n_points": 6,
+      "tickets": [
+        "9-12-15",
+        "5-9-12",
+        "9-10-12",
+        "3-12-15",
+        "3-5-12",
+        "3-10-12"
+      ],
+      "hit": false,
+      "bet": 1800,
+      "payout": 0,
+      "result": [
+        {
+          "combo": "1-9-14",
+          "payout": 4950
+        }
+      ]
+    },
+    {
+      "race_id": "202607040611",
+      "race_date": "2026-12-20",
+      "venue": "07",
+      "race_number": 11,
+      "race_name": "コールドムーンS",
+      "prob": 53.4,
+      "n_points": 6,
+      "tickets": [
+        "7-8-15",
+        "7-14-15",
+        "7-9-15",
+        "3-7-8",
+        "3-7-14",
+        "3-7-9"
+      ],
+      "hit": false,
+      "bet": 1800,
+      "payout": 0,
+      "result": [
+        {
+          "combo": "5-8-12",
+          "payout": 11920
+        }
+      ]
+    },
+    {
+      "race_id": "202609050611",
+      "race_date": "2026-12-20",
+      "venue": "09",
+      "race_number": 11,
+      "race_name": "朝日杯FS",
+      "prob": 54.3,
+      "n_points": 6,
+      "tickets": [
+        "4-9-11",
+        "4-11-14",
+        "4-11-12",
+        "2-9-11",
+        "2-11-14",
+        "2-11-12"
+      ],
+      "hit": false,
+      "bet": 1800,
+      "payout": 0,
+      "result": [
+        {
+          "combo": "9-13-18",
+          "payout": 48090
+        }
+      ]
+    },
+    {
+      "race_id": "202609050612",
+      "race_date": "2026-12-20",
+      "venue": "09",
+      "race_number": 12,
+      "race_name": "六甲アイランドS",
+      "prob": 54.5,
+      "n_points": 6,
+      "tickets": [
+        "9-14-16",
+        "2-9-16",
+        "9-16-18",
+        "9-12-14",
+        "2-9-12",
+        "9-12-18"
+      ],
+      "hit": false,
+      "bet": 1800,
+      "payout": 0,
+      "result": [
+        {
+          "combo": "2-5-10",
+          "payout": 135790
         }
       ]
     }

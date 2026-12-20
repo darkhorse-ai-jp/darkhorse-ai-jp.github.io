@@ -2076,7 +2076,17 @@
    7,
    4
   ],
-  "status": "pending"
+  "status": "settled",
+  "hit": false,
+  "bet": 1800,
+  "payout": 0,
+  "refund_points": 0,
+  "result": [
+   [
+    "3-13-16",
+    8990
+   ]
+  ]
  },
  {
   "race_id": "202607040603",
@@ -2102,7 +2112,17 @@
    15,
    8
   ],
-  "status": "pending"
+  "status": "settled",
+  "hit": false,
+  "bet": 1800,
+  "payout": 0,
+  "refund_points": 0,
+  "result": [
+   [
+    "2-12-16",
+    64030
+   ]
+  ]
  },
  {
   "race_id": "202607040607",
@@ -2128,7 +2148,17 @@
    5,
    6
   ],
-  "status": "pending"
+  "status": "settled",
+  "hit": false,
+  "bet": 1800,
+  "payout": 0,
+  "refund_points": 0,
+  "result": [
+   [
+    "2-6-14",
+    24580
+   ]
+  ]
  },
  {
   "race_id": "202609050607",
@@ -2154,7 +2184,17 @@
    12,
    3
   ],
-  "status": "pending"
+  "status": "settled",
+  "hit": false,
+  "bet": 1800,
+  "payout": 0,
+  "refund_points": 0,
+  "result": [
+   [
+    "1-3-6",
+    5740
+   ]
+  ]
  },
  {
   "race_id": "202607040608",
@@ -2180,7 +2220,17 @@
    16,
    7
   ],
-  "status": "pending"
+  "status": "settled",
+  "hit": false,
+  "bet": 1800,
+  "payout": 0,
+  "refund_points": 0,
+  "result": [
+   [
+    "9-14-15",
+    182390
+   ]
+  ]
  },
  {
   "race_id": "202606050608",
@@ -2206,7 +2256,17 @@
    7,
    2
   ],
-  "status": "pending"
+  "status": "settled",
+  "hit": false,
+  "bet": 1800,
+  "payout": 0,
+  "refund_points": 0,
+  "result": [
+   [
+    "8-14-15",
+    19310
+   ]
+  ]
  },
  {
   "race_id": "202607040609",
@@ -2232,6 +2292,160 @@
    9,
    14
   ],
-  "status": "pending"
+  "status": "settled",
+  "hit": true,
+  "bet": 1800,
+  "payout": 12360,
+  "refund_points": 0,
+  "result": [
+   [
+    "5-11-12",
+    4120
+   ]
+  ]
+ },
+ {
+  "race_id": "202607040611",
+  "race_date": "2026-12-20",
+  "venue": "07",
+  "race_number": 11,
+  "race_name": "コールドムーンS",
+  "post_time": "15:11",
+  "prob": 57.5,
+  "buy_str": "軸5 ／ 中穴15・3 ／ 穴8・14・9",
+  "bet_per_point": 300,
+  "bet_amount": 1800,
+  "predicted_at": "2026-12-20 15:00",
+  "axis": [
+   5
+  ],
+  "mid": [
+   15,
+   3
+  ],
+  "upset": [
+   8,
+   14,
+   9
+  ],
+  "status": "settled",
+  "hit": false,
+  "bet": 1800,
+  "payout": 0,
+  "refund_points": 0,
+  "result": [
+   [
+    "5-8-12",
+    11920
+   ]
+  ]
+ },
+ {
+  "race_id": "202606050611",
+  "race_date": "2026-12-20",
+  "venue": "06",
+  "race_number": 11,
+  "race_name": "ディセンバーS",
+  "post_time": "15:20",
+  "prob": 62.5,
+  "buy_str": "軸15 ／ 中穴6・4 ／ 穴2・11・7",
+  "bet_per_point": 300,
+  "bet_amount": 1800,
+  "predicted_at": "2026-12-20 15:00",
+  "axis": [
+   15
+  ],
+  "mid": [
+   6,
+   4
+  ],
+  "upset": [
+   2,
+   11,
+   7
+  ],
+  "status": "settled",
+  "hit": false,
+  "bet": 1800,
+  "payout": 0,
+  "refund_points": 0,
+  "result": [
+   [
+    "7-8-16",
+    44610
+   ]
+  ]
+ },
+ {
+  "race_id": "202607040612",
+  "race_date": "2026-12-20",
+  "venue": "07",
+  "race_number": 12,
+  "race_name": "尾張特別",
+  "post_time": "16:01",
+  "prob": 75.1,
+  "buy_str": "軸12 ／ 中穴8・7 ／ 穴16・14・18",
+  "bet_per_point": 300,
+  "bet_amount": 1800,
+  "predicted_at": "2026-12-20 15:00",
+  "axis": [
+   12
+  ],
+  "mid": [
+   8,
+   7
+  ],
+  "upset": [
+   16,
+   14,
+   18
+  ],
+  "status": "settled",
+  "hit": false,
+  "bet": 1800,
+  "payout": 0,
+  "refund_points": 0,
+  "result": [
+   [
+    "14-16-18",
+    12540
+   ]
+  ]
+ },
+ {
+  "race_id": "202609050612",
+  "race_date": "2026-12-20",
+  "venue": "09",
+  "race_number": 12,
+  "race_name": "六甲アイランドS",
+  "post_time": "16:25",
+  "prob": 72.3,
+  "buy_str": "軸9 ／ 中穴12・16 ／ 穴14・18・2",
+  "bet_per_point": 300,
+  "bet_amount": 1800,
+  "predicted_at": "2026-12-20 15:00",
+  "axis": [
+   9
+  ],
+  "mid": [
+   12,
+   16
+  ],
+  "upset": [
+   14,
+   18,
+   2
+  ],
+  "status": "settled",
+  "hit": false,
+  "bet": 1800,
+  "payout": 0,
+  "refund_points": 0,
+  "result": [
+   [
+    "2-5-10",
+    135790
+   ]
+  ]
  }
 ]

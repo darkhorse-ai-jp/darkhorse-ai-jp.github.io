@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-19 18:31",
+ "generated_at": "2026-12-20 18:31",
  "since": "2026-12-19",
  "total": {
-  "races": 14,
+  "races": 26,
   "hits": 0,
-  "bet": 25200,
+  "bet": 46800,
   "ret": 0,
   "roi": 0.0,
-  "pending": 13,
+  "pending": 0,
   "no_numbers": 0
  },
  "races": [
@@ -698,68 +698,28 @@
    ]
   },
   {
-   "race_id": "202606050607",
-   "race_date": "2026-12-20",
-   "venue": "06",
-   "race_number": 7,
-   "race_name": "2歳未勝利",
-   "prob": 58.0,
-   "post_time": "13:10",
-   "horses": [
-    {
-     "role": "axis",
-     "num": 10,
-     "name": "ソウカイウォーリア"
-    },
-    {
-     "role": "mid",
-     "num": 9,
-     "name": "アニーリング"
-    },
-    {
-     "role": "mid",
-     "num": 13,
-     "name": "リアライズプリマ"
-    },
-    {
-     "role": "big",
-     "num": 6,
-     "name": "スカイミラー"
-    },
-    {
-     "role": "big",
-     "num": 3,
-     "name": "ベルウッドスーパー"
-    }
-   ],
-   "points": 6,
-   "bet_per_point": 300,
-   "number_fixed": true,
-   "status": "pending"
-  },
-  {
    "race_id": "202606050608",
    "race_date": "2026-12-20",
    "venue": "06",
    "race_number": 8,
    "race_name": "3歳以上1勝クラス",
-   "prob": 53.4,
+   "prob": 51.9,
    "post_time": "13:40",
    "horses": [
     {
      "role": "axis",
-     "num": 9,
-     "name": "エコロガノン"
-    },
-    {
-     "role": "mid",
      "num": 3,
      "name": "ヴァンデスペランス"
     },
     {
      "role": "mid",
-     "num": 7,
-     "name": "シニャンガ"
+     "num": 14,
+     "name": "サムシングニュー"
+    },
+    {
+     "role": "mid",
+     "num": 8,
+     "name": "サイモフェーン"
     },
     {
      "role": "big",
@@ -775,7 +735,16 @@
    "points": 6,
    "bet_per_point": 300,
    "number_fixed": true,
-   "status": "pending"
+   "status": "settled",
+   "hit": false,
+   "bet": 1800,
+   "ret": 0,
+   "refund_points": 0,
+   "top3": [
+    15,
+    14,
+    8
+   ]
   },
   {
    "race_id": "202606050611",
@@ -783,7 +752,7 @@
    "venue": "06",
    "race_number": 11,
    "race_name": "ディセンバーS",
-   "prob": 54.8,
+   "prob": 62.5,
    "post_time": "15:20",
    "horses": [
     {
@@ -793,8 +762,13 @@
     },
     {
      "role": "mid",
-     "num": 8,
-     "name": "マイネルケレリウス"
+     "num": 4,
+     "name": "テリオスララ"
+    },
+    {
+     "role": "mid",
+     "num": 7,
+     "name": "ラーンザロープス"
     },
     {
      "role": "big",
@@ -805,17 +779,70 @@
      "role": "big",
      "num": 14,
      "name": "フレミングフープ"
-    },
-    {
-     "role": "big",
-     "num": 9,
-     "name": "ビーアストニッシド"
     }
    ],
    "points": 6,
    "bet_per_point": 300,
    "number_fixed": true,
-   "status": "pending"
+   "status": "settled",
+   "hit": false,
+   "bet": 1800,
+   "ret": 0,
+   "refund_points": 0,
+   "top3": [
+    16,
+    7,
+    8
+   ]
+  },
+  {
+   "race_id": "202607040602",
+   "race_date": "2026-12-20",
+   "venue": "07",
+   "race_number": 2,
+   "race_name": "3歳以上1勝クラス",
+   "prob": 50.6,
+   "post_time": "10:10",
+   "horses": [
+    {
+     "role": "axis",
+     "num": 13,
+     "name": "ワンダーイロネ"
+    },
+    {
+     "role": "mid",
+     "num": 3,
+     "name": "ダンシングドール"
+    },
+    {
+     "role": "mid",
+     "num": 14,
+     "name": "ルージュダリア"
+    },
+    {
+     "role": "big",
+     "num": 7,
+     "name": "タガノアルブラック"
+    },
+    {
+     "role": "big",
+     "num": 10,
+     "name": "ピースフルワールド"
+    }
+   ],
+   "points": 6,
+   "bet_per_point": 300,
+   "number_fixed": true,
+   "status": "settled",
+   "hit": false,
+   "bet": 1800,
+   "ret": 0,
+   "refund_points": 0,
+   "top3": [
+    13,
+    16,
+    3
+   ]
   },
   {
    "race_id": "202607040603",
@@ -823,13 +850,13 @@
    "venue": "07",
    "race_number": 3,
    "race_name": "3歳以上1勝クラス",
-   "prob": 50.6,
+   "prob": 53.2,
    "post_time": "10:40",
    "horses": [
     {
      "role": "axis",
-     "num": 4,
-     "name": "アスクドゥチャンプ"
+     "num": 7,
+     "name": "テイエムスターラン"
     },
     {
      "role": "mid",
@@ -855,47 +882,16 @@
    "points": 6,
    "bet_per_point": 300,
    "number_fixed": true,
-   "status": "pending"
-  },
-  {
-   "race_id": "202607040604",
-   "race_date": "2026-12-20",
-   "venue": "07",
-   "race_number": 4,
-   "race_name": "2歳未勝利",
-   "prob": 59.1,
-   "post_time": "11:10",
-   "horses": [
-    {
-     "role": "axis",
-     "num": 8,
-     "name": "ノルトハウゼン"
-    },
-    {
-     "role": "mid",
-     "num": 4,
-     "name": "マリアネーラ"
-    },
-    {
-     "role": "big",
-     "num": 10,
-     "name": "ミクニルミナス"
-    },
-    {
-     "role": "big",
-     "num": 1,
-     "name": "ナリタライズ"
-    },
-    {
-     "role": "big",
-     "num": 13,
-     "name": "ヘルズゲート"
-    }
-   ],
-   "points": 6,
-   "bet_per_point": 300,
-   "number_fixed": true,
-   "status": "pending"
+   "status": "settled",
+   "hit": false,
+   "bet": 1800,
+   "ret": 0,
+   "refund_points": 0,
+   "top3": [
+    2,
+    16,
+    12
+   ]
   },
   {
    "race_id": "202607040607",
@@ -903,7 +899,7 @@
    "venue": "07",
    "race_number": 7,
    "race_name": "3歳以上1勝クラス",
-   "prob": 56.8,
+   "prob": 56.2,
    "post_time": "13:00",
    "horses": [
     {
@@ -913,13 +909,13 @@
     },
     {
      "role": "mid",
-     "num": 13,
-     "name": "サントルドパリ"
+     "num": 11,
+     "name": "ウォーターパラディ"
     },
     {
      "role": "mid",
-     "num": 11,
-     "name": "ウォーターパラディ"
+     "num": 13,
+     "name": "サントルドパリ"
     },
     {
      "role": "big",
@@ -935,7 +931,16 @@
    "points": 6,
    "bet_per_point": 300,
    "number_fixed": true,
-   "status": "pending"
+   "status": "settled",
+   "hit": false,
+   "bet": 1800,
+   "ret": 0,
+   "refund_points": 0,
+   "top3": [
+    6,
+    14,
+    2
+   ]
   },
   {
    "race_id": "202607040608",
@@ -943,13 +948,13 @@
    "venue": "07",
    "race_number": 8,
    "race_name": "3歳以上1勝クラス",
-   "prob": 58.5,
+   "prob": 54.5,
    "post_time": "13:30",
    "horses": [
     {
      "role": "axis",
-     "num": 2,
-     "name": "ブルースカイブルー"
+     "num": 5,
+     "name": "ゴールドブレス"
     },
     {
      "role": "mid",
@@ -975,7 +980,16 @@
    "points": 6,
    "bet_per_point": 300,
    "number_fixed": true,
-   "status": "pending"
+   "status": "settled",
+   "hit": false,
+   "bet": 1800,
+   "ret": 0,
+   "refund_points": 0,
+   "top3": [
+    14,
+    9,
+    15
+   ]
   },
   {
    "race_id": "202607040609",
@@ -983,7 +997,7 @@
    "venue": "07",
    "race_number": 9,
    "race_name": "寒椿賞",
-   "prob": 61.4,
+   "prob": 56.0,
    "post_time": "14:00",
    "horses": [
     {
@@ -993,13 +1007,13 @@
     },
     {
      "role": "mid",
-     "num": 2,
-     "name": "パッションシーザー"
+     "num": 14,
+     "name": "ゴールデンレシオ"
     },
     {
      "role": "mid",
-     "num": 12,
-     "name": "デザートキャンドル"
+     "num": 11,
+     "name": "イチネンハナグミ"
     },
     {
      "role": "big",
@@ -1015,7 +1029,16 @@
    "points": 6,
    "bet_per_point": 300,
    "number_fixed": true,
-   "status": "pending"
+   "status": "settled",
+   "hit": false,
+   "bet": 1800,
+   "ret": 0,
+   "refund_points": 0,
+   "top3": [
+    12,
+    5,
+    11
+   ]
   },
   {
    "race_id": "202607040611",
@@ -1023,39 +1046,48 @@
    "venue": "07",
    "race_number": 11,
    "race_name": "コールドムーンS",
-   "prob": 70.0,
-   "post_time": "15:10",
+   "prob": 57.5,
+   "post_time": "15:11",
    "horses": [
     {
      "role": "axis",
+     "num": 15,
+     "name": "ヨリノレジェンド"
+    },
+    {
+     "role": "mid",
      "num": 12,
      "name": "ゲイルライダー"
     },
     {
      "role": "mid",
-     "num": 2,
-     "name": "バトゥーキ"
-    },
-    {
-     "role": "big",
-     "num": 6,
-     "name": "アスクアイルビゼア"
-    },
-    {
-     "role": "big",
      "num": 8,
      "name": "スマートジュリアス"
     },
     {
      "role": "big",
-     "num": 10,
-     "name": "メイクアリープ"
+     "num": 2,
+     "name": "バトゥーキ"
+    },
+    {
+     "role": "big",
+     "num": 11,
+     "name": "オウギノカナメ"
     }
    ],
    "points": 6,
    "bet_per_point": 300,
    "number_fixed": true,
-   "status": "pending"
+   "status": "settled",
+   "hit": false,
+   "bet": 1800,
+   "ret": 0,
+   "refund_points": 0,
+   "top3": [
+    8,
+    5,
+    12
+   ]
   },
   {
    "race_id": "202607040612",
@@ -1063,39 +1095,97 @@
    "venue": "07",
    "race_number": 12,
    "race_name": "尾張特別",
-   "prob": 69.3,
-   "post_time": "16:00",
+   "prob": 75.1,
+   "post_time": "16:01",
    "horses": [
     {
      "role": "axis",
-     "num": 18,
-     "name": "ストップザタイム"
+     "num": 3,
+     "name": "キャッスルレイク"
     },
     {
      "role": "mid",
-     "num": 16,
-     "name": "ワインクーラー"
-    },
-    {
-     "role": "mid",
-     "num": 6,
-     "name": "サディーク"
-    },
-    {
-     "role": "big",
      "num": 8,
      "name": "セルズパワー"
     },
     {
      "role": "big",
-     "num": 3,
-     "name": "キャッスルレイク"
+     "num": 10,
+     "name": "ビッグフラワー"
+    },
+    {
+     "role": "big",
+     "num": 6,
+     "name": "サディーク"
+    },
+    {
+     "role": "big",
+     "num": 4,
+     "name": "アロンソア"
     }
    ],
    "points": 6,
    "bet_per_point": 300,
    "number_fixed": true,
-   "status": "pending"
+   "status": "settled",
+   "hit": false,
+   "bet": 1800,
+   "ret": 0,
+   "refund_points": 0,
+   "top3": [
+    14,
+    16,
+    18
+   ]
+  },
+  {
+   "race_id": "202609050607",
+   "race_date": "2026-12-20",
+   "venue": "09",
+   "race_number": 7,
+   "race_name": "3歳以上1勝クラス",
+   "prob": 61.6,
+   "post_time": "13:20",
+   "horses": [
+    {
+     "role": "axis",
+     "num": 6,
+     "name": "リボンインザスカイ"
+    },
+    {
+     "role": "mid",
+     "num": 13,
+     "name": "ブラックシャリマー"
+    },
+    {
+     "role": "mid",
+     "num": 16,
+     "name": "コワンニシタガウ"
+    },
+    {
+     "role": "big",
+     "num": 4,
+     "name": "マサハヤモーブ"
+    },
+    {
+     "role": "big",
+     "num": 10,
+     "name": "インドミタビリティ"
+    }
+   ],
+   "points": 6,
+   "bet_per_point": 300,
+   "number_fixed": true,
+   "status": "settled",
+   "hit": false,
+   "bet": 1800,
+   "ret": 0,
+   "refund_points": 0,
+   "top3": [
+    6,
+    3,
+    1
+   ]
   },
   {
    "race_id": "202609050610",
@@ -1103,8 +1193,8 @@
    "venue": "09",
    "race_number": 10,
    "race_name": "ベテルギウスS",
-   "prob": 58.3,
-   "post_time": "15:00",
+   "prob": 55.4,
+   "post_time": "15:01",
    "horses": [
     {
      "role": "axis",
@@ -1118,13 +1208,13 @@
     },
     {
      "role": "mid",
-     "num": 13,
-     "name": "リアライズカミオン"
+     "num": 5,
+     "name": "キングスコール"
     },
     {
      "role": "big",
-     "num": 5,
-     "name": "キングスコール"
+     "num": 13,
+     "name": "リアライズカミオン"
     },
     {
      "role": "big",
@@ -1135,47 +1225,16 @@
    "points": 6,
    "bet_per_point": 300,
    "number_fixed": true,
-   "status": "pending"
-  },
-  {
-   "race_id": "202609050611",
-   "race_date": "2026-12-20",
-   "venue": "09",
-   "race_number": 11,
-   "race_name": "朝日杯FS",
-   "prob": 50.7,
-   "post_time": "15:40",
-   "horses": [
-    {
-     "role": "axis",
-     "num": 4,
-     "name": "サトノハクマイ"
-    },
-    {
-     "role": "mid",
-     "num": 2,
-     "name": "ブルージェイ"
-    },
-    {
-     "role": "mid",
-     "num": 13,
-     "name": "シェフザーデ"
-    },
-    {
-     "role": "big",
-     "num": 1,
-     "name": "ニシノフランケン"
-    },
-    {
-     "role": "big",
-     "num": 3,
-     "name": "レゾルーティオ"
-    }
-   ],
-   "points": 6,
-   "bet_per_point": 300,
-   "number_fixed": true,
-   "status": "pending"
+   "status": "settled",
+   "hit": false,
+   "bet": 1800,
+   "ret": 0,
+   "refund_points": 0,
+   "top3": [
+    15,
+    13,
+    14
+   ]
   },
   {
    "race_id": "202609050612",
@@ -1183,16 +1242,11 @@
    "venue": "09",
    "race_number": 12,
    "race_name": "六甲アイランドS",
-   "prob": 61.9,
+   "prob": 72.3,
    "post_time": "16:25",
    "horses": [
     {
      "role": "axis",
-     "num": 14,
-     "name": "スカイハイ"
-    },
-    {
-     "role": "mid",
      "num": 12,
      "name": "エルハーベン"
     },
@@ -1210,12 +1264,26 @@
      "role": "big",
      "num": 10,
      "name": "マテンロウサン"
+    },
+    {
+     "role": "big",
+     "num": 1,
+     "name": "フォルテム"
     }
    ],
    "points": 6,
    "bet_per_point": 300,
    "number_fixed": true,
-   "status": "pending"
+   "status": "settled",
+   "hit": false,
+   "bet": 1800,
+   "ret": 0,
+   "refund_points": 0,
+   "top3": [
+    5,
+    10,
+    2
+   ]
   }
  ]
 }
