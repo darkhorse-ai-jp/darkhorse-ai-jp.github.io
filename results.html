@@ -6,30 +6,151 @@
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <title>AIの成績（検証と公開した予測の実績） | DarkHorse AI</title>
-  <meta name="description" content="DarkHorse AI（LightGBM競馬AI）のバックテスト成績を完全公開。三連複軸+穴流し戦略の月次回収率・的中率・最大ドローダウンを透明性高く掲載。学習に使っていない期間だけで集計しています。">
-  <meta property="og:title" content="AI競馬予測バックテスト成績・月次回収率を公開 | DarkHorse AI">
-  <meta property="og:description" content="LightGBM競馬AIのバックテスト成績を完全公開。三連複軸+穴流し戦略の月次回収率・的中率・最大ドローダウンをデータで公開。">
-  <meta property="og:type" content="article">
-  <meta property="og:url" content="https://darkhorse-ai-jp.github.io/results.html">
-  <meta property="og:site_name" content="DarkHorse AI">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="AI競馬予測バックテスト成績・月次回収率を公開 | DarkHorse AI">
-  <meta name="twitter:description" content="LightGBM競馬AIの三連複バックテスト成績を公開。月次回収率・的中率・最大ドローダウンを透明性高く掲載。">
-  <link rel="canonical" href="https://darkhorse-ai-jp.github.io/results.html">
+  <title>成績（実績と検証）| DarkHorse AI</title>
+  <meta name="description" content="チェックリスト方式の三連複の予想の成績。レース前に公開した予想の答え合わせ（実績）と、過去のレースでの検証を分けて載せています。">
+  <!-- FAQ構造化データ（Googleリッチリザルト狙い） -->
+  
+
   <link rel="stylesheet" href="css/style.css?v=c39735f734">
+  <link rel="canonical" href="https://darkhorse-ai-jp.github.io/results.html">
+  <style>
+    .faq-section { max-width: 760px; }
+    .faq-section h2 { font-size: 1.1rem; color: var(--primary); border-left: 4px solid var(--accent); padding-left: 12px; margin: 32px 0 16px; }
+  </style>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4265350416312017"
-     crossorigin="anonymous">
-  </script>
+     crossorigin="anonymous"></script>
+
+<style>
+.nl{max-width:760px;margin:0 auto;padding:16px}
+.nl h1{font-size:1.45rem;color:#0f2540;margin:.4em 0}
+.nl-lead{color:#334155}
+.nl-notice{background:#fff7ed;border:1px solid #fdba74;border-radius:10px;padding:12px 14px;margin:14px 0;font-size:.92rem;line-height:1.7}
+.nl-sec{margin:28px 0}
+.nl-sec h2{font-size:1.15rem;color:#0f2540;margin:0 0 .5em}
+.nl-sec h3{font-size:1rem;color:#0f2540;margin:1.2em 0 .4em}
+.nl-sec p,.nl-points li{line-height:1.8}
+.nl-svg{display:block;margin:10px 0;max-width:420px}
+.nl-flow{display:block;margin:12px 0;max-width:420px}
+.nl-note{font-size:.88rem;color:#475569}
+.nl-step{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.nl-step h2{margin:0}
+.nl-no{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:#0f2540;color:#fff;font-weight:bold}
+.nl-points{padding-left:1.3em}
+.nl-check{list-style:none;padding:0;margin:10px 0}
+.nl-check li{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #e2e8f0}
+.nl-check li div{display:flex;flex-direction:column;min-width:0}
+.nl-check strong{color:#0f2540;font-size:.95rem}
+.nl-check span:not(.nl-chip){color:#475569;font-size:.85rem;line-height:1.6}
+.nl-chip{flex:none;display:inline-flex;align-items:center;justify-content:center;width:34px;height:24px;border-radius:999px;font-weight:bold;font-size:.85rem}
+.nl-minus{background:#fee2e2;color:#991b1b}
+.nl-plus{background:#dcfce7;color:#166534}
+.nl-cards{display:grid;gap:10px;margin:10px 0}
+@media(min-width:640px){.nl-cards{grid-template-columns:1fr 1fr}}
+.nl-card{border:1px solid #e2e8f0;border-radius:10px;padding:10px 12px;background:#f8fafc}
+.nl-card p{margin:.4em 0 0;font-size:.92rem}
+.nl-card-h{font-weight:bold;color:#0f2540;font-size:.95rem}
+.nl-result{border:1px solid #e2e8f0;border-radius:12px;padding:12px 14px;margin:12px 0;background:#fff}
+.nl-result-h{font-weight:bold;color:#0f2540;display:flex;flex-direction:column}
+.nl-result-h span{font-weight:normal;color:#64748b;font-size:.85rem}
+.nl-tl-wrap{margin:8px 0}
+.nl-tl{width:100%;border-collapse:collapse;font-size:.85rem;table-layout:fixed}
+.nl-tl th,.nl-tl td{border:1px solid #e2e8f0;padding:6px 4px;text-align:center;vertical-align:middle;line-height:1.5}
+.nl-tl thead th{background:#0f2540;color:#fff}
+.nl-tl thead th span{font-weight:normal;font-size:.78rem}
+.nl-tl tbody th{background:#f8fafc;color:#0f2540;font-weight:normal;text-align:left;width:40%}
+.nl-tl td span{font-size:.78rem;color:#475569}
+.nl-ok{background:#dbeafe;color:#1e40af;font-weight:bold}
+.nl-no-use{background:#f1f5f9;color:#64748b}
+.nl-red{background:#fee2e2;color:#991b1b}
+.nl-tl td strong{font-size:1.05rem}
+.nl-tl-hold th{background:#fef3c7!important;font-weight:bold!important}
+.nl-tl tbody th span{font-size:.75rem;color:#92400e}
+.nl-dl{display:grid;grid-template-columns:1fr auto;gap:4px 8px;margin:8px 0 0;font-size:.9rem}
+.nl-dl dt{color:#475569}.nl-dl dd{margin:0;text-align:right;color:#0f2540}
+</style>
+
+<style>
+[hidden]{display:none !important}
+.nl.nlp{max-width:1000px;padding:8px 16px 16px}
+.nlp-flag{display:inline-block;background:#7c3aed;color:#fff;font-weight:bold;font-size:.8rem;border-radius:6px;padding:3px 10px;margin-top:12px}
+.nlp-day-h{position:absolute;left:-9999px}
+.nlp-sub{color:#64748b;font-size:.8rem}
+.nlp-stamp{font-size:.76rem;color:#94a3b8;margin-bottom:4px}
+.nlp-why-h{font-weight:bold;color:#0f2540;margin:14px 0 4px;font-size:.9rem}
+.nlp-list{list-style:none;padding:0;margin:0}
+.nlp-h{display:flex;gap:8px;align-items:flex-start;padding:9px 0;border-top:1px solid #e2e8f0}
+.nlp-hb{min-width:0;flex:1}
+.nlp-role{flex:none;width:34px;text-align:center;font-size:.72rem;font-weight:bold;padding-top:4px;color:#475569}
+.nlp-h .c{flex:none;margin-top:1px}
+.nlp-h .c-text{max-width:9em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.nlp-hn{display:flex;flex-wrap:wrap;gap:2px 8px;align-items:baseline}
+.nlp-pts{font-size:.8rem;font-weight:bold;color:#0f2540;margin-top:3px}
+.nlp-pts small{font-weight:normal;color:#64748b}
+.nlp-items{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}
+.nlp-it{font-size:.75rem;border-radius:999px;padding:1px 8px}
+.nlp-m{background:#fee2e2;color:#991b1b}
+.nlp-p{background:#dcfce7;color:#166534}
+.nlp-none{font-size:.75rem;color:#94a3b8}
+.nlp-note{font-size:.8rem;color:#475569;margin:8px 0 0}
+.buy-box{flex-wrap:wrap}
+.buy-box .buy-nums{flex-basis:100%}
+.buy-box-unconfirmed .buy-cost-note{margin-left:0;flex-basis:100%;color:#64748b}
+.schedule-row{cursor:pointer}
+.nlp-res{font-size:.75rem;margin-top:4px;font-weight:bold}
+.nlp-hit{color:#166534}
+.nlp-res.nlp-hit{background:#dcfce7;border-radius:6px;padding:2px 8px;display:inline-block}
+.nlp-miss{color:#64748b;font-weight:normal}
+.nlp-results{margin:28px 0;scroll-margin-top:70px}
+.nlp-results h2{font-size:1.15rem;color:#0f2540;margin:0 0 .4em}
+.nlp-tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin:10px 0}
+.nlp-tiles div{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:8px 10px}
+.nlp-tiles small{display:block;color:#64748b;font-size:.75rem}
+.nlp-tiles b{font-size:1.15rem;color:#0f2540}
+.nlp-roi em{font-style:normal;font-weight:bold;margin-left:6px}
+.nlp-red{color:#b91c1c}
+.nlp-black{color:#0f2540}
+.nlp-more summary{cursor:pointer;color:#2563eb;padding:8px 0}
+.nlp-tbl-wrap{overflow-x:auto}
+.nlp-tbl{width:100%;border-collapse:collapse;font-size:.8rem;background:#fff}
+.nlp-tbl th,.nlp-tbl td{border-bottom:1px solid #e2e8f0;padding:6px;text-align:left;vertical-align:top}
+.nlp-tbl th{background:#f1f5f9;color:#0f2540;white-space:nowrap}
+.nlp-tbl small{color:#64748b}
+.schedule-row:focus-visible{outline:2px solid #2563eb;outline-offset:-2px}
+a.nlp-it{text-decoration:none}
+a.nlp-it:hover{text-decoration:underline}
+.nlp-all{margin-top:14px;border-top:1px solid #e2e8f0}
+.nlp-all>summary{cursor:pointer;color:#2563eb;font-weight:bold;padding:10px 0;font-size:.9rem}
+.nlp-fl{list-style:none;padding:0;margin:0}
+.nlp-fh{padding:8px 6px;border-top:1px solid #e2e8f0}
+.nlp-fh.nlp-sel{background:#f8fafc}
+.nlp-fhd{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center}
+.nlp-pop{font-size:.75rem;color:#475569;min-width:4.2em}
+.nlp-num{display:inline-flex;align-items:center;justify-content:center;min-width:24px;height:24px;border-radius:50%;border:1px solid #cbd5e1;font-size:.8rem;color:#334155}
+.nlp-chosen{font-size:.72rem;font-weight:bold;border-radius:6px;padding:1px 6px;color:#fff}
+.nlp-chosen.nlp-axis{background:var(--role-a,#2563eb)}
+.nlp-chosen.nlp-mid{background:var(--role-m,#0f766e)}
+.nlp-chosen.nlp-big{background:var(--role-u,#d97706)}
+.nlp-fr{display:flex;gap:8px;align-items:flex-start;margin-top:5px}
+.nlp-k{flex:none;font-size:.75rem;font-weight:bold;width:4.6em;padding-top:2px}
+.nlp-km{color:#991b1b}
+.nlp-kp{color:#166534}
+.nlp-unk{font-size:.75rem;color:#92400e;background:#fffbeb;border-radius:6px;padding:3px 8px;margin:6px 0 0}
+.nlp-cov-g th{background:#e2e8f0 !important}
+.nlp-cov-ok{color:#166534}
+.nlp-cov-part{color:#92400e;font-weight:bold}
+.nlp-cov-no{color:#b91c1c;font-weight:bold}
+.nlp-num-c{text-align:right !important}
+.nlp-golist{display:block;margin:12px 0 4px;padding:10px 12px;border:1px solid #bfdbfe;border-radius:8px;background:#eff6ff;color:#1d4ed8;font-weight:bold;font-size:.88rem;text-decoration:none}
+</style>
 <script type="application/ld+json" id="ld-page">
 {
  "@context": "https://schema.org",
  "@graph": [
   {
    "@type": "WebPage",
-   "name": "AIの成績",
+   "name": "成績",
    "url": "https://darkhorse-ai-jp.github.io/results.html",
-   "description": "DarkHorse AI（LightGBM競馬AI）のバックテスト成績を完全公開。三連複軸+穴流し戦略の月次回収率・的中率・最大ドローダウンを透明性高く掲載。学習に使っていない期間だけで集計しています。",
+   "description": "チェックリスト方式の三連複の予想の成績。レース前に公開した予想の答え合わせ（実績）と、過去のレースでの検証を分けて載せています。",
    "inLanguage": "ja",
    "isPartOf": {
     "@type": "WebSite",
@@ -50,7 +171,7 @@
     {
      "@type": "ListItem",
      "position": 2,
-     "name": "AIの成績",
+     "name": "成績",
      "item": "https://darkhorse-ai-jp.github.io/results.html"
     }
    ]
@@ -60,7 +181,6 @@
 </script>
 </head>
 <body>
-
 <header>
   <div class="header-inner">
     <a class="logo" href="index.html"><img class="logo-mark" src="images/brand/logo-mark.svg" width="32" height="32" alt="">DarkHorse <span>AI</span></a>
@@ -71,8 +191,6 @@
       <a href="calendar.html">重賞カレンダー</a>
       <a href="courses.html">コース</a>
       <a href="about.html">予測ロジック</a>
-      <a href="new_logic.html" style="white-space:nowrap">新ロジック（仮）</a>
-      <a href="new_logic_prediction.html" style="white-space:nowrap">新ロジックの予想</a>
       <a href="column.html">コラム</a>
       <a href="faq.html">FAQ</a>
     </nav>
@@ -88,153 +206,51 @@
     <a href="calendar.html">重賞カレンダー</a>
     <a href="courses.html">コース</a>
     <a href="about.html">予測ロジック</a>
-    <a href="new_logic.html" style="white-space:nowrap">新ロジック（仮）</a>
-    <a href="new_logic_prediction.html" style="white-space:nowrap">新ロジックの予想</a>
     <a href="column.html">コラム</a>
     <a href="faq.html">FAQ</a>
     <a href="contact.html">お問い合わせ</a>
   </div>
 </header>
 
-<main>
-  <div class="container results-page">
-    <div class="page-head">
-      <h1>AIの成績</h1>
-      <p class="lead">このページには、意味の違う<strong>2つの成績</strong>があります。どちらも買い方は同じ（三連複6点・1点300円）です。</p>
-    </div>
-
-    <!-- 2つの成績（検証／実績）。src/results_page.render_two_kinds -->
-    <div id="js-two-kinds"><!--S:js-two-kinds--><div class="kind-cards"><a class="kind-card kind-test" href="#backtest"><div class="kind-icon"><svg class="ico" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3.5" width="14" height="17" rx="1.5"/><path d="M8 8h8M8 12h5"/><path d="m11 16.5 1.8 1.8 3.7-3.8"/></svg></div><div class="kind-body"><div class="kind-name">検証<span>（バックテスト）</span></div><div class="kind-desc">過去のレースのうち、<strong>AIが勉強に使っていないレース</strong>で、後からAIを試した成績</div><div class="kind-num">104.1%<small>3,551レースのうち、買い目を出した393レース</small></div><div><span class="tag">後から計算</span><span class="tag">実際に買った記録ではない</span></div></div></a><a class="kind-card kind-real" href="#record"><div class="kind-icon"><svg class="ico" viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 21V4"/><path d="M6 4.5h11l-2.5 3.5L17 11.5H6"/></svg></div><div class="kind-body"><div class="kind-name">実績<span>（公開した予測）</span></div><div class="kind-desc">このサイトで<strong>レースの前に公開した予測</strong>を、レースの後に結果と突き合わせた成績</div><div class="kind-num">58.7%<small>68レース</small></div></div></a></div><!--/S:js-two-kinds--></div>
-
-    <!-- ③ 検証の結果（バックテスト） -->
-    <section class="card rp-sec roi-summary" id="backtest">
-      <h2 class="rp-h"><span class="rp-no">1</span>検証の結果（バックテスト）</h2>
-      <p class="roi-scope"><span id="js-eval-scope"><!--S:js-eval-scope-->学習に使っていない期間（2025-10-18以降）の3,551レースで集計。2023-08・2023-09 は未収集のため含みません<!--/S:js-eval-scope--></span></p>
-      <div class="roi-head">
-        <div class="stat-value" id="js-roi"><!--S:js-roi-->104.1%<!--/S:js-roi--></div>
-        <div class="roi-head-label">回収率<br><small>（払戻 ÷ 買った額）</small></div>
-      </div>
-      <p class="bt-tags"><span class="tag">後から計算</span><span class="tag">実際に買った記録ではない</span><span class="tag">オッズはレース後の確定値</span></p>
-      <p class="roi-verdict ok" id="js-roi-verdict-box"><span id="js-roi-verdict"><!--S:js-roi-verdict-->検証では払戻が買った額を少し上回りました（回収率104.1%）。ただし、ぶれの幅が100%をまたぐので、勝てるとは言い切れません<!--/S:js-roi-verdict--></span></p>
-      <div id="js-roi-gauge"><!--S:js-roi-gauge--><svg class="gauge-svg" viewBox="0 0 360 152" width="100%" role="img" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans','Noto Sans JP',sans-serif" aria-label="回収率のものさし。100%が損得なし。検証の回収率は104.1%、ぶれの幅は75.9〜133.3%、前半92.2%、後半114.9%。"><rect x="20" y="34" width="320" height="14" rx="7" fill="#e2e8f0"/><rect x="233.33333333333334" y="34" width="106.66666666666666" height="14" rx="0" fill="#dcfce7"/><rect x="20" y="34" width="213.33333333333334" height="14" fill="#fee2e2"/><rect x="181.92" y="30" width="122.45333333333335" height="22" rx="4" fill="none" stroke="#475569" stroke-width="1.5" stroke-dasharray="4 3"/><text x="243.14666666666665" y="66" font-size="10" fill="#475569" text-anchor="middle">ぶれの幅 76〜133%</text><line x1="233.33333333333334" y1="24" x2="233.33333333333334" y2="56" stroke="#1a3a5c" stroke-width="2"/><text x="233.33333333333334" y="18" font-size="10.5" fill="#1a3a5c" text-anchor="middle" font-weight="bold">100%＝損得なし</text><text x="20.0" y="86" font-size="10" fill="#475569" text-anchor="middle">0%</text><text x="126.66666666666667" y="86" font-size="10" fill="#475569" text-anchor="middle">50%</text><text x="340.0" y="86" font-size="10" fill="#475569" text-anchor="middle">150%</text><text x="24" y="62" font-size="9" fill="#b91c1c">赤字</text><text x="336" y="62" font-size="9" fill="#15803d" text-anchor="end">黒字</text><path d="M242.08 52 l-6 -10 h12 z" fill="#1a3a5c" transform="translate(0,-14)"/><text x="310.37333333333333" y="45" font-size="10.5" fill="#1a3a5c" font-weight="bold">▼104.1%</text><text x="20" y="104" font-size="10" fill="#475569">前半</text><rect x="20" y="108" width="196.69333333333333" height="10" rx="3" fill="#f87171"/><text x="220.69333333333333" y="117" font-size="10.5" fill="#1a3a5c" font-weight="bold">92.2%</text><text x="20" y="130" font-size="10" fill="#475569">後半</text><rect x="20" y="134" width="245.12" height="10" rx="3" fill="#16a34a"/><text x="269.12" y="143" font-size="10.5" fill="#1a3a5c" font-weight="bold">114.9%</text><line x1="233.33333333333334" y1="96" x2="233.33333333333334" y2="146" stroke="#1a3a5c" stroke-width="1" stroke-dasharray="3 3"/></svg><!--/S:js-roi-gauge--></div>
-      <p class="roi-facts" id="js-roi-summary"><!--S:js-roi-summary-->ぶれの幅 <strong>75.9〜133.3%</strong>（運しだいでこの中に入りうる）・393レースに参加・的中35回<br>前半（2025-10〜2026-04・作りを選んだ期間）<strong>92.2%</strong>／後半（2026-05〜2026-12・確かめた期間）<strong>114.9%</strong><!--/S:js-roi-summary--></p>
-      <div id="js-backtest-tiles"><!--S:js-backtest-tiles--><div class="bt-tiles"><div class="bt-tile"><svg class="ico" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#1a3a5c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 21V4"/><path d="M6 4.5h11l-2.5 3.5L17 11.5H6"/></svg><div class="bt-num">393</div><div class="bt-label">参加したレース</div><div class="bt-sub">波乱確率50%以上</div></div><div class="bt-tile"><svg class="ico" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#1a3a5c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="4.5"/><circle cx="12" cy="12" r="1"/></svg><div class="bt-num">35回</div><div class="bt-label">的中</div><div class="bt-sub">的中率 8.9%</div></div><div class="bt-tile"><svg class="ico" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#1a3a5c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M9.5 9.5h4a1.8 1.8 0 0 1 0 3.5h-3a1.8 1.8 0 0 0 0 3.5h4M12 7.5v1.8M12 16.5v1.8"/></svg><div class="bt-num">70万円</div><div class="bt-label">買った額（合計）</div><div class="bt-sub">払戻 73万円</div></div><div class="bt-tile"><svg class="ico" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#1a3a5c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 6.5 9.5 13l3.5-3.5 7.5 8"/><path d="M15.5 17.5h5v-5"/></svg><div class="bt-num">13.1%</div><div class="bt-label">途中でいちばん減った割合</div><div class="bt-sub">最大ドローダウン</div></div></div><!--/S:js-backtest-tiles--></div>
-      <div class="info-links">
-        <button type="button" class="info-link" data-sheet="sheet-roi">ⓘ この数字の読み方</button>
-        <button type="button" class="info-link" data-sheet="sheet-correction">訂正（2026年12月3日）</button>
-      </div>
-    </section>
-
-    <section class="card rp-sec" id="upset-check">
-      <h2 class="rp-h"><span class="rp-no">✓</span>荒れそうと出したレースは、実際に荒れたか</h2>
-      <div id="js-upset-check"><!--S:js-upset-check--><div class="uc-head"><div class="uc-big"><span>61%</span><small>荒れそう（50%以上）と出したレースのうち、実際に三連複が1万円以上だった割合（393レース）</small></div><div class="uc-other">ほかのレースは 28%（3,158レース）</div></div><svg viewBox="0 0 360 176" width="100%" class="lg-svg" role="img" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans','Noto Sans JP',sans-serif" aria-label="波乱確率の帯ごとに、実際に荒れた割合。50%以上と出したレースの60.6%が実際に荒れた。"><text x="0" y="12" font-size="10" fill="#64748b">AIの波乱確率</text><text x="62" y="12" font-size="10" fill="#64748b">実際に荒れた割合（棒）・AIの予想（水色の線）</text><text x="338" y="12" font-size="9" fill="#64748b">件数</text><text x="0" y="37" font-size="10.5" fill="#334155">0〜20%</text><rect x="62" y="26" width="240" height="14" rx="3" fill="#e2e8f0"/><rect x="62" y="26" width="20.6" height="14" rx="3" fill="#94a3b8"/><line x1="97.5" y1="23" x2="97.5" y2="43" stroke="#7dd3fc" stroke-width="2.5"/><text x="306" y="37" font-size="10.5" font-weight="bold" fill="#0f2540">9%</text><text x="338" y="37" font-size="9" fill="#64748b">613</text><text x="0" y="61" font-size="10.5" fill="#334155">20〜30%</text><rect x="62" y="50" width="240" height="14" rx="3" fill="#e2e8f0"/><rect x="62" y="50" width="53.3" height="14" rx="3" fill="#94a3b8"/><line x1="122.5" y1="47" x2="122.5" y2="67" stroke="#7dd3fc" stroke-width="2.5"/><text x="306" y="61" font-size="10.5" font-weight="bold" fill="#0f2540">22%</text><text x="338" y="61" font-size="9" fill="#64748b">968</text><text x="0" y="85" font-size="10.5" fill="#334155">30〜40%</text><rect x="62" y="74" width="240" height="14" rx="3" fill="#e2e8f0"/><rect x="62" y="74" width="80.6" height="14" rx="3" fill="#94a3b8"/><line x1="145.8" y1="71" x2="145.8" y2="91" stroke="#7dd3fc" stroke-width="2.5"/><text x="306" y="85" font-size="10.5" font-weight="bold" fill="#0f2540">34%</text><text x="338" y="85" font-size="9" fill="#64748b">928</text><text x="0" y="109" font-size="10.5" fill="#334155">40〜50%</text><rect x="62" y="98" width="240" height="14" rx="3" fill="#e2e8f0"/><rect x="62" y="98" width="114.2" height="14" rx="3" fill="#94a3b8"/><line x1="169.0" y1="95" x2="169.0" y2="115" stroke="#7dd3fc" stroke-width="2.5"/><text x="306" y="109" font-size="10.5" font-weight="bold" fill="#0f2540">48%</text><text x="338" y="109" font-size="9" fill="#64748b">649</text><text x="0" y="133" font-size="10.5" fill="#334155">50〜60%</text><rect x="62" y="122" width="240" height="14" rx="3" fill="#e2e8f0"/><rect x="62" y="122" width="135.8" height="14" rx="3" fill="#0f2540"/><line x1="192.1" y1="119" x2="192.1" y2="139" stroke="#7dd3fc" stroke-width="2.5"/><text x="306" y="133" font-size="10.5" font-weight="bold" fill="#0f2540">57%</text><text x="338" y="133" font-size="9" fill="#64748b">316</text><text x="0" y="157" font-size="10.5" fill="#334155">60〜100%</text><rect x="62" y="146" width="240" height="14" rx="3" fill="#e2e8f0"/><rect x="62" y="146" width="183.8" height="14" rx="3" fill="#fff" stroke="#0f2540" stroke-width="1.5" stroke-dasharray="3 2"/><line x1="216.8" y1="143" x2="216.8" y2="163" stroke="#7dd3fc" stroke-width="2.5"/><text x="306" y="157" font-size="10.5" font-weight="bold" fill="#0f2540">77%</text><text x="338" y="157" font-size="9" fill="#64748b">77*</text></svg><p class="note">学習に使っていない期間のレースで数えています。件数に＊が付いた帯（100レース未満）は、数が少なくぶれやすい値です。帯は「下の値以上・上の値未満」です。AIの予想（水色の線）と実際の割合（棒）が近いほど、確率がそのまま信用できるということです。</p><!--/S:js-upset-check--></div>
-    </section>
-
-    <details class="card fold">
-      <summary class="section-title">検証の月ごとの成績</summary>
-      <div class="table-wrap" id="js-monthly-table"><!--S:js-monthly-table--><p style="font-size:.82rem;color:#64748b;margin-bottom:10px;">※ 掲載しているのは、モデルが学習に使っていない期間（2025-10-18以降）の成績です。1か月は20〜40レースほどで、的中が1回増えるか減るかで回収率が大きく変わります。棒の縦線＝100%（損得なし）、目盛りは0〜150%です。</p><table><thead><tr><th>年月</th><th>参加レース数</th><th>的中数</th><th class="col-money">投資額</th><th class="col-money">払戻額</th><th>回収率</th></tr></thead><tbody><tr><td>2026-12</td><td>18件</td><td>1件</td><td class="col-money">32,400円</td><td class="col-money">43,980円</td><td><span class="mbar"><span class="mbar-track"><i style="width:90%;background:#16a34a;"></i><b style="left:66.7%;"></b></span><span class="hit">135.7%</span></span></td></tr><tr><td>2026-11</td><td>39件</td><td>3件</td><td class="col-money">70,200円</td><td class="col-money">69,930円</td><td><span class="mbar"><span class="mbar-track"><i style="width:66%;background:#f87171;"></i><b style="left:66.7%;"></b></span><span class="miss">99.6%</span></span></td></tr><tr><td>2026-10</td><td>26件</td><td>1件</td><td class="col-money">46,800円</td><td class="col-money">18,810円</td><td><span class="mbar"><span class="mbar-track"><i style="width:27%;background:#f87171;"></i><b style="left:66.7%;"></b></span><span class="miss">40.2%</span></span></td></tr><tr><td>2026-09</td><td>27件</td><td>5件</td><td class="col-money">48,600円</td><td class="col-money">80,160円</td><td><span class="mbar"><span class="mbar-track"><i style="width:100%;background:#16a34a;"></i><b style="left:66.7%;"></b></span><span class="mbar-over">▶</span><span class="hit">164.9%</span></span></td></tr><tr><td>2026-08</td><td>25件</td><td>2件</td><td class="col-money">45,000円</td><td class="col-money">71,220円</td><td><span class="mbar"><span class="mbar-track"><i style="width:100%;background:#16a34a;"></i><b style="left:66.7%;"></b></span><span class="mbar-over">▶</span><span class="hit">158.3%</span></span></td></tr><tr><td>2026-07</td><td>25件</td><td>2件</td><td class="col-money">45,000円</td><td class="col-money">48,390円</td><td><span class="mbar"><span class="mbar-track"><i style="width:72%;background:#16a34a;"></i><b style="left:66.7%;"></b></span><span class="hit">107.5%</span></span></td></tr><tr><td>2026-06</td><td>21件</td><td>1件</td><td class="col-money">37,800円</td><td class="col-money">22,050円</td><td><span class="mbar"><span class="mbar-track"><i style="width:39%;background:#f87171;"></i><b style="left:66.7%;"></b></span><span class="miss">58.3%</span></span></td></tr><tr><td>2026-05</td><td>25件</td><td>4件</td><td class="col-money">45,000円</td><td class="col-money">71,670円</td><td><span class="mbar"><span class="mbar-track"><i style="width:100%;background:#16a34a;"></i><b style="left:66.7%;"></b></span><span class="mbar-over">▶</span><span class="hit">159.3%</span></span></td></tr><tr><td>2026-04</td><td>28件</td><td>3件</td><td class="col-money">50,400円</td><td class="col-money">62,310円</td><td><span class="mbar"><span class="mbar-track"><i style="width:82%;background:#16a34a;"></i><b style="left:66.7%;"></b></span><span class="hit">123.6%</span></span></td></tr><tr><td>2026-03</td><td>27件</td><td>1件</td><td class="col-money">48,600円</td><td class="col-money">22,410円</td><td><span class="mbar"><span class="mbar-track"><i style="width:31%;background:#f87171;"></i><b style="left:66.7%;"></b></span><span class="miss">46.1%</span></span></td></tr><tr><td>2026-02</td><td>39件</td><td>3件</td><td class="col-money">70,200円</td><td class="col-money">67,320円</td><td><span class="mbar"><span class="mbar-track"><i style="width:64%;background:#f87171;"></i><b style="left:66.7%;"></b></span><span class="miss">95.9%</span></span></td></tr><tr><td>2026-01</td><td>29件</td><td>3件</td><td class="col-money">52,200円</td><td class="col-money">41,130円</td><td><span class="mbar"><span class="mbar-track"><i style="width:53%;background:#f87171;"></i><b style="left:66.7%;"></b></span><span class="miss">78.8%</span></span></td></tr><tr><td>2025-12</td><td>20件</td><td>2件</td><td class="col-money">36,000円</td><td class="col-money">37,080円</td><td><span class="mbar"><span class="mbar-track"><i style="width:69%;background:#16a34a;"></i><b style="left:66.7%;"></b></span><span class="hit">103.0%</span></span></td></tr><tr><td>2025-11</td><td>33件</td><td>2件</td><td class="col-money">59,400円</td><td class="col-money">47,520円</td><td><span class="mbar"><span class="mbar-track"><i style="width:53%;background:#f87171;"></i><b style="left:66.7%;"></b></span><span class="miss">80.0%</span></span></td></tr><tr><td>2025-10</td><td>11件</td><td>2件</td><td class="col-money">19,800円</td><td class="col-money">32,640円</td><td><span class="mbar"><span class="mbar-track"><i style="width:100%;background:#16a34a;"></i><b style="left:66.7%;"></b></span><span class="mbar-over">▶</span><span class="hit">164.8%</span></span></td></tr></tbody></table><!--/S:js-monthly-table--></div>
-    </details>
-
-    <details class="card fold">
-      <summary class="section-title">検証：直近の週末</summary>
-      <div id="js-latest-weekend"><!--S:js-latest-weekend--><p style="background:#fff7ed;border-left:4px solid #ea580c;padding:10px 14px;border-radius:4px;font-size:.82rem;line-height:1.8;margin-bottom:12px;"><strong>結果が出たあとに確定オッズで計算した検証です。</strong>予測ページに当日出した予測そのものではありません（当日のページは発売前・直前のオッズで穴馬を選ぶため、買い目が違うことがあります）。買い目の作り方と1点の金額は、上の回収率と同じです。</p><p style="margin-bottom:10px;line-height:1.9;">12/19（土）〜12/20（日）の59レース（新馬戦・障害を除く）のうち、波乱確率50%以上の<strong>8レース</strong>に参加。<br>的中 <strong>0件</strong> ／ 投資 14,400円 ／ 払戻 0円 ／ 回収率 <strong class="miss">0.0%</strong>（赤字）<br><span style="font-size:.78rem;color:#64748b;">1点300円・三連複・軸1頭 × 中穴2頭 × 穴3頭の6点</span></p><details><summary style="cursor:pointer;font-size:.88rem;color:#2563eb;">レースごとの買い目と結果を見る（8レース）</summary><div class="table-wrap" style="margin-top:8px;"><table><thead><tr><th>レース</th><th>波乱確率</th><th>買い目</th><th>結果（三連複）</th></tr></thead><tbody><tr><td>12/19（土）<br>中京 3R<br><span style="font-size:.75rem;color:#64748b;">3歳以上1勝クラス</span></td><td>60.4%</td><td>6点<br><span style="font-size:.75rem;color:#64748b;">6-7-8<br>6-8-13<br>6-8-14<br>7-8-10<br>8-10-13<br>8-10-14</span></td><td>12-13-15<br><span style="font-size:.75rem;color:#64748b;">26,740円</span><br><span class="miss">はずれ</span></td></tr><tr><td>12/19（土）<br>中京 4R<br><span style="font-size:.75rem;color:#64748b;">2歳未勝利</span></td><td>59.5%</td><td>6点<br><span style="font-size:.75rem;color:#64748b;">1-6-11<br>6-8-11<br>5-6-11<br>1-2-6<br>2-6-8<br>2-5-6</span></td><td>1-10-14<br><span style="font-size:.75rem;color:#64748b;">25,020円</span><br><span class="miss">はずれ</span></td></tr><tr><td>12/19（土）<br>中京 7R<br><span style="font-size:.75rem;color:#64748b;">3歳以上1勝クラス</span></td><td>51.7%</td><td>6点<br><span style="font-size:.75rem;color:#64748b;">6-7-12<br>2-7-12<br>4-7-12<br>5-6-7<br>2-5-7<br>4-5-7</span></td><td>3-6-12<br><span style="font-size:.75rem;color:#64748b;">10,020円</span><br><span class="miss">はずれ</span></td></tr><tr><td>12/20（日）<br>中山 11R<br><span style="font-size:.75rem;color:#64748b;">ディセンバーS</span></td><td>57.8%</td><td>6点<br><span style="font-size:.75rem;color:#64748b;">2-10-15<br>10-11-15<br>7-10-15<br>2-4-15<br>4-11-15<br>4-7-15</span></td><td>7-8-16<br><span style="font-size:.75rem;color:#64748b;">44,610円</span><br><span class="miss">はずれ</span></td></tr><tr><td>12/20（日）<br>中山 12R<br><span style="font-size:.75rem;color:#64748b;">3歳以上2勝クラス</span></td><td>53.5%</td><td>6点<br><span style="font-size:.75rem;color:#64748b;">9-12-15<br>5-9-12<br>9-10-12<br>3-12-15<br>3-5-12<br>3-10-12</span></td><td>1-9-14<br><span style="font-size:.75rem;color:#64748b;">4,950円</span><br><span class="miss">はずれ</span></td></tr><tr><td>12/20（日）<br>中京 11R<br><span style="font-size:.75rem;color:#64748b;">コールドムーンS</span></td><td>53.4%</td><td>6点<br><span style="font-size:.75rem;color:#64748b;">7-8-15<br>7-14-15<br>7-9-15<br>3-7-8<br>3-7-14<br>3-7-9</span></td><td>5-8-12<br><span style="font-size:.75rem;color:#64748b;">11,920円</span><br><span class="miss">はずれ</span></td></tr><tr><td>12/20（日）<br>阪神 11R<br><span style="font-size:.75rem;color:#64748b;">朝日杯FS</span></td><td>54.3%</td><td>6点<br><span style="font-size:.75rem;color:#64748b;">4-9-11<br>4-11-14<br>4-11-12<br>2-9-11<br>2-11-14<br>2-11-12</span></td><td>9-13-18<br><span style="font-size:.75rem;color:#64748b;">48,090円</span><br><span class="miss">はずれ</span></td></tr><tr><td>12/20（日）<br>阪神 12R<br><span style="font-size:.75rem;color:#64748b;">六甲アイランドS</span></td><td>54.5%</td><td>6点<br><span style="font-size:.75rem;color:#64748b;">9-14-16<br>2-9-16<br>9-16-18<br>9-12-14<br>2-9-12<br>9-12-18</span></td><td>2-5-10<br><span style="font-size:.75rem;color:#64748b;">135,790円</span><br><span class="miss">はずれ</span></td></tr></tbody></table></div></details><!--/S:js-latest-weekend--></div>
-    </details>
-
-    <!-- ① 使っているデータ -->
-    <section class="card rp-sec" id="data">
-      <h2 class="rp-h"><span class="rp-no">2</span>使っているデータ</h2>
-      <div id="js-data-overview"><!--S:js-data-overview--><div class="data-tiles"><div class="data-tile"><svg class="ico" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#1a3a5c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="5.5" rx="7.5" ry="2.8"/><path d="M4.5 5.5v13c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8v-13"/><path d="M4.5 12c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8"/></svg><div class="data-num">14,632<small>レース</small></div><div class="data-label">JRAのレース（新馬戦・障害は除く）</div></div><div class="data-tile"><svg class="ico" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#1a3a5c" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg><div class="data-num"><span class="data-period">2022年1月<br>〜2026年12月</span></div><div class="data-label">レース結果・オッズ・払戻のある期間</div></div><div class="data-tile"><svg class="ico" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#475569" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5 21 19.5H3z"/><path d="M12 10v4.5M12 17v.5"/></svg><div class="data-num">2<small>か月</small></div><div class="data-label">集められていない月：2023年8月・2023年9月</div></div></div><!--/S:js-data-overview--></div>
-      <p class="note">データはnetkeibaに載っているJRAのレース結果です。新馬戦（過去の走りが無い）と障害レースは、予測も成績も対象外です。</p>
-    </section>
-
-    <!-- ② データの分け方 -->
-    <section class="card rp-sec" id="split">
-      <h2 class="rp-h"><span class="rp-no">3</span>データの分け方（学習・検証・実績）</h2>
-      <p>AIの実力を正しく測るため、データを<strong>時間の順に</strong>分けて使っています。テストの答えを先に見て勉強したら満点が取れてしまうのと同じで、AIが勉強に使ったレースで成績を測っても意味がないからです。</p>
-      <div id="js-steps"><!--S:js-steps--><div class="steps"><div class="step" style="--c:#1a3a5c"><div class="step-icon"><svg class="ico" viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5c2.5-1.3 5.5-1.3 8 0v14c-2.5-1.3-5.5-1.3-8 0z"/><path d="M12 5.5c2.5-1.3 5.5-1.3 8 0v14c-2.5-1.3-5.5-1.3-8 0z"/></svg></div><div class="step-name">学習</div><div class="step-analogy">教科書で勉強</div><div class="step-desc">古いレースの結果を見て、AIが「荒れるレース」「来る馬」の傾向を覚える</div></div><div class="step-arrow" aria-hidden="true">▶</div><div class="step" style="--c:#64748b"><div class="step-icon"><svg class="ico" viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3.5" width="14" height="17" rx="1.5"/><path d="M8 8h8M8 12h5"/><path d="m11 16.5 1.8 1.8 3.7-3.8"/></svg></div><div class="step-name">検証</div><div class="step-analogy">見たことのない問題で模試</div><div class="step-desc">AIが見ていない新しめのレースで試し、どれだけ当たるかを測る（バックテスト）</div></div><div class="step-arrow" aria-hidden="true">▶</div><div class="step" style="--c:#0f766e"><div class="step-icon"><svg class="ico" viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 21V4"/><path d="M6 4.5h11l-2.5 3.5L17 11.5H6"/></svg></div><div class="step-name">実績</div><div class="step-analogy">本番</div><div class="step-desc">これから走るレースの予測を公開し、レースの後に答え合わせをする</div></div></div><!--/S:js-steps--></div>
-      <div id="js-split-diagram"><!--S:js-split-diagram--><svg class="split-svg" viewBox="0 0 360 200" width="100%" role="img" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans','Noto Sans JP',sans-serif" aria-label="データの分け方。2022-01-05から2025-10-18の11,081レースで学習し、その後の3,551レースで検証（前半で作り方を選び、後半で確かめる）。公開した予測の実績は68レース。"><text x="8" y="14" font-size="11" fill="#475569">古い</text><text x="352" y="14" font-size="11" fill="#475569" text-anchor="end">新しい →</text><line x1="8" y1="21" x2="352" y2="21" stroke="#e2e8f0" stroke-width="2"/><rect x="8" y="28" width="150" height="58" rx="7" fill="#1a3a5c"/><text x="83.0" y="50" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="bold">学習</text><text x="83.0" y="70" font-size="11" fill="#fff" text-anchor="middle">11,081レース</text><text x="83.0" y="104" font-size="10.5" fill="#1a3a5c" text-anchor="middle" font-weight="bold">AIが勉強</text><text x="83.0" y="120" font-size="9.5" fill="#475569" text-anchor="middle">2022年1月〜</text><text x="83.0" y="133" font-size="9.5" fill="#475569" text-anchor="middle">2025年10月18日</text><rect x="162" y="28" width="64" height="58" rx="7" fill="#64748b"/><text x="194.0" y="50" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="bold">検証</text><text x="194.0" y="66" font-size="11" fill="#fff" text-anchor="middle">前半</text><text x="194.0" y="80" font-size="11" fill="#fff" text-anchor="middle">1,600</text><text x="194.0" y="104" font-size="10.5" fill="#64748b" text-anchor="middle" font-weight="bold">作り方を選ぶ</text><text x="194.0" y="120" font-size="9.5" fill="#475569" text-anchor="middle">2025年10月〜</text><text x="194.0" y="133" font-size="9.5" fill="#475569" text-anchor="middle">2026年4月</text><rect x="230" y="28" width="64" height="58" rx="7" fill="#475569"/><text x="262.0" y="50" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="bold">検証</text><text x="262.0" y="66" font-size="11" fill="#fff" text-anchor="middle">後半</text><text x="262.0" y="80" font-size="11" fill="#fff" text-anchor="middle">1,951</text><text x="262.0" y="104" font-size="10.5" fill="#475569" text-anchor="middle" font-weight="bold">確かめる</text><text x="262.0" y="120" font-size="9.5" fill="#475569" text-anchor="middle">2026年5月〜</text><text x="262.0" y="133" font-size="9.5" fill="#475569" text-anchor="middle">2026年12月</text><rect x="298" y="28" width="54" height="58" rx="7" fill="#0f766e"/><text x="325.0" y="50" font-size="12.5" fill="#fff" text-anchor="middle" font-weight="bold">実績</text><text x="325.0" y="70" font-size="11" fill="#fff" text-anchor="middle">68</text><text x="325.0" y="104" font-size="10.5" fill="#0f766e" text-anchor="middle" font-weight="bold">公開した予測</text><text x="325.0" y="120" font-size="9.5" fill="#475569" text-anchor="middle">2026年12月〜</text><text x="325.0" y="133" font-size="9.5" fill="#475569" text-anchor="middle">記録中</text><path d="M162 146 h132" stroke="#475569" stroke-width="2"/><path d="M162 141 v10 M294 141 v10" stroke="#475569" stroke-width="2"/><text x="228" y="166" font-size="11" fill="#475569" text-anchor="middle">AIはこのレースの結果を</text><text x="228" y="181" font-size="11" fill="#475569" text-anchor="middle">一度も見ていない</text><text x="82" y="166" font-size="11" fill="#475569" text-anchor="middle">結果を見て勉強した</text><text x="82" y="181" font-size="11" fill="#475569" text-anchor="middle">レース（成績には入れない）</text></svg><!--/S:js-split-diagram--></div>
-      <ul class="rp-list">
-        <li><strong>学習</strong>：この期間のレース結果から、AIが傾向を覚えます。ここで成績は測りません。</li>
-        <li><strong>検証 前半</strong>：買い方や掲載の基準（波乱確率50%以上など）を、この期間の成績を見て選びました。</li>
-        <li><strong>検証 後半</strong>：前半で選んだやり方が、別の期間でも通用するかを確かめた期間です。</li>
-        <li><strong>実績</strong>：サイトで公開した予測そのものの答え合わせです。いちばん信用できる数字ですが、まだ記録が少ないです。</li>
-      </ul>
-    </section>
-
-    <!-- ④ 実績（公開した予測） src/track_record.py → src/results_page.render_track_record -->
-    <section class="card rp-sec" id="record">
-      <h2 class="rp-h"><span class="rp-no rp-no-real">4</span>実績（公開した予測の答え合わせ）</h2>
-      <p>予測ページに<strong>レースの前に公開していた最後の買い目</strong>を残しておき、レースの後に払戻と突き合わせた成績です。後から買い目を直すことはできません（発走後のレースは書き換えない仕組みです）。土日それぞれの夜（18時半ごろ）に更新します。</p>
-      <div id="js-track-record"><!--S:js-track-record--><div class="real-sum"><div class="real-roi">58.7% <span class="miss">（赤字）</span></div><div class="real-facts">68レース（6日）・的中5回・買った額 122,400円・払戻 71,880円</div></div><p class="note">※この中の1レースは、本来は予測の対象外だったレースです（公開した予測はすべて残し、レースごとの表に事情を書いています）。</p><div class="progress"><div class="progress-head"><svg class="ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="#0f766e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg><span>記録した週末 <strong>3</strong> / 13週（約3か月）</span></div><div class="progress-bar"><div style="width:23%"></div></div><p class="note">実際にお金を賭けるかどうかは、この記録が3か月たまってから考えます（それまでは買わずに記録だけ）。</p></div><details class="inner-fold"><summary>レースごとの買い目と結果を見る</summary><div class="table-wrap"><table><thead><tr><th>日・レース</th><th>公開した買い目</th><th>結果（三連複・1点の払戻）</th><th>収支</th></tr></thead><tbody><tr><td>12/20<br>阪神12R</td><td>軸9 ／ 中穴12・16 ／ 穴14・18・2<br><small>波乱確率 72.3%・公開 12/20 15:00</small></td><td>2-5-10<br><small>407,370円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/20<br>中京12R</td><td>軸12 ／ 中穴8・7 ／ 穴16・14・18<br><small>波乱確率 75.1%・公開 12/20 15:00</small></td><td>14-16-18<br><small>37,620円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/20<br>中山11R</td><td>軸15 ／ 中穴6・4 ／ 穴2・11・7<br><small>波乱確率 62.5%・公開 12/20 15:00</small></td><td>7-8-16<br><small>133,830円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/20<br>中京11R</td><td>軸5 ／ 中穴15・3 ／ 穴8・14・9<br><small>波乱確率 57.5%・公開 12/20 15:00</small></td><td>5-8-12<br><small>35,760円</small></td><td><span class="miss">はずれ</span></td></tr><tr class="row-hit"><td>12/20<br>中京9R</td><td>軸5 ／ 中穴12・10 ／ 穴11・9・14<br><small>波乱確率 56.0%・公開 12/20 13:00</small></td><td>5-11-12<br><small>12,360円</small></td><td><strong class="hit">的中 12,360円</strong></td></tr><tr><td>12/20<br>中山8R</td><td>軸3 ／ 中穴14・10 ／ 穴15・7・2<br><small>波乱確率 51.9%・公開 12/20 13:00</small></td><td>8-14-15<br><small>57,930円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/20<br>中京8R</td><td>軸14 ／ 中穴3・5 ／ 穴2・16・7<br><small>波乱確率 54.5%・公開 12/20 13:00</small></td><td>9-14-15<br><small>547,170円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/20<br>阪神7R</td><td>軸6 ／ 中穴13・17 ／ 穴1・12・3<br><small>波乱確率 61.6%・公開 12/20 13:00</small></td><td>1-3-6<br><small>17,220円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/20<br>中京7R</td><td>軸10 ／ 中穴11・16 ／ 穴13・5・6<br><small>波乱確率 56.2%・公開 12/20 12:00</small></td><td>2-6-14<br><small>73,740円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/20<br>中京3R</td><td>軸1 ／ 中穴7・9 ／ 穴16・15・8<br><small>波乱確率 53.2%・公開 12/20 10:00</small></td><td>2-12-16<br><small>192,090円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/20<br>中京2R</td><td>軸9 ／ 中穴3・11 ／ 穴15・7・4<br><small>波乱確率 50.6%・公開 12/20 10:00</small></td><td>3-13-16<br><small>26,970円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/19<br>中山12R</td><td>軸3 ／ 中穴16・1 ／ 穴5・9・11<br><small>波乱確率 52.8%・公開 12/19 15:00</small></td><td>3-7-10<br><small>17,670円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/19<br>阪神12R</td><td>軸13 ／ 中穴14・2 ／ 穴4・10・1<br><small>波乱確率 67.1%・公開 12/19 15:00</small></td><td>2-3-6<br><small>19,950円</small></td><td><span class="miss">はずれ</span></td></tr><tr class="row-hit"><td>12/19<br>中京12R</td><td>軸11 ／ 中穴14・8 ／ 穴16・7・10<br><small>波乱確率 69.8%・公開 12/19 15:00</small></td><td>7-11-14<br><small>22,830円</small></td><td><strong class="hit">的中 22,830円</strong></td></tr><tr><td>12/19<br>中山11R</td><td>軸12 ／ 中穴14・4 ／ 穴13・11・16<br><small>波乱確率 53.3%・公開 12/19 15:00</small></td><td>2-12-15<br><small>27,720円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/19<br>阪神11R</td><td>軸5 ／ 中穴8・14 ／ 穴9・3・13<br><small>波乱確率 56.3%・公開 12/19 15:00</small></td><td>5-8-16<br><small>48,660円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/19<br>中京10R</td><td>軸5 ／ 中穴15・9 ／ 穴12・7・13<br><small>波乱確率 62.7%・公開 12/19 14:00</small></td><td>1-5-16<br><small>18,150円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/19<br>中山8R</td><td>軸6 ／ 中穴16・7 ／ 穴9・2・15<br><small>波乱確率 52.2%・公開 12/19 13:00</small></td><td>2-13-16<br><small>29,700円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/19<br>中京8R</td><td>軸4 ／ 中穴12・11 ／ 穴14・7・16<br><small>波乱確率 68.6%・公開 12/19 13:00</small></td><td>1-4-9<br><small>7,890円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/19<br>中京7R</td><td>軸7 ／ 中穴5・12 ／ 穴6・3・4<br><small>波乱確率 61.9%・公開 12/19 13:00</small></td><td>3-6-12<br><small>30,060円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/19<br>中京6R</td><td>軸15 ／ 中穴6・17 ／ 穴2・9・7<br><small>波乱確率 52.1%・公開 12/19 12:00</small></td><td>2-3-7<br><small>18,390円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/19<br>中京4R</td><td>軸10 ／ 中穴11・15 ／ 穴8・9・7<br><small>波乱確率 64.8%・公開 12/19 11:00</small></td><td>1-10-14<br><small>75,060円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/19<br>阪神3R</td><td>軸14 ／ 中穴4・8 ／ 穴10・13・3<br><small>波乱確率 55.1%・公開 12/19 10:00</small></td><td>1-5-14<br><small>7,200円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/19<br>中京3R</td><td>軸8 ／ 中穴7・6 ／ 穴11・13・15<br><small>波乱確率 70.5%・公開 12/19 10:00</small></td><td>12-13-15<br><small>80,220円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/19<br>阪神2R</td><td>軸4 ／ 中穴14・8 ／ 穴6・3・15<br><small>波乱確率 64.2%・公開 12/19 10:00</small></td><td>3-5-15<br><small>401,880円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/13<br>中山12R</td><td>軸4 ／ 中穴6・14 ／ 穴10・2・3<br><small>波乱確率 54.0%・公開 12/13 15:00</small></td><td>4-6-13<br><small>14,280円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/13<br>中京12R</td><td>軸15 ／ 中穴2・8 ／ 穴3・5・9<br><small>波乱確率 61.4%・公開 12/13 15:00</small></td><td>1-2-15<br><small>5,400円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/13<br>阪神11R</td><td>軸1 ／ 中穴17・7 ／ 穴3・13・5<br><small>波乱確率 55.3%・公開 12/13 15:00</small></td><td>1-5-9<br><small>7,440円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/13<br>中山11R</td><td>軸3 ／ 中穴10・9 ／ 穴11・5・16<br><small>波乱確率 52.2%・公開 12/13 15:00</small></td><td>9-10-16<br><small>34,110円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/13<br>中京10R</td><td>軸10 ／ 中穴7・2 ／ 穴3・1・12<br><small>波乱確率 61.7%・公開 12/13 14:00</small></td><td>7-10-13<br><small>2,850円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/13<br>中山9R</td><td>軸11 ／ 中穴14・5 ／ 穴10・9・7<br><small>波乱確率 54.5%・公開 12/13 14:00</small></td><td>6-7-9<br><small>78,300円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/13<br>中京9R</td><td>軸2 ／ 中穴9・1 ／ 穴3・13・12<br><small>波乱確率 66.1%・公開 12/13 13:00</small></td><td>2-5-13<br><small>26,250円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/13<br>阪神8R</td><td>軸13 ／ 中穴2・14 ／ 穴3・8・12<br><small>波乱確率 63.4%・公開 12/13 13:00</small></td><td>8-11-15<br><small>126,990円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/13<br>中京8R</td><td>軸8 ／ 中穴2・14 ／ 穴6・16・3<br><small>波乱確率 68.1%・公開 12/13 13:00</small></td><td>2-6-14<br><small>26,760円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/13<br>阪神7R</td><td>軸7 ／ 中穴16・12 ／ 穴13・5・6<br><small>波乱確率 57.5%・公開 12/13 13:00</small></td><td>7-12-17<br><small>20,790円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/13<br>中京3R</td><td>軸10 ／ 中穴5・12 ／ 穴6・13・3<br><small>波乱確率 69.1%・公開 12/13 10:00</small></td><td>4-10-13<br><small>10,050円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/13<br>中山2R</td><td>軸9 ／ 中穴10・1 ／ 穴8・7・11<br><small>波乱確率 54.8%・公開 12/13 10:00</small></td><td>1-9-10<br><small>5,070円</small></td><td><span class="miss">はずれ</span><br><small>返還 600円</small></td></tr><tr><td>12/13<br>中山1R</td><td>軸13 ／ 中穴9・7 ／ 穴14・1・11<br><small>波乱確率 59.4%・公開 12/13 08:30</small></td><td>5-9-13<br><small>6,630円</small></td><td><span class="miss">はずれ</span></td></tr><tr class="row-hit"><td>12/13<br>中京1R</td><td>軸12 ／ 中穴2・7 ／ 穴13・11・6<br><small>波乱確率 54.0%・公開 12/13 08:30</small></td><td>6-7-12<br><small>11,790円</small></td><td><strong class="hit">的中 11,790円</strong></td></tr><tr><td>12/12<br>中京12R</td><td>軸5 ／ 中穴14・15 ／ 穴2・10・9<br><small>波乱確率 59.2%・公開 12/12 15:00</small></td><td>3-8-14<br><small>43,620円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/12<br>中京11R</td><td>軸7 ／ 中穴17・6 ／ 穴2・11・3<br><small>波乱確率 55.4%・公開 12/12 15:00</small></td><td>1-10-12<br><small>704,580円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/12<br>中山11R</td><td>軸9 ／ 中穴1・13 ／ 穴10・12・11<br><small>波乱確率 51.2%・公開 12/12 15:00</small></td><td>5-8-9<br><small>7,410円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/12<br>阪神11R</td><td>軸4 ／ 中穴15・8 ／ 穴12・10・11<br><small>波乱確率 57.8%・公開 12/12 15:00</small></td><td>10-12-15<br><small>47,520円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/12<br>中山10R</td><td>軸14 ／ 中穴5・10 ／ 穴8・7・6<br><small>波乱確率 60.4%・公開 12/12 14:00</small></td><td>3-5-8<br><small>21,240円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/12<br>中京7R</td><td>軸11 ／ 中穴14・13 ／ 穴12・18・8<br><small>波乱確率 68.7%・公開 12/12 13:00</small></td><td>6-8-12<br><small>38,190円</small></td><td><span class="miss">はずれ</span></td></tr><tr class="row-hit"><td>12/12<br>中山4R</td><td>軸2 ／ 中穴3・14 ／ 穴6・13・18<br><small>波乱確率 51.5%・公開 12/12 11:00</small></td><td>2-6-14<br><small>10,920円</small></td><td><strong class="hit">的中 10,920円</strong></td></tr><tr><td>12/12<br>中山3R</td><td>軸7 ／ 中穴12・2 ／ 穴5・11・4<br><small>波乱確率 54.3%・公開 12/12 10:00</small></td><td>3-6-7<br><small>7,980円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/6<br>中京12R</td><td>軸16 ／ 中穴8・14 ／ 穴9・11・5<br><small>波乱確率 54.1%・公開 12/06 15:00</small></td><td>3-5-12<br><small>14,010円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/6<br>阪神12R</td><td>軸2 ／ 中穴10・7 ／ 穴3・17・9<br><small>波乱確率 70.5%・公開 12/06 15:00</small></td><td>5-6-16<br><small>283,650円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/6<br>中山11R</td><td>軸10 ／ 中穴1・5 ／ 穴7・12・8<br><small>波乱確率 62.0%・公開 12/06 15:00</small></td><td>1-2-10<br><small>11,940円</small></td><td><span class="miss">はずれ</span></td></tr><tr class="row-hit"><td>12/6<br>阪神11R</td><td>軸6 ／ 中穴9・11 ／ 穴12・8・10<br><small>波乱確率 71.6%・公開 12/06 15:00</small></td><td>6-9-12<br><small>13,380円</small></td><td><strong class="hit">的中 13,380円</strong></td></tr><tr><td>12/6<br>中京9R</td><td>軸6 ／ 中穴15・18 ／ 穴2・1・7<br><small>波乱確率 53.0%・公開 12/06 14:00</small></td><td>2-5-8<br><small>89,700円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/6<br>中山9R</td><td>軸9 ／ 中穴6・8 ／ 穴4・11・12<br><small>波乱確率 50.6%・公開 12/06 14:00</small></td><td>3-7-9<br><small>22,740円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/6<br>中山8R</td><td>軸13 ／ 中穴3・7 ／ 穴2・5・10<br><small>波乱確率 53.6%・公開 12/06 13:00</small></td><td>4-7-8<br><small>378,540円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/6<br>中京7R</td><td>軸2 ／ 中穴5・16 ／ 穴13・7・1<br><small>波乱確率 55.3%・公開 12/06 13:00</small></td><td>4-15-16<br><small>23,070円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/6<br>中京6R</td><td>軸11 ／ 中穴9・5 ／ 穴13・8・12<br><small>波乱確率 51.4%・公開 12/06 12:00</small></td><td>1-7-11<br><small>14,520円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/6<br>中京4R</td><td>軸13 ／ 中穴18・2 ／ 穴3・5・9<br><small>波乱確率 55.2%・公開 12/06 11:00</small></td><td>2-3-8<br><small>116,880円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/6<br>阪神3R</td><td>軸9 ／ 中穴16・15 ／ 穴3・10・13<br><small>波乱確率 60.5%・公開 12/06 10:00</small></td><td>10-14-15<br><small>15,060円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/5<br>中山12R</td><td>軸4 ／ 中穴3・8 ／ 穴2・1・5<br><small>波乱確率 50.5%・公開 12/05 15:00</small></td><td>1-2-4<br><small>33,180円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/5<br>中京12R</td><td>軸3 ／ 中穴11・1 ／ 穴16・6・18<br><small>波乱確率 64.9%・公開 12/05 15:00</small></td><td>1-11-14<br><small>43,980円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/5<br>阪神11R</td><td>軸13 ／ 中穴1・9 ／ 穴5・11・6<br><small>波乱確率 52.4%・公開 12/05 15:00</small></td><td>1-5-10<br><small>399,630円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/5<br>中京10R</td><td>軸8 ／ 中穴12・6 ／ 穴11・13・3<br><small>波乱確率 68.0%・公開 12/05 14:00</small></td><td>1-5-8<br><small>82,590円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/5<br>中山8R</td><td>軸1 ／ 中穴12・7 ／ 穴8・6・3<br><small>波乱確率 50.2%・公開 12/05 13:00</small></td><td>2-8-10<br><small>233,130円</small></td><td><span class="miss">はずれ</span></td></tr><tr class="row-note"><td colspan="4"><small>※障害レース（イルミネーションJS）。本来は予測の対象外でしたが、名前から障害と見分けられず平地として予測していました（2026年12月13日に修正）</small></td></tr><tr><td>12/5<br>中京8R</td><td>軸15 ／ 中穴2・13 ／ 穴18・9・6<br><small>波乱確率 57.3%・公開 12/05 13:00</small></td><td>2-13-15<br><small>10,980円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/5<br>中山7R</td><td>軸8 ／ 中穴4・13 ／ 穴10・15・14<br><small>波乱確率 60.2%・公開 12/05 13:00</small></td><td>3-7-8<br><small>69,570円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/5<br>中京7R</td><td>軸14 ／ 中穴5・12 ／ 穴4・13・3<br><small>波乱確率 57.0%・公開 12/05 12:00</small></td><td>5-6-9<br><small>31,530円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/5<br>中京5R</td><td>軸15 ／ 中穴8・6 ／ 穴7・17・13<br><small>波乱確率 62.1%・公開 12/05 11:00</small></td><td>1-7-15<br><small>9,480円</small></td><td><span class="miss">はずれ</span></td></tr><tr><td>12/5<br>中京3R</td><td>軸10 ／ 中穴11・1 ／ 穴6・5・14<br><small>波乱確率 61.5%・公開 12/05 10:00</small></td><td>7-10-12<br><small>42,000円</small></td><td><span class="miss">はずれ</span></td></tr></tbody></table></div></details><!--/S:js-track-record--></div>
-    </section>
-
-    <!-- 関連ページへの誘導 -->
-    <div style="margin-bottom:24px;padding:20px;background:linear-gradient(135deg,#f0f4ff,#f8f9fc);border-radius:12px;border:1px solid var(--border);">
-      <div style="font-size:.85rem;font-weight:bold;color:var(--primary);margin-bottom:12px;">成績を見たら次はこちら</div>
-      <div style="display:flex;gap:12px;flex-wrap:wrap;">
-        <a href="prediction.html" style="flex:1;min-width:180px;display:block;background:#fff;border:2px solid var(--primary);border-radius:8px;padding:12px 16px;text-decoration:none;color:inherit;">
-          <div style="font-size:.75rem;color:var(--primary);font-weight:bold;margin-bottom:3px;">木曜夜から公開</div>
-          <div style="font-size:.95rem;font-weight:bold;color:var(--text);margin-bottom:3px;">今週の波乱レース予測</div>
-          <div style="font-size:.8rem;color:var(--muted);">万馬券候補・穴馬を無料公開</div>
-        </a>
-        <a href="column.html" style="flex:1;min-width:180px;display:block;background:#fff;border:2px solid var(--accent);border-radius:8px;padding:12px 16px;text-decoration:none;color:inherit;">
-          <div style="font-size:.75rem;color:var(--accent);font-weight:bold;margin-bottom:3px;">全<span id="js-column-count">26</span>本無料</div>
-          <div style="font-size:.95rem;font-weight:bold;color:var(--text);margin-bottom:3px;">競馬データ分析コラム</div>
-          <div style="font-size:.8rem;color:var(--muted);">万馬券の条件・穴馬の見つけ方</div>
-        </a>
-      </div>
-    </div>
-
-    <!-- バックテスト条件 -->
-    <details class="card fold">
-      <summary class="section-title">買い方と条件（検証・実績で共通）</summary>
-      <table style="font-size:.9rem;" id="js-conditions-table">
-        <tbody>
-          <tr><td><strong>対象レース</strong></td><td>JRAレース全般（新馬戦・障害除く）</td></tr>
-          <tr><td><strong>馬券種</strong></td><td>三連複 軸（1・2番人気のうちAIの3着以内の確率が高いほう1頭）× 中穴（3〜5番人気の上位2頭）× 穴（6番人気以下の上位3頭）</td></tr>
-          <tr><td><strong>賭け金</strong></td><td>1点300円（軸1頭×中穴2頭×穴3頭=6点・1,800円/レース）</td></tr>
-          <tr><td><strong>参加基準</strong></td><td><span id="js-threshold"><!--S:js-threshold-->波乱確率 50% 以上のレースのみ参加<!--/S:js-threshold--></span><br><span id="js-threshold-note" style="font-size:.78rem;color:#64748b;"><!--S:js-threshold-note-->掲載と参加の基準は2026年12月3日に波乱確率30%から50%に上げました。学習に使っていない期間を前半と後半に分け、前半で選んだ基準が後半でも同じくらいの成績になることを確かめています。ただし、この期間の成績を見てから決めた基準なので、決めた後の成績はこれから測ります。2026年12月4日に買い方を「1・2番人気の2頭を軸にする3点」から「軸1頭（1・2番人気のどちらか）× 中穴2頭 × 穴3頭の6点」に変えました（万馬券のレースで1・2番人気がそろって3着以内に来ることは少ないため）。これも前半で選び後半で確かめた買い方ですが、同じく成績を見てから決めています。同じ日に、波乱確率のAIを作り直しました（馬場を実際のデータで学習し、前走は着順ではなく着差で見る）。精度（AUC）が前半・後半の両方でわずかに上がったため採用しましたが、これも成績を見てから決めています。さらに同じ日に、買う馬を選ぶAI（3着以内に来る確率）を「単勝オッズだけで出した確率を出発点にし、着差・騎手などで直す」作りに変えました。前の作りは選ぶ馬が単勝オッズの順とほとんど同じだったためです。後半で「オッズの順に選ぶより3着以内に来る馬を多く選べる」ことを確かめて採用しましたが、差は小さく、学習のときの乱数を変えるだけでも回収率は大きく動きます。このページの成績はすべて新しい買い方で計算し直しています。<!--/S:js-threshold-note--></span></td></tr>
-          <tr><td><strong>除外レース</strong></td><td>新馬戦・障害レース（過去実績が乏しく予測精度が低いため）</td></tr>
-          <tr><td><strong>データ期間</strong></td><td id="js-data-range"><!--S:js-data-range-->2022年01月〜2026年12月<!--/S:js-data-range--></td></tr>
-          <tr><td><strong>学習データ</strong></td><td id="js-train-period"><!--S:js-train-period-->2022年01月〜2025年10月<!--/S:js-train-period--></td></tr>
-          <tr><td><strong>検証データ</strong></td><td id="js-test-period"><!--S:js-test-period-->2025年10月〜2026年12月<!--/S:js-test-period--></td></tr>
-        </tbody>
-      </table>
-    </details>
-
-  </div>
-</main>
-
+<main class="nl nlp"><nav class="breadcrumb"><a href="index.html">トップ</a> › 成績</nav><h1>成績</h1><p class="nl-lead">成績は2つに分けて出しています。<strong>実績</strong>は、レースの前にこのサイトで公開した予想を、レースのあとに払戻と突き合わせたものです。<strong>検証</strong>は、過去のレースでこの決まりどおりに買っていたらどうだったかを、あとから計算したものです（実際に買った記録ではありません）。</p><div class="nl-notice" role="note"><strong>お金を賭けないでください。</strong>回収率が100%を下回ると、賭けた額より戻りが少ない（赤字）ということです。馬券は売り上げの約25%が先に引かれるので、何も考えずに買うと回収率は75%くらいになります。</div><section class="nl-sec" id="record"><h2>実績（公開した予想の答え合わせ）</h2><section class="nlp-results" id="record-list"><p class="nlp-sub">2026-12-19 から予測ページで出した<b>買うレース</b>の予想を、レース結果の払戻と突き合わせたものです（1点300円。見送りのレースは入れません）。下の検証とは別のものです。レース数が少ないうちは、1回の的中で大きく動きます。</p><div class="nlp-tiles"><div><small>答え合わせしたレース</small><b>26</b></div><div><small>的中</small><b>0</b></div><div><small>買った金額</small><b>46,800円</b></div><div><small>戻った金額</small><b>0円</b></div><div class="nlp-roi"><small>回収率</small><b>0.0%</b><em class="nlp-red">赤字</em></div></div><details class="nlp-more"><summary>レースごとの結果（26レース・新しい順）</summary><div class="nlp-tbl-wrap"><table class="nlp-tbl"><thead><tr><th>日・レース</th><th>買い目</th><th>1〜3着</th><th>結果</th></tr></thead><tbody><tr><td>12/20<br>阪神12R</td><td>六甲アイランドS<br><small>軸12 ／ 中穴2 ／ 大穴4・10・1</small></td><td>5・10・2</td><td><span class="nlp-miss">外れ</span></td></tr><tr><td>12/20<br>阪神10R</td><td>ベテルギウスS<br><small>軸15 ／ 中穴2・5 ／ 大穴13・9</small></td><td>15・13・14</td><td><span class="nlp-miss">外れ</span></td></tr><tr><td>12/20<br>阪神7R</td><td>3歳以上1勝クラス<br><small>軸6 ／ 中穴13・16 ／ 大穴4・10</small></td><td>6・3・1</td><td><span class="nlp-miss">外れ</span></td></tr><tr><td>12/20<br>中京12R</td><td>尾張特別<br><small>軸3 ／ 中穴8 ／ 大穴10・6・4</small></td><td>14・16・18</td><td><span class="nlp-miss">外れ</span></td></tr><tr><td>12/20<br>中京11R</td><td>コールドムーンS<br><small>軸15 ／ 中穴12・8 ／ 大穴2・11</small></td><td>8・5・12</td><td><span class="nlp-miss">外れ</span></td></tr><tr><td>12/20<br>中京9R</td><td>寒椿賞<br><small>軸5 ／ 中穴14・11 ／ 大穴3・4</small></td><td>12・5・11</td><td><span class="nlp-miss">外れ</span></td></tr><tr><td>12/20<br>中京8R</td><td>3歳以上1勝クラス<br><small>軸5 ／ 中穴3 ／ 大穴7・6・15</small></td><td>14・9・15</td><td><span class="nlp-miss">外れ</span></td></tr><tr><td>12/20<br>中京7R</td><td>3歳以上1勝クラス<br><small>軸10 ／ 中穴11・13 ／ 大穴7・4</small></td><td>6・14・2</td><td><span class="nlp-miss">外れ</span></td></tr><tr><td>12/20<br>中京3R</td><td>3歳以上1勝クラス<br><small>軸7 ／ 中穴15・9 ／ 大穴13・10</small></td><td>2・16・12</td><td><span class="nlp-miss">外れ</span></td></tr><tr><td>12/20<br>中京2R</td><td>3歳以上1勝クラス<br><small>軸13 ／ 中穴3・14 ／ 大穴7・10</small></td><td>13・16・3</td><td><span class="nlp-miss">外れ</span></td></tr><tr><td>12/20<br>中山11R</td><td>ディセンバーS<br><small>軸10 ／ 中穴4・7 ／ 大穴2・14</small></td><td>16・7・8</td><td><span class="nlp-miss">外れ</span></td></tr><tr><td>12/20<br>中山8R</td><td>3歳以上1勝クラス<br><small>軸3 ／ 中穴14・8 ／ 大穴16・13</small></td><td>15・14・8</td><td><span class="nlp-miss">外れ</span></td></tr><tr><td>12/19<br>阪神12R</td><td>3歳以上2勝クラス<br><small>軸3 ／ 中穴4・14 ／ 大穴16・9</small></td><td>3・2・6</td><td><span class="nlp-miss">外れ</span></td></tr><tr><td>12/19<br>阪神11R</td><td>タンザナイトS<br><small>軸12 ／ 中穴1・9 ／ 大穴4・6</small></td><td>5・16・8</td><td><span class="nlp-miss">外れ</span></td></tr><tr><td>12/19<br>阪神3R</td><td>2歳未勝利<br><small>軸8 ／ 中穴3 ／ 大穴13・12・11</small></td><td>14・5・1</td><td><span class="nlp-miss">外れ</span></td></tr><tr><td>12/19<br>阪神2R</td><td>2歳未勝利<br><small>軸13 ／ 中穴14・9 ／ 大穴10・1</small></td><td>15・3・5</td><td><span class="nlp-miss">外れ</span></td></tr><tr><td>12/19<br>中京12R</td><td>3歳以上1勝クラス<br><small>軸4 ／ 中穴8・14 ／ 大穴3・2</small></td><td>14・11・7</td><td><span class="nlp-miss">外れ</span></td></tr><tr><td>12/19<br>中京10R</td><td>ヤングJSFR中京第2戦<br><small>軸16 ／ 中穴15・7 ／ 大穴2・13</small></td><td>5・16・1</td><td><span class="nlp-miss">外れ</span></td></tr><tr><td>12/19<br>中京8R</td><td>ヤングJSFR中京第1戦<br><small>軸4 ／ 中穴11・14 ／ 大穴15・1</small></td><td>1・4・9</td><td><span class="nlp-miss">外れ</span></td></tr><tr><td>12/19<br>中京7R</td><td>3歳以上1勝クラス<br><small>軸10 ／ 中穴2・5 ／ 大穴16・14</small></td><td>6・12・3</td><td><span class="nlp-miss">外れ</span></td></tr><tr><td>12/19<br>中京6R</td><td>2歳未勝利<br><small>軸6 ／ 中穴3・2 ／ 大穴14・1</small></td><td>3・2・7</td><td><span class="nlp-miss">外れ</span></td></tr><tr><td>12/19<br>中京4R</td><td>2歳未勝利<br><small>軸6 ／ 中穴9・11 ／ 大穴14・1</small></td><td>10・1・14</td><td><span class="nlp-miss">外れ</span></td></tr><tr><td>12/19<br>中京3R</td><td>3歳以上1勝クラス<br><small>軸8 ／ 中穴2・7 ／ 大穴9・5</small></td><td>12・13・15</td><td><span class="nlp-miss">外れ</span></td></tr><tr><td>12/19<br>中山12R</td><td>3歳以上2勝クラス<br><small>軸7 ／ 中穴9・13 ／ 大穴15・14</small></td><td>3・7・10</td><td><span class="nlp-miss">外れ</span></td></tr><tr><td>12/19<br>中山11R</td><td>ターコイズS<br><small>軸4 ／ 中穴14 ／ 大穴15・10・8</small></td><td>12・15・2</td><td><span class="nlp-miss">外れ</span></td></tr><tr><td>12/19<br>中山8R</td><td>3歳以上1勝クラス<br><small>軸16 ／ 中穴15 ／ 大穴14・1・4</small></td><td>13・2・16</td><td><span class="nlp-miss">外れ</span></td></tr></tbody></table></div></details><p class="nlp-sub">答え合わせ 2026-12-21 19:08</p></section></section><section class="nl-sec" id="backtest"><h2>検証（過去のレースでこの決まりどおりに買っていたら）</h2><p>買うのは荒れる確率が50%以上のレースです。どの期間のレースで数えたかと、その回収率です。決め方（チェック項目と買い目の作り方）は<a href="about.html">予測ロジック</a>にあります。</p><h3>どの期間のレースで確かめたか</h3><p>表の数字は<strong>回収率</strong>です。その期間のレースを、この決まりで毎回600円（6点×100円）買っていたら、買った金額のうち何%が払戻で戻ってきたかを表します。<strong>100%未満は赤字</strong>です。</p><div class="nl-tl-wrap"><table class="nl-tl"><thead><tr><th>期間</th><th>買うレース<br><span>荒れる確率50%以上</span></th><th>全レース<br><span>参考</span></th></tr></thead><tbody><tr><th>2019年1月〜<br>2021年12月</th><td class="nl-ok">回収率<br><strong>150.0%</strong><br><span>1,142レース</span></td><td class="nl-red">回収率<br><strong>64.5%</strong><br>赤字<br><span>9,036レース</span></td></tr><tr><th>2022年1月〜<br>2025年10月18日</th><td class="nl-no-use">出していない<br><span>AIが学んだ期間</span></td><td class="nl-red" rowspan="2">回収率<br><strong>45.3%</strong><br>赤字<br><span>12,564レース</span></td></tr><tr><th>2025年10月19日〜<br>2026年4月30日</th><td class="nl-red">回収率<br><strong>37.7%</strong><br>赤字<br><span>187レース</span></td></tr><tr class="nl-tl-hold"><th>2026年5月1日〜<br>2026年12月20日<br><span>取ってあった期間</span></th><td class="nl-red">回収率<br><strong>36.5%</strong><br>赤字<br><span>206レース</span></td><td class="nl-red">回収率<br><strong>75.4%</strong><br>赤字<br><span>1,934レース</span></td></tr></tbody></table></div><ul class="nl-points"><li><strong>買うレース</strong>は、荒れる確率のAIが50%以上と出したレースだけを買った場合です。人の手では選んでいません。</li><li><strong>全レース</strong>は、荒れる確率のAIを使わず、すべてのレース（新馬戦・障害を除く）をチェックリストだけで買った場合です。チェックリストそのものの良し悪しを見るための参考です。</li><li>2022年1月〜2025年10月18日は、荒れる確率のAIが<strong>答えを見て学んだ期間</strong>なので、「買うレース」の回収率は出していません（AIにレースを選ばせると、実際より良く出ます）。チェックリストは人が決めた決まりで学んでいないので、「全レース」はこの期間も出せます。</li><li><strong>2026年5月1日〜2026年12月20日</strong>は、決め方を作るあいだ<strong>見ないで取ってあった期間</strong>です。決め方を決めたあと、2026年12月22日に一度だけ数えました。この結果を見て決め方は変えていません。決め方が本当に役に立つかは、この期間の数字がいちばん正直に表します。</li><li>2019年1月より前は、それより前の出走の記録が足りず「初ダート」などを誤って判定するので使っていません。</li><li>期間は成績を見る前に決めたもので、成績を見て選んだものではありません。</li></ul><div class="nl-notice nl-sum"><strong>まとめ</strong><ul class="nl-points"><li>見ないで取ってあった期間（2026年5月〜2026年12月）で確かめると、回収率は買うレースで<strong>36.5%</strong>（赤字）、全レースで<strong>75.4%</strong>（赤字）でした。</li><li>100%を超えたのは6つの数え方のうち1つで、ほかの5つは<strong>赤字</strong>です（超えた期間も下の幅を見てください）。</li><li>人気だけで同じ形に選んだ場合より低かったのは、6つのうち4つ。偶然に選んだ場合の真ん中より低かったのは、6つのうち3つでした。</li><li>今の決め方のチェックリストは、<strong>人気だけで選ぶより良い馬を選べているとは言えません</strong>。</li><li>2026年12月22日に、予想をする人の声を受けて9項目の決め方を変え、1項目（地方からの戻り初戦）を足しました。上の成績は新しい決め方で数え直したものです（決め方は成績を見る前に決めました）。</li></ul></div><h3>見ないで取ってあった期間（2026年5月〜2026年12月）</h3><div class="nl-result"><div class="nl-result-h">2026年5月〜2026年12月・買うレース（荒れる確率50%以上）<span>2026年5月1日〜2026年12月20日・206レース</span></div><svg viewBox="0 0 360 158" width="100%" class="nl-svg" role="img" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans','Noto Sans JP',sans-serif" aria-label="買うレース（荒れる確率50%以上）の三連複の回収率。チェックリスト36.5%、人気だけ87.9%、偶然の真ん中65.5%"><text x="0" y="14" font-size="14" fill="#334155">チェックリスト</text><rect x="0" y="20" width="290" height="18" rx="4" fill="#e2e8f0"/><rect x="0" y="20" width="88.2" height="18" rx="4" fill="#2563eb"/><text x="360" y="35" font-size="14" font-weight="bold" fill="#0f2540" text-anchor="end">36.5%</text><text x="0" y="60" font-size="14" fill="#334155">人気だけで同じ形</text><rect x="0" y="66" width="290" height="18" rx="4" fill="#e2e8f0"/><rect x="0" y="66" width="212.4" height="18" rx="4" fill="#94a3b8"/><text x="360" y="81" font-size="14" font-weight="bold" fill="#0f2540" text-anchor="end">87.9%</text><text x="0" y="106" font-size="14" fill="#334155">偶然に選ぶ（200回の真ん中）</text><rect x="0" y="112" width="290" height="18" rx="4" fill="#e2e8f0"/><rect x="0" y="112" width="158.3" height="18" rx="4" fill="#94a3b8"/><text x="360" y="127" font-size="14" font-weight="bold" fill="#0f2540" text-anchor="end">65.5%</text><line x1="241.7" y1="16" x2="241.7" y2="142" stroke="#0f2540" stroke-width="1.5" stroke-dasharray="4 3"/><text x="238.7" y="154" font-size="12" fill="#64748b" text-anchor="middle">100%</text></svg><dl class="nl-dl"><dt>回収率</dt><dd><strong>36.5%</strong>（<strong>赤字</strong>）</dd><dt>回収率の幅（90%）</dt><dd>10.3〜72.8%</dd><dt>いちばん大きい当たりを除くと</dt><dd>24.7%</dd><dt>当たったレース</dt><dd>4レース（1.9%）</dd><dt>うち3万円以上</dt><dd>0レース</dd><dt>軸が3着以内</dt><dd>35.0%（人気だけ 48.5%）</dd><dt>偶然の選び方200回との比べ</dt><dd>回収率は26.5%の回より上</dd></dl><p class="nl-note">1レース平均6.0点。</p></div><div class="nl-result"><div class="nl-result-h">2026年5月〜2026年12月・全レース<span>2026年5月1日〜2026年12月20日・1,934レース</span></div><svg viewBox="0 0 360 158" width="100%" class="nl-svg" role="img" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans','Noto Sans JP',sans-serif" aria-label="全レースの三連複の回収率。チェックリスト75.4%、人気だけ58.0%、偶然の真ん中55.0%"><text x="0" y="14" font-size="14" fill="#334155">チェックリスト</text><rect x="0" y="20" width="290" height="18" rx="4" fill="#e2e8f0"/><rect x="0" y="20" width="182.2" height="18" rx="4" fill="#2563eb"/><text x="360" y="35" font-size="14" font-weight="bold" fill="#0f2540" text-anchor="end">75.4%</text><text x="0" y="60" font-size="14" fill="#334155">人気だけで同じ形</text><rect x="0" y="66" width="290" height="18" rx="4" fill="#e2e8f0"/><rect x="0" y="66" width="140.2" height="18" rx="4" fill="#94a3b8"/><text x="360" y="81" font-size="14" font-weight="bold" fill="#0f2540" text-anchor="end">58.0%</text><text x="0" y="106" font-size="14" fill="#334155">偶然に選ぶ（200回の真ん中）</text><rect x="0" y="112" width="290" height="18" rx="4" fill="#e2e8f0"/><rect x="0" y="112" width="132.9" height="18" rx="4" fill="#94a3b8"/><text x="360" y="127" font-size="14" font-weight="bold" fill="#0f2540" text-anchor="end">55.0%</text><line x1="241.7" y1="16" x2="241.7" y2="142" stroke="#0f2540" stroke-width="1.5" stroke-dasharray="4 3"/><text x="238.7" y="154" font-size="12" fill="#64748b" text-anchor="middle">100%</text></svg><dl class="nl-dl"><dt>回収率</dt><dd><strong>75.4%</strong>（<strong>赤字</strong>）</dd><dt>回収率の幅（90%）</dt><dd>41.9〜117.1%</dd><dt>いちばん大きい当たりを除くと</dt><dd>55.9%</dd><dt>当たったレース</dt><dd>49レース（2.5%）</dd><dt>うち3万円以上</dt><dd>4レース</dd><dt>軸が3着以内</dt><dd>51.2%（人気だけ 65.9%）</dd><dt>偶然の選び方200回との比べ</dt><dd>回収率は87.5%の回より上</dd></dl><p class="nl-note">1レース平均5.77点（うち132レースは軸の単勝が2倍未満で、相手を中穴1頭・大穴3頭に）。</p></div><h3>決め方を作るあいだに見ていた期間</h3><div class="nl-result"><div class="nl-result-h">2019年1月〜2021年12月・買うレース（荒れる確率50%以上）<span>2019年1月1日〜2021年12月31日・1,142レース</span></div><svg viewBox="0 0 360 158" width="100%" class="nl-svg" role="img" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans','Noto Sans JP',sans-serif" aria-label="買うレース（荒れる確率50%以上）の三連複の回収率。チェックリスト150.0%、人気だけ54.4%、偶然の真ん中71.2%"><text x="0" y="14" font-size="14" fill="#334155">チェックリスト</text><rect x="0" y="20" width="290" height="18" rx="4" fill="#e2e8f0"/><rect x="0" y="20" width="276.2" height="18" rx="4" fill="#2563eb"/><text x="360" y="35" font-size="14" font-weight="bold" fill="#0f2540" text-anchor="end">150.0%</text><text x="0" y="60" font-size="14" fill="#334155">人気だけで同じ形</text><rect x="0" y="66" width="290" height="18" rx="4" fill="#e2e8f0"/><rect x="0" y="66" width="100.2" height="18" rx="4" fill="#94a3b8"/><text x="360" y="81" font-size="14" font-weight="bold" fill="#0f2540" text-anchor="end">54.4%</text><text x="0" y="106" font-size="14" fill="#334155">偶然に選ぶ（200回の真ん中）</text><rect x="0" y="112" width="290" height="18" rx="4" fill="#e2e8f0"/><rect x="0" y="112" width="131.1" height="18" rx="4" fill="#94a3b8"/><text x="360" y="127" font-size="14" font-weight="bold" fill="#0f2540" text-anchor="end">71.2%</text><line x1="184.1" y1="16" x2="184.1" y2="142" stroke="#0f2540" stroke-width="1.5" stroke-dasharray="4 3"/><text x="181.1" y="154" font-size="12" fill="#64748b" text-anchor="middle">100%</text></svg><dl class="nl-dl"><dt>回収率</dt><dd><strong>150.0%</strong>（100%を超えています。ただし下の幅も見てください）</dd><dt>回収率の幅（90%）</dt><dd>78.9〜238.4%</dd><dt>いちばん大きい当たりを除くと</dt><dd>115.9%</dd><dt>当たったレース</dt><dd>32レース（2.8%）</dd><dt>うち3万円以上</dt><dd>8レース</dd><dt>軸が3着以内</dt><dd>41.7%（人気だけ 47.9%）</dd><dt>偶然の選び方200回との比べ</dt><dd>回収率は96%の回より上</dd></dl><p class="nl-note">1レース平均6.0点（うち1レースは軸の単勝が2倍未満で、相手を中穴1頭・大穴3頭に）。</p></div><div class="nl-result"><div class="nl-result-h">2025年10月〜2026年4月・買うレース（荒れる確率50%以上）<span>2025年10月19日〜2026年4月30日・187レース</span></div><svg viewBox="0 0 360 158" width="100%" class="nl-svg" role="img" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans','Noto Sans JP',sans-serif" aria-label="買うレース（荒れる確率50%以上）の三連複の回収率。チェックリスト37.7%、人気だけ61.6%、偶然の真ん中42.2%"><text x="0" y="14" font-size="14" fill="#334155">チェックリスト</text><rect x="0" y="20" width="290" height="18" rx="4" fill="#e2e8f0"/><rect x="0" y="20" width="91.1" height="18" rx="4" fill="#2563eb"/><text x="360" y="35" font-size="14" font-weight="bold" fill="#0f2540" text-anchor="end">37.7%</text><text x="0" y="60" font-size="14" fill="#334155">人気だけで同じ形</text><rect x="0" y="66" width="290" height="18" rx="4" fill="#e2e8f0"/><rect x="0" y="66" width="148.9" height="18" rx="4" fill="#94a3b8"/><text x="360" y="81" font-size="14" font-weight="bold" fill="#0f2540" text-anchor="end">61.6%</text><text x="0" y="106" font-size="14" fill="#334155">偶然に選ぶ（200回の真ん中）</text><rect x="0" y="112" width="290" height="18" rx="4" fill="#e2e8f0"/><rect x="0" y="112" width="102.0" height="18" rx="4" fill="#94a3b8"/><text x="360" y="127" font-size="14" font-weight="bold" fill="#0f2540" text-anchor="end">42.2%</text><line x1="241.7" y1="16" x2="241.7" y2="142" stroke="#0f2540" stroke-width="1.5" stroke-dasharray="4 3"/><text x="238.7" y="154" font-size="12" fill="#64748b" text-anchor="middle">100%</text></svg><dl class="nl-dl"><dt>回収率</dt><dd><strong>37.7%</strong>（<strong>赤字</strong>）</dd><dt>回収率の幅（90%）</dt><dd>0.0〜86.6%</dd><dt>いちばん大きい当たりを除くと</dt><dd>15.3%</dd><dt>当たったレース</dt><dd>3レース（1.6%）</dd><dt>うち3万円以上</dt><dd>0レース</dd><dt>軸が3着以内</dt><dd>36.9%（人気だけ 48.1%）</dd><dt>偶然の選び方200回との比べ</dt><dd>回収率は47%の回より上</dd></dl><p class="nl-note">1レース平均6.0点。</p></div><p class="nl-note">検証は2026年12月22日に計算しました。単勝2倍未満の判定にはレースのあとに決まった最終オッズを使っています。2023-08・2023-09 は未収集のため含みません。</p></section></main>
 <footer>
-  <div class="footer-links">
-    <a href="courses.html">コース</a>
-    <a href="disclaimer.html">免責事項</a>
-    <a href="privacy.html">プライバシーポリシー</a>
-    <a href="contact.html">お問い合わせ</a>
-    <a href="about.html">予測ロジック</a>
+  <div class="footer-inner">
+    <div class="footer-links">
+      <a href="index.html">トップ</a>
+      <a href="prediction.html">今週の予測</a>
+      <a href="results.html">AIの成績</a>
+      <a href="races.html">レース結果</a>
+      <a href="calendar.html">重賞カレンダー</a>
+      <a href="courses.html">コース</a>
+      <a href="column.html">コラム</a>
+      <a href="faq.html">FAQ</a>
+      <a href="disclaimer.html">免責事項</a>
+      <a href="privacy.html">プライバシーポリシー</a>
+      <a href="contact.html">お問い合わせ</a>
+    </div>
+    <p>&copy; 2026 DarkHorse AI. All rights reserved.</p>
   </div>
-  <p>&copy; 2026 DarkHorse AI. All rights reserved.</p>
 </footer>
-<div id="sheet-roi" class="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="sheet-roi-title">
-  <div class="sheet-box">
-    <div class="sheet-head"><strong id="sheet-roi-title">この回収率の読み方</strong><button type="button" class="sheet-close" aria-label="閉じる">✕</button></div>
-    <div id="js-roi-detail"><!--S:js-roi-detail--><ul style="margin:0 0 0 18px;line-height:1.9;"><li><strong>ぶれの幅（90%）：75.9〜133.3%</strong>。参加したレースを選び直して計算し直すと、回収率はこの範囲で揺れます。的中が少ないため、範囲が広くなっています。</li><li><strong>いちばん大きい払戻1件を除くと：97.9%</strong>。1回の大当たりにどれだけ頼っているかの目安です。</li><li><strong>比べる目安：約75%</strong>。JRAの三連複は売上の約25%を差し引いて払い戻すので、何も考えずに買ったときの平均の回収率はこのくらいです。</li><li><strong>基準を決めた後の成績：</strong>18レース・的中1件・回収率135.7%。新しく1,000レースたまったら、そのレースだけで基準を見直します（いま 18 / 1,000）。</li></ul><!--/S:js-roi-detail--></div>
-    <p class="sheet-note">AUC は、荒れるレースと荒れないレースをどれだけ正しく並べられたかの目安です（0.5 でたらめ、1 完璧）。最大ドローダウンは、途中でいちばん大きく減ったときの割合です。</p>
-  </div>
-</div>
-<div id="sheet-correction" class="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="sheet-correction-title">
-  <div class="sheet-box">
-    <div class="sheet-head"><strong id="sheet-correction-title">訂正（2026年12月3日）</strong><button type="button" class="sheet-close" aria-label="閉じる">✕</button></div>
-    <p class="sheet-note">以前このページに載せていた回収率（100%を超える値）は、バックテストの計算の誤りで実際より高く出ていました。買っていない組み合わせ（軸1頭と穴2頭で決まった場合など）も的中に数えていたこと、払戻を1点300円の金額に合わせていなかったことが原因です。今は実際の買い目（今の買い方なら「軸-中穴-穴」の6点）どおりに計算し直した値を載せています。</p>
-  </div>
-</div>
-<script src="js/sheet.js"></script>
 <button id="back-to-top" aria-label="ページトップへ">&#8679;</button>
 
-
+<script>
+function toggleFaq(btn) {
+  const item = btn.closest('.faq-item');
+  const isOpen = item.classList.contains('open');
+  document.querySelectorAll('.faq-item.open').forEach(el => el.classList.remove('open'));
+  if (!isOpen) item.classList.add('open');
+}
+</script>
 
 
 <script>
+  // FAQを外部クリックで閉じる
+  document.addEventListener('click', e => {
+    if (!e.target.closest('.faq-item')) {
+      document.querySelectorAll('.faq-item.open').forEach(el => el.classList.remove('open'));
+    }
+  });
+
   // ① 現在ページのナビリンクをアクティブ表示
   (function() {
     const page = location.pathname.split('/').pop() || 'index.html';
@@ -248,13 +264,11 @@
     const btn = document.getElementById('hamburger-btn');
     const nav = document.getElementById('mobile-nav');
     if (!btn || !nav) return;
-    // onclickに追加（元のonclickを上書きせず補完）
     const origClick = btn.onclick;
     btn.onclick = function(e) {
       if (origClick) origClick.call(this, e);
       document.body.classList.toggle('menu-open', nav.classList.contains('open'));
     };
-    // ナビリンクをタップしたらメニューを閉じてスクロール解除
     nav.querySelectorAll('a').forEach(a => {
       a.addEventListener('click', () => {
         nav.classList.remove('open');
