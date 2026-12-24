@@ -21,7 +21,7 @@
 - [トップ](https://darkhorse-ai-jp.github.io/): 今週の候補と成績
 - [今週の予測](https://darkhorse-ai-jp.github.io/prediction.html): その日の全レースの荒れる確率と、買うレースの買い目・選んだ理由（チェック項目の点）
 - [成績](https://darkhorse-ai-jp.github.io/results.html): 実績（公開した予想の答え合わせ）と検証（過去のレース）を分けて表示
-- [予測ロジック](https://darkhorse-ai-jp.github.io/about.html): チェック項目の決め方・例・検証の期間と回収率
+- [予測ロジック](https://darkhorse-ai-jp.github.io/about.html): チェック項目の決め方・例・学習と検証に使ったデータの期間（回収率は成績のページ）
 - [レース結果](https://darkhorse-ai-jp.github.io/races.html): 2022年からのJRAの全レースの着順・払戻・天候・馬場
 - [重賞カレンダー](https://darkhorse-ai-jp.github.io/calendar.html): 重賞の年間予定と、重賞ごとの過去10年の結果
 - [コラム](https://darkhorse-ai-jp.github.io/column.html): データで見るコラム（グラフ・表入り）
