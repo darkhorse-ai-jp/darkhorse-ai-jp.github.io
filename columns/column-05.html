@@ -6,9 +6,9 @@
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <title>バックテストとは何か、成績のぶれをどう読むか | DarkHorse AI コラム</title>
-  <meta name="description" content="学習に使っていない期間のレースで確かめるバックテストの考え方と、回収率のぶれの幅・前半と後半の違い・大当たりの影響の読み方を、DarkHorse AI の検証の数字で解説します。">
-  <meta property="og:title" content="バックテストとは何か、成績のぶれをどう読むか | DarkHorse AI">
+  <title>バックテストの回収率はどう読む？成績のぶれと「見ないで取っておく期間」 | DarkHorse AI コラム</title>
+  <meta name="description" content="過去のデータで予想の決め方を確かめるバックテスト。見ていた期間と見ないで取ってあった期間の回収率を並べ、成績のぶれの幅の読み方を解説します。">
+  <meta property="og:title" content="バックテストの回収率はどう読む？成績のぶれと「見ないで取っておく期間」 | DarkHorse AI">
   <meta property="og:type" content="article">
   <link rel="canonical" href="https://darkhorse-ai-jp.github.io/columns/column-05.html">
   <link rel="stylesheet" href="../css/style.css">
@@ -42,10 +42,10 @@
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  "headline": "バックテストとは何か、成績のぶれをどう読むか",
-  "description": "学習に使っていない期間のレースで確かめるバックテストの考え方と、回収率のぶれの幅・前半と後半の違い・大当たりの影響の読み方を、DarkHorse AI の検証の数字で解説します。",
+  "headline": "バックテストの回収率はどう読む？成績のぶれと「見ないで取っておく期間」",
+  "description": "過去のデータで予想の決め方を確かめるバックテスト。見ていた期間と見ないで取ってあった期間の回収率を並べ、成績のぶれの幅の読み方を解説します。",
   "datePublished": "2026-04-29",
-  "dateModified": "2026-12-13",
+  "dateModified": "2026-12-24",
   "url": "https://darkhorse-ai-jp.github.io/columns/column-05.html",
   "inLanguage": "ja",
   "author": {
@@ -101,30 +101,32 @@
     <article class="article-body" style="padding:32px 0;">
       <p style="font-size:.85rem;color:var(--muted);margin-bottom:8px;"><a href="../column.html">コラム</a> &gt; AIのしくみ</p>
       <div class="col-meta"><span class="col-cat">AIのしくみ</span><span>2026年4月29日</span></div>
-      <h1 style="font-size:1.5rem;line-height:1.45;margin-bottom:16px;">バックテストとは何か、成績のぶれをどう読むか</h1>
+      <h1 style="font-size:1.5rem;line-height:1.45;margin-bottom:16px;">バックテストの回収率はどう読む？成績のぶれと「見ないで取っておく期間」</h1>
       <p class="col-revised">この記事は2026年12月に、手元のレースデータの集計とグラフで全面的に書き直しました。前の版は数字の裏付けが不十分でした。</p>
-      <div class="col-points"><b>この記事の要点</b><ul><li>検証は学習に使っていない後の期間（2025年10月〜2026年12月）のレース383レースで行い、回収率は106.8%でした</li><li>回収率のぶれの幅は78.4〜138.2%で100%をまたぐため、黒字とは言い切れません</li><li>基準を決めたあとの確かめになっているのは後半（120.8%）だけで、前半（92.2%）は基準選びに使った数字です</li></ul></div>
-<h2>バックテストは「学習に使っていない期間」で確かめること</h2>
-<p>バックテストとは、過去のレースを使って「もしこの予測のとおりに買い目を出していたら、どうなっていたか」を後から計算することです。ただし、AI が答えを覚えたレースで確かめても意味がありません。そこで DarkHorse AI では、AI が学ぶ期間と、確かめる期間をはっきり分けています。</p>
-<p>学習に使ったのは2022年01月〜2025年10月のレース、検証に使ったのはそのあとの2025年10月〜2026年12月のレースです。検証の期間は学習より後だけで、学習には一度も使っていません。実際の運用でも、AI は過去から学んで未来のレースを予測するので、それに近い形で確かめていることになります。</p>
-<p>なお、ここでの数字はすべて後から計算したもので、実際に馬券を買った記録ではありません。</p>
-<figure class="col-fig" id="fig1"><svg viewBox="0 0 360 150" width="100%" style="max-width:560px;display:block;margin:0 auto;" role="img" aria-label="過去のデータを時間順に分け、2022年01月〜2025年10月で学習し、2025年10月〜2026年12月の成績で確かめる。" font-family="-apple-system,BlinkMacSystemFont,'Hiragino Sans','Noto Sans JP',sans-serif"><text x="10" y="18" font-size="12" fill="#475569">古い</text><text x="350" y="18" font-size="12" fill="#475569" text-anchor="end">新しい</text><rect x="10" y="26" width="262" height="34" rx="6" fill="#1a3a5c"/><rect x="276" y="26" width="74" height="34" rx="6" fill="#94a3b8" stroke="#1a3a5c" stroke-dasharray="4 3"/><text x="141" y="48" font-size="13" fill="#fff" text-anchor="middle" font-weight="bold">学習に使う</text><text x="313" y="48" font-size="12" fill="#fff" text-anchor="middle" font-weight="bold">成績を測る</text><text x="10" y="80" font-size="12" fill="#475569">2022年01月〜2025年10月</text><text x="350" y="80" font-size="12" fill="#475569" text-anchor="end">2025年10月〜2026年12月</text><text x="10" y="108" font-size="12.5" fill="#2d2d2d">・成績は、AIが一度も見ていない右側の期間だけで計算</text><text x="10" y="130" font-size="12.5" fill="#2d2d2d">・騎手や馬の成績は、そのレースの日より前の結果だけ</text></svg><figcaption><b>図1</b>学習と検証の期間（検証は学習に使っていない、後の期間だけ）<span class="col-src">学習 2022年01月〜2025年10月・検証 2025年10月〜2026年12月</span></figcaption></figure>
-<h2>検証の成績と「ぶれの幅」</h2>
-<p>検証の期間で買い目を出したレースは383レース、的中は35回、回収率は106.8%でした。回収率は、買った額に対して払戻がどれだけ戻ったかの割合で、100%なら買った額と同じだけ戻ったことを表します。</p>
-<p>ここで大事なのが「ぶれの幅」です。万馬券（三連複の配当が100円あたり1万円以上）を狙う買い方は、当たりの回数が少なく、当たったときの配当が大きいため、たまたまの当たり外れで回収率が大きく動きます。同じ力の予測でも、別の期間で確かめれば違う数字が出ていた可能性があります。その動きうる範囲を計算したものが、ぶれの幅で、今回は78.4〜138.2%でした。</p>
-<p>この幅は100%をまたいでいます。つまり、検証の回収率が100%を上回っていても、それが実力なのか、たまたまなのかは区別できません。黒字の仕組みだとは言い切れない、というのが正直な読み方です。</p>
-<h2>前半と後半、大当たりを除いたとき</h2>
-<p>検証の期間を前後に分けると、前半は187レースで回収率92.2%、後半は196レースで回収率120.8%でした。ここで注意が要るのは、買い目を出す基準（波乱確率）を2026年12月3日に、前半の成績を見て決めたことです。前半の数字は基準選びに使ったので、甘めに出ている可能性があります。基準を決めたあとの確かめになっているのは後半だけです。</p>
-<p>後半の回収率は前半より高く出ましたが、後半もレースの数は多くないため、ぶれの影響を受けていることが考えられます。期間によって成績がこれだけ動くこと自体が、ぶれの大きさを示しているとも言えます。</p>
-<p>もうひとつの見方が、いちばん大きな当たりを除いたときの回収率です。これを除くと100.5%になりました。成績が少数の大当たりに支えられていると、その当たりが来なかった期間は数字が大きく下がります。全体の回収率だけでなく、こうした数字も並べて見ることが大切です。</p>
-<figure class="col-fig" id="fig2"><svg class="col-chart" data-kind="hbar" viewBox="0 0 360 158" width="100%" role="img" aria-label="検証の前半 92.2%、検証の後半 120.8%、検証の全体 106.8%、大当たり1回を除く 100.5%" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif"><line x1="131.0" y1="8" x2="131.0" y2="136" stroke="#e2e8f0"/><text x="131.0" y="152" font-size="12" fill="#475569" text-anchor="middle">0%</text><line x1="169.8" y1="8" x2="169.8" y2="136" stroke="#e2e8f0"/><text x="169.8" y="152" font-size="12" fill="#475569" text-anchor="middle">50%</text><line x1="208.5" y1="8" x2="208.5" y2="136" stroke="#e2e8f0"/><line x1="247.2" y1="8" x2="247.2" y2="136" stroke="#e2e8f0"/><text x="247.2" y="152" font-size="12" fill="#475569" text-anchor="middle">150%</text><line x1="286.0" y1="8" x2="286.0" y2="136" stroke="#e2e8f0"/><text x="286.0" y="152" font-size="12" fill="#475569" text-anchor="middle">200%</text><text x="125" y="27" font-size="13" fill="#0f172a" text-anchor="end">検証の前半</text><rect x="131" y="14" width="71.5" height="18" rx="3" fill="#476685"><title>検証の前半：92.2%</title></rect><text x="206.5" y="27" font-size="13" fill="#0f172a">92.2%</text><text x="125" y="59" font-size="13" fill="#0f172a" text-anchor="end">検証の後半</text><rect x="131" y="46" width="93.6" height="18" rx="3" fill="#476685"><title>検証の後半：120.8%</title></rect><text x="228.6" y="59" font-size="13" fill="#0f172a">120.8%</text><text x="125" y="91" font-size="13" fill="#0f172a" text-anchor="end">検証の全体</text><rect x="131" y="78" width="82.8" height="18" rx="3" fill="#476685"><title>検証の全体：106.8%</title></rect><line x1="191.8" y1="87" x2="238.1" y2="87" stroke="#0f172a" stroke-width="1.5"/><line x1="191.8" y1="82" x2="191.8" y2="92" stroke="#0f172a" stroke-width="1.5"/><line x1="238.1" y1="82" x2="238.1" y2="92" stroke="#0f172a" stroke-width="1.5"/><text x="242.1" y="91" font-size="13" fill="#0f172a">106.8%</text><text x="125" y="123" font-size="13" fill="#0f172a" text-anchor="end">大当たり1回を除く</text><rect x="131" y="110" width="77.9" height="18" rx="3" fill="#476685"><title>大当たり1回を除く：100.5%</title></rect><text x="212.9" y="123" font-size="13" fill="#0f172a">100.5%</text><line x1="208.5" y1="4" x2="208.5" y2="136" stroke="#0f172a" stroke-dasharray="4 3"/><text x="208.5" y="152" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle">100%</text></svg><figcaption><b>図2</b>検証の回収率：前半・後半・全体・大当たりを除いたとき（点線＝100%）<span class="col-src">学習 2022年01月〜2025年10月・検証 2025年10月〜2026年12月</span></figcaption></figure>
-<h2>最大ドローダウンで「途中の苦しさ」を見る</h2>
-<p>回収率は最後の結果だけを表すので、途中の動きは分かりません。そこで使うのが最大ドローダウンです。これは、手元のお金がそれまでの最高からいちばん減った割合で、今回の検証では13.4%でした。</p>
-<p>最終的な回収率が同じでも、途中で大きく減る時期があると、続けるのは難しくなります。当たりが少ない買い方ほど、外れが続く時期が出やすいことが考えられます。検証の数字を見るときは、回収率と最大ドローダウンをあわせて見ると、成績の姿がつかみやすくなります。</p>
+      <div class="col-points"><b>この記事の要点</b><ul><li>見ないで取ってあった期間の回収率は36.5%で、100%を下回る赤字でした</li><li>見ていた期間（古いほう）の回収率は150.0%ですが、ぶれの幅は79〜238%で、黒字とは言い切れません</li><li>回収率は、期間・レース数・ぶれの幅・大きい当たりを除いた値と一緒に読むのが大切です</li></ul></div>
+<h2>バックテストとは、過去のレースでの答え合わせ</h2>
+<p>バックテストとは、予想の決め方を過去のレースに当てはめ、「もしこの決め方で買っていたらどうなっていたか」を後から計算することです。この記事の数字もすべて後から計算したもので、実際に馬券を買った記録ではありません。</p>
+<p>成績を見るときによく使うのが回収率です。買った額のうち、払戻としてどれだけ戻ったかを表します。100%なら買った額と同じだけ戻ったことになり、下回れば赤字です。</p>
+<p>当サイトの検証では、荒れる確率が基準以上のレースだけを買う対象にしています。荒れる確率のAIが学習に使ったのは2022年01月〜2025年10月のレースです。この期間はAIが答えを見て学んでいるため、買うレースの成績は出していません。答えを知っている問題で試験をしても、実力は測れないからです。</p>
+<h2>見ていた期間と、見ないで取ってあった期間</h2>
+<p>検証の期間は、役割で分かれています。まず、決め方を作るあいだに見ていた期間です。古いほうは2019年1月〜2021年12月で、買ったレースは1,142レース、回収率は150.0%でした。新しいほうは2025年10月〜2026年4月で、買ったレースは187レース、回収率は37.7%でした。</p>
+<p>これらの期間の数字は、その数字を見ながら決め方を直しているので、甘めに出ます。過去の結果に合うように直していけば、過去の成績はよく見えやすくなるためです。</p>
+<p>そこで、決め方を作るあいだは見ないで取っておいた期間が2026年5月〜2026年12月です。2026年12月22日に一度だけ数えたところ、買ったレースは206レース、回収率は36.5%で、赤字でした。決め方が本当に役に立つかをいちばん正直に表すのは、この数字です。横棒グラフでは、色の濃い棒がこの期間にあたります。</p>
+<figure class="col-fig" id="fig1"><svg class="col-chart" data-kind="hbar" viewBox="0 0 360 168" width="100%" role="img" aria-label="見ていた期間 2019年1月〜2021年12月 150.0%、見ていた期間 2025年10月〜2026年4月 37.7%、取ってあった期間 2026年5月〜2026年12月 36.5%" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif"><line x1="10.0" y1="8" x2="10.0" y2="146" stroke="#e2e8f0"/><text x="10.0" y="162" font-size="12" fill="#475569" text-anchor="middle">0%</text><line x1="65.2" y1="8" x2="65.2" y2="146" stroke="#e2e8f0"/><text x="65.2" y="162" font-size="12" fill="#475569" text-anchor="middle">50%</text><line x1="120.4" y1="8" x2="120.4" y2="146" stroke="#e2e8f0"/><line x1="175.6" y1="8" x2="175.6" y2="146" stroke="#e2e8f0"/><text x="175.6" y="162" font-size="12" fill="#475569" text-anchor="middle">150%</text><line x1="230.8" y1="8" x2="230.8" y2="146" stroke="#e2e8f0"/><text x="230.8" y="162" font-size="12" fill="#475569" text-anchor="middle">200%</text><line x1="286.0" y1="8" x2="286.0" y2="146" stroke="#e2e8f0"/><text x="286.0" y="162" font-size="12" fill="#475569" text-anchor="middle">250%</text><text x="10" y="23" font-size="13" fill="#0f172a">見ていた期間 2019年1月〜2021年12月</text><rect x="10" y="28" width="165.6" height="18" rx="3" fill="#476685"><title>見ていた期間 2019年1月〜2021年12月：150.0%</title></rect><line x1="97.1" y1="37" x2="273.2" y2="37" stroke="#0f172a" stroke-width="1.5"/><line x1="97.1" y1="32" x2="97.1" y2="42" stroke="#0f172a" stroke-width="1.5"/><line x1="273.2" y1="32" x2="273.2" y2="42" stroke="#0f172a" stroke-width="1.5"/><text x="277.2" y="41" font-size="13" fill="#0f172a">150.0%</text><text x="10" y="69" font-size="13" fill="#0f172a">見ていた期間 2025年10月〜2026年4月</text><rect x="10" y="74" width="41.6" height="18" rx="3" fill="#476685"><title>見ていた期間 2025年10月〜2026年4月：37.7%</title></rect><line x1="10.0" y1="83" x2="105.6" y2="83" stroke="#0f172a" stroke-width="1.5"/><line x1="10.0" y1="78" x2="10.0" y2="88" stroke="#0f172a" stroke-width="1.5"/><line x1="105.6" y1="78" x2="105.6" y2="88" stroke="#0f172a" stroke-width="1.5"/><text x="109.6" y="87" font-size="13" fill="#0f172a">37.7%</text><text x="10" y="115" font-size="13" fill="#0f172a">取ってあった期間 2026年5月〜2026年12月</text><rect x="10" y="120" width="40.3" height="18" rx="3" fill="#0f2540"><title>取ってあった期間 2026年5月〜2026年12月：36.5%</title></rect><line x1="21.4" y1="129" x2="90.4" y2="129" stroke="#0f172a" stroke-width="1.5"/><line x1="21.4" y1="124" x2="21.4" y2="134" stroke="#0f172a" stroke-width="1.5"/><line x1="90.4" y1="124" x2="90.4" y2="134" stroke="#0f172a" stroke-width="1.5"/><text x="94.4" y="133" font-size="13" fill="#0f172a" font-weight="bold">36.5%</text><line x1="120.4" y1="4" x2="120.4" y2="146" stroke="#0f172a" stroke-dasharray="4 3"/><text x="120.4" y="162" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle">100%</text></svg><figcaption><b>図1</b>期間ごとの検証の回収率（点線＝100%・細い線＝ぶれの幅。色の濃い棒が、見ないで取ってあった期間）<span class="col-src">検証：2019年1月〜2021年12月・2025年10月〜2026年4月・2026年5月〜2026年12月（荒れる確率の学習は 2022年01月〜2025年10月）</span></figcaption></figure>
+<h2>細い線は「ぶれの幅」を表す</h2>
+<p>横棒グラフに重ねた細い線は、回収率のぶれの幅です。買ったレースの顔ぶれが少し違っていたら、回収率がどのくらい動きそうかの目安と考えると分かりやすいでしょう。万馬券のように、めったに当たらず、当たると払戻が大きい買い方では、この幅が広くなりやすいと考えられます。</p>
+<p>見ていた期間（古いほう）のぶれの幅は79〜238%です。回収率だけを見ると100%を超えていますが、幅が100%をまたいでいるので、黒字とは言い切れません。</p>
+<p>見ていた期間（新しいほう）のぶれの幅は0〜87%、見ないで取ってあった期間は10〜73%でした。どちらも幅の上の端まで100%に届いていません。ぶれを考えに入れても、これらの期間の成績は厳しいものだったと読めます。</p>
+<h2>大きい当たりを除くと、どう変わるか</h2>
+<p>ぶれを確かめる方法には、いちばん大きい当たりを除いて計算し直すというものもあります。成績が、たまたまの大きな払戻にどれだけ支えられているかが見えてきます。</p>
+<p>見ないで取ってあった期間の的中は4回でした。全体の回収率は36.5%、いちばん大きい当たりを除いた回収率は24.7%です。横棒グラフで見比べると、どちらの棒も100%の点線に届いていません。的中の数が少ないので、当たりがひとつ増えるか減るかで回収率は動きます。</p>
+<p>見ていた期間（古いほう）でも、全体の150.0%に対し、いちばん大きい当たりを除くと115.9%になります。除いた後も100%を超えていますが、甘めに出る期間の数字であることに変わりはありません。</p>
+<figure class="col-fig" id="fig2"><svg class="col-chart" data-kind="hbar" viewBox="0 0 360 122" width="100%" role="img" aria-label="取ってあった期間の全体 36.5%、大当たり1回を除く 24.7%" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif"><line x1="10.0" y1="8" x2="10.0" y2="100" stroke="#e2e8f0"/><text x="10.0" y="116" font-size="12" fill="#475569" text-anchor="middle">0%</text><line x1="65.2" y1="8" x2="65.2" y2="100" stroke="#e2e8f0"/><text x="65.2" y="116" font-size="12" fill="#475569" text-anchor="middle">20%</text><line x1="120.4" y1="8" x2="120.4" y2="100" stroke="#e2e8f0"/><text x="120.4" y="116" font-size="12" fill="#475569" text-anchor="middle">40%</text><line x1="175.6" y1="8" x2="175.6" y2="100" stroke="#e2e8f0"/><text x="175.6" y="116" font-size="12" fill="#475569" text-anchor="middle">60%</text><line x1="230.8" y1="8" x2="230.8" y2="100" stroke="#e2e8f0"/><text x="230.8" y="116" font-size="12" fill="#475569" text-anchor="middle">80%</text><line x1="286.0" y1="8" x2="286.0" y2="100" stroke="#e2e8f0"/><text x="10" y="23" font-size="13" fill="#0f172a">取ってあった期間の全体</text><rect x="10" y="28" width="100.7" height="18" rx="3" fill="#476685"><title>取ってあった期間の全体：36.5%</title></rect><text x="114.7" y="41" font-size="13" fill="#0f172a">36.5%</text><text x="10" y="69" font-size="13" fill="#0f172a">大当たり1回を除く</text><rect x="10" y="74" width="68.2" height="18" rx="3" fill="#476685"><title>大当たり1回を除く：24.7%</title></rect><text x="82.2" y="87" font-size="13" fill="#0f172a">24.7%</text><line x1="286.0" y1="4" x2="286.0" y2="100" stroke="#0f172a" stroke-dasharray="4 3"/><text x="286.0" y="116" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle">100%</text></svg><figcaption><b>図2</b>見ないで取ってあった期間の回収率：全体と、いちばん大きい当たり1回を除いたとき（点線＝100%）<span class="col-src">検証：2019年1月〜2021年12月・2025年10月〜2026年4月・2026年5月〜2026年12月（荒れる確率の学習は 2022年01月〜2025年10月）</span></figcaption></figure>
 <h2>まとめ</h2>
-<p>バックテストは、学習に使っていない後の期間で、予測を後から確かめる方法です。DarkHorse AI の検証の回収率は106.8%でしたが、ぶれの幅は78.4〜138.2%で100%をまたいでおり、黒字とは言い切れません。基準を決めたあとの確かめになっているのは後半の120.8%だけで、いちばん大きな当たりを除くと100.5%になります。</p>
-<p>検証の期間は2025年10月〜2026年12月と長くはなく、レースの数も限られています。数字にはたまたまの部分が含まれている可能性があり、これからのレースで同じ成績になることを約束するものではありません。馬券の購入をすすめるものでもありません。ひとつの数字だけで判断せず、ぶれの幅や途中の減り方とあわせて読んでいただければと思います。</p>
-      <div class="col-about"><b>データについて</b><br>検証の数字は、学習に使っていない期間のレースで後から計算したものです（実際に買った記録ではありません）。<br>※本記事は過去のデータの集計で、馬券の購入を勧めるものではありません。</div>
+<p>回収率を見かけたら、その数字だけで判断せず、いつの期間か、何レース買ったのか、決め方を作るときに見ていた期間ではないか、ぶれの幅はどのくらいかを合わせて確かめると、成績の意味をつかみやすくなります。</p>
+<p>当サイトの検証では、見ないで取ってあった期間の回収率は36.5%で、現時点では赤字です。見ていた期間のよい数字だけを取り出して、決め方が優れているとは言えません。</p>
+<p>この結果にも限界があります。見ないで取ってあった期間は2026年5月〜2026年12月と短く、買ったレースは206レース、的中は4回だけなので、たまたまの影響を大きく受けている可能性があります。過去の集計であり、これからのレースの結果を約束するものではありません。</p>
+      <div class="col-about"><b>データについて</b><br>検証の数字は、過去のレースで後から計算したものです（実際に買った記録ではありません）。<br>※本記事は過去のデータの集計で、馬券の購入を勧めるものではありません。</div>
       <p class="col-related"><a href="../about.html">予測ロジック（AIのしくみ）を見る ›</a><br><a href="../results.html">AIの成績（検証と実績）を見る ›</a><br><a href="../prediction.html">今週の予測を見る ›</a></p>
       <div style="margin-top:32px;padding-top:20px;border-top:1px solid var(--border);">
         <a href="../column.html" style="color:var(--primary);font-size:.9rem;">&larr; コラム一覧に戻る</a>

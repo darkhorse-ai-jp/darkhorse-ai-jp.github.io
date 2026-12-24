@@ -1,6 +1,11 @@
 /* ===== リセット & 基本設定 ===== */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+/* 横にはみ出した分は切る。hidden だと body がスクロールの箱になり、ヘッダーの position: sticky が効かない（上に残らない）ので clip を使う。
+   clip を知らない古いブラウザは hidden のまま（ヘッダーは上に残らないが、崩れない）。2026-12-24 オーナー依頼 */
 html, body { overflow-x: hidden; max-width: 100%; }
+@supports (overflow: clip) { html, body { overflow-x: clip; } }
+/* 上に残るヘッダー（61px）の下に、リンクで飛んだ先の見出しが隠れないように */
+html { scroll-padding-top: 72px; }
 
 /* ===== アフィリエイト・広告関連 ===== */
 .pr-badge {

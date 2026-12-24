@@ -6,9 +6,9 @@
   <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <title>予測の「実績」と「検証」は何が違う？答え合わせで見比べる | DarkHorse AI コラム</title>
-  <meta name="description" content="DarkHorse AIがレース前に公開した予測の答え合わせ（実績）と、学習に使っていない期間で後から計算した検証（バックテスト）の違いを、回収率と的中率で見比べます。">
-  <meta property="og:title" content="予測の「実績」と「検証」は何が違う？答え合わせで見比べる | DarkHorse AI">
+  <title>AI予想の「実績」と「検証」は何が違う？成績の読み方を解説 | DarkHorse AI コラム</title>
+  <meta name="description" content="公開した予想の答え合わせである「実績」と、過去のレースで後から計算した「検証（バックテスト）」。意味の違いと、回収率・的中率を読むときの注意点を、実際の数字と図で解説します。">
+  <meta property="og:title" content="AI予想の「実績」と「検証」は何が違う？成績の読み方を解説 | DarkHorse AI">
   <meta property="og:type" content="article">
   <link rel="canonical" href="https://darkhorse-ai-jp.github.io/columns/column-28.html">
   <link rel="stylesheet" href="../css/style.css">
@@ -42,10 +42,10 @@
 {
   "@context": "https://schema.org",
   "@type": "BlogPosting",
-  "headline": "予測の「実績」と「検証」は何が違う？答え合わせで見比べる",
-  "description": "DarkHorse AIがレース前に公開した予測の答え合わせ（実績）と、学習に使っていない期間で後から計算した検証（バックテスト）の違いを、回収率と的中率で見比べます。",
+  "headline": "AI予想の「実績」と「検証」は何が違う？成績の読み方を解説",
+  "description": "公開した予想の答え合わせである「実績」と、過去のレースで後から計算した「検証（バックテスト）」。意味の違いと、回収率・的中率を読むときの注意点を、実際の数字と図で解説します。",
   "datePublished": "2026-04-30",
-  "dateModified": "2026-12-13",
+  "dateModified": "2026-12-24",
   "url": "https://darkhorse-ai-jp.github.io/columns/column-28.html",
   "inLanguage": "ja",
   "author": {
@@ -101,30 +101,32 @@
     <article class="article-body" style="padding:32px 0;">
       <p style="font-size:.85rem;color:var(--muted);margin-bottom:8px;"><a href="../column.html">コラム</a> &gt; AIのしくみ</p>
       <div class="col-meta"><span class="col-cat">AIのしくみ</span><span>2026年4月30日</span></div>
-      <h1 style="font-size:1.5rem;line-height:1.45;margin-bottom:16px;">予測の「実績」と「検証」は何が違う？答え合わせで見比べる</h1>
+      <h1 style="font-size:1.5rem;line-height:1.45;margin-bottom:16px;">AI予想の「実績」と「検証」は何が違う？成績の読み方を解説</h1>
       <p class="col-revised">この記事は2026年12月に、手元のレースデータの集計とグラフで全面的に書き直しました。前の版は数字の裏付けが不十分でした。</p>
-      <div class="col-points"><b>この記事の要点</b><ul><li>レース前に公開した予測の答え合わせ（実績）は29レースで、回収率は46.6%でした。100%を下回っているので赤字です。</li><li>検証（バックテスト）は383レースで、回収率は106.8%でした。ただ、ぶれの幅は78.4〜138.2%と100%をまたいでいるため、黒字とは言い切れません。</li><li>実績はまだレース数が少なく、的中率も回収率も大きくぶれます。今の数字だけで良し悪しを決めるのは早いと考えられます。</li></ul></div>
-<h2>「実績」と「検証」はどう違うのか</h2>
-<p>DarkHorse AIの成績ページでは、AIの成績を「実績」と「検証（バックテスト）」に分けて載せています。実績は、レースの前にサイトで公開した買い目を、結果が出たあとに答え合わせしたものです。予測を出した時点では誰も結果を知らないので、実際に使ったときの姿にいちばん近い数字です。</p>
-<p>検証は、AIの学習に使っていない期間のレースをAIに後から予測させ、成績を計算したものです。学習に使ったのは2022年1月から2025年10月まで、検証は2025年10月から2026年12月までのレースです。答えを見ないように期間を分けてはいますが、後から計算するぶん、レース前に公開する予測と条件がまったく同じとは限りません。</p>
-<p>このサイトでは、三連複の配当が100円あたり1万円以上になるレースを万馬券と呼んでいます。荒れそうなレースに絞って買い目を出しているので、どちらの成績も、当たりが出るかどうかで大きく動きやすい性質を持っています。</p>
-<h2>回収率：実績は赤字、検証も黒字とは言い切れない</h2>
-<p>実績は29レースで、的中は2回、回収率は46.6%でした。回収率100%は、買った額と同じだけ戻ることを表します。実績はこれを下回っているので、赤字です。</p>
-<p>検証は383レースで買い目を出し、的中は35回、回収率は106.8%でした。ただ、図の細い線で示したぶれの幅は78.4〜138.2%で、点線の100%をまたいでいます。どのレースで当たりが出たかによって数字は大きく変わるので、検証の結果も黒字とは言い切れません。</p>
-<p>万馬券を狙う買い方では、当たる回数が少ないぶん、当たりが出るかどうかで回収率が大きく上下します。実績のようにレース数が少ないうちは、なおさらその影響を強く受けます。</p>
-<figure class="col-fig" id="fig1"><svg class="col-chart" data-kind="hbar" viewBox="0 0 360 94" width="100%" role="img" aria-label="実績（公開した予測） 46.6%、検証（後から計算） 106.8%" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif"><line x1="144.0" y1="8" x2="144.0" y2="72" stroke="#e2e8f0"/><text x="144.0" y="88" font-size="12" fill="#475569" text-anchor="middle">0%</text><line x1="179.5" y1="8" x2="179.5" y2="72" stroke="#e2e8f0"/><line x1="215.0" y1="8" x2="215.0" y2="72" stroke="#e2e8f0"/><line x1="250.5" y1="8" x2="250.5" y2="72" stroke="#e2e8f0"/><line x1="286.0" y1="8" x2="286.0" y2="72" stroke="#e2e8f0"/><text x="286.0" y="88" font-size="12" fill="#475569" text-anchor="middle">200%</text><text x="138" y="27" font-size="13" fill="#0f172a" text-anchor="end">実績（公開した予測）</text><rect x="144" y="14" width="33.1" height="18" rx="3" fill="#476685"><title>実績（公開した予測）：46.6%</title></rect><text x="181.1" y="27" font-size="13" fill="#0f172a">46.6%</text><text x="138" y="59" font-size="13" fill="#0f172a" text-anchor="end">検証（後から計算）</text><rect x="144" y="46" width="75.8" height="18" rx="3" fill="#476685"><title>検証（後から計算）：106.8%</title></rect><line x1="199.7" y1="55" x2="242.1" y2="55" stroke="#0f172a" stroke-width="1.5"/><line x1="199.7" y1="50" x2="199.7" y2="60" stroke="#0f172a" stroke-width="1.5"/><line x1="242.1" y1="50" x2="242.1" y2="60" stroke="#0f172a" stroke-width="1.5"/><text x="246.1" y="59" font-size="13" fill="#0f172a">106.8%</text><line x1="215.0" y1="4" x2="215.0" y2="72" stroke="#0f172a" stroke-dasharray="4 3"/><text x="215.0" y="88" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle">100%</text></svg><figcaption><b>図1</b>実績と検証の回収率（点線＝100%・細い線＝検証のぶれの幅）<span class="col-src">公開した予測 29レース・検証 383レース</span></figcaption></figure>
-<h2>的中率：実績は幅が広く、まだ比べにくい</h2>
-<p>的中率（的中の数をレース数で割ったもの）は、実績が6.9%、検証が9.1%でした。</p>
-<p>図の細い線は95%の幅です。実績はレース数が少ないため、幅がとても広くなっています。今の時点では、実績と検証の間にはっきりした差は見えません。</p>
-<p>実績が検証を下回っている理由としては、たまたま外れが続いた可能性や、レース前の予測と後からの計算とで条件が違う可能性が考えられます。ただ、今のデータではどちらなのか見分けられません。</p>
-<figure class="col-fig" id="fig2"><svg class="col-chart" data-kind="hbar" viewBox="0 0 360 94" width="100%" role="img" aria-label="実績（公開した予測） 6.9%、検証（後から計算） 9.1%" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif"><line x1="144.0" y1="8" x2="144.0" y2="72" stroke="#e2e8f0"/><text x="144.0" y="88" font-size="12" fill="#475569" text-anchor="middle">0%</text><line x1="172.4" y1="8" x2="172.4" y2="72" stroke="#e2e8f0"/><text x="172.4" y="88" font-size="12" fill="#475569" text-anchor="middle">5%</text><line x1="200.8" y1="8" x2="200.8" y2="72" stroke="#e2e8f0"/><text x="200.8" y="88" font-size="12" fill="#475569" text-anchor="middle">10%</text><line x1="229.2" y1="8" x2="229.2" y2="72" stroke="#e2e8f0"/><text x="229.2" y="88" font-size="12" fill="#475569" text-anchor="middle">15%</text><line x1="257.6" y1="8" x2="257.6" y2="72" stroke="#e2e8f0"/><text x="257.6" y="88" font-size="12" fill="#475569" text-anchor="middle">20%</text><line x1="286.0" y1="8" x2="286.0" y2="72" stroke="#e2e8f0"/><text x="286.0" y="88" font-size="12" fill="#475569" text-anchor="middle">25%</text><text x="138" y="27" font-size="13" fill="#0f172a" text-anchor="end">実績（公開した予測）</text><rect x="144" y="14" width="39.2" height="18" rx="3" fill="#476685"><title>実績（公開した予測）：6.9%</title></rect><line x1="154.8" y1="23" x2="269.0" y2="23" stroke="#0f172a" stroke-width="1.5"/><line x1="154.8" y1="18" x2="154.8" y2="28" stroke="#0f172a" stroke-width="1.5"/><line x1="269.0" y1="18" x2="269.0" y2="28" stroke="#0f172a" stroke-width="1.5"/><text x="273.0" y="27" font-size="13" fill="#0f172a">6.9%</text><text x="138" y="59" font-size="13" fill="#0f172a" text-anchor="end">検証（後から計算）</text><rect x="144" y="46" width="51.7" height="18" rx="3" fill="#476685"><title>検証（後から計算）：9.1%</title></rect><line x1="181.5" y1="55" x2="214.4" y2="55" stroke="#0f172a" stroke-width="1.5"/><line x1="181.5" y1="50" x2="181.5" y2="60" stroke="#0f172a" stroke-width="1.5"/><line x1="214.4" y1="50" x2="214.4" y2="60" stroke="#0f172a" stroke-width="1.5"/><text x="218.4" y="59" font-size="13" fill="#0f172a">9.1%</text></svg><figcaption><b>図2</b>実績と検証の的中率（細い線＝95%の幅。実績はレース数が少なく幅が広い）<span class="col-src">公開した予測 29レース・検証 383レース</span></figcaption></figure>
-<h2>数字を読むときのポイント</h2>
-<p>検証の成績は、実績がたまるまでの目安として見るのがよいと考えられます。検証が良く見えても、実際に公開した予測で同じ成績が出るとは限りません。反対に、実績が振るわない時期があっても、レース数が少ないうちはたまたまの外れが重なっただけかもしれません。</p>
-<p>実績はレースが増えるたびに更新されます。レース数が増えれば幅が狭まり、検証の数字とどのくらい近いのかが少しずつ見えてくると考えられます。</p>
+      <div class="col-points"><b>この記事の要点</b><ul><li>実績はレース前に公開した買い目の答え合わせ、検証は見ないで取ってあった期間のレースで後から計算したものです</li><li>回収率は実績が0.0%、検証が36.5%で、どちらも100%を下回る赤字です</li><li>実績はまだ26レースと少なく、回収率は的中が出るかどうかで大きく動きます</li></ul></div>
+<h2>「実績」と「検証」は、計算したタイミングが違います</h2>
+<p>競馬AIの成績を見るときは、その数字が「いつ決めた買い目」のものかを確かめることが大切です。このサイトでは、成績を「実績」と「検証（バックテスト）」に分けて載せています。</p>
+<p>実績は、レース前に公開した買い目を、結果が出たあとに払戻と突き合わせた答え合わせです。2026年12月19日から数え始めました。一方の検証は、予想の決め方を作るあいだ見ないで取ってあった期間のレースに、同じ決め方を当てはめて後から計算したものです。期間は2026年5月〜2026年12月です。</p>
+<p>買い方は、どちらもチェックリスト方式で選んだ軸馬と相手馬を組み合わせる三連複です。すべてのレースを買うのではなく、AIが出した「荒れる確率」が基準以上のレースだけを対象にしています。なお、どちらも実際に馬券を買った記録ではありません。</p>
+<h2>回収率は、実績も検証も赤字です</h2>
+<p>回収率は、買った額に対して払戻がどれだけあったかを示す割合です。100%なら買った額と同じだけ戻り、下回れば赤字です。横棒グラフの点線が、その100%の位置を示しています。</p>
+<p>実績の回収率は0.0%、検証の回収率は36.5%でした。どちらも100%を下回っており、赤字です。検証の棒に重ねた細い線は、ぶれの幅を表します。その範囲は10〜73%で、上の端でも100%に届いていません。検証の赤字は、運の悪さだけでは説明しにくい結果といえます。</p>
+<p>ただし、実績が検証より低いからといって、「公開してから成績が悪くなった」とは言い切れません。実績はレース数がまだ少なく、的中が出るだけで回収率が大きく変わるためです。</p>
+<figure class="col-fig" id="fig1"><svg class="col-chart" data-kind="hbar" viewBox="0 0 360 94" width="100%" role="img" aria-label="実績（公開した予想） 0.0%、検証（後から計算） 36.5%" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif"><line x1="144.0" y1="8" x2="144.0" y2="72" stroke="#e2e8f0"/><text x="144.0" y="88" font-size="12" fill="#475569" text-anchor="middle">0%</text><line x1="172.4" y1="8" x2="172.4" y2="72" stroke="#e2e8f0"/><text x="172.4" y="88" font-size="12" fill="#475569" text-anchor="middle">20%</text><line x1="200.8" y1="8" x2="200.8" y2="72" stroke="#e2e8f0"/><text x="200.8" y="88" font-size="12" fill="#475569" text-anchor="middle">40%</text><line x1="229.2" y1="8" x2="229.2" y2="72" stroke="#e2e8f0"/><text x="229.2" y="88" font-size="12" fill="#475569" text-anchor="middle">60%</text><line x1="257.6" y1="8" x2="257.6" y2="72" stroke="#e2e8f0"/><line x1="286.0" y1="8" x2="286.0" y2="72" stroke="#e2e8f0"/><text x="138" y="27" font-size="13" fill="#0f172a" text-anchor="end">実績（公開した予想）</text><rect x="144" y="14" width="2.0" height="18" rx="3" fill="#476685"><title>実績（公開した予想）：0.0%</title></rect><text x="150.0" y="27" font-size="13" fill="#0f172a">0.0%</text><text x="138" y="59" font-size="13" fill="#0f172a" text-anchor="end">検証（後から計算）</text><rect x="144" y="46" width="51.8" height="18" rx="3" fill="#476685"><title>検証（後から計算）：36.5%</title></rect><line x1="158.6" y1="55" x2="247.4" y2="55" stroke="#0f172a" stroke-width="1.5"/><line x1="158.6" y1="50" x2="158.6" y2="60" stroke="#0f172a" stroke-width="1.5"/><line x1="247.4" y1="50" x2="247.4" y2="60" stroke="#0f172a" stroke-width="1.5"/><text x="251.4" y="59" font-size="13" fill="#0f172a">36.5%</text><line x1="286.0" y1="4" x2="286.0" y2="72" stroke="#0f172a" stroke-dasharray="4 3"/><text x="286.0" y="88" font-size="12" font-weight="bold" fill="#0f172a" text-anchor="middle">100%</text></svg><figcaption><b>図1</b>実績と検証の回収率（点線＝100%・細い線＝検証のぶれの幅）<span class="col-src">公開した予想 26レース（2026-12-19〜）・検証 206レース（2026年5月〜2026年12月）</span></figcaption></figure>
+<h2>的中率は、レース数と一緒に見る</h2>
+<p>的中率は、的中の数をレース数で割ったものです。実績は26レースで的中が0回、的中率は0.0%でした。検証は206レースで的中が4回、的中率は1.9%です。</p>
+<p>検証でも、的中はまれにしか出ていません。的中がこれほど少ない買い方では、対象のレースが少ないうちは当たりが出ない期間があっても不思議ではありません。</p>
+<p>横棒グラフの細い線は95%の幅で、たまたまのぶれをどのくらい見込んでおくべきかの目安です。実績はレース数が少ないぶん、幅が広くなっています。今の段階では、実績と検証の的中率にはっきりした差があるとは言えません。</p>
+<figure class="col-fig" id="fig2"><svg class="col-chart" data-kind="hbar" viewBox="0 0 360 94" width="100%" role="img" aria-label="実績（公開した予想） 0.0%、検証（後から計算） 1.9%" xmlns="http://www.w3.org/2000/svg" font-family="sans-serif"><line x1="144.0" y1="8" x2="144.0" y2="72" stroke="#e2e8f0"/><text x="144.0" y="88" font-size="12" fill="#475569" text-anchor="middle">0%</text><line x1="179.5" y1="8" x2="179.5" y2="72" stroke="#e2e8f0"/><text x="179.5" y="88" font-size="12" fill="#475569" text-anchor="middle">5%</text><line x1="215.0" y1="8" x2="215.0" y2="72" stroke="#e2e8f0"/><text x="215.0" y="88" font-size="12" fill="#475569" text-anchor="middle">10%</text><line x1="250.5" y1="8" x2="250.5" y2="72" stroke="#e2e8f0"/><text x="250.5" y="88" font-size="12" fill="#475569" text-anchor="middle">15%</text><line x1="286.0" y1="8" x2="286.0" y2="72" stroke="#e2e8f0"/><text x="286.0" y="88" font-size="12" fill="#475569" text-anchor="middle">20%</text><text x="138" y="27" font-size="13" fill="#0f172a" text-anchor="end">実績（公開した予想）</text><rect x="144" y="14" width="2.0" height="18" rx="3" fill="#476685"><title>実績（公開した予想）：0.0%</title></rect><line x1="144.0" y1="23" x2="235.6" y2="23" stroke="#0f172a" stroke-width="1.5"/><line x1="144.0" y1="18" x2="144.0" y2="28" stroke="#0f172a" stroke-width="1.5"/><line x1="235.6" y1="18" x2="235.6" y2="28" stroke="#0f172a" stroke-width="1.5"/><text x="239.6" y="27" font-size="13" fill="#0f172a">0.0%</text><text x="138" y="59" font-size="13" fill="#0f172a" text-anchor="end">検証（後から計算）</text><rect x="144" y="46" width="13.5" height="18" rx="3" fill="#476685"><title>検証（後から計算）：1.9%</title></rect><line x1="149.7" y1="55" x2="178.8" y2="55" stroke="#0f172a" stroke-width="1.5"/><line x1="149.7" y1="50" x2="149.7" y2="60" stroke="#0f172a" stroke-width="1.5"/><line x1="178.8" y1="50" x2="178.8" y2="60" stroke="#0f172a" stroke-width="1.5"/><text x="182.8" y="59" font-size="13" fill="#0f172a">1.9%</text></svg><figcaption><b>図2</b>実績と検証の的中率（細い線＝95%の幅。実績はレース数が少なく幅が広い）<span class="col-src">公開した予想 26レース（2026-12-19〜）・検証 206レース（2026年5月〜2026年12月）</span></figcaption></figure>
+<h2>それぞれの得意なこと、苦手なこと</h2>
+<p>検証の良いところは、過去のレースを使うので、まとまったレース数で決め方を確かめられることです。弱いところは、後から計算した数字だという点です。決め方を作るときに答えを見てしまうと、成績は実力より良く見えやすくなります。見ないで取ってあった期間を使うのは、それを避けるためです。</p>
+<p>実績の良いところは、結果を知らない段階で公開した買い目だけを数えることです。後から都合よく選び直す余地がないので、予想の力をより素直に映します。弱いところは、レースが行われるのを待つしかなく、数がたまるまで時間がかかることです。</p>
+<p>そのため、まず検証で決め方のおおよその力をつかみ、実績が積み重なるにつれて、検証と大きく食い違っていないかを確かめていく、という読み方が合っています。</p>
 <h2>まとめ</h2>
-<p>レース前に公開した予測の実績は29レースで回収率46.6%となり、赤字です。検証は383レースで回収率106.8%ですが、ぶれの幅が100%をまたいでいるため、黒字とは言い切れません。的中率も、実績の幅が広く、今ははっきりした差は見えません。</p>
-<p>データには限界があります。実績はまだレース数が少なく、検証も2025年10月から2026年12月までの限られた期間です。どちらの数字も、たまたまの当たり外れの影響を強く受けています。ここに載せたのは過去の集計であり、次のレースの結果を約束するものではありません。</p>
-      <div class="col-about"><b>データについて</b><br>実績はレース前に公開した買い目の答え合わせ、検証は学習に使っていない期間で後から計算したものです。<br>※本記事は過去のデータの集計で、馬券の購入を勧めるものではありません。</div>
+<p>実績はレース前に公開した予想の答え合わせ、検証は見ないで取ってあった期間で後から計算した成績です。回収率は実績が0.0%、検証が36.5%で、現時点ではどちらも赤字です。</p>
+<p>データには限りがあります。実績は数え始めたばかりで26レースしかなく、検証も的中は4回だけなので、どちらの数字にもたまたまの影響が含まれている可能性があります。また、いずれも過去の集計であり、これからのレースの結果を約束するものではありません。</p>
+<p>AIの成績を見かけたら、回収率の大きさだけでなく、「レース前に公開した予想か、後から計算したものか」「何レース分の数字か」も合わせて確かめてみてください。</p>
+      <div class="col-about"><b>データについて</b><br>実績はレース前に公開した買い目の答え合わせ、検証は決め方を作るあいだ見ないで取ってあった期間のレースで後から計算したものです（実際に買った記録ではありません）。<br>※本記事は過去のデータの集計で、馬券の購入を勧めるものではありません。</div>
       <p class="col-related"><a href="../about.html">予測ロジック（AIのしくみ）を見る ›</a><br><a href="../results.html">AIの成績（検証と実績）を見る ›</a><br><a href="../prediction.html">今週の予測を見る ›</a></p>
       <div style="margin-top:32px;padding-top:20px;border-top:1px solid var(--border);">
         <a href="../column.html" style="color:var(--primary);font-size:.9rem;">&larr; コラム一覧に戻る</a>
