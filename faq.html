@@ -7,15 +7,15 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <title>よくある質問（FAQ） | DarkHorse AI – AI競馬予測</title>
-  <meta name="description" content="DarkHorse AIのよくある質問。波乱確率の見方・買い目（軸・中穴・穴）の見方・LightGBMとは何か・バックテスト結果の解釈など、初心者の疑問に答えます。">
+  <meta name="description" content="DarkHorse AIのよくある質問。荒れる確率の見方・買い目（軸・中穴・穴）の見方・LightGBMとは何か・バックテスト結果の解釈など、初心者の疑問に答えます。">
   <meta property="og:title" content="よくある質問（FAQ） | DarkHorse AI – AI競馬予測">
-  <meta property="og:description" content="DarkHorse AIのよくある質問。波乱確率の見方・買い目（軸・中穴・穴）の見方・LightGBMとは何か・バックテスト結果の解釈・万馬券の出やすい条件など、初心者の疑問に答えます。">
+  <meta property="og:description" content="DarkHorse AIのよくある質問。荒れる確率の見方・買い目（軸・中穴・穴）の見方・LightGBMとは何か・バックテスト結果の解釈・万馬券の出やすい条件など、初心者の疑問に答えます。">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://darkhorse-ai-jp.github.io/faq.html">
   <meta property="og:site_name" content="DarkHorse AI">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="よくある質問（FAQ） | DarkHorse AI – AI競馬予測">
-  <meta name="twitter:description" content="波乱確率の見方・買い目（軸・中穴・穴）の見方・LightGBMとは・バックテスト結果の解釈・万馬券が出やすい条件など、初心者の疑問に答えるFAQ。">
+  <meta name="twitter:description" content="荒れる確率の見方・買い目（軸・中穴・穴）の見方・LightGBMとは・バックテスト結果の解釈・万馬券が出やすい条件など、初心者の疑問に答えるFAQ。">
 
   <!-- FAQ構造化データ（Googleリッチリザルト狙い） -->
   <script type="application/ld+json">
@@ -33,7 +33,7 @@
       },
       {
         "@type": "Question",
-        "name": "波乱確率とは何ですか？",
+        "name": "荒れる確率とは何ですか？",
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "AIが「このレースで三連複万馬券（10,000円以上）が出る」と判断した確率です。過去データのパターンと現在のレース条件（頭数・オッズなど）を照合して算出します。"
@@ -93,14 +93,6 @@
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "理論上は可能ですが、非常に難しいです。JRAの馬券控除率は約25%のため、平均回収率は75%程度になります。DarkHorse AIの検証（過去のレース）と、レース前に公開した予想の答え合わせ（実績）は成績ページで公開しています。検証は過去データでの計算で、将来の成績を保証するものではありません。"
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "三連複の軸+穴流しとボックスはどちらが良いですか？",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "2026年12月に計算し直したDarkHorse AIのバックテストでは、以前の買い方「軸（1〜2番人気）＋穴（6〜15番人気）流し」と5頭ボックスの回収率の差は約2ポイントと小さく、どちらも100%を下回りました（赤字）。軸＋穴流しは点数を絞れるのが主な利点です。ただし軸馬が3着以内に入ることが前提なので、軸選びの精度が成否を左右します。なお、万馬券のレースで1番人気と2番人気がそろって3着以内に来たのは約4%しかなく、今は軸を1頭にしています。"
         }
       },
       {
@@ -182,19 +174,19 @@
         </div>
         <div class="faq-item">
           <button class="faq-q" onclick="toggleFaq(this)">予測データはいつ更新されますか？</button>
-          <div class="faq-a">土曜のレースは木曜の夜、日曜のレースは金曜の夕方に公開し、前日までは予想オッズ、当日は当日のオッズで作り直し、当日の10時の版で確定します（そのあとは変えません）。更新後はトップページの「今週の予測」から最新の波乱確率ランキングをご確認いただけます。</div>
+          <div class="faq-a">土曜のレースは木曜の夜、日曜のレースは金曜の夕方に公開し、前日までは予想オッズ、当日は当日のオッズで作り直し、当日の10時の版で確定します（そのあとは変えません）。更新後はトップページの「今週の予測」から、各レースの荒れる確率と買い目をご確認いただけます。</div>
         </div>
       </div>
 
       <h2>予測の見方</h2>
       <div id="faq-prediction">
         <div class="faq-item">
-          <button class="faq-q" onclick="toggleFaq(this)">波乱確率とは何ですか？</button>
-          <div class="faq-a">AIが「このレースで三連複万馬券（10,000円以上）が出る」と判断した確率（0〜100%）です。過去データのパターンと現在のレース条件（頭数・オッズ分布など）を比較して算出します。<br><br>波乱確率60%以上を「高」、45〜59%を「中」、45%未満を「低」と分類しています。バックテストは波乱確率<span id="js-pub-threshold"><!--S:js-pub-threshold-->50%<!--/S:js-pub-threshold--></span>以上のレースを参加対象としています。</div>
+          <button class="faq-q" onclick="toggleFaq(this)">荒れる確率とは何ですか？</button>
+          <div class="faq-a">AIが「このレースで三連複万馬券（10,000円以上）が出る」と判断した確率（0〜100%）です。過去データのパターンと現在のレース条件（頭数・オッズ分布など）を比較して算出します。<br><br>買い目を出すのは、荒れる確率が<span id="js-pub-threshold"><!--S:js-pub-threshold-->50%<!--/S:js-pub-threshold--></span>以上のレースだけです。</div>
         </div>
         <div class="faq-item">
-          <button class="faq-q" onclick="toggleFaq(this)">波乱確率が高いレースは必ず万馬券になりますか？</button>
-          <div class="faq-a">なりません。波乱確率70%でも30%は万馬券にならないことを意味します。あくまで「過去データから見た統計的な傾向」であり、絶対的な予測ではありません。馬券の購入は必ず自己判断・自己責任でお願いします。</div>
+          <button class="faq-q" onclick="toggleFaq(this)">荒れる確率が高いレースは必ず万馬券になりますか？</button>
+          <div class="faq-a">なりません。荒れる確率70%でも30%は万馬券にならないことを意味します。あくまで「過去データから見た統計的な傾向」であり、絶対的な予測ではありません。馬券の購入は必ず自己判断・自己責任でお願いします。</div>
         </div>
         <div class="faq-item">
           <button class="faq-q" onclick="toggleFaq(this)">買い目はどういう買い方ですか？</button>
@@ -206,7 +198,7 @@
       <div id="faq-ai">
         <div class="faq-item">
           <button class="faq-q" onclick="toggleFaq(this)">LightGBMとは何ですか？</button>
-          <div class="faq-a">Microsoftが開発した機械学習アルゴリズムで、Kaggle等のデータ分析コンテストで世界トップクラスの実績を持ちます。競馬のような構造化データ（表形式のデータ）の予測に特に優れており、高速かつ正確に学習できるのが特徴です。<br><br>詳しくは<a href="columns/column-03.html">「LightGBMをわかりやすく解説」</a>をご覧ください。</div>
+          <div class="faq-a">Microsoftが開発した機械学習アルゴリズムで、Kaggle等のデータ分析コンテストで世界トップクラスの実績を持ちます。競馬のような構造化データ（表形式のデータ）の予測に特に優れており、高速かつ正確に学習できるのが特徴です。<br><br>詳しくは<a href="columns/column-03.html">「AIは何を見て「荒れる」と判断するのか」</a>をご覧ください。</div>
         </div>
         <div class="faq-item">
           <button class="faq-q" onclick="toggleFaq(this)">データリークとは何ですか？なぜ重要なのですか？</button>
@@ -234,20 +226,11 @@
               <li>ハンデ戦</li>
               <li>ローカル開催（函館・福島・小倉など）</li>
             </ol>
-            <br>複数条件が重なるほど高配当になる傾向があります。詳しくは<a href="columns/column-01.html">「万馬券が出やすいレースの5つの条件」</a>をご覧ください。</div>
+            <br>複数条件が重なるほど高配当になる傾向があります。詳しくは<a href="columns/column-01.html">「出走頭数で三連複の荒れ方はどう変わる？」</a>をご覧ください。</div>
         </div>
         <div class="faq-item">
           <button class="faq-q" onclick="toggleFaq(this)">競馬AIの回収率が100%を超えることは本当に可能ですか？</button>
           <div class="faq-a">理論上は可能ですが、非常に難しいです。JRAの馬券控除率は約25%のため、何も考えずに買い続けると平均回収率は75%程度になります。<br><br>DarkHorse AIの検証（見ないで取ってあった期間）では、<span id="js-roi-verdict"><!--S:js-roi-verdict-->回収率36.5%（ぶれの幅 10〜73%）で、100%を下回っています（赤字）<!--/S:js-roi-verdict--></span>。これは過去データでの検証であり、将来の成績を保証するものではありません。<br><br>条件を絞ると良く見える組み合わせは見つかりますが、参加レースが少なく偶然の影響が大きいため、<strong>長期間の検証</strong>が欠かせません。詳しくは<a href="results.html">成績</a>をご覧ください。</div>
-        </div>
-        <div class="faq-item">
-          <button class="faq-q" onclick="toggleFaq(this)">三連複の軸+穴流しとボックスはどちらが良いですか？</button>
-          <div class="faq-a">2026年12月に計算し直したDarkHorse AIのバックテストでは、以前の買い方「軸（1〜2番人気）＋穴（6〜15番人気）流し」と5頭ボックスの回収率の差は約2ポイントと小さく、どちらも100%を下回りました（赤字）。<br><br>
-            <ul style="margin:8px 0 0 20px;line-height:2;">
-              <li><strong>ボックス：</strong>選んだ馬が全て3着以内に入れば的中。点数が多く投資額が増える</li>
-              <li><strong>軸＋穴流し：</strong>軸馬（人気馬）が3着以内に入ることを前提に、穴馬との組み合わせのみ購入。点数を絞ることで投資効率が上がる</li>
-            </ul>
-            <br>軸馬が飛ぶと外れるので、軸選びの精度が成否を左右します。なお、万馬券のレースで1番人気と2番人気がそろって3着以内に来たのは約4%しかなく、今は軸を1頭にしています。詳しくは<a href="columns/column-02.html">「三連複ボックスで万馬券を狙う戦略」</a>をご覧ください。</div>
         </div>
         <div class="faq-item">
           <button class="faq-q" onclick="toggleFaq(this)">1番人気が飛びやすいレースを見分けるには？</button>

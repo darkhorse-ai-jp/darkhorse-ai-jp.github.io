@@ -189,7 +189,7 @@
     let res = '答え合わせはこれから（レース当日の夜）';
     if (a.status === 'settled') res = a.hit ? `<b>的中</b>（${(a.bet || 0).toLocaleString()}円 → ${(a.payout || 0).toLocaleString()}円）` : `外れ（${(a.bet || 0).toLocaleString()}円）`;
     else if (a.status === 'no_numbers') res = '馬番が決まる前の予測のため、答え合わせの対象外';
-    return `<div class="ai-box">AIはこのレースを公開していました：波乱確率 <b>${a.prob}%</b>・買い目 ${esc(a.buy_str || '')}<br>${res}</div>`;
+    return `<div class="ai-box">AIはこのレースを公開していました：荒れる確率 <b>${a.prob}%</b>・買い目 ${esc(a.buy_str || '')}<br>${res}</div>`;
   }
   function raceDetail(r) {
     let h = aiBox(r);
