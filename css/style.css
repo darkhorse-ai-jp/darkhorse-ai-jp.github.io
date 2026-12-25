@@ -1355,6 +1355,8 @@ details.fold[open] > summary { margin-bottom: 12px; }
 .bnum small { font-size: .8rem; font-weight: bold; margin-left: 1px; }
 .bprob .pbar { width: 80px; }
 .home-hero .role-key { color: #94a3b8; margin-top: 10px; }
+.board-days { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: .82rem; color: #cbd5e1; margin: 0 0 10px; }
+.board-days b { color: #fff; }
 .home-hero .role-key .thr { background: #e2e8f0; }
 .board-empty { background: #fff; color: var(--sub); border-radius: 14px; padding: 22px; text-align: center; font-size: .86rem; }
 .hh-cta { display: flex; justify-content: center; align-items: center; gap: 8px; margin-top: 14px; padding: 12px; border: 1px solid #7dd3fc; color: #fff; border-radius: 10px; text-decoration: none; font-weight: bold; font-size: .9rem; }
