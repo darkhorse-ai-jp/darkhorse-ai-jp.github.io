@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26 00:05",
+  "generated_at": "2026-12-26 08:30",
   "target_dates": [
     "2026-12-26",
     "2026-12-27"
@@ -9,14 +9,14 @@
     "2026-12-26": {
       "total": 24,
       "excluded": 5,
-      "below_threshold": 11,
-      "listed": 6,
-      "pending": 2,
+      "below_threshold": 10,
+      "listed": 9,
+      "pending": 0,
       "failed": 0,
       "cut_by_top": 0,
       "listed_before_numbers": 0,
-      "kept_odds": 19,
-      "generated_at": "2026-12-25 21:42"
+      "kept_odds": 0,
+      "generated_at": "2026-12-26 08:30"
     },
     "2026-12-27": {
       "total": 24,
@@ -27,17 +27,17 @@
       "failed": 0,
       "cut_by_top": 0,
       "listed_before_numbers": 5,
-      "kept_odds": 0,
-      "generated_at": "2026-12-26 00:05"
+      "kept_odds": 1,
+      "generated_at": "2026-12-26 08:30"
     }
   },
   "total": 48,
   "excluded": 10,
-  "below_threshold": 24,
-  "listed": 12,
-  "pending": 2,
+  "below_threshold": 23,
+  "listed": 15,
+  "pending": 0,
   "failed": 0,
   "cut_by_top": 0,
   "listed_before_numbers": 5,
-  "kept_odds": 19
+  "kept_odds": 1
 }
