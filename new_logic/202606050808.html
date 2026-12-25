@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <base href="../">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <title>中山8R チェックリストの一覧 | DarkHorse AI</title>
+  <meta name="description" content="チェックリスト方式の全馬 × 全項目の判定と、判定に使った値。">
+  <!-- FAQ構造化データ（Googleリッチリザルト狙い） -->
+  
+
+  <link rel="stylesheet" href="css/style.css?v=194edd1acc">
+  <link rel="canonical" href="https://darkhorse-ai-jp.github.io/new_logic/202606050808.html">
+  <style>
+    .faq-section { max-width: 760px; }
+    .faq-section h2 { font-size: 1.1rem; color: var(--primary); border-left: 4px solid var(--accent); padding-left: 12px; margin: 32px 0 16px; }
+  </style>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4265350416312017"
+     crossorigin="anonymous"></script>
+
+<style>
+.nl{max-width:760px;margin:0 auto;padding:16px}
+.nl h1{font-size:1.45rem;color:#0f2540;margin:.4em 0}
+.nl-lead{color:#334155}
+/* 文の中のリンクは青＋下線（本文と同じ色で、リンクだと分からなかった。2026-12-25 オーナー指摘） */
+.nl-lead a,.nl-sec>p a,.nl-note a,.nl-points a,.nl-notice a{color:#1d4ed8;text-decoration:underline;text-underline-offset:2px}
+.nl-notice{background:#fff7ed;border:1px solid #fdba74;border-radius:10px;padding:12px 14px;margin:14px 0;font-size:.92rem;line-height:1.7}
+.nl-sec{margin:28px 0}
+.nl-sec h2{font-size:1.15rem;color:#0f2540;margin:0 0 .5em}
+.nl-sec h3{font-size:1rem;color:#0f2540;margin:1.2em 0 .4em}
+.nl-sec p,.nl-points li{line-height:1.8}
+.nl-svg{display:block;margin:10px 0;max-width:420px}
+.nl-flow{display:block;margin:12px 0;max-width:420px}
+.nl-note{font-size:.88rem;color:#475569}
+.nl-step{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.nl-sec h4{margin:20px 0 6px;font-size:1rem;color:#0f2540}
+.up-how{margin:10px 0}
+.nl-tabs{display:flex;gap:4px;margin:14px 0 4px;padding:6px 0;scroll-margin-top:8px}
+.nl-tab{flex:1 1 auto;min-width:0;min-height:44px;padding:8px 6px;border:1px solid #cbd5e1;border-radius:22px;background:#fff;color:#1e293b;font-size:.8rem;font-weight:bold;cursor:pointer;white-space:nowrap}
+.nl-panel-next{display:flex;justify-content:flex-end;margin:18px 0 4px}
+.nl-panel-next a{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border-radius:22px;background:#0f2540;color:#fff;font-weight:bold;font-size:.88rem;text-decoration:none}
+.nl-tab[aria-selected="true"]{background:#0f2540;border-color:#0f2540;color:#fff}
+.nl-step h2{margin:0}
+.nl-no{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:#0f2540;color:#fff;font-weight:bold}
+.nl-points{padding-left:1.3em}
+.nl-check{list-style:none;padding:0;margin:10px 0}
+.nl-check li{display:flex;gap:10px;align-items:flex-start;padding:8px 0;border-bottom:1px solid #e2e8f0}
+.nl-check li div{display:flex;flex-direction:column;min-width:0}
+.nl-check strong{color:#0f2540;font-size:.95rem}
+.nl-check span:not(.nl-chip){color:#475569;font-size:.85rem;line-height:1.6}
+.nl-chip{flex:none;display:inline-flex;align-items:center;justify-content:center;width:34px;height:24px;border-radius:999px;font-weight:bold;font-size:.85rem}
+.nl-minus{background:#fee2e2;color:#991b1b}
+.nl-plus{background:#dcfce7;color:#166534}
+.nl-cards{display:grid;gap:10px;margin:10px 0}
+@media(min-width:640px){.nl-cards{grid-template-columns:1fr 1fr}}
+.nl-card{border:1px solid #e2e8f0;border-radius:10px;padding:10px 12px;background:#f8fafc}
+.nl-card p{margin:.4em 0 0;font-size:.92rem}
+.nl-card-h{font-weight:bold;color:#0f2540;font-size:.95rem}
+.nl-result{border:1px solid #e2e8f0;border-radius:12px;padding:12px 14px;margin:12px 0;background:#fff}
+.nl-result-h{font-weight:bold;color:#0f2540;display:flex;flex-direction:column}
+.nl-result-h span{font-weight:normal;color:#64748b;font-size:.85rem}
+.nl-tl-wrap{margin:8px 0}
+.nl-du td.du{font-size:.82rem}.nl-du tbody th{font-size:.74rem;padding:6px 2px}.nl-du td span{display:block;font-size:.72rem;color:#64748b}
+.nl-du .du-train{background:#dbeafe}.nl-du .du-seen{background:#f1f5f9}.nl-du .du-test{background:#ecfeff}
+.nl-du .du-hold{background:#fef3c7}.nl-du .du-live{background:#dcfce7}.nl-du .du-none{color:#94a3b8;background:#fff}
+.nl-tl{width:100%;border-collapse:collapse;font-size:.85rem;table-layout:fixed}
+.nl-tl th,.nl-tl td{border:1px solid #e2e8f0;padding:6px 4px;text-align:center;vertical-align:middle;line-height:1.5}
+.nl-tl thead th{background:#0f2540;color:#fff}
+.nl-tl thead th span{font-weight:normal;font-size:.78rem}
+.nl-tl tbody th{background:#f8fafc;color:#0f2540;font-weight:normal;text-align:left;width:40%}
+.nl-tl td span{font-size:.78rem;color:#475569}
+.nl-ok{background:#dbeafe;color:#1e40af;font-weight:bold}
+.nl-no-use{background:#f1f5f9;color:#64748b}
+.nl-red{background:#fee2e2;color:#991b1b}
+.nl-tl td strong{font-size:1.05rem}
+.nl-tl-hold th{background:#fef3c7!important;font-weight:bold!important}
+.nl-tl tbody th span{font-size:.75rem;color:#92400e}
+.nl-dl{display:grid;grid-template-columns:1fr auto;gap:4px 8px;margin:8px 0 0;font-size:.9rem}
+.nl-dl dt{color:#475569}.nl-dl dd{margin:0;text-align:right;color:#0f2540}
+</style>
+<style>
+    /* ─── 会場グループ ─── */
+    .venue-group {
+      background: #fff;
+      border-radius: 14px;
+      box-shadow: 0 2px 14px rgba(0,0,0,.08);
+      margin-bottom: 24px;
+      overflow: hidden;
+    }
+    .venue-group-header {
+      background: linear-gradient(135deg, var(--primary) 0%, #1e4d7a 100%);
+      color: #fff;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .venue-date { font-size: .85rem; opacity: .85; }
+    .venue-race-count { font-size: .78rem; opacity: .7; margin-left: auto; }
+
+    /* ─── スケジュールテーブル ─── */
+    .schedule-table-wrap { overflow-x: auto; }
+    .schedule-table { width: 100%; border-collapse: collapse; font-size: .88rem; }
+    .schedule-table thead th {
+      background: #f0f4f8;
+      color: var(--muted);
+      font-size: .72rem;
+      font-weight: bold;
+      padding: 8px 12px;
+      text-align: left;
+      letter-spacing: .04em;
+      white-space: nowrap;
+    }
+    .schedule-row {
+      cursor: pointer;
+      transition: background .15s;
+      border-bottom: 1px solid #f0f4f8;
+    }
+    .schedule-row:hover { background: #f8fafc; }
+    .schedule-row.row-open { background: #f0f4fb; }
+    .schedule-row td { padding: 11px 12px; vertical-align: middle; }
+    .r-post { width: 52px; text-align: center; white-space: nowrap; }
+    .rp-time { display: block; font-weight: bold; color: var(--ink); font-size: .9rem; }
+    .rp-time.done { color: #94a3b8; }
+    .rp-lock { display: inline-flex; align-items: center; gap: 2px; font-size: .62rem; color: #fff; background: #475569; border-radius: 4px; padding: 0 4px; margin-top: 2px; }
+    .r-name { min-width: 140px; color: var(--text); }
+    .rn-top { display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; font-weight: bold; }
+    .rn-no { color: var(--ink); }
+    .rn-title { font-size: .88rem; }
+    .rn-meta { font-size: .7rem; color: var(--muted); margin: 1px 0 4px; }
+    .rn-nobuy { font-size: .7rem; color: #94a3b8; }
+    .r-name .c { min-width: 22px; height: 22px; font-size: .74rem; }
+    .c-text { border-radius: 6px; font-size: .66rem !important; padding: 0 5px; }
+    .r-go { width: 14px; color: #94a3b8; font-size: 1.1rem; padding-left: 0 !important; }
+    .pcell { display: flex; flex-direction: column; align-items: flex-end; gap: 4px; }
+    .ppct { font-weight: bold; font-size: 1.02rem; color: var(--ink); }
+    .ppct.off { color: #94a3b8; font-size: .86rem; }
+    .pcell .pbar { width: 72px; }
+    .row-started { opacity: .72; }
+    .r-dist { font-size: .8rem; color: var(--muted); white-space: nowrap; }
+    .r-heads { font-size: .8rem; color: var(--muted); white-space: nowrap; }
+    .r-prob { width: 84px; }
+    .grade-badge-sm {
+      font-size: .65rem; font-weight: bold; padding: 1px 5px; border-radius: 4px;
+      background: #f1c40f; color: #333; margin-left: 4px; vertical-align: middle;
+    }
+    .prob-bar-inline {
+      display: inline-block; width: 70px; height: 6px;
+      background: rgba(0,0,0,.08); border-radius: 3px; vertical-align: middle;
+      overflow: hidden; margin-right: 6px;
+    }
+    .prob-bar-fill { height: 100%; border-radius: 3px; }
+    .prob-pct { font-weight: bold; font-size: .88rem; vertical-align: middle; }
+    .upset-badge-sm {
+      font-size: .65rem; font-weight: bold; padding: 2px 8px; border-radius: 8px;
+      border: 1px solid rgba(0,0,0,.1); white-space: nowrap;
+    }
+    .upset-badge-sm.upset-high    { background: #fde8e8; color: #e74c3c; border-color: #e74c3c; }
+    .upset-badge-sm.upset-mid     { background: #fef3e0; color: #e8a020; border-color: #e8a020; }
+    .upset-badge-sm.upset-low     { background: #e9f7ef; color: #27ae60; border-color: #27ae60; }
+    .upset-badge-sm.upset-pending { background: #f0f4f8; color: #888; border-color: #ccc; }
+    /* 展開インジケーター */
+
+
+    /* ─── 詳細アコーディオン ─── */
+    .detail-row td { padding: 0 !important; background: #fafbfe; }
+    [hidden] { display: none !important; }
+    .race-detail-inner { padding: 16px 20px; border-top: 2px dashed #e0e8f0; }
+    .upset-excluded { background: #f1f5f9; color: #64748b; border: 1px solid #cbd5e1; }
+    .buy-mark { font-size: .66rem; background: #fee2e2; color: #b91c1c; padding: 1px 6px; border-radius: 8px; margin-left: 4px; font-weight: bold; white-space: nowrap; }
+    .row-listed .r-num { font-weight: bold; }
+    .detail-excluded, .detail-below { background: #f1f5f9; border: 1px solid #cbd5e1; color: #475569; padding: 10px 14px; border-radius: 8px; font-size: .84rem; margin: 6px 0 10px; }
+    /* ===== 出馬表（2026-12-04） ===== */
+    .rc { border-top: 2px solid var(--primary); }
+    .rc-row { display: grid; grid-template-columns: 22px 26px 24px 1fr auto 42px; grid-template-areas: "w n m main odds ai" "past past past past past past"; align-items: center; gap: 2px 6px; padding: 7px 0; border-bottom: 1px solid #e2e8f0; }
+    .rc-picked { background: #fffbeb; }
+    .rc-waku { grid-area: w; width: 22px; height: 22px; display: inline-flex; align-items: center; justify-content: center; font-size: .74rem; font-weight: bold; border-radius: 3px; border: 1px solid #94a3b8; }
+    .w1 { background: #fff; color: #222; } .w2 { background: #222; color: #fff; border-color: #222; } .w3 { background: #e53935; color: #fff; border-color: #e53935; } .w4 { background: #1e63c6; color: #fff; border-color: #1e63c6; }
+    .w5 { background: #f5c400; color: #222; border-color: #d4a900; } .w6 { background: #2e7d32; color: #fff; border-color: #2e7d32; } .w7 { background: #f57c00; color: #fff; border-color: #f57c00; } .w8 { background: #f06292; color: #fff; border-color: #f06292; }
+    .w0 { background: #e2e8f0; color: #64748b; border-color: #e2e8f0; }
+    .rc-num { grid-area: n; font-weight: bold; text-align: center; font-size: .95rem; }
+    .rc-mark { grid-area: m; justify-self: center; }
+    .rc-mark.c { min-width: 22px; height: 20px; font-size: .64rem; padding: 0 3px; border-radius: 5px; }
+    .m-axis { color: #1d4ed8; } .m-mid { color: #0f766e; } .m-upset { color: #c2410c; }
+    .rc-main { grid-area: main; min-width: 0; }
+    .rc-name { display: inline; width: auto; font-weight: bold; font-size: .92rem; color: var(--primary); text-decoration: underline; text-underline-offset: 2px; }
+    .rc-name:disabled { color: var(--text); text-decoration: none; }
+    .rc-sa { font-size: .74rem; color: #64748b; margin-left: 4px; }
+    .rc-sub { font-size: .74rem; color: #64748b; }
+    .rc-odds { grid-area: odds; text-align: right; font-weight: bold; font-size: .9rem; line-height: 1.15; }
+    .rc-odds small, .rc-ai small { display: block; font-weight: normal; font-size: .68rem; color: #64748b; }
+    .rc-ai small { display: inline; }
+    .rc-ai { grid-area: ai; text-align: right; font-size: .82rem; color: #5b21b6; font-weight: bold; }
+    .rc-past { grid-area: past; display: flex; gap: 3px; padding-left: 72px; }
+    .pc { display: inline-flex; flex-direction: column; align-items: center; min-width: 40px; padding: 1px 2px; border: 1px solid #e2e8f0; border-radius: 4px; background: #f8fafc; line-height: 1.1; }
+    .pc b { font-size: .84rem; } .pc small { font-size: .6rem; color: #64748b; white-space: nowrap; }
+    .pc.p1 { background: #fee2e2; border-color: #fca5a5; } .pc.p1 b { color: #b91c1c; }
+    .pc.p2 { background: #dbeafe; border-color: #93c5fd; } .pc.p2 b { color: #1d4ed8; }
+    .pc.p3 { background: #dcfce7; border-color: #86efac; } .pc.p3 b { color: #15803d; }
+    .rc-nopast { font-size: .7rem; color: #94a3b8; }
+    .rc-legend { font-size: .76rem; margin: 0 0 4px; font-weight: bold; }
+    .rc-foot { font-size: .7rem; color: #94a3b8; margin-top: 6px; }
+    @media (min-width: 700px) { .rc-row { grid-template-columns: 26px 30px 22px 1fr 70px 56px 230px; grid-template-areas: "w n m main odds ai past"; } .rc-past { padding-left: 0; } }
+    .runners { margin-top: 14px; }
+    .course-mini { margin: 12px 0 4px; padding: 8px 8px 6px; border: 1px solid var(--border); border-radius: 10px; background: #fff; }
+    .course-mini img { display: block; width: 100%; max-width: 420px; height: auto; margin: 0 auto; }
+    .course-mini p { font-size: .8rem; line-height: 1.6; color: #334155; margin: 4px 2px 0; }
+    .course-mini a { display: inline-flex; align-items: center; min-height: 40px; font-size: .84rem; font-weight: bold; }
+    .runners-title { font-weight: bold; font-size: .9rem; color: var(--primary); margin-bottom: 6px; }
+    .runners-title span { font-weight: normal; font-size: .76rem; color: var(--muted); }
+    .runners-loading, .runners-note { font-size: .78rem; color: var(--muted); margin: 2px 0 6px; }
+    .runner { border-top: 1px solid #e2e8f0; padding: 8px 0; }
+    .runner-head { display: flex; align-items: center; gap: 6px; width: 100%; background: none; border: 0; padding: 0; text-align: left; cursor: pointer; font: inherit; color: inherit; }
+    .runner-head:disabled { cursor: default; }
+    .runner-num { min-width: 24px; height: 24px; border-radius: 50%; background: #e2e8f0; color: #334155; font-size: .76rem; font-weight: bold; display: inline-flex; align-items: center; justify-content: center; }
+    .runner-name { font-weight: bold; font-size: .9rem; color: var(--primary); text-decoration: underline; text-underline-offset: 2px; }
+    .runner-head:disabled .runner-name { color: var(--text); text-decoration: none; }
+    .runner-tag { font-size: .7rem; padding: 1px 7px; border-radius: 8px; font-weight: bold; }
+    .runner-more { margin-left: auto; font-size: .74rem; color: var(--primary); white-space: nowrap; }
+    .runner-meta { font-size: .74rem; color: var(--muted); margin: 2px 0 4px 30px; }
+    .past-wrap { overflow-x: auto; }
+    .past-table { border-collapse: collapse; font-size: .74rem; width: 100%; }
+    .past-table th { background: #f1f5f9; color: #475569; font-weight: normal; padding: 3px 4px; text-align: left; white-space: nowrap; }
+    .past-table td { padding: 3px 4px; border-bottom: 1px solid #f1f5f9; white-space: nowrap; }
+    .past-top3 { font-weight: bold; color: #b91c1c; }
+    .past-yy { color: #94a3b8; font-size: .66rem; margin-right: 2px; }
+    .past-full td.past-race { white-space: normal; min-width: 7em; }
+    .status-line { font-size: .9rem; color: var(--text); margin: 0 0 6px; }
+    .pred-disclaimer { font-size: .74rem; color: var(--muted); margin-bottom: 12px; }
+    .day-tabs { display: flex; gap: 6px; margin-bottom: 10px; }
+    .day-tab { flex: 1; background: #fff; border: 1.5px solid #cbd5e1; border-radius: 10px; padding: 8px 4px; font-weight: bold; color: #475569; cursor: pointer; font-size: .9rem; }
+    .day-tab[aria-selected="true"] { background: var(--primary); border-color: var(--primary); color: #fff; }
+    .day-tab small { display: block; font-weight: normal; font-size: .7rem; opacity: .85; }
+    .filter-bar { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 6px; }
+    .only-listed { font-size: .85rem; display: flex; align-items: center; gap: 6px; cursor: pointer; }
+    .only-listed input { width: 18px; height: 18px; }
+    .filter-open { background: #fff; border: 1.5px solid var(--primary); color: var(--primary); border-radius: 16px; padding: 5px 12px; font-size: .82rem; font-weight: bold; cursor: pointer; white-space: nowrap; }
+    .filter-open .on { background: var(--accent); color: #fff; border-radius: 9px; padding: 0 6px; margin-left: 4px; font-size: .74rem; }
+    /* 一覧の表がスマホの幅より広いとき、開いた詳細は画面の幅に収めて左に留める（右が切れて見えなかった。2026-12-04） */
+    .schedule-table-wrap .race-detail-inner {
+      position: sticky; left: 0; box-sizing: border-box;
+      max-width: min(100%, calc(100vw - 32px));
+    }
+    .buy-nums { overflow-wrap: anywhere; }
+    .detail-pending {
+      padding: 16px; text-align: center; color: var(--muted);
+      font-size: .87rem; background: #f5f7fa; border-radius: 8px;
+    }
+    .detail-unconfirmed {
+      background: #fff8e1; border: 1px solid #f0a500; border-radius: 6px;
+      padding: 8px 12px; font-size: .82rem; color: #b7770d; margin-bottom: 10px;
+    }
+    .detail-prob-row {
+      display: flex; align-items: center; gap: 10px; margin-bottom: 14px;
+    }
+    .detail-prob-num { font-size: 1.5rem; font-weight: bold; line-height: 1; min-width: 56px; }
+    .detail-prob-bar {
+      flex: 1; height: 8px; background: rgba(0,0,0,.08); border-radius: 4px; overflow: hidden;
+    }
+
+    /* ─── 汎用バッジ ─── */
+    .upset-badge {
+      font-size: .72rem; font-weight: bold; padding: 2px 10px;
+      border-radius: 10px; border: 1px solid rgba(255,255,255,.5);
+    }
+    .upset-high    { background: rgba(231,76,60,.8); color: #fff; }
+    .upset-mid     { background: rgba(230,126,34,.8); color: #fff; }
+    .upset-low     { background: rgba(39,174,96,.8); color: #fff; }
+    .upset-pending { background: rgba(120,120,140,.7); color: #fff; font-size: .7rem; }
+    .grade-badge { font-size: .72rem; font-weight: bold; padding: 2px 8px; border-radius: 6px; background: #f1c40f; color: #333; }
+
+    /* ─── 馬テーブル ─── */
+    .horse-table { width: 100%; border-collapse: collapse; font-size: .83rem; margin-bottom: 14px; }
+    .horse-table thead th {
+      background: #f0f4f8; color: var(--muted); font-size: .72rem; font-weight: bold;
+      padding: 6px 10px; text-align: left; letter-spacing: .04em;
+    }
+    .horse-table tbody tr { border-bottom: 1px solid #f5f5f5; }
+    .horse-table tbody tr:hover { background: #fafafa; }
+    .horse-table tbody td { padding: 9px 10px; vertical-align: middle; }
+    .h-num {
+      width: 32px; height: 32px; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: .82rem; font-weight: bold; color: #fff; flex-shrink: 0;
+    }
+    .h-num-anchor { background: var(--primary); }
+    .h-num-upset  { background: var(--role-u); }
+    .h-num-mid    { background: #0f766e; }
+    .h-num-pending { background: #cbd5e1; color: #475569; }
+    .h-name { font-weight: bold; color: var(--text); font-size: .9rem; }
+    .h-jockey { font-size: .75rem; color: var(--muted); margin-top: 1px; }
+    .h-pop-anchor { color: var(--primary); font-weight: bold; }
+    .h-pop-upset  { color: var(--role-u); font-weight: bold; }
+    .h-pop-mid    { color: #0f766e; font-weight: bold; }
+    .h-odds { color: var(--text); font-weight: bold; }
+    .upset-key-tag {
+      font-size: .7rem; background: #fff3cd; color: #b7770d;
+      padding: 1px 7px; border-radius: 8px; margin-left: 4px; font-weight: bold;
+    }
+    /* ─── 選定理由タグ ─── */
+    .reason-tags { display: flex; gap: 4px; flex-wrap: wrap; margin-top: 3px; }
+    .reason-tag {
+      font-size: .65rem; padding: 1px 6px; border-radius: 6px;
+      background: #ecfdf5; color: #065f46; border: 1px solid #6ee7b7;
+      white-space: nowrap; font-weight: bold;
+    }
+    .reason-tag.reason-trend    { background: #fff7ed; color: #9a3412; border-color: #fdba74; }
+    .reason-tag.reason-jockey   { background: #eff6ff; color: #1e40af; border-color: #93c5fd; }
+    .reason-tag.reason-interval { background: #f5f3ff; color: #5b21b6; border-color: #c4b5fd; }
+    /* ─── 推奨バッジ ─── */
+    .osusume-badge {
+      display: inline-flex; align-items: center; gap: 3px;
+      font-size: .62rem; font-weight: bold; padding: 2px 7px; border-radius: 6px;
+      background: linear-gradient(135deg, #059669, #10b981);
+      color: #fff; white-space: nowrap; margin-left: 5px; vertical-align: middle;
+    }
+
+    /* ─── パターン・買い目 ─── */
+    .pattern-box {
+      background: linear-gradient(135deg, #f8f9fc 0%, #fff 100%);
+      border: 1px solid var(--border); border-left: 4px solid var(--accent);
+      border-radius: 8px; padding: 12px 16px; margin-bottom: 16px; font-size: .82rem;
+    }
+    .pattern-box .title { font-size: .73rem; color: var(--muted); font-weight: bold; margin-bottom: 8px; }
+    .flow-row { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+    .flow-tag { padding: 3px 10px; border-radius: 10px; font-size: .75rem; font-weight: bold; }
+    .buy-box {
+      background: #f0f4f8; border-radius: 8px; padding: 12px 16px;
+      display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+    }
+    .buy-label { font-size: .75rem; color: var(--muted); white-space: nowrap; }
+    .buy-nums  { font-size: 1rem; font-weight: bold; color: var(--primary); letter-spacing: .05em; }
+    .buy-cost  { margin-left: auto; font-size: .8rem; color: var(--muted); white-space: nowrap; }
+    .buy-box-unconfirmed { background: #fff8e1; border: 1px dashed #f0a500; }
+    .buy-nums-unconfirmed { font-size: .92rem; font-weight: bold; color: #b7770d; }
+    .buy-cost-note { margin-left: auto; font-size: .78rem; color: #b7770d; }
+
+
+    /* ─── フィルターバー ─── */
+    .filter-section { margin-bottom: 20px; }
+    .filter-row { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; margin-bottom: 8px; }
+    .filter-label { font-size: .78rem; color: var(--muted); min-width: 60px; }
+    .filter-btn {
+      background: #f0f4f8; border: 1px solid var(--border); color: var(--primary);
+      font-size: .78rem; padding: 4px 13px; border-radius: 16px; cursor: pointer; transition: all .15s;
+    }
+    .filter-btn.active, .filter-btn:hover { background: var(--primary); color: #fff; border-color: var(--primary); }
+
+    @media (max-width: 600px) {
+      /* 距離・頭数は列をやめ、レース名の下の小さな行に入れた（2026-12-04） */
+      .schedule-row td { padding: 10px 6px; }
+      .pcell .pbar { width: 60px; }
+      .horse-table thead { display: none; }
+      .horse-table tbody td { display: block; padding: 4px 10px; }
+      .horse-table tbody td::before { content: attr(data-label); color: var(--muted); font-size: .72rem; margin-right: 6px; }
+      .horse-table tbody tr { border-bottom: 2px solid #f0f4f8; padding: 8px 0; display: block; }
+    }
+  </style>
+<style>
+[hidden]{display:none !important}
+.nl.nlp{max-width:1000px;padding:8px 16px 16px}
+.nlp-flag{display:inline-block;background:#7c3aed;color:#fff;font-weight:bold;font-size:.8rem;border-radius:6px;padding:3px 10px;margin-top:12px}
+.nlp-day-h{position:absolute;left:-9999px}
+.nlp-sub{color:#64748b;font-size:.8rem}
+.nlp-stamp{font-size:.76rem;color:#94a3b8;margin-bottom:4px}
+.nlp-why-h{font-weight:bold;color:#0f2540;margin:14px 0 4px;font-size:.9rem}
+.nlp-list{list-style:none;padding:0;margin:0}
+.nlp-h{display:flex;gap:8px;align-items:flex-start;padding:9px 0;border-top:1px solid #e2e8f0}
+.nlp-hb{min-width:0;flex:1}
+.nlp-role{flex:none;width:34px;text-align:center;font-size:.72rem;font-weight:bold;padding-top:4px;color:#475569}
+.nlp-h .c{flex:none;margin-top:1px}
+.nlp-h .c-text{max-width:9em;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.nlp-hn{display:flex;flex-wrap:wrap;gap:2px 8px;align-items:baseline}
+.nlp-pts{font-size:.8rem;font-weight:bold;color:#0f2540;margin-top:3px}
+.nlp-pts small{font-weight:normal;color:#64748b}
+.nlp-items{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}
+.nlp-it{font-size:.75rem;border-radius:999px;padding:1px 8px}
+.nlp-m{background:#fee2e2;color:#991b1b}
+.nlp-p{background:#dcfce7;color:#166534}
+.nlp-none{font-size:.75rem;color:#94a3b8}
+.nlp-note{font-size:.8rem;color:#475569;margin:8px 0 0}
+.buy-box{flex-wrap:wrap}
+.buy-box .buy-nums{flex-basis:100%}
+.buy-box-unconfirmed .buy-cost-note{margin-left:0;flex-basis:100%;color:#64748b}
+.schedule-row{cursor:pointer}
+.nlp-res{font-size:.75rem;margin-top:4px;font-weight:bold}
+.nlp-hit{color:#166534}
+.nlp-res.nlp-hit{background:#dcfce7;border-radius:6px;padding:2px 8px;display:inline-block}
+.nlp-miss{color:#64748b;font-weight:normal}
+.nlp-results{margin:28px 0;scroll-margin-top:70px}
+.nlp-results h2{font-size:1.15rem;color:#0f2540;margin:0 0 .4em}
+.nlp-tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin:10px 0}
+.nlp-tiles div{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:8px 10px}
+.nlp-tiles small{display:block;color:#64748b;font-size:.75rem}
+.nlp-tiles b{font-size:1.15rem;color:#0f2540}
+.nlp-roi em{font-style:normal;font-weight:bold;margin-left:6px}
+.nlp-red{color:#b91c1c}
+.nlp-black{color:#0f2540}
+.nlp-more summary{cursor:pointer;color:#2563eb;padding:8px 0}
+.nlp-tbl-wrap{overflow-x:auto}
+.nlp-tbl{width:100%;border-collapse:collapse;font-size:.8rem;background:#fff}
+.nlp-tbl th,.nlp-tbl td{border-bottom:1px solid #e2e8f0;padding:6px;text-align:left;vertical-align:top}
+.nlp-tbl th{background:#f1f5f9;color:#0f2540;white-space:nowrap}
+.nlp-tbl small{color:#64748b}
+.schedule-row:focus-visible{outline:2px solid #2563eb;outline-offset:-2px}
+a.nlp-it{text-decoration:none}
+a.nlp-it:hover{text-decoration:underline}
+.nlp-all{margin-top:14px;border-top:1px solid #e2e8f0}
+.nlp-all>summary{cursor:pointer;color:#2563eb;font-weight:bold;padding:10px 0;font-size:.9rem}
+.nlp-fl{list-style:none;padding:0;margin:0}
+.nlp-fh{padding:8px 6px;border-top:1px solid #e2e8f0}
+.nlp-fh.nlp-sel{background:#f8fafc}
+.nlp-fhd{display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center}
+.nlp-pop{font-size:.75rem;color:#475569;min-width:4.2em}
+.nlp-num{display:inline-flex;align-items:center;justify-content:center;min-width:24px;height:24px;border-radius:50%;border:1px solid #cbd5e1;font-size:.8rem;color:#334155}
+.nlp-chosen{font-size:.72rem;font-weight:bold;border-radius:6px;padding:1px 6px;color:#fff}
+.nlp-chosen.nlp-axis{background:var(--role-a,#2563eb)}
+.nlp-chosen.nlp-mid{background:var(--role-m,#0f766e)}
+.nlp-chosen.nlp-big{background:var(--role-u,#d97706)}
+.nlp-fr{display:flex;gap:8px;align-items:flex-start;margin-top:5px}
+.nlp-k{flex:none;font-size:.75rem;font-weight:bold;width:4.6em;padding-top:2px}
+.nlp-km{color:#991b1b}
+.nlp-kp{color:#166534}
+.nlp-unk{font-size:.75rem;color:#92400e;background:#fffbeb;border-radius:6px;padding:3px 8px;margin:6px 0 0}
+.nlp-cov-g th{background:#e2e8f0 !important}
+.nlp-cov-ok{color:#166534}
+.nlp-cov-part{color:#92400e;font-weight:bold}
+.nlp-cov-no{color:#b91c1c;font-weight:bold}
+.nlp-num-c{text-align:right !important}
+.nlp-golist{display:block;margin:12px 0 4px;padding:10px 12px;border:1px solid #bfdbfe;border-radius:8px;background:#eff6ff;color:#1d4ed8;font-weight:bold;font-size:.88rem;text-decoration:none}
+</style>
+
+<style>
+.nl.nlp.rc-main{max-width:1400px}
+.rc-buy{background:#fff;border:1px solid #e2e8f0;border-radius:8px;padding:8px 10px;font-size:.9rem}
+.rc-buy b{color:#0f2540;margin-right:4px}
+.rc-skip b{color:#64748b}
+.rc-key{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0;font-size:.75rem}
+.rc-key span{border:1px solid #e2e8f0;border-radius:6px;padding:2px 8px}
+.rc-wrap{overflow:auto;max-height:78vh;border:1px solid #e2e8f0;border-radius:8px;background:#fff}
+.rc{border-collapse:separate;border-spacing:0;font-size:.74rem}
+.rc th,.rc td{border-bottom:1px solid #e2e8f0;border-right:1px solid #f1f5f9;padding:5px 6px;vertical-align:top;white-space:normal;color:#0f2540;text-transform:none;letter-spacing:0}
+.rc thead th{position:sticky;top:0;z-index:2;background:#f8fafc}
+.rc .rc-item{position:sticky;left:0;z-index:1;background:#fff;text-align:left;min-width:8.5em;max-width:8.5em;font-weight:normal;box-shadow:1px 0 0 #cbd5e1}
+.rc thead .rc-corner{z-index:3;background:#f8fafc;font-weight:bold}
+.rc-item a{color:#0f2540}
+.rc-item small{display:block;color:#64748b;font-size:.66rem;line-height:1.4}
+.rc-pt{display:inline-block;margin-left:4px;font-weight:bold}
+.rc-ptm{color:#991b1b}.rc-ptp{color:#166534}
+.rc-h{min-width:7.2em;max-width:7.2em;text-align:center;font-weight:normal}
+.rc-h .c,.rc-h .nlp-num{margin:2px auto}
+.rc-h.rc-sel{background:#eef2ff !important}
+.rc-pop{display:block;font-size:.66rem;color:#475569}
+.rc-name{display:block;font-weight:bold;color:#0f2540;line-height:1.3;word-break:break-all;text-decoration:none;font-size:.74rem}
+.rc td{min-width:7.2em;max-width:7.2em;line-height:1.35}
+.rc td b{display:block}
+.rc td small{display:block;color:#475569;font-size:.66rem}
+.rc-ym{background:#fee2e2}.rc-ym b{color:#991b1b}
+.rc-yp{background:#dcfce7}.rc-yp b{color:#166534}
+.rc-n b{color:#94a3b8;font-weight:normal}
+.rc-u{background:#fef3c7}.rc-u b{color:#92400e}
+.rc-na{background:#f8fafc;color:#cbd5e1;text-align:center}
+.rc-g th{background:#e2e8f0 !important;font-weight:bold;color:#0f2540}
+.rc-g td{background:#e2e8f0}
+.rc-sum td{text-align:center;font-weight:bold;font-size:.85rem;color:#0f2540;background:#f8fafc}
+.rc-sum th{background:#f8fafc !important;font-weight:bold}
+.rc-sum-u td{color:#92400e}
+@media(max-width:640px){
+ .rc .rc-item{min-width:6.6em;max-width:6.6em}
+ .rc-h,.rc td{min-width:5.8em;max-width:5.8em}
+ .rc-item small{display:none}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="header-inner">
+    <a class="logo" href="index.html"><img class="logo-mark" src="images/brand/logo-mark.svg" width="32" height="32" alt="">DarkHorse <span>AI</span></a>
+    <nav>
+      <a href="prediction.html">今週の予測</a>
+      <a href="results.html">AIの成績</a>
+      <a href="races.html">レース結果</a>
+      <a href="calendar.html">重賞カレンダー</a>
+      <a href="courses.html">コース</a>
+      <a href="about.html">予測ロジック</a>
+      <a href="column.html">コラム</a>
+      <a href="faq.html">FAQ</a>
+    </nav>
+    <button class="hamburger" id="hamburger-btn" onclick="document.getElementById('mobile-nav').classList.toggle('open')" aria-label="メニュー">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-nav" id="mobile-nav">
+    <a href="index.html">トップ</a>
+    <a href="prediction.html">今週の予測</a>
+    <a href="results.html">AIの成績</a>
+    <a href="races.html">レース結果</a>
+    <a href="calendar.html">重賞カレンダー</a>
+    <a href="courses.html">コース</a>
+    <a href="about.html">予測ロジック</a>
+    <a href="column.html">コラム</a>
+    <a href="faq.html">FAQ</a>
+    <a href="contact.html">お問い合わせ</a>
+  </div>
+</header>
+
+<main class="nl nlp rc-main">
+<nav class="breadcrumb"><a href="prediction.html">今週の予測</a> › チェックリストの一覧</nav>
+<div class="nlp-flag">チェックリスト方式の予想</div>
+<h1>12月27日（日） 中山8R ハッピーエンドC</h1>
+<p class="nlp-sub">ダート1800m・16頭・発走 13:40・最終更新 2026-12-25 18:45</p>
+<p class="rc-buy"><b>買う</b>（荒れる確率 51.0%）　軸バートラガッツ ／ 中穴アオハルブルース・ホウキボシ ／ 大穴ステラスペース・アイファーシャドー　6点</p>
+<div class="rc-key"><span class="rc-y rc-ym"><b>○ −2</b> 該当（減点）</span><span class="rc-y rc-yp"><b>○ +3</b> 該当（加点）</span>
+<span class="rc-n"><b>×</b> 該当しない</span><span class="rc-u"><b>？</b> 判定できない（点なし）</span><span class="rc-na">— この人気では使わない</span></div>
+<p class="nlp-sub">軸は減点だけ、相手（中穴・大穴）は加点だけで選びます。3・4番人気は軸と中穴の両方の候補なので、減点と加点の両方を数えています。</p>
+<p class="nlp-sub">各マスの小さい字は、判定に使った値（調べた結果）です。項目名を押すと、決め方と例が開きます。表は横に動かせます（項目名は左に残ります）。</p>
+
+<div class="rc-wrap"><table class="rc"><thead><tr><th class="rc-item rc-corner">項目 ＼ 馬</th><th class="rc-h rc-sel"><span class="rc-pop">1番人気</span><span class="c c-a" aria-hidden="true"></span><span class="rc-name">バートラガッツ</span><span class="nlp-chosen nlp-axis">軸</span></th><th class="rc-h"><span class="rc-pop">2番人気</span><span class="nlp-num">—</span><span class="rc-name">ウリズンベー</span></th><th class="rc-h rc-sel"><span class="rc-pop">3番人気</span><span class="c c-m" aria-hidden="true"></span><span class="rc-name">ホウキボシ</span><span class="nlp-chosen nlp-mid">中穴</span></th><th class="rc-h"><span class="rc-pop">4番人気</span><span class="nlp-num">—</span><span class="rc-name">ハクシンブライアン</span></th><th class="rc-h"><span class="rc-pop">5番人気</span><span class="nlp-num">—</span><span class="rc-name">ナイトスラッガー</span></th><th class="rc-h rc-sel"><span class="rc-pop">6番人気</span><span class="c c-m" aria-hidden="true"></span><span class="rc-name">アオハルブルース</span><span class="nlp-chosen nlp-mid">中穴</span></th><th class="rc-h"><span class="rc-pop">7番人気</span><span class="nlp-num">—</span><span class="rc-name">バードウォッチャー</span></th><th class="rc-h rc-sel"><span class="rc-pop">8番人気</span><span class="c c-u" aria-hidden="true"></span><span class="rc-name">アイファーシャドー</span><span class="nlp-chosen nlp-big">大穴</span></th><th class="rc-h rc-sel"><span class="rc-pop">9番人気</span><span class="c c-u" aria-hidden="true"></span><span class="rc-name">ステラスペース</span><span class="nlp-chosen nlp-big">大穴</span></th><th class="rc-h"><span class="rc-pop">10番人気</span><span class="nlp-num">—</span><span class="rc-name">ユイノマチブセ</span></th><th class="rc-h"><span class="rc-pop">11番人気</span><span class="nlp-num">—</span><span class="rc-name">コンティオ</span></th><th class="rc-h"><span class="rc-pop">12番人気</span><span class="nlp-num">—</span><span class="rc-name">レッドベルダンス</span></th><th class="rc-h"><span class="rc-pop">13番人気</span><span class="nlp-num">—</span><span class="rc-name">カゼノタカトシ</span></th><th class="rc-h"><span class="rc-pop">14番人気</span><span class="nlp-num">—</span><span class="rc-name">ファンタイムギフト</span></th><th class="rc-h"><span class="rc-pop">15番人気</span><span class="nlp-num">—</span><span class="rc-name">フクチャントウメイ</span></th><th class="rc-h"><span class="rc-pop">16番人気</span><span class="nlp-num">—</span><span class="rc-name">タイヨウフレア</span></th></tr></thead>
+<tbody><tr class="rc-sum"><th class="rc-item">減点の計（軸を選ぶ点）<small>1〜4番人気だけ数える。少ないほど軸に選ばれる。相手選びには使わない</small></th><td>0</td><td>−4</td><td>−4</td><td>−4</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td></tr><tr class="rc-sum"><th class="rc-item">加点の計（相手を選ぶ点）<small>3番人気より下だけ数える。多いほど中穴・大穴に選ばれる。軸選びには使わない</small></th><td class="rc-na">—</td><td class="rc-na">—</td><td>+2</td><td>+2</td><td>+2</td><td>+3</td><td>+1</td><td>+3</td><td>+7</td><td>+3</td><td>+3</td><td>+1</td><td>+2</td><td>0</td><td>0</td><td>+2</td></tr><tr class="rc-sum rc-sum-u"><th class="rc-item">判定できない項目<small>点が付いていない（当てはまらない扱い）</small></th><td>2</td><td>2</td><td>4</td><td>4</td><td>2</td><td>2</td><td>2</td><td>2</td><td>2</td><td>2</td><td>2</td><td>2</td><td>2</td><td>2</td><td>2</td><td>2</td></tr><tr class="rc-g"><th class="rc-item">減点の項目（軸を選ぶ）<small>1〜4番人気</small></th><td colspan="16"></td></tr><tr><th class="rc-item"><a href="about.html#ck-d1">前走逃げて好走</a><span class="rc-pt rc-ptm">−2</span></th><td class="rc-n" data-c="d1"><b>×</b><small>前走10着・最初のコーナー1番手</small></td><td class="rc-n" data-c="d1"><b>×</b><small>前走2着・最初のコーナー5番手</small></td><td class="rc-n" data-c="d1"><b>×</b><small>前走7着・最初のコーナー9番手</small></td><td class="rc-n" data-c="d1"><b>×</b><small>前走2着・最初のコーナー10番手</small></td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td></tr><tr><th class="rc-item"><a href="about.html#ck-d2">初の芝</a><span class="rc-pt rc-ptm">−2</span></th><td class="rc-n" data-c="d2"><b>×</b><small>今回ダ・これまで芝なし</small></td><td class="rc-n" data-c="d2"><b>×</b><small>今回ダ・これまで芝なし</small></td><td class="rc-n" data-c="d2"><b>×</b><small>今回ダ・これまで芝あり</small></td><td class="rc-n" data-c="d2"><b>×</b><small>今回ダ・これまで芝あり</small></td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td></tr><tr><th class="rc-item"><a href="about.html#ck-d3">距離延長</a><span class="rc-pt rc-ptm">−2</span></th><td class="rc-n" data-c="d3"><b>×</b><small>2100→1800m</small></td><td class="rc-y rc-ym" data-c="d3"><b>○ −2</b><small>1600→1800m</small></td><td class="rc-y rc-ym" data-c="d3"><b>○ −2</b><small>1500→1800m</small></td><td class="rc-y rc-ym" data-c="d3"><b>○ −2</b><small>1600→1800m</small></td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td></tr><tr><th class="rc-item"><a href="about.html#ck-d4">ダートで前走牝馬限定</a><span class="rc-pt rc-ptm">−2</span></th><td class="rc-n" data-c="d4"><b>×</b><small>今回ダ・前走ダ混合10着</small></td><td class="rc-n" data-c="d4"><b>×</b><small>今回ダ・前走ダ混合2着</small></td><td class="rc-n" data-c="d4"><b>×</b><small>今回ダ・前走芝混合7着</small></td><td class="rc-n" data-c="d4"><b>×</b><small>今回ダ・前走ダ混合2着</small></td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td></tr><tr><th class="rc-item"><a href="about.html#ck-d5">昇級初戦</a><span class="rc-pt rc-ptm">−2</span></th><td class="rc-n" data-c="d5"><b>×</b><small>2勝→2勝</small></td><td class="rc-n" data-c="d5"><b>×</b><small>2勝→2勝</small></td><td class="rc-n" data-c="d5"><b>×</b><small>2勝→2勝</small></td><td class="rc-n" data-c="d5"><b>×</b><small>2勝→2勝</small></td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td></tr><tr><th class="rc-item"><a href="about.html#ck-d6">前走重・不良で勝利</a><span class="rc-pt rc-ptm">−2</span></th><td class="rc-n" data-c="d6"><b>×</b><small>前走10着・稍重→今回発表前</small></td><td class="rc-n" data-c="d6"><b>×</b><small>前走2着・良→今回発表前</small></td><td class="rc-n" data-c="d6"><b>×</b><small>前走7着・稍重→今回発表前</small></td><td class="rc-n" data-c="d6"><b>×</b><small>前走2着・良→今回発表前</small></td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td></tr><tr><th class="rc-item"><a href="about.html#ck-d7">ローカルから中央</a><span class="rc-pt rc-ptm">−2</span></th><td class="rc-n" data-c="d7"><b>×</b><small>東京→中山</small></td><td class="rc-n" data-c="d7"><b>×</b><small>東京→中山</small></td><td class="rc-y rc-ym" data-c="d7"><b>○ −2</b><small>札幌→中山</small></td><td class="rc-n" data-c="d7"><b>×</b><small>東京→中山</small></td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td></tr><tr><th class="rc-item"><a href="about.html#ck-d8">中山⇔東京（前走好走）</a><span class="rc-pt rc-ptm">−2</span></th><td class="rc-n" data-c="d8"><b>×</b><small>東京10着→中山</small></td><td class="rc-y rc-ym" data-c="d8"><b>○ −2</b><small>東京2着→中山</small></td><td class="rc-n" data-c="d8"><b>×</b><small>札幌7着→中山</small></td><td class="rc-y rc-ym" data-c="d8"><b>○ −2</b><small>東京2着→中山</small></td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td></tr><tr><th class="rc-item"><a href="about.html#ck-d9">京都⇔阪神（前走好走）</a><span class="rc-pt rc-ptm">−2</span></th><td class="rc-n" data-c="d9"><b>×</b><small>東京10着→中山</small></td><td class="rc-n" data-c="d9"><b>×</b><small>東京2着→中山</small></td><td class="rc-n" data-c="d9"><b>×</b><small>札幌7着→中山</small></td><td class="rc-n" data-c="d9"><b>×</b><small>東京2着→中山</small></td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td></tr><tr><th class="rc-item"><a href="about.html#ck-d10">地方からの戻り初戦</a><span class="rc-pt rc-ptm">−2</span></th><td class="rc-n" data-c="d10"><b>×</b><small>いちばん最近のレース：東京</small></td><td class="rc-n" data-c="d10"><b>×</b><small>いちばん最近のレース：東京</small></td><td class="rc-n" data-c="d10"><b>×</b><small>いちばん最近のレース：札幌</small></td><td class="rc-n" data-c="d10"><b>×</b><small>いちばん最近のレース：東京</small></td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td></tr><tr><th class="rc-item"><a href="about.html#ck-d11">5ヶ月以上の休み明け</a><span class="rc-pt rc-ptm">−1</span></th><td class="rc-n" data-c="d11"><b>×</b><small>前走から50日</small></td><td class="rc-n" data-c="d11"><b>×</b><small>前走から43日</small></td><td class="rc-n" data-c="d11"><b>×</b><small>前走から141日</small></td><td class="rc-n" data-c="d11"><b>×</b><small>前走から27日</small></td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td></tr><tr><th class="rc-item"><a href="about.html#ck-d12">不利な枠</a><span class="rc-pt rc-ptm">−1</span></th><td class="rc-u" data-c="d12"><b>？ 判定できない</b><small>枠の発表前</small></td><td class="rc-u" data-c="d12"><b>？ 判定できない</b><small>枠の発表前</small></td><td class="rc-u" data-c="d12"><b>？ 判定できない</b><small>枠の発表前</small></td><td class="rc-u" data-c="d12"><b>？ 判定できない</b><small>枠の発表前</small></td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td></tr><tr><th class="rc-item"><a href="about.html#ck-d13">斤量2kg以上増</a><span class="rc-pt rc-ptm">−1</span></th><td class="rc-n" data-c="d13"><b>×</b><small>56→57kg</small></td><td class="rc-n" data-c="d13"><b>×</b><small>57→57kg</small></td><td class="rc-n" data-c="d13"><b>×</b><small>58→58kg</small></td><td class="rc-n" data-c="d13"><b>×</b><small>58→58kg</small></td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td></tr><tr><th class="rc-item"><a href="about.html#ck-d14">坂の型で好走なし</a><span class="rc-pt rc-ptm">−1</span></th><td class="rc-n" data-c="d14"><b>×</b><small>今回急坂・急坂で3着以内あり</small></td><td class="rc-n" data-c="d14"><b>×</b><small>今回急坂・急坂で3着以内あり</small></td><td class="rc-n" data-c="d14"><b>×</b><small>今回急坂・急坂で3着以内あり</small></td><td class="rc-n" data-c="d14"><b>×</b><small>今回急坂・急坂で3着以内あり</small></td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td></tr><tr><th class="rc-item"><a href="about.html#ck-d15">馬体重±15kg以上</a><span class="rc-pt rc-ptm">−1</span></th><td class="rc-u" data-c="d15"><b>？ 判定できない</b><small>当日発表</small></td><td class="rc-u" data-c="d15"><b>？ 判定できない</b><small>当日発表</small></td><td class="rc-u" data-c="d15"><b>？ 判定できない</b><small>当日発表</small></td><td class="rc-u" data-c="d15"><b>？ 判定できない</b><small>当日発表</small></td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td></tr><tr><th class="rc-item"><a href="about.html#ck-d16">回りで好走なし</a><span class="rc-pt rc-ptm">−1</span></th><td class="rc-n" data-c="d16"><b>×</b><small>今回右回り・右3戦3回（100%）・左1戦0回（0%）</small></td><td class="rc-n" data-c="d16"><b>×</b><small>今回右回り・右3戦2回（67%）・左4戦3回（75%）</small></td><td class="rc-n" data-c="d16"><b>×</b><small>今回右回り・右6戦5回（83%）・左5戦2回（40%）</small></td><td class="rc-n" data-c="d16"><b>×</b><small>今回右回り・右5戦3回（60%）・左11戦9回（82%）</small></td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td></tr><tr><th class="rc-item"><a href="about.html#ck-d17">冬の牝馬・夏の牡馬</a><span class="rc-pt rc-ptm">−1</span></th><td class="rc-n" data-c="d17"><b>×</b><small>12月・牡</small></td><td class="rc-n" data-c="d17"><b>×</b><small>12月・牡</small></td><td class="rc-n" data-c="d17"><b>×</b><small>12月・セ</small></td><td class="rc-n" data-c="d17"><b>×</b><small>12月・牡</small></td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-na">—</td></tr><tr class="rc-g"><th class="rc-item">加点の項目（相手を選ぶ）<small>3番人気より下</small></th><td colspan="16"></td></tr><tr><th class="rc-item"><a href="about.html#ck-m1">初ダート</a><span class="rc-pt rc-ptp">+3</span></th><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-n" data-c="m1"><b>×</b><small>今回ダ・これまでダあり</small></td><td class="rc-n" data-c="m1"><b>×</b><small>今回ダ・これまでダあり</small></td><td class="rc-n" data-c="m1"><b>×</b><small>今回ダ・これまでダあり</small></td><td class="rc-n" data-c="m1"><b>×</b><small>今回ダ・これまでダあり</small></td><td class="rc-n" data-c="m1"><b>×</b><small>今回ダ・これまでダあり</small></td><td class="rc-n" data-c="m1"><b>×</b><small>今回ダ・これまでダあり</small></td><td class="rc-y rc-yp" data-c="m1"><b>○ +3</b><small>今回ダ・これまでダなし</small></td><td class="rc-n" data-c="m1"><b>×</b><small>今回ダ・これまでダあり</small></td><td class="rc-n" data-c="m1"><b>×</b><small>今回ダ・これまでダあり</small></td><td class="rc-n" data-c="m1"><b>×</b><small>今回ダ・これまでダあり</small></td><td class="rc-n" data-c="m1"><b>×</b><small>今回ダ・これまでダあり</small></td><td class="rc-n" data-c="m1"><b>×</b><small>今回ダ・これまでダあり</small></td><td class="rc-n" data-c="m1"><b>×</b><small>今回ダ・これまでダあり</small></td><td class="rc-n" data-c="m1"><b>×</b><small>今回ダ・これまでダあり</small></td></tr><tr><th class="rc-item"><a href="about.html#ck-m2">初ブリンカー</a><span class="rc-pt rc-ptp">+3</span></th><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-u" data-c="m2"><b>？ 判定できない</b><small>未取得</small></td><td class="rc-u" data-c="m2"><b>？ 判定できない</b><small>未取得</small></td><td class="rc-u" data-c="m2"><b>？ 判定できない</b><small>未取得</small></td><td class="rc-u" data-c="m2"><b>？ 判定できない</b><small>未取得</small></td><td class="rc-u" data-c="m2"><b>？ 判定できない</b><small>未取得</small></td><td class="rc-u" data-c="m2"><b>？ 判定できない</b><small>未取得</small></td><td class="rc-u" data-c="m2"><b>？ 判定できない</b><small>未取得</small></td><td class="rc-u" data-c="m2"><b>？ 判定できない</b><small>未取得</small></td><td class="rc-u" data-c="m2"><b>？ 判定できない</b><small>未取得</small></td><td class="rc-u" data-c="m2"><b>？ 判定できない</b><small>未取得</small></td><td class="rc-u" data-c="m2"><b>？ 判定できない</b><small>未取得</small></td><td class="rc-u" data-c="m2"><b>？ 判定できない</b><small>未取得</small></td><td class="rc-u" data-c="m2"><b>？ 判定できない</b><small>未取得</small></td><td class="rc-u" data-c="m2"><b>？ 判定できない</b><small>未取得</small></td></tr><tr><th class="rc-item"><a href="about.html#ck-m3">格上・重賞からの戻り</a><span class="rc-pt rc-ptp">+3</span></th><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-n" data-c="m3"><b>×</b><small>2勝→2勝</small></td><td class="rc-n" data-c="m3"><b>×</b><small>2勝→2勝</small></td><td class="rc-n" data-c="m3"><b>×</b><small>2勝→2勝</small></td><td class="rc-n" data-c="m3"><b>×</b><small>2勝→2勝</small></td><td class="rc-n" data-c="m3"><b>×</b><small>2勝→2勝</small></td><td class="rc-n" data-c="m3"><b>×</b><small>2勝→2勝</small></td><td class="rc-n" data-c="m3"><b>×</b><small>2勝→2勝</small></td><td class="rc-n" data-c="m3"><b>×</b><small>2勝→2勝</small></td><td class="rc-n" data-c="m3"><b>×</b><small>2勝→2勝</small></td><td class="rc-n" data-c="m3"><b>×</b><small>2勝→2勝</small></td><td class="rc-n" data-c="m3"><b>×</b><small>2勝→2勝</small></td><td class="rc-n" data-c="m3"><b>×</b><small>2勝→2勝</small></td><td class="rc-n" data-c="m3"><b>×</b><small>2勝→2勝</small></td><td class="rc-n" data-c="m3"><b>×</b><small>2勝→2勝</small></td></tr><tr><th class="rc-item"><a href="about.html#ck-m4">昇級2〜3戦目（前走昇級で大敗）</a><span class="rc-pt rc-ptp">+2</span></th><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-n" data-c="m4"><b>×</b><small>2勝→2勝→2勝→今回2勝（前走大敗でない・前々走大敗でない）</small></td><td class="rc-n" data-c="m4"><b>×</b><small>1勝→1勝→2勝→今回2勝（前走大敗でない・前々走大敗でない）</small></td><td class="rc-n" data-c="m4"><b>×</b><small>2勝→2勝→2勝→今回2勝（前走大敗でない・前々走大敗でない）</small></td><td class="rc-n" data-c="m4"><b>×</b><small>1勝→2勝→2勝→今回2勝（前走大敗・前々走大敗でない）</small></td><td class="rc-n" data-c="m4"><b>×</b><small>2勝→2勝→2勝→今回2勝（前走大敗でない・前々走大敗でない）</small></td><td class="rc-y rc-yp" data-c="m4"><b>○ +2</b><small>1勝→1勝→2勝→今回2勝（前走大敗・前々走大敗でない）</small></td><td class="rc-n" data-c="m4"><b>×</b><small>G1・G2→2勝→2勝→今回2勝（前走大敗・前々走大敗）</small></td><td class="rc-n" data-c="m4"><b>×</b><small>2勝→2勝→2勝→今回2勝（前走大敗でない・前々走大敗）</small></td><td class="rc-y rc-yp" data-c="m4"><b>○ +2</b><small>1勝→2勝→2勝→今回2勝（前走大敗・前々走大敗）</small></td><td class="rc-n" data-c="m4"><b>×</b><small>2勝→2勝→2勝→今回2勝（前走大敗でない・前々走大敗でない）</small></td><td class="rc-n" data-c="m4"><b>×</b><small>2勝→2勝→2勝→今回2勝（前走大敗でない・前々走大敗でない）</small></td><td class="rc-n" data-c="m4"><b>×</b><small>1勝→1勝→2勝→今回2勝（前走大敗でない・前々走大敗でない）</small></td><td class="rc-n" data-c="m4"><b>×</b><small>2勝→2勝→2勝→今回2勝（前走大敗でない・前々走大敗）</small></td><td class="rc-n" data-c="m4"><b>×</b><small>2勝→2勝→2勝→今回2勝（前走大敗・前々走大敗）</small></td></tr><tr><th class="rc-item"><a href="about.html#ck-m5">大敗続きから着差が縮んだ</a><span class="rc-pt rc-ptp">+2</span></th><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-n" data-c="m5"><b>×</b><small>着差 2.8→0.0→0.7秒</small></td><td class="rc-n" data-c="m5"><b>×</b><small>着差 0.6→0.0→0.1秒</small></td><td class="rc-n" data-c="m5"><b>×</b><small>着差 1.1→0.8→0.1秒</small></td><td class="rc-n" data-c="m5"><b>×</b><small>着差 0.0→0.4→1.6秒</small></td><td class="rc-n" data-c="m5"><b>×</b><small>着差 1.0→0.3→0.9秒</small></td><td class="rc-n" data-c="m5"><b>×</b><small>着差 0.6→0.0→1.4秒</small></td><td class="rc-n" data-c="m5"><b>×</b><small>着差 1.7→2.1→2.1秒</small></td><td class="rc-y rc-yp" data-c="m5"><b>○ +2</b><small>着差 2.0→2.4→0.0秒</small></td><td class="rc-n" data-c="m5"><b>×</b><small>着差 0.0→1.4→3.1秒</small></td><td class="rc-n" data-c="m5"><b>×</b><small>着差 1.6→0.6→0.5秒</small></td><td class="rc-n" data-c="m5"><b>×</b><small>着差 0.4→0.6→0.5秒</small></td><td class="rc-n" data-c="m5"><b>×</b><small>着差 0.9→0.0→0.8秒</small></td><td class="rc-n" data-c="m5"><b>×</b><small>着差 1.3→1.4→0.9秒</small></td><td class="rc-n" data-c="m5"><b>×</b><small>着差 1.6→2.7→1.2秒</small></td></tr><tr><th class="rc-item"><a href="about.html#ck-m6">距離400m以上の変更</a><span class="rc-pt rc-ptp">+2</span></th><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-n" data-c="m6"><b>×</b><small>1500→1800m（+300）</small></td><td class="rc-n" data-c="m6"><b>×</b><small>1600→1800m（+200）</small></td><td class="rc-n" data-c="m6"><b>×</b><small>1800→1800m（+0）</small></td><td class="rc-n" data-c="m6"><b>×</b><small>1700→1800m（+100）</small></td><td class="rc-n" data-c="m6"><b>×</b><small>2100→1800m（-300）</small></td><td class="rc-n" data-c="m6"><b>×</b><small>1800→1800m（+0）</small></td><td class="rc-y rc-yp" data-c="m6"><b>○ +2</b><small>2400→1800m（-600）</small></td><td class="rc-n" data-c="m6"><b>×</b><small>1800→1800m（+0）</small></td><td class="rc-n" data-c="m6"><b>×</b><small>1800→1800m（+0）</small></td><td class="rc-n" data-c="m6"><b>×</b><small>1700→1800m（+100）</small></td><td class="rc-n" data-c="m6"><b>×</b><small>1600→1800m（+200）</small></td><td class="rc-n" data-c="m6"><b>×</b><small>1600→1800m（+200）</small></td><td class="rc-n" data-c="m6"><b>×</b><small>1800→1800m（+0）</small></td><td class="rc-n" data-c="m6"><b>×</b><small>1600→1800m（+200）</small></td></tr><tr><th class="rc-item"><a href="about.html#ck-m7">前走の出遅れ・不利</a><span class="rc-pt rc-ptp">+2</span></th><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-n" data-c="m7"><b>×</b><small>前走の出来事に記載なし</small></td><td class="rc-n" data-c="m7"><b>×</b><small>前走の出来事に記載なし</small></td><td class="rc-n" data-c="m7"><b>×</b><small>前走の出来事に記載なし</small></td><td class="rc-n" data-c="m7"><b>×</b><small>前走の出来事に記載なし</small></td><td class="rc-n" data-c="m7"><b>×</b><small>前走の出来事に記載なし</small></td><td class="rc-n" data-c="m7"><b>×</b><small>前走の出来事に記載なし</small></td><td class="rc-n" data-c="m7"><b>×</b><small>前走の出来事に記載なし</small></td><td class="rc-n" data-c="m7"><b>×</b><small>前走の出来事に記載なし</small></td><td class="rc-n" data-c="m7"><b>×</b><small>前走の出来事に記載なし</small></td><td class="rc-n" data-c="m7"><b>×</b><small>前走の出来事に記載なし</small></td><td class="rc-n" data-c="m7"><b>×</b><small>前走の出来事に記載なし</small></td><td class="rc-n" data-c="m7"><b>×</b><small>前走の出来事に記載なし</small></td><td class="rc-n" data-c="m7"><b>×</b><small>前走の出来事に記載なし</small></td><td class="rc-n" data-c="m7"><b>×</b><small>前走の出来事に記載なし</small></td></tr><tr><th class="rc-item"><a href="about.html#ck-m8">休み明け2〜3戦目</a><span class="rc-pt rc-ptp">+1</span></th><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-n" data-c="m8"><b>×</b><small>間隔 43→62→141日</small></td><td class="rc-n" data-c="m8"><b>×</b><small>間隔 147→22→27日</small></td><td class="rc-n" data-c="m8"><b>×</b><small>間隔 21→55→29日</small></td><td class="rc-n" data-c="m8"><b>×</b><small>間隔 49→14→112日</small></td><td class="rc-n" data-c="m8"><b>×</b><small>間隔 56→55→50日</small></td><td class="rc-n" data-c="m8"><b>×</b><small>間隔 14→147→22日</small></td><td class="rc-n" data-c="m8"><b>×</b><small>間隔 147→29→56日</small></td><td class="rc-n" data-c="m8"><b>×</b><small>間隔 98→34→15日</small></td><td class="rc-y rc-yp" data-c="m8"><b>○ +1</b><small>間隔 91→258→22日</small></td><td class="rc-n" data-c="m8"><b>×</b><small>間隔 14→21→49日</small></td><td class="rc-n" data-c="m8"><b>×</b><small>間隔 28→21→84日</small></td><td class="rc-n" data-c="m8"><b>×</b><small>間隔 28→58→27日</small></td><td class="rc-n" data-c="m8"><b>×</b><small>間隔 56→27→64日</small></td><td class="rc-n" data-c="m8"><b>×</b><small>間隔 21→21→70日</small></td></tr><tr><th class="rc-item"><a href="about.html#ck-m9">有利な枠</a><span class="rc-pt rc-ptp">+1</span></th><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-u" data-c="m9"><b>？ 判定できない</b><small>枠の発表前</small></td><td class="rc-u" data-c="m9"><b>？ 判定できない</b><small>枠の発表前</small></td><td class="rc-u" data-c="m9"><b>？ 判定できない</b><small>枠の発表前</small></td><td class="rc-u" data-c="m9"><b>？ 判定できない</b><small>枠の発表前</small></td><td class="rc-u" data-c="m9"><b>？ 判定できない</b><small>枠の発表前</small></td><td class="rc-u" data-c="m9"><b>？ 判定できない</b><small>枠の発表前</small></td><td class="rc-u" data-c="m9"><b>？ 判定できない</b><small>枠の発表前</small></td><td class="rc-u" data-c="m9"><b>？ 判定できない</b><small>枠の発表前</small></td><td class="rc-u" data-c="m9"><b>？ 判定できない</b><small>枠の発表前</small></td><td class="rc-u" data-c="m9"><b>？ 判定できない</b><small>枠の発表前</small></td><td class="rc-u" data-c="m9"><b>？ 判定できない</b><small>枠の発表前</small></td><td class="rc-u" data-c="m9"><b>？ 判定できない</b><small>枠の発表前</small></td><td class="rc-u" data-c="m9"><b>？ 判定できない</b><small>枠の発表前</small></td><td class="rc-u" data-c="m9"><b>？ 判定できない</b><small>枠の発表前</small></td></tr><tr><th class="rc-item"><a href="about.html#ck-m10">斤量2kg以上減</a><span class="rc-pt rc-ptp">+1</span></th><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-n" data-c="m10"><b>×</b><small>58→58kg</small></td><td class="rc-n" data-c="m10"><b>×</b><small>58→58kg</small></td><td class="rc-n" data-c="m10"><b>×</b><small>56→58kg</small></td><td class="rc-n" data-c="m10"><b>×</b><small>55→57kg</small></td><td class="rc-n" data-c="m10"><b>×</b><small>58→58kg</small></td><td class="rc-n" data-c="m10"><b>×</b><small>58→58kg</small></td><td class="rc-n" data-c="m10"><b>×</b><small>55→57kg</small></td><td class="rc-n" data-c="m10"><b>×</b><small>58→58kg</small></td><td class="rc-n" data-c="m10"><b>×</b><small>56→56kg</small></td><td class="rc-n" data-c="m10"><b>×</b><small>58→58kg</small></td><td class="rc-n" data-c="m10"><b>×</b><small>58→58kg</small></td><td class="rc-n" data-c="m10"><b>×</b><small>58→58kg</small></td><td class="rc-n" data-c="m10"><b>×</b><small>58→58kg</small></td><td class="rc-n" data-c="m10"><b>×</b><small>56→56kg</small></td></tr><tr><th class="rc-item"><a href="about.html#ck-m11">好走した競馬場へ</a><span class="rc-pt rc-ptp">+1</span></th><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-y rc-yp" data-c="m11"><b>○ +1</b><small>札幌→中山・中山4戦4回（100%）</small></td><td class="rc-y rc-yp" data-c="m11"><b>○ +1</b><small>東京→中山・中山5戦3回（60%）</small></td><td class="rc-n" data-c="m11"><b>×</b><small>京都→中山・中山2戦0回（0%）</small></td><td class="rc-y rc-yp" data-c="m11"><b>○ +1</b><small>札幌→中山・中山4戦2回（50%）</small></td><td class="rc-n" data-c="m11"><b>×</b><small>東京→中山・中山5戦1回（20%）</small></td><td class="rc-n" data-c="m11"><b>×</b><small>中山→中山・中山4戦1回（25%）</small></td><td class="rc-n" data-c="m11"><b>×</b><small>東京→中山・中山5戦2回（40%）</small></td><td class="rc-n" data-c="m11"><b>×</b><small>中山→中山・中山4戦1回（25%）</small></td><td class="rc-n" data-c="m11"><b>×</b><small>中山→中山・中山6戦4回（67%）</small></td><td class="rc-n" data-c="m11"><b>×</b><small>福島→中山・中山3戦0回（0%）</small></td><td class="rc-n" data-c="m11"><b>×</b><small>東京→中山・中山6戦1回（17%）</small></td><td class="rc-n" data-c="m11"><b>×</b><small>東京→中山・中山3戦0回（0%）</small></td><td class="rc-n" data-c="m11"><b>×</b><small>新潟→中山・中山3戦1回（33%）</small></td><td class="rc-n" data-c="m11"><b>×</b><small>東京→中山・中山7戦1回（14%）</small></td></tr><tr><th class="rc-item"><a href="about.html#ck-m12">前走馬体重±10kgで敗退</a><span class="rc-pt rc-ptp">+1</span></th><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-n" data-c="m12"><b>×</b><small>前走-2kg・7着</small></td><td class="rc-n" data-c="m12"><b>×</b><small>前走+4kg・2着</small></td><td class="rc-n" data-c="m12"><b>×</b><small>前走-4kg・3着</small></td><td class="rc-y rc-yp" data-c="m12"><b>○ +1</b><small>前走-10kg・7着</small></td><td class="rc-n" data-c="m12"><b>×</b><small>前走+0kg・3着</small></td><td class="rc-n" data-c="m12"><b>×</b><small>前走+6kg・3着</small></td><td class="rc-n" data-c="m12"><b>×</b><small>前走-6kg・7着</small></td><td class="rc-n" data-c="m12"><b>×</b><small>前走+10kg・2着</small></td><td class="rc-n" data-c="m12"><b>×</b><small>前走+2kg・9着</small></td><td class="rc-n" data-c="m12"><b>×</b><small>前走-6kg・6着</small></td><td class="rc-n" data-c="m12"><b>×</b><small>前走+0kg・5着</small></td><td class="rc-n" data-c="m12"><b>×</b><small>前走+2kg・5着</small></td><td class="rc-n" data-c="m12"><b>×</b><small>前走+2kg・8着</small></td><td class="rc-y rc-yp" data-c="m12"><b>○ +1</b><small>前走+14kg・7着</small></td></tr><tr><th class="rc-item"><a href="about.html#ck-m13">上位騎手・好走騎手へ乗替</a><span class="rc-pt rc-ptp">+1</span></th><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-y rc-yp" data-c="m13"><b>○ +1</b><small>岩田望→松山（上位20人）</small></td><td class="rc-n" data-c="m13"><b>×</b><small>同じ騎手（大野）</small></td><td class="rc-y rc-yp" data-c="m13"><b>○ +1</b><small>モレイ→武豊（上位20人）</small></td><td class="rc-n" data-c="m13"><b>×</b><small>横山武→プーシ（どちらでもない）</small></td><td class="rc-n" data-c="m13"><b>×</b><small>岩田康→スミヨ（どちらでもない）</small></td><td class="rc-n" data-c="m13"><b>×</b><small>同じ騎手（丹内）</small></td><td class="rc-n" data-c="m13"><b>×</b><small>同じ騎手（武藤）</small></td><td class="rc-n" data-c="m13"><b>×</b><small>同じ騎手（木幡初）</small></td><td class="rc-n" data-c="m13"><b>×</b><small>同じ騎手（横山和）</small></td><td class="rc-n" data-c="m13"><b>×</b><small>嶋田→石川（どちらでもない）</small></td><td class="rc-y rc-yp" data-c="m13"><b>○ +1</b><small>戸崎圭→岩田望（上位20人）</small></td><td class="rc-n" data-c="m13"><b>×</b><small>田辺→佐々木（どちらでもない）</small></td><td class="rc-n" data-c="m13"><b>×</b><small>松岡→木幡巧（どちらでもない）</small></td><td class="rc-n" data-c="m13"><b>×</b><small>大野→野中（どちらでもない）</small></td></tr><tr><th class="rc-item"><a href="about.html#ck-m14">好走した回りへ</a><span class="rc-pt rc-ptp">+1</span></th><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-n" data-c="m14"><b>×</b><small>右→右・右6戦5回（83%）・左5戦2回（40%）（今回の回りが得意）</small></td><td class="rc-n" data-c="m14"><b>×</b><small>左→右・右5戦3回（60%）・左11戦9回（82%）</small></td><td class="rc-n" data-c="m14"><b>×</b><small>右→右・右16戦9回（56%）・左9戦5回（56%）</small></td><td class="rc-n" data-c="m14"><b>×</b><small>右→右・右8戦5回（62%）・左2戦0回（0%）（今回の回りが得意）</small></td><td class="rc-n" data-c="m14"><b>×</b><small>左→右・右9戦2回（22%）・左14戦2回（14%）</small></td><td class="rc-n" data-c="m14"><b>×</b><small>右→右・右6戦3回（50%）・左7戦0回（0%）（今回の回りが得意）</small></td><td class="rc-n" data-c="m14"><b>×</b><small>左→右・右6戦2回（33%）・左5戦2回（40%）</small></td><td class="rc-n" data-c="m14"><b>×</b><small>右→右・右9戦4回（44%）・左11戦1回（9%）</small></td><td class="rc-n" data-c="m14"><b>×</b><small>右→右・右8戦4回（50%）・左1戦0回（0%）</small></td><td class="rc-n" data-c="m14"><b>×</b><small>右→右・右13戦4回（31%）・左6戦2回（33%）</small></td><td class="rc-n" data-c="m14"><b>×</b><small>左→右・右8戦2回（25%）・左7戦3回（43%）</small></td><td class="rc-n" data-c="m14"><b>×</b><small>左→右・右7戦1回（14%）・左11戦4回（36%）</small></td><td class="rc-n" data-c="m14"><b>×</b><small>左→右・右3戦1回（33%）・左15戦5回（33%）</small></td><td class="rc-n" data-c="m14"><b>×</b><small>左→右・右18戦4回（22%）・左5戦0回（0%）</small></td></tr><tr><th class="rc-item"><a href="about.html#ck-m15">夏の牝馬・冬の牡馬</a><span class="rc-pt rc-ptp">+1</span></th><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-n" data-c="m15"><b>×</b><small>12月・セ</small></td><td class="rc-y rc-yp" data-c="m15"><b>○ +1</b><small>12月・牡</small></td><td class="rc-y rc-yp" data-c="m15"><b>○ +1</b><small>12月・牡</small></td><td class="rc-y rc-yp" data-c="m15"><b>○ +1</b><small>12月・牡</small></td><td class="rc-y rc-yp" data-c="m15"><b>○ +1</b><small>12月・牡</small></td><td class="rc-y rc-yp" data-c="m15"><b>○ +1</b><small>12月・牡</small></td><td class="rc-y rc-yp" data-c="m15"><b>○ +1</b><small>12月・牡</small></td><td class="rc-y rc-yp" data-c="m15"><b>○ +1</b><small>12月・牡</small></td><td class="rc-n" data-c="m15"><b>×</b><small>12月・牝</small></td><td class="rc-y rc-yp" data-c="m15"><b>○ +1</b><small>12月・牡</small></td><td class="rc-y rc-yp" data-c="m15"><b>○ +1</b><small>12月・牡</small></td><td class="rc-n" data-c="m15"><b>×</b><small>12月・セ</small></td><td class="rc-n" data-c="m15"><b>×</b><small>12月・セ</small></td><td class="rc-n" data-c="m15"><b>×</b><small>12月・牝</small></td></tr><tr><th class="rc-item"><a href="about.html#ck-m16">中山⇔東京（前走大敗）</a><span class="rc-pt rc-ptp">+1</span></th><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-n" data-c="m16"><b>×</b><small>札幌7着（0.7秒差）→中山</small></td><td class="rc-n" data-c="m16"><b>×</b><small>東京2着（0.1秒差）→中山</small></td><td class="rc-n" data-c="m16"><b>×</b><small>京都3着（0.1秒差）→中山</small></td><td class="rc-n" data-c="m16"><b>×</b><small>札幌7着（1.6秒差）→中山</small></td><td class="rc-n" data-c="m16"><b>×</b><small>東京3着（0.9秒差）→中山</small></td><td class="rc-n" data-c="m16"><b>×</b><small>中山3着（1.4秒差）→中山</small></td><td class="rc-y rc-yp" data-c="m16"><b>○ +1</b><small>東京7着（2.1秒差）→中山</small></td><td class="rc-n" data-c="m16"><b>×</b><small>中山2着（0.0秒差）→中山</small></td><td class="rc-n" data-c="m16"><b>×</b><small>中山9着（3.1秒差）→中山</small></td><td class="rc-n" data-c="m16"><b>×</b><small>福島6着（0.5秒差）→中山</small></td><td class="rc-n" data-c="m16"><b>×</b><small>東京5着（0.5秒差）→中山</small></td><td class="rc-n" data-c="m16"><b>×</b><small>東京5着（0.8秒差）→中山</small></td><td class="rc-n" data-c="m16"><b>×</b><small>新潟8着（0.9秒差）→中山</small></td><td class="rc-y rc-yp" data-c="m16"><b>○ +1</b><small>東京7着（1.2秒差）→中山</small></td></tr><tr><th class="rc-item"><a href="about.html#ck-m17">京都⇔阪神（前走大敗）</a><span class="rc-pt rc-ptp">+1</span></th><td class="rc-na">—</td><td class="rc-na">—</td><td class="rc-n" data-c="m17"><b>×</b><small>札幌7着（0.7秒差）→中山</small></td><td class="rc-n" data-c="m17"><b>×</b><small>東京2着（0.1秒差）→中山</small></td><td class="rc-n" data-c="m17"><b>×</b><small>京都3着（0.1秒差）→中山</small></td><td class="rc-n" data-c="m17"><b>×</b><small>札幌7着（1.6秒差）→中山</small></td><td class="rc-n" data-c="m17"><b>×</b><small>東京3着（0.9秒差）→中山</small></td><td class="rc-n" data-c="m17"><b>×</b><small>中山3着（1.4秒差）→中山</small></td><td class="rc-n" data-c="m17"><b>×</b><small>東京7着（2.1秒差）→中山</small></td><td class="rc-n" data-c="m17"><b>×</b><small>中山2着（0.0秒差）→中山</small></td><td class="rc-n" data-c="m17"><b>×</b><small>中山9着（3.1秒差）→中山</small></td><td class="rc-n" data-c="m17"><b>×</b><small>福島6着（0.5秒差）→中山</small></td><td class="rc-n" data-c="m17"><b>×</b><small>東京5着（0.5秒差）→中山</small></td><td class="rc-n" data-c="m17"><b>×</b><small>東京5着（0.8秒差）→中山</small></td><td class="rc-n" data-c="m17"><b>×</b><small>新潟8着（0.9秒差）→中山</small></td><td class="rc-n" data-c="m17"><b>×</b><small>東京7着（1.2秒差）→中山</small></td></tr></tbody></table></div>
+<p class="nlp-sub">判定できないときの言葉：当日発表＝当日の発表を待つ（発走の約1時間前）／未取得＝今回の着用を載せたJRAの出馬表（馬番の付いたもの）をまだ取っていない／枠の発表前＝枠の発表前／前走なし＝前走の記録が無い（地方・海外から来た馬など）／JRA記録なし＝前走のJRAの記録をまだ取っていない／クラス不明＝クラスが読めない／馬柱未取得＝netkeibaの馬柱（過去5走）をまだ取っていない／値なし＝判定に使う値が欠けている</p>
+<p><a href="prediction.html">‹ 今週の予測へ戻る</a></p>
+</main>
+<footer>
+  <div class="footer-inner">
+    <div class="footer-links">
+      <a href="index.html">トップ</a>
+      <a href="prediction.html">今週の予測</a>
+      <a href="results.html">AIの成績</a>
+      <a href="races.html">レース結果</a>
+      <a href="calendar.html">重賞カレンダー</a>
+      <a href="courses.html">コース</a>
+      <a href="column.html">コラム</a>
+      <a href="faq.html">FAQ</a>
+      <a href="disclaimer.html">免責事項</a>
+      <a href="privacy.html">プライバシーポリシー</a>
+      <a href="contact.html">お問い合わせ</a>
+    </div>
+    <p>&copy; 2026 DarkHorse AI. All rights reserved.</p>
+  </div>
+</footer>
+<button id="back-to-top" aria-label="ページトップへ">&#8679;</button>
+
+<script>
+function toggleFaq(btn) {
+  const item = btn.closest('.faq-item');
+  const isOpen = item.classList.contains('open');
+  document.querySelectorAll('.faq-item.open').forEach(el => el.classList.remove('open'));
+  if (!isOpen) item.classList.add('open');
+}
+</script>
+
+
+<script>
+  // FAQを外部クリックで閉じる
+  document.addEventListener('click', e => {
+    if (!e.target.closest('.faq-item')) {
+      document.querySelectorAll('.faq-item.open').forEach(el => el.classList.remove('open'));
+    }
+  });
+
+  // ① 現在ページのナビリンクをアクティブ表示
+  (function() {
+    const page = location.pathname.split('/').pop() || 'index.html';
+    document.querySelectorAll('nav a, .mobile-nav a').forEach(a => {
+      if (a.getAttribute('href') === page) a.setAttribute('aria-current', 'page');
+    });
+  })();
+
+  // ② ハンバーガーメニュー開放時に背景スクロールを無効化
+  (function() {
+    const btn = document.getElementById('hamburger-btn');
+    const nav = document.getElementById('mobile-nav');
+    if (!btn || !nav) return;
+    const origClick = btn.onclick;
+    btn.onclick = function(e) {
+      if (origClick) origClick.call(this, e);
+      document.body.classList.toggle('menu-open', nav.classList.contains('open'));
+    };
+    nav.querySelectorAll('a').forEach(a => {
+      a.addEventListener('click', () => {
+        nav.classList.remove('open');
+        btn.setAttribute('aria-expanded', 'false');
+        document.body.classList.remove('menu-open');
+      });
+    });
+  })();
+
+  // ③ ページトップへ戻るボタン
+  (function() {
+    const btn = document.getElementById('back-to-top');
+    if (!btn) return;
+    window.addEventListener('scroll', () => {
+      btn.classList.toggle('visible', window.scrollY > 300);
+    }, { passive: true });
+    btn.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+  })();
+</script>
+</body>
+</html>
