@@ -36,7 +36,7 @@
         "name": "荒れる確率とは何ですか？",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "AIが「このレースで三連複万馬券（10,000円以上）が出る」と判断した確率です。過去データのパターンと現在のレース条件（頭数・オッズなど）を照合して算出します。"
+          "text": "AIが「このレースで三連複万馬券（10,000円以上）が出る」と判断した確率です。過去データのパターンと現在のレース条件（頭数・オッズなど）を照合して算出します。発走前のオッズでは高めに出るので、その分を下げた値を出しています。"
         }
       },
       {
@@ -182,7 +182,7 @@
       <div id="faq-prediction">
         <div class="faq-item">
           <button class="faq-q" onclick="toggleFaq(this)">荒れる確率とは何ですか？</button>
-          <div class="faq-a">AIが「このレースで三連複万馬券（10,000円以上）が出る」と判断した確率（0〜100%）です。過去データのパターンと現在のレース条件（頭数・オッズ分布など）を比較して算出します。<br><br>買い目を出すのは、荒れる確率が<span id="js-pub-threshold"><!--S:js-pub-threshold-->50%<!--/S:js-pub-threshold--></span>以上のレースだけです。</div>
+          <div class="faq-a">AIが「このレースで三連複万馬券（10,000円以上）が出る」と判断した確率（0〜100%）です。過去データのパターンと現在のレース条件（頭数・オッズ分布など）を比較して算出します。発走前のオッズでは高めに出るので、その分を下げた値を出しています（<a href="about.html#prob-fix">くわしく</a>）。<br><br>買い目を出すのは、荒れる確率が<span id="js-pub-threshold"><!--S:js-pub-threshold-->50%<!--/S:js-pub-threshold--></span>以上のレースだけです。</div>
         </div>
         <div class="faq-item">
           <button class="faq-q" onclick="toggleFaq(this)">荒れる確率が高いレースは必ず万馬券になりますか？</button>

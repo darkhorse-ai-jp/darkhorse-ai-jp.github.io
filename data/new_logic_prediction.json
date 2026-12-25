@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25 18:45",
+ "generated_at": "2026-12-25 19:15",
  "threshold_pct": 50,
  "bet_per_point": 300,
  "odds_fav": 2.0,
@@ -16,13 +16,14 @@
    "surface": "ダート",
    "distance": 1200,
    "post_time": "10:00",
-   "prob": 51.5,
+   "prob": 41.5,
+   "prob_raw": 51.5,
    "number_fixed": false,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-25 18:45",
+   "updated_at": "2026-12-25 19:15",
    "rules": "2026-12-22",
-   "buy": true,
+   "buy": false,
    "no_prev_jra": 0,
    "kind": "flow",
    "axis": {
@@ -89,7 +90,7 @@
     }
    ],
    "points": 6,
-   "amount": 1800,
+   "amount": 0,
    "field": [
     {
      "name": "ノーブルエース",
@@ -1203,7 +1204,7 @@
      }
     }
    ],
-   "made_at": "2026-12-25 18:45",
+   "made_at": "2026-12-25 19:15",
    "base_at": "2026-12-24 20:30",
    "base_status": "listed"
   },
@@ -1217,11 +1218,12 @@
    "surface": "ダート",
    "distance": 1800,
    "post_time": "10:30",
-   "prob": 41.9,
+   "prob": 32.5,
+   "prob_raw": 41.9,
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-25 18:45",
+   "updated_at": "2026-12-25 19:15",
    "rules": "2026-12-22",
    "buy": false,
    "no_prev_jra": 0,
@@ -2293,7 +2295,7 @@
      }
     }
    ],
-   "made_at": "2026-12-25 18:45",
+   "made_at": "2026-12-25 19:15",
    "base_at": "2026-12-25 18:30",
    "base_status": "below"
   },
@@ -2307,11 +2309,12 @@
    "surface": "ダート",
    "distance": 1200,
    "post_time": "11:00",
-   "prob": 30.6,
+   "prob": 22.8,
+   "prob_raw": 30.6,
    "number_fixed": false,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-25 18:45",
+   "updated_at": "2026-12-25 19:15",
    "rules": "2026-12-22",
    "buy": false,
    "no_prev_jra": 0,
@@ -3478,7 +3481,7 @@
      }
     }
    ],
-   "made_at": "2026-12-25 18:45",
+   "made_at": "2026-12-25 19:15",
    "base_at": "2026-12-24 20:30",
    "base_status": "below"
   },
@@ -3492,11 +3495,12 @@
    "surface": "芝",
    "distance": 2000,
    "post_time": "11:30",
-   "prob": 37.2,
+   "prob": 28.4,
+   "prob_raw": 37.2,
    "number_fixed": false,
    "class_known": true,
    "head_count": 18,
-   "updated_at": "2026-12-25 18:45",
+   "updated_at": "2026-12-25 19:15",
    "rules": "2026-12-22",
    "buy": false,
    "no_prev_jra": 0,
@@ -4800,7 +4804,7 @@
      }
     }
    ],
-   "made_at": "2026-12-25 18:45",
+   "made_at": "2026-12-25 19:15",
    "base_at": "2026-12-24 20:30",
    "base_status": "below"
   },
@@ -4814,11 +4818,12 @@
    "surface": "芝",
    "distance": 2200,
    "post_time": "13:20",
-   "prob": 42.4,
+   "prob": 33.0,
+   "prob_raw": 42.4,
    "number_fixed": false,
    "class_known": true,
    "head_count": 18,
-   "updated_at": "2026-12-25 18:45",
+   "updated_at": "2026-12-25 19:15",
    "rules": "2026-12-22",
    "buy": false,
    "no_prev_jra": 0,
@@ -6163,7 +6168,7 @@
      }
     }
    ],
-   "made_at": "2026-12-25 18:45",
+   "made_at": "2026-12-25 19:15",
    "base_at": "2026-12-24 20:30",
    "base_status": "below"
   },
@@ -6177,11 +6182,12 @@
    "surface": "ダート",
    "distance": 1800,
    "post_time": "13:50",
-   "prob": 48.7,
+   "prob": 38.8,
+   "prob_raw": 48.7,
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-25 18:45",
+   "updated_at": "2026-12-25 19:15",
    "rules": "2026-12-22",
    "buy": false,
    "no_prev_jra": 0,
@@ -7483,7 +7489,7 @@
      }
     }
    ],
-   "made_at": "2026-12-25 18:45",
+   "made_at": "2026-12-25 19:15",
    "base_at": "2026-12-25 18:30",
    "base_status": "below"
   },
@@ -7497,13 +7503,14 @@
    "surface": "芝",
    "distance": 1200,
    "post_time": "14:20",
-   "prob": 52.4,
+   "prob": 42.4,
+   "prob_raw": 52.4,
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-25 18:45",
+   "updated_at": "2026-12-25 19:15",
    "rules": "2026-12-22",
-   "buy": true,
+   "buy": false,
    "no_prev_jra": 0,
    "kind": "flow",
    "axis": {
@@ -7580,7 +7587,7 @@
     }
    ],
    "points": 6,
-   "amount": 1800,
+   "amount": 0,
    "field": [
     {
      "name": "フェルミアーク",
@@ -8584,7 +8591,7 @@
      }
     }
    ],
-   "made_at": "2026-12-25 18:45",
+   "made_at": "2026-12-25 19:15",
    "base_at": "2026-12-25 18:30",
    "base_status": "listed"
   },
@@ -8598,11 +8605,12 @@
    "surface": "芝",
    "distance": 2000,
    "post_time": "15:45",
-   "prob": 40.0,
+   "prob": 30.8,
+   "prob_raw": 40.0,
    "number_fixed": true,
    "class_known": true,
    "head_count": 17,
-   "updated_at": "2026-12-25 18:45",
+   "updated_at": "2026-12-25 19:15",
    "rules": "2026-12-22",
    "buy": false,
    "no_prev_jra": 0,
@@ -9758,7 +9766,7 @@
      }
     }
    ],
-   "made_at": "2026-12-25 18:45",
+   "made_at": "2026-12-25 19:15",
    "base_at": "2026-12-25 18:30",
    "base_status": "below"
   },
@@ -9772,13 +9780,14 @@
    "surface": "芝",
    "distance": 2500,
    "post_time": "16:25",
-   "prob": 50.3,
+   "prob": 40.4,
+   "prob_raw": 50.3,
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-25 18:45",
+   "updated_at": "2026-12-25 19:15",
    "rules": "2026-12-22",
-   "buy": true,
+   "buy": false,
    "no_prev_jra": 0,
    "kind": "flow",
    "axis": {
@@ -9858,7 +9867,7 @@
     }
    ],
    "points": 6,
-   "amount": 1800,
+   "amount": 0,
    "field": [
     {
      "name": "バドリナート",
@@ -10878,7 +10887,7 @@
      }
     }
    ],
-   "made_at": "2026-12-25 18:45",
+   "made_at": "2026-12-25 19:15",
    "base_at": "2026-12-25 18:30",
    "base_status": "listed"
   },
@@ -10892,13 +10901,14 @@
    "surface": "ダート",
    "distance": 1200,
    "post_time": "09:45",
-   "prob": 53.6,
+   "prob": 43.6,
+   "prob_raw": 53.6,
    "number_fixed": false,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-25 18:45",
+   "updated_at": "2026-12-25 19:15",
    "rules": "2026-12-22",
-   "buy": true,
+   "buy": false,
    "no_prev_jra": 0,
    "kind": "flow",
    "axis": {
@@ -10969,7 +10979,7 @@
     }
    ],
    "points": 6,
-   "amount": 1800,
+   "amount": 0,
    "field": [
     {
      "name": "ジョリープリュム",
@@ -12066,7 +12076,7 @@
      }
     }
    ],
-   "made_at": "2026-12-25 18:45",
+   "made_at": "2026-12-25 19:15",
    "base_at": "2026-12-24 20:30",
    "base_status": "listed"
   },
@@ -12080,11 +12090,12 @@
    "surface": "芝",
    "distance": 1600,
    "post_time": "10:15",
-   "prob": 48.5,
+   "prob": 38.7,
+   "prob_raw": 48.5,
    "number_fixed": false,
    "class_known": true,
    "head_count": 18,
-   "updated_at": "2026-12-25 18:45",
+   "updated_at": "2026-12-25 19:15",
    "rules": "2026-12-22",
    "buy": false,
    "no_prev_jra": 0,
@@ -13396,7 +13407,7 @@
      }
     }
    ],
-   "made_at": "2026-12-25 18:45",
+   "made_at": "2026-12-25 19:15",
    "base_at": "2026-12-24 20:30",
    "base_status": "below"
   },
@@ -13410,11 +13421,12 @@
    "surface": "ダート",
    "distance": 1800,
    "post_time": "10:45",
-   "prob": 23.8,
+   "prob": 17.3,
+   "prob_raw": 23.8,
    "number_fixed": false,
    "class_known": true,
    "head_count": 14,
-   "updated_at": "2026-12-25 18:45",
+   "updated_at": "2026-12-25 19:15",
    "rules": "2026-12-22",
    "buy": false,
    "no_prev_jra": 0,
@@ -14450,7 +14462,7 @@
      }
     }
    ],
-   "made_at": "2026-12-25 18:45",
+   "made_at": "2026-12-25 19:15",
    "base_at": "2026-12-24 20:30",
    "base_status": "below"
   },
@@ -14464,11 +14476,12 @@
    "surface": "芝",
    "distance": 1800,
    "post_time": "11:15",
-   "prob": 49.3,
+   "prob": 39.4,
+   "prob_raw": 49.3,
    "number_fixed": false,
    "class_known": true,
    "head_count": 18,
-   "updated_at": "2026-12-25 18:45",
+   "updated_at": "2026-12-25 19:15",
    "rules": "2026-12-22",
    "buy": false,
    "no_prev_jra": 0,
@@ -15777,7 +15790,7 @@
      }
     }
    ],
-   "made_at": "2026-12-25 18:45",
+   "made_at": "2026-12-25 19:15",
    "base_at": "2026-12-24 20:30",
    "base_status": "below"
   },
@@ -15791,11 +15804,12 @@
    "surface": "ダート",
    "distance": 1800,
    "post_time": "13:05",
-   "prob": 27.6,
+   "prob": 20.3,
+   "prob_raw": 27.6,
    "number_fixed": false,
    "class_known": true,
    "head_count": 14,
-   "updated_at": "2026-12-25 18:45",
+   "updated_at": "2026-12-25 19:15",
    "rules": "2026-12-22",
    "buy": false,
    "no_prev_jra": 0,
@@ -16838,7 +16852,7 @@
      }
     }
    ],
-   "made_at": "2026-12-25 18:45",
+   "made_at": "2026-12-25 19:15",
    "base_at": "2026-12-24 20:30",
    "base_status": "below"
   },
@@ -16853,16 +16867,17 @@
    "distance": 1400,
    "post_time": "13:35",
    "prob": null,
+   "prob_raw": null,
    "number_fixed": false,
    "class_known": true,
    "head_count": 0,
-   "updated_at": "2026-12-25 18:45",
+   "updated_at": "2026-12-25 19:15",
    "rules": "2026-12-22",
    "buy": false,
    "no_prev_jra": 0,
    "kind": null,
    "note": "人気がそろっていない（出走取消・オッズ未発表など）ので予想できません",
-   "made_at": "2026-12-25 18:45",
+   "made_at": "2026-12-25 19:15",
    "base_at": "2026-12-24 20:30",
    "base_status": "pending"
   },
@@ -16877,16 +16892,17 @@
    "distance": 1400,
    "post_time": "14:05",
    "prob": null,
+   "prob_raw": null,
    "number_fixed": false,
    "class_known": true,
    "head_count": 0,
-   "updated_at": "2026-12-25 18:45",
+   "updated_at": "2026-12-25 19:15",
    "rules": "2026-12-22",
    "buy": false,
    "no_prev_jra": 0,
    "kind": null,
    "note": "人気がそろっていない（出走取消・オッズ未発表など）ので予想できません",
-   "made_at": "2026-12-25 18:45",
+   "made_at": "2026-12-25 19:15",
    "base_at": "2026-12-24 20:30",
    "base_status": "pending"
   },
@@ -16900,11 +16916,12 @@
    "surface": "ダート",
    "distance": 1800,
    "post_time": "14:45",
-   "prob": 31.7,
+   "prob": 23.7,
+   "prob_raw": 31.7,
    "number_fixed": true,
    "class_known": true,
    "head_count": 12,
-   "updated_at": "2026-12-25 18:45",
+   "updated_at": "2026-12-25 19:15",
    "rules": "2026-12-22",
    "buy": false,
    "no_prev_jra": 0,
@@ -17732,7 +17749,7 @@
      }
     }
    ],
-   "made_at": "2026-12-25 18:45",
+   "made_at": "2026-12-25 19:15",
    "base_at": "2026-12-25 18:30",
    "base_status": "below"
   },
@@ -17746,13 +17763,14 @@
    "surface": "芝",
    "distance": 1400,
    "post_time": "15:20",
-   "prob": 53.6,
+   "prob": 43.6,
+   "prob_raw": 53.6,
    "number_fixed": true,
    "class_known": true,
    "head_count": 14,
-   "updated_at": "2026-12-25 18:45",
+   "updated_at": "2026-12-25 19:15",
    "rules": "2026-12-22",
-   "buy": true,
+   "buy": false,
    "no_prev_jra": 0,
    "kind": "flow",
    "axis": {
@@ -17828,7 +17846,7 @@
     }
    ],
    "points": 6,
-   "amount": 1800,
+   "amount": 0,
    "field": [
     {
      "name": "ダイヤモンドノット",
@@ -18725,7 +18743,7 @@
      }
     }
    ],
-   "made_at": "2026-12-25 18:45",
+   "made_at": "2026-12-25 19:15",
    "base_at": "2026-12-25 18:30",
    "base_status": "listed"
   },
@@ -18739,13 +18757,14 @@
    "surface": "芝",
    "distance": 1800,
    "post_time": "16:05",
-   "prob": 51.1,
+   "prob": 41.1,
+   "prob_raw": 51.1,
    "number_fixed": true,
    "class_known": true,
    "head_count": 17,
-   "updated_at": "2026-12-25 18:45",
+   "updated_at": "2026-12-25 19:15",
    "rules": "2026-12-22",
-   "buy": true,
+   "buy": false,
    "no_prev_jra": 0,
    "kind": "flow",
    "axis": {
@@ -18818,7 +18837,7 @@
     }
    ],
    "points": 6,
-   "amount": 1800,
+   "amount": 0,
    "field": [
     {
      "name": "アドマイヤシュラ",
@@ -19877,7 +19896,7 @@
      }
     }
    ],
-   "made_at": "2026-12-25 18:45",
+   "made_at": "2026-12-25 19:15",
    "base_at": "2026-12-25 18:30",
    "base_status": "listed"
   },
@@ -19891,11 +19910,12 @@
    "surface": "ダート",
    "distance": 1200,
    "post_time": "09:50",
-   "prob": 45.8,
+   "prob": 36.1,
+   "prob_raw": 45.8,
    "number_fixed": false,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-25 18:45",
+   "updated_at": "2026-12-25 19:15",
    "rules": "2026-12-22",
    "buy": false,
    "no_prev_jra": 0,
@@ -21090,8 +21110,8 @@
      }
     }
    ],
-   "made_at": "2026-12-25 18:45",
-   "base_at": "2026-12-25 18:30",
+   "made_at": "2026-12-25 19:15",
+   "base_at": "2026-12-25 19:12",
    "base_status": "below"
   },
   {
@@ -21104,11 +21124,12 @@
    "surface": "ダート",
    "distance": 1800,
    "post_time": "10:20",
-   "prob": 42.1,
+   "prob": 32.7,
+   "prob_raw": 42.1,
    "number_fixed": false,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-25 18:45",
+   "updated_at": "2026-12-25 19:15",
    "rules": "2026-12-22",
    "buy": false,
    "no_prev_jra": 0,
@@ -22289,8 +22310,8 @@
      }
     }
    ],
-   "made_at": "2026-12-25 18:45",
-   "base_at": "2026-12-25 18:30",
+   "made_at": "2026-12-25 19:15",
+   "base_at": "2026-12-25 19:12",
    "base_status": "below"
   },
   {
@@ -22303,11 +22324,12 @@
    "surface": "芝",
    "distance": 1200,
    "post_time": "10:50",
-   "prob": 47.2,
+   "prob": 37.4,
+   "prob_raw": 47.2,
    "number_fixed": false,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-25 18:45",
+   "updated_at": "2026-12-25 19:15",
    "rules": "2026-12-22",
    "buy": false,
    "no_prev_jra": 0,
@@ -23485,8 +23507,8 @@
      }
     }
    ],
-   "made_at": "2026-12-25 18:45",
-   "base_at": "2026-12-25 18:30",
+   "made_at": "2026-12-25 19:15",
+   "base_at": "2026-12-25 19:12",
    "base_status": "below"
   },
   {
@@ -23499,13 +23521,14 @@
    "surface": "ダート",
    "distance": 1200,
    "post_time": "11:20",
-   "prob": 55.8,
+   "prob": 45.8,
+   "prob_raw": 55.8,
    "number_fixed": false,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-25 18:45",
+   "updated_at": "2026-12-25 19:15",
    "rules": "2026-12-22",
-   "buy": true,
+   "buy": false,
    "no_prev_jra": 0,
    "kind": "flow",
    "axis": {
@@ -23579,7 +23602,7 @@
     }
    ],
    "points": 6,
-   "amount": 1800,
+   "amount": 0,
    "field": [
     {
      "name": "ユウライクスター",
@@ -24698,8 +24721,8 @@
      }
     }
    ],
-   "made_at": "2026-12-25 18:45",
-   "base_at": "2026-12-25 18:30",
+   "made_at": "2026-12-25 19:15",
+   "base_at": "2026-12-25 19:12",
    "base_status": "listed"
   },
   {
@@ -24712,11 +24735,12 @@
    "surface": "ダート",
    "distance": 1200,
    "post_time": "13:10",
-   "prob": 34.2,
+   "prob": 25.8,
+   "prob_raw": 34.2,
    "number_fixed": false,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-25 18:45",
+   "updated_at": "2026-12-25 19:15",
    "rules": "2026-12-22",
    "buy": false,
    "no_prev_jra": 0,
@@ -25910,8 +25934,8 @@
      }
     }
    ],
-   "made_at": "2026-12-25 18:45",
-   "base_at": "2026-12-25 18:30",
+   "made_at": "2026-12-25 19:15",
+   "base_at": "2026-12-25 19:12",
    "base_status": "below"
   },
   {
@@ -25924,13 +25948,14 @@
    "surface": "ダート",
    "distance": 1800,
    "post_time": "13:40",
-   "prob": 51.0,
+   "prob": 41.1,
+   "prob_raw": 51.0,
    "number_fixed": false,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-25 18:45",
+   "updated_at": "2026-12-25 19:15",
    "rules": "2026-12-22",
-   "buy": true,
+   "buy": false,
    "no_prev_jra": 0,
    "kind": "flow",
    "axis": {
@@ -26001,7 +26026,7 @@
     }
    ],
    "points": 6,
-   "amount": 1800,
+   "amount": 0,
    "field": [
     {
      "name": "バートラガッツ",
@@ -27125,8 +27150,8 @@
      }
     }
    ],
-   "made_at": "2026-12-25 18:45",
-   "base_at": "2026-12-25 18:30",
+   "made_at": "2026-12-25 19:15",
+   "base_at": "2026-12-25 19:12",
    "base_status": "listed"
   },
   {
@@ -27139,11 +27164,12 @@
    "surface": "芝",
    "distance": 2500,
    "post_time": "14:15",
-   "prob": 27.4,
+   "prob": 20.1,
+   "prob_raw": 27.4,
    "number_fixed": false,
    "class_known": true,
    "head_count": 14,
-   "updated_at": "2026-12-25 18:45",
+   "updated_at": "2026-12-25 19:15",
    "rules": "2026-12-22",
    "buy": false,
    "no_prev_jra": 0,
@@ -28222,8 +28248,8 @@
      }
     }
    ],
-   "made_at": "2026-12-25 18:45",
-   "base_at": "2026-12-25 18:30",
+   "made_at": "2026-12-25 19:15",
+   "base_at": "2026-12-25 19:12",
    "base_status": "below"
   },
   {
@@ -28236,11 +28262,12 @@
    "surface": "ダート",
    "distance": 1200,
    "post_time": "14:50",
-   "prob": 31.6,
+   "prob": 23.6,
+   "prob_raw": 31.6,
    "number_fixed": false,
    "class_known": true,
    "head_count": 13,
-   "updated_at": "2026-12-25 18:45",
+   "updated_at": "2026-12-25 19:15",
    "rules": "2026-12-22",
    "buy": false,
    "no_prev_jra": 0,
@@ -29232,8 +29259,8 @@
      }
     }
    ],
-   "made_at": "2026-12-25 18:45",
-   "base_at": "2026-12-25 18:30",
+   "made_at": "2026-12-25 19:15",
+   "base_at": "2026-12-25 19:12",
    "base_status": "below"
   },
   {
@@ -29247,10 +29274,11 @@
    "distance": 2500,
    "post_time": "15:40",
    "prob": null,
+   "prob_raw": null,
    "number_fixed": true,
    "class_known": true,
    "head_count": 0,
-   "updated_at": "2026-12-25 18:45",
+   "updated_at": "2026-12-25 19:15",
    "rules": "2026-12-22",
    "buy": false,
    "no_prev_jra": 0,
@@ -30354,7 +30382,7 @@
      }
     }
    ],
-   "made_at": "2026-12-25 18:45",
+   "made_at": "2026-12-25 19:15",
    "base_at": "2026-12-25 18:30",
    "base_status": "pending"
   },
@@ -30368,11 +30396,12 @@
    "surface": "芝",
    "distance": 1600,
    "post_time": "16:25",
-   "prob": 38.7,
+   "prob": 29.7,
+   "prob_raw": 38.7,
    "number_fixed": false,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-25 18:45",
+   "updated_at": "2026-12-25 19:15",
    "rules": "2026-12-22",
    "buy": false,
    "no_prev_jra": 0,
@@ -31600,8 +31629,8 @@
      }
     }
    ],
-   "made_at": "2026-12-25 18:45",
-   "base_at": "2026-12-25 18:30",
+   "made_at": "2026-12-25 19:15",
+   "base_at": "2026-12-25 19:12",
    "base_status": "below"
   },
   {
@@ -31614,11 +31643,12 @@
    "surface": "ダート",
    "distance": 1400,
    "post_time": "09:35",
-   "prob": 62.6,
+   "prob": 52.8,
+   "prob_raw": 62.6,
    "number_fixed": false,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-25 18:45",
+   "updated_at": "2026-12-25 19:15",
    "rules": "2026-12-22",
    "buy": true,
    "no_prev_jra": 0,
@@ -32801,8 +32831,8 @@
      }
     }
    ],
-   "made_at": "2026-12-25 18:45",
-   "base_at": "2026-12-25 18:30",
+   "made_at": "2026-12-25 19:15",
+   "base_at": "2026-12-25 19:12",
    "base_status": "listed"
   },
   {
@@ -32815,11 +32845,12 @@
    "surface": "ダート",
    "distance": 1800,
    "post_time": "10:05",
-   "prob": 29.2,
+   "prob": 21.6,
+   "prob_raw": 29.2,
    "number_fixed": false,
    "class_known": true,
    "head_count": 11,
-   "updated_at": "2026-12-25 18:45",
+   "updated_at": "2026-12-25 19:15",
    "rules": "2026-12-22",
    "buy": false,
    "no_prev_jra": 0,
@@ -33642,8 +33673,8 @@
      }
     }
    ],
-   "made_at": "2026-12-25 18:45",
-   "base_at": "2026-12-25 18:30",
+   "made_at": "2026-12-25 19:15",
+   "base_at": "2026-12-25 19:12",
    "base_status": "below"
   },
   {
@@ -33656,11 +33687,12 @@
    "surface": "芝",
    "distance": 2000,
    "post_time": "10:35",
-   "prob": 40.2,
+   "prob": 31.0,
+   "prob_raw": 40.2,
    "number_fixed": false,
    "class_known": true,
    "head_count": 15,
-   "updated_at": "2026-12-25 18:45",
+   "updated_at": "2026-12-25 19:15",
    "rules": "2026-12-22",
    "buy": false,
    "no_prev_jra": 0,
@@ -34754,8 +34786,8 @@
      }
     }
    ],
-   "made_at": "2026-12-25 18:45",
-   "base_at": "2026-12-25 18:30",
+   "made_at": "2026-12-25 19:15",
+   "base_at": "2026-12-25 19:12",
    "base_status": "below"
   },
   {
@@ -34768,11 +34800,12 @@
    "surface": "ダート",
    "distance": 1400,
    "post_time": "12:55",
-   "prob": 47.3,
+   "prob": 37.6,
+   "prob_raw": 47.3,
    "number_fixed": false,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-25 18:45",
+   "updated_at": "2026-12-25 19:15",
    "rules": "2026-12-22",
    "buy": false,
    "no_prev_jra": 0,
@@ -35976,8 +36009,8 @@
      }
     }
    ],
-   "made_at": "2026-12-25 18:45",
-   "base_at": "2026-12-25 18:30",
+   "made_at": "2026-12-25 19:15",
+   "base_at": "2026-12-25 19:12",
    "base_status": "below"
   },
   {
@@ -35990,11 +36023,12 @@
    "surface": "芝",
    "distance": 2000,
    "post_time": "13:25",
-   "prob": 23.8,
+   "prob": 17.3,
+   "prob_raw": 23.8,
    "number_fixed": false,
    "class_known": true,
    "head_count": 10,
-   "updated_at": "2026-12-25 18:45",
+   "updated_at": "2026-12-25 19:15",
    "rules": "2026-12-22",
    "buy": false,
    "no_prev_jra": 0,
@@ -36778,8 +36812,8 @@
      }
     }
    ],
-   "made_at": "2026-12-25 18:45",
-   "base_at": "2026-12-25 18:30",
+   "made_at": "2026-12-25 19:15",
+   "base_at": "2026-12-25 19:12",
    "base_status": "below"
   },
   {
@@ -36792,13 +36826,14 @@
    "surface": "芝",
    "distance": 1600,
    "post_time": "14:00",
-   "prob": 51.7,
+   "prob": 41.7,
+   "prob_raw": 51.7,
    "number_fixed": false,
    "class_known": true,
    "head_count": 14,
-   "updated_at": "2026-12-25 18:45",
+   "updated_at": "2026-12-25 19:15",
    "rules": "2026-12-22",
-   "buy": true,
+   "buy": false,
    "no_prev_jra": 0,
    "kind": "flow",
    "axis": {
@@ -36871,7 +36906,7 @@
     }
    ],
    "points": 6,
-   "amount": 1800,
+   "amount": 0,
    "field": [
     {
      "name": "レッドフェルメール",
@@ -37858,8 +37893,8 @@
      }
     }
    ],
-   "made_at": "2026-12-25 18:45",
-   "base_at": "2026-12-25 18:30",
+   "made_at": "2026-12-25 19:15",
+   "base_at": "2026-12-25 19:12",
    "base_status": "listed"
   },
   {
@@ -37872,11 +37907,12 @@
    "surface": "芝",
    "distance": 2000,
    "post_time": "14:35",
-   "prob": 28.5,
+   "prob": 21.0,
+   "prob_raw": 28.5,
    "number_fixed": false,
    "class_known": true,
    "head_count": 12,
-   "updated_at": "2026-12-25 18:45",
+   "updated_at": "2026-12-25 19:15",
    "rules": "2026-12-22",
    "buy": false,
    "no_prev_jra": 0,
@@ -38786,8 +38822,8 @@
      }
     }
    ],
-   "made_at": "2026-12-25 18:45",
-   "base_at": "2026-12-25 18:30",
+   "made_at": "2026-12-25 19:15",
+   "base_at": "2026-12-25 19:12",
    "base_status": "below"
   },
   {
@@ -38800,11 +38836,12 @@
    "surface": "ダート",
    "distance": 1400,
    "post_time": "15:15",
-   "prob": 66.2,
+   "prob": 56.8,
+   "prob_raw": 66.2,
    "number_fixed": false,
    "class_known": true,
    "head_count": 15,
-   "updated_at": "2026-12-25 18:45",
+   "updated_at": "2026-12-25 19:15",
    "rules": "2026-12-22",
    "buy": true,
    "no_prev_jra": 0,
@@ -39940,8 +39977,8 @@
      }
     }
    ],
-   "made_at": "2026-12-25 18:45",
-   "base_at": "2026-12-25 18:30",
+   "made_at": "2026-12-25 19:15",
+   "base_at": "2026-12-25 19:12",
    "base_status": "listed"
   },
   {
@@ -39954,11 +39991,12 @@
    "surface": "芝",
    "distance": 1200,
    "post_time": "16:05",
-   "prob": 42.8,
+   "prob": 33.4,
+   "prob_raw": 42.8,
    "number_fixed": false,
    "class_known": true,
    "head_count": 12,
-   "updated_at": "2026-12-25 18:45",
+   "updated_at": "2026-12-25 19:15",
    "rules": "2026-12-22",
    "buy": false,
    "no_prev_jra": 0,
@@ -40864,8 +40902,8 @@
      }
     }
    ],
-   "made_at": "2026-12-25 18:45",
-   "base_at": "2026-12-25 18:30",
+   "made_at": "2026-12-25 19:15",
+   "base_at": "2026-12-25 19:12",
    "base_status": "below"
   }
  ]
