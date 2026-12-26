@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26 10:24",
+ "generated_at": "2026-12-26 10:43",
  "threshold_pct": 50,
  "bet_per_point": 300,
  "odds_fav": 2.0,
@@ -19491,7 +19491,7 @@
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-26 10:24",
+   "updated_at": "2026-12-26 10:44",
    "rules": "2026-12-25",
    "buy": false,
    "no_prev_jra": 0,
@@ -19502,7 +19502,7 @@
     "num": 14,
     "popularity": 3,
     "odds": 5.4,
-    "jockey": "三浦 皇成",
+    "jockey": "三浦",
     "points": 0,
     "items": []
    },
@@ -19513,7 +19513,7 @@
      "num": 9,
      "popularity": 6,
      "odds": 14.5,
-     "jockey": "木幡 初也",
+     "jockey": "木幡初",
      "points": 7,
      "items": [
       "初ダート",
@@ -19528,7 +19528,7 @@
      "num": 13,
      "popularity": 5,
      "odds": 5.8,
-     "jockey": "丹内 祐次",
+     "jockey": "丹内",
      "points": 5,
      "items": [
       "距離400m以上の変更",
@@ -19543,7 +19543,7 @@
      "num": 3,
      "popularity": 11,
      "odds": 48.9,
-     "jockey": "☆長浜 鴻緒",
+     "jockey": "☆長浜",
      "points": 10,
      "items": [
       "初ダート",
@@ -19559,7 +19559,7 @@
      "num": 8,
      "popularity": 8,
      "odds": 23.0,
-     "jockey": "原 優介",
+     "jockey": "原",
      "points": 6,
      "items": [
       "初ダート",
@@ -20538,8 +20538,8 @@
      }
     }
    ],
-   "made_at": "2026-12-26 10:24",
-   "base_at": "2026-12-26 10:20",
+   "made_at": "2026-12-26 10:43",
+   "base_at": "2026-12-26 10:40",
    "base_status": "below"
   },
   {
@@ -20559,7 +20559,7 @@
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-26 10:24",
+   "updated_at": "2026-12-26 10:44",
    "rules": "2026-12-25",
    "buy": false,
    "no_prev_jra": 0,
@@ -20570,7 +20570,7 @@
     "num": 13,
     "popularity": 1,
     "odds": 3.1,
-    "jockey": "菅原 明良",
+    "jockey": "菅原明",
     "points": 0,
     "items": []
    },
@@ -20581,7 +20581,7 @@
      "num": 16,
      "popularity": 5,
      "odds": 13.7,
-     "jockey": "▲遠藤 汰月",
+     "jockey": "▲遠藤",
      "points": 5,
      "items": [
       "距離400m以上の変更",
@@ -20596,7 +20596,7 @@
      "num": 5,
      "popularity": 6,
      "odds": 17.1,
-     "jockey": "◇小林 美駒",
+     "jockey": "◇小林美",
      "points": 5,
      "items": [
       "初ダート",
@@ -20610,7 +20610,7 @@
      "num": 6,
      "popularity": 16,
      "odds": 103.9,
-     "jockey": "△石神 深道",
+     "jockey": "△石神道",
      "points": 5,
      "items": [
       "初ダート",
@@ -20624,7 +20624,7 @@
      "num": 3,
      "popularity": 8,
      "odds": 22.1,
-     "jockey": "原 優介",
+     "jockey": "原",
      "points": 4,
      "items": [
       "初ダート",
@@ -21592,8 +21592,8 @@
      }
     }
    ],
-   "made_at": "2026-12-26 10:24",
-   "base_at": "2026-12-26 10:20",
+   "made_at": "2026-12-26 10:43",
+   "base_at": "2026-12-26 10:40",
    "base_status": "below"
   },
   {
@@ -21613,7 +21613,7 @@
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-26 10:24",
+   "updated_at": "2026-12-26 10:44",
    "rules": "2026-12-25",
    "buy": false,
    "no_prev_jra": 0,
@@ -21624,7 +21624,7 @@
     "num": 2,
     "popularity": 3,
     "odds": 6.0,
-    "jockey": "小林 脩斗",
+    "jockey": "小林脩",
     "points": 0,
     "items": []
    },
@@ -21635,7 +21635,7 @@
      "num": 3,
      "popularity": 6,
      "odds": 10.8,
-     "jockey": "横山 琉人",
+     "jockey": "横山琉",
      "points": 2,
      "items": [
       "有利な枠",
@@ -21648,7 +21648,7 @@
      "num": 1,
      "popularity": 15,
      "odds": 150.0,
-     "jockey": "△石神 深道",
+     "jockey": "△石神道",
      "points": 4,
      "items": [
       "距離400m以上の変更",
@@ -21662,7 +21662,7 @@
      "num": 7,
      "popularity": 11,
      "odds": 39.8,
-     "jockey": "☆長浜 鴻緒",
+     "jockey": "☆長浜",
      "points": 3,
      "items": [
       "前走の出遅れ・不利",
@@ -21675,7 +21675,7 @@
      "num": 9,
      "popularity": 12,
      "odds": 41.6,
-     "jockey": "杉原 誠人",
+     "jockey": "杉原",
      "points": 3,
      "items": [
       "距離400m以上の変更",
@@ -22641,8 +22641,8 @@
      }
     }
    ],
-   "made_at": "2026-12-26 10:24",
-   "base_at": "2026-12-26 10:20",
+   "made_at": "2026-12-26 10:43",
+   "base_at": "2026-12-26 10:40",
    "base_status": "below"
   },
   {
@@ -22662,7 +22662,7 @@
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-26 10:24",
+   "updated_at": "2026-12-26 10:44",
    "rules": "2026-12-25",
    "buy": false,
    "no_prev_jra": 0,
@@ -22673,7 +22673,7 @@
     "num": 8,
     "popularity": 1,
     "odds": 3.4,
-    "jockey": "Ｃ．ルメール",
+    "jockey": "ルメール",
     "points": 0,
     "items": []
    },
@@ -22684,7 +22684,7 @@
      "num": 11,
      "popularity": 3,
      "odds": 6.7,
-     "jockey": "荻野 極",
+     "jockey": "荻野極",
      "points": 4,
      "items": [
       "昇級2〜3戦目（前走昇級で大敗）",
@@ -22698,7 +22698,7 @@
      "num": 7,
      "popularity": 4,
      "odds": 7.6,
-     "jockey": "Ａ．プーシャン",
+     "jockey": "プーシャン",
      "points": 4,
      "items": [
       "初ブリンカー",
@@ -22711,7 +22711,7 @@
      "num": 16,
      "popularity": 11,
      "odds": 28.3,
-     "jockey": "石橋 脩",
+     "jockey": "石橋脩",
      "points": 6,
      "items": [
       "昇級2〜3戦目（前走昇級で大敗）",
@@ -22727,7 +22727,7 @@
      "num": 5,
      "popularity": 16,
      "odds": 118.8,
-     "jockey": "☆長浜 鴻緒",
+     "jockey": "☆長浜",
      "points": 6,
      "items": [
       "昇級2〜3戦目（前走昇級で大敗）",
@@ -23704,8 +23704,8 @@
      }
     }
    ],
-   "made_at": "2026-12-26 10:24",
-   "base_at": "2026-12-26 10:20",
+   "made_at": "2026-12-26 10:43",
+   "base_at": "2026-12-26 10:40",
    "base_status": "listed"
   },
   {
@@ -23725,7 +23725,7 @@
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-26 10:24",
+   "updated_at": "2026-12-26 10:44",
    "rules": "2026-12-25",
    "buy": false,
    "no_prev_jra": 0,
@@ -23736,7 +23736,7 @@
     "num": 4,
     "popularity": 3,
     "odds": 5.4,
-    "jockey": "横山 武史",
+    "jockey": "横山武",
     "points": 1,
     "items": [
      "不利な枠"
@@ -23749,7 +23749,7 @@
      "num": 13,
      "popularity": 7,
      "odds": 22.1,
-     "jockey": "三浦 皇成",
+     "jockey": "三浦",
      "points": 4,
      "items": [
       "有利な枠",
@@ -23764,7 +23764,7 @@
      "num": 10,
      "popularity": 6,
      "odds": 10.5,
-     "jockey": "Ａ．プーシャン",
+     "jockey": "プーシャン",
      "points": 3,
      "items": [
       "好走した競馬場へ",
@@ -23778,7 +23778,7 @@
      "num": 5,
      "popularity": 11,
      "odds": 44.1,
-     "jockey": "木幡 巧也",
+     "jockey": "木幡巧",
      "points": 5,
      "items": [
       "距離400m以上の変更",
@@ -23792,7 +23792,7 @@
      "num": 9,
      "popularity": 9,
      "odds": 26.2,
-     "jockey": "荻野 極",
+     "jockey": "荻野極",
      "points": 4,
      "items": [
       "好走した競馬場へ",
@@ -24777,8 +24777,8 @@
      }
     }
    ],
-   "made_at": "2026-12-26 10:24",
-   "base_at": "2026-12-26 10:20",
+   "made_at": "2026-12-26 10:43",
+   "base_at": "2026-12-26 10:40",
    "base_status": "below"
   },
   {
@@ -24786,7 +24786,7 @@
    "race_date": "2026-12-27",
    "venue": "06",
    "race_number": 8,
-   "race_name": "ハッピーエンドカップ",
+   "race_name": "ハッピーエンドC",
    "grade": "",
    "surface": "ダート",
    "distance": 1800,
@@ -24798,7 +24798,7 @@
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-26 10:24",
+   "updated_at": "2026-12-26 10:44",
    "rules": "2026-12-25",
    "buy": false,
    "no_prev_jra": 0,
@@ -24809,7 +24809,7 @@
     "num": 2,
     "popularity": 1,
     "odds": 3.6,
-    "jockey": "Ｃ．デムーロ",
+    "jockey": "Ｃデムーロ",
     "points": 1,
     "items": [
      "不利な枠"
@@ -24822,7 +24822,7 @@
      "num": 16,
      "popularity": 4,
      "odds": 8.5,
-     "jockey": "大野 拓弥",
+     "jockey": "大野",
      "points": 3,
      "items": [
       "有利な枠",
@@ -24836,7 +24836,7 @@
      "num": 9,
      "popularity": 6,
      "odds": 13.4,
-     "jockey": "Ａ．プーシャン",
+     "jockey": "プーシャン",
      "points": 3,
      "items": [
       "好走した競馬場へ",
@@ -24850,7 +24850,7 @@
      "num": 10,
      "popularity": 9,
      "odds": 26.5,
-     "jockey": "武藤 雅",
+     "jockey": "武藤",
      "points": 7,
      "items": [
       "初ダート",
@@ -24865,7 +24865,7 @@
      "num": 13,
      "popularity": 11,
      "odds": 30.5,
-     "jockey": "横山 和生",
+     "jockey": "横山和",
      "points": 6,
      "items": [
       "昇級2〜3戦目（前走昇級で大敗）",
@@ -25856,8 +25856,8 @@
      }
     }
    ],
-   "made_at": "2026-12-26 10:24",
-   "base_at": "2026-12-26 10:20",
+   "made_at": "2026-12-26 10:43",
+   "base_at": "2026-12-26 10:40",
    "base_status": "listed"
   },
   {
@@ -25865,7 +25865,7 @@
    "race_date": "2026-12-27",
    "venue": "06",
    "race_number": 9,
-   "race_name": "グッドラックハンデ",
+   "race_name": "グッドラックHC",
    "grade": "",
    "surface": "芝",
    "distance": 2500,
@@ -25877,7 +25877,7 @@
    "number_fixed": true,
    "class_known": true,
    "head_count": 14,
-   "updated_at": "2026-12-26 10:24",
+   "updated_at": "2026-12-26 10:44",
    "rules": "2026-12-25",
    "buy": false,
    "no_prev_jra": 0,
@@ -25888,7 +25888,7 @@
     "num": 3,
     "popularity": 4,
     "odds": 6.2,
-    "jockey": "Ｃ．ルメール",
+    "jockey": "ルメール",
     "points": 2,
     "items": [
      "距離延長"
@@ -25901,7 +25901,7 @@
      "num": 1,
      "popularity": 5,
      "odds": 19.5,
-     "jockey": "岩田 康誠",
+     "jockey": "岩田康",
      "points": 4,
      "items": [
       "有利な枠",
@@ -25916,7 +25916,7 @@
      "num": 9,
      "popularity": 6,
      "odds": 23.7,
-     "jockey": "菅原 明良",
+     "jockey": "菅原明",
      "points": 4,
      "items": [
       "距離400m以上の変更",
@@ -25930,7 +25930,7 @@
      "num": 10,
      "popularity": 10,
      "odds": 70.1,
-     "jockey": "杉原 誠人",
+     "jockey": "杉原",
      "points": 9,
      "items": [
       "大敗続きから着差が縮んだ",
@@ -25948,7 +25948,7 @@
      "num": 4,
      "popularity": 14,
      "odds": 329.5,
-     "jockey": "嶋田 純次",
+     "jockey": "嶋田",
      "points": 5,
      "items": [
       "距離400m以上の変更",
@@ -26821,8 +26821,8 @@
      }
     }
    ],
-   "made_at": "2026-12-26 10:24",
-   "base_at": "2026-12-26 10:20",
+   "made_at": "2026-12-26 10:43",
+   "base_at": "2026-12-26 10:40",
    "base_status": "below"
   },
   {
@@ -26842,7 +26842,7 @@
    "number_fixed": true,
    "class_known": true,
    "head_count": 13,
-   "updated_at": "2026-12-26 10:24",
+   "updated_at": "2026-12-26 10:44",
    "rules": "2026-12-25",
    "buy": false,
    "no_prev_jra": 0,
@@ -26853,7 +26853,7 @@
     "num": 13,
     "popularity": 3,
     "odds": 8.7,
-    "jockey": "丹内 祐次",
+    "jockey": "丹内",
     "points": 0,
     "items": []
    },
@@ -26864,7 +26864,7 @@
      "num": 12,
      "popularity": 5,
      "odds": 10.3,
-     "jockey": "大野 拓弥",
+     "jockey": "大野",
      "points": 6,
      "items": [
       "格上・重賞からの戻り",
@@ -26879,7 +26879,7 @@
      "num": 5,
      "popularity": 6,
      "odds": 34.0,
-     "jockey": "石橋 脩",
+     "jockey": "石橋脩",
      "points": 5,
      "items": [
       "大敗続きから着差が縮んだ",
@@ -26894,7 +26894,7 @@
      "num": 10,
      "popularity": 10,
      "odds": 55.9,
-     "jockey": "荻野 極",
+     "jockey": "荻野極",
      "points": 4,
      "items": [
       "休み明け2〜3戦目",
@@ -26909,7 +26909,7 @@
      "num": 2,
      "popularity": 13,
      "odds": 179.8,
-     "jockey": "黛 弘人",
+     "jockey": "黛",
      "points": 4,
      "items": [
       "距離400m以上の変更",
@@ -27719,8 +27719,8 @@
      }
     }
    ],
-   "made_at": "2026-12-26 10:24",
-   "base_at": "2026-12-26 10:20",
+   "made_at": "2026-12-26 10:43",
+   "base_at": "2026-12-26 10:40",
    "base_status": "below"
   },
   {
@@ -27740,7 +27740,7 @@
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-26 10:24",
+   "updated_at": "2026-12-26 10:44",
    "rules": "2026-12-25",
    "buy": true,
    "no_prev_jra": 0,
@@ -28818,7 +28818,7 @@
      }
     }
    ],
-   "made_at": "2026-12-26 10:24",
+   "made_at": "2026-12-26 10:43",
    "base_at": "2026-12-26 00:05",
    "base_status": "listed"
   },
@@ -28827,7 +28827,7 @@
    "race_date": "2026-12-27",
    "venue": "06",
    "race_number": 12,
-   "race_name": "2026ファイナルS",
+   "race_name": "ファイナルS",
    "grade": "",
    "surface": "芝",
    "distance": 1600,
@@ -28839,7 +28839,7 @@
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-26 10:24",
+   "updated_at": "2026-12-26 10:44",
    "rules": "2026-12-25",
    "buy": false,
    "no_prev_jra": 0,
@@ -28850,7 +28850,7 @@
     "num": 3,
     "popularity": 2,
     "odds": 4.7,
-    "jockey": "Ｔ．マーカンド",
+    "jockey": "マーカンド",
     "points": 0,
     "items": []
    },
@@ -28861,7 +28861,7 @@
      "num": 2,
      "popularity": 6,
      "odds": 11.9,
-     "jockey": "松山 弘平",
+     "jockey": "松山",
      "points": 4,
      "items": [
       "有利な枠",
@@ -28876,7 +28876,7 @@
      "num": 13,
      "popularity": 3,
      "odds": 6.1,
-     "jockey": "岩田 望来",
+     "jockey": "岩田望",
      "points": 2,
      "items": [
       "上位騎手・好走騎手へ乗替",
@@ -28889,7 +28889,7 @@
      "num": 15,
      "popularity": 11,
      "odds": 49.5,
-     "jockey": "菅原 明良",
+     "jockey": "菅原明",
      "points": 10,
      "items": [
       "昇級2〜3戦目（前走昇級で大敗）",
@@ -28908,7 +28908,7 @@
      "num": 1,
      "popularity": 9,
      "odds": 19.1,
-     "jockey": "岩田 康誠",
+     "jockey": "岩田康",
      "points": 8,
      "items": [
       "前走の出遅れ・不利",
@@ -29919,8 +29919,8 @@
      }
     }
    ],
-   "made_at": "2026-12-26 10:24",
-   "base_at": "2026-12-26 10:20",
+   "made_at": "2026-12-26 10:43",
+   "base_at": "2026-12-26 10:40",
    "base_status": "below"
   },
   {
@@ -29940,7 +29940,7 @@
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-26 10:24",
+   "updated_at": "2026-12-26 10:44",
    "rules": "2026-12-25",
    "buy": true,
    "no_prev_jra": 0,
@@ -29951,7 +29951,7 @@
     "num": 2,
     "popularity": 2,
     "odds": 6.8,
-    "jockey": "西村 淳也",
+    "jockey": "西村淳",
     "points": 1,
     "items": [
      "不利な枠"
@@ -29964,7 +29964,7 @@
      "num": 10,
      "popularity": 6,
      "odds": 10.6,
-     "jockey": "北村 友一",
+     "jockey": "北村友",
      "points": 7,
      "items": [
       "初ダート",
@@ -29980,7 +29980,7 @@
      "num": 4,
      "popularity": 5,
      "odds": 10.1,
-     "jockey": "浜中 俊",
+     "jockey": "浜中",
      "points": 4,
      "items": [
       "初ダート",
@@ -29993,7 +29993,7 @@
      "num": 11,
      "popularity": 16,
      "odds": 75.6,
-     "jockey": "▲和田 陽希",
+     "jockey": "▲和田陽",
      "points": 8,
      "items": [
       "初ブリンカー",
@@ -30009,7 +30009,7 @@
      "num": 16,
      "popularity": 12,
      "odds": 26.7,
-     "jockey": "吉村 誠之助",
+     "jockey": "吉村",
      "points": 6,
      "items": [
       "初ダート",
@@ -30978,8 +30978,8 @@
      }
     }
    ],
-   "made_at": "2026-12-26 10:24",
-   "base_at": "2026-12-26 10:20",
+   "made_at": "2026-12-26 10:43",
+   "base_at": "2026-12-26 10:40",
    "base_status": "listed"
   },
   {
@@ -30999,7 +30999,7 @@
    "number_fixed": true,
    "class_known": true,
    "head_count": 11,
-   "updated_at": "2026-12-26 10:24",
+   "updated_at": "2026-12-26 10:44",
    "rules": "2026-12-25",
    "buy": false,
    "no_prev_jra": 0,
@@ -31010,7 +31010,7 @@
     "num": 5,
     "popularity": 1,
     "odds": 2.2,
-    "jockey": "西村 淳也",
+    "jockey": "西村淳",
     "points": 0,
     "items": []
    },
@@ -31021,7 +31021,7 @@
      "num": 10,
      "popularity": 4,
      "odds": 18.9,
-     "jockey": "鮫島 克駿",
+     "jockey": "鮫島駿",
      "points": 3,
      "items": [
       "有利な枠",
@@ -31035,7 +31035,7 @@
      "num": 8,
      "popularity": 6,
      "odds": 23.0,
-     "jockey": "松若 風馬",
+     "jockey": "松若",
      "points": 3,
      "items": [
       "有利な枠",
@@ -31049,7 +31049,7 @@
      "num": 11,
      "popularity": 10,
      "odds": 85.2,
-     "jockey": "吉村 誠之助",
+     "jockey": "吉村",
      "points": 5,
      "items": [
       "初ダート",
@@ -31063,7 +31063,7 @@
      "num": 4,
      "popularity": 8,
      "odds": 50.1,
-     "jockey": "中井 裕二",
+     "jockey": "中井",
      "points": 2,
      "items": [
       "夏の牝馬・冬の牡馬",
@@ -31722,8 +31722,8 @@
      }
     }
    ],
-   "made_at": "2026-12-26 10:24",
-   "base_at": "2026-12-26 10:20",
+   "made_at": "2026-12-26 10:43",
+   "base_at": "2026-12-26 10:40",
    "base_status": "below"
   },
   {
@@ -31743,7 +31743,7 @@
    "number_fixed": true,
    "class_known": true,
    "head_count": 15,
-   "updated_at": "2026-12-26 10:24",
+   "updated_at": "2026-12-26 10:44",
    "rules": "2026-12-25",
    "buy": false,
    "no_prev_jra": 0,
@@ -31754,7 +31754,7 @@
     "num": 8,
     "popularity": 4,
     "odds": 8.1,
-    "jockey": "Ｍ．デムーロ",
+    "jockey": "Ｍデムーロ",
     "points": 0,
     "items": []
    },
@@ -31765,7 +31765,7 @@
      "num": 4,
      "popularity": 3,
      "odds": 6.4,
-     "jockey": "坂井 瑠星",
+     "jockey": "坂井",
      "points": 2,
      "items": [
       "上位騎手・好走騎手へ乗替",
@@ -31778,7 +31778,7 @@
      "num": 3,
      "popularity": 5,
      "odds": 24.0,
-     "jockey": "▲河原田 菜々",
+     "jockey": "▲河原田",
      "points": 2,
      "items": [
       "有利な枠",
@@ -31791,7 +31791,7 @@
      "num": 9,
      "popularity": 15,
      "odds": 227.0,
-     "jockey": "秋山 稔樹",
+     "jockey": "秋山稔",
      "points": 4,
      "items": [
       "初ブリンカー",
@@ -31804,7 +31804,7 @@
      "num": 7,
      "popularity": 8,
      "odds": 29.9,
-     "jockey": "吉村 誠之助",
+     "jockey": "吉村",
      "points": 1,
      "items": [
       "夏の牝馬・冬の牡馬"
@@ -32702,8 +32702,8 @@
      }
     }
    ],
-   "made_at": "2026-12-26 10:24",
-   "base_at": "2026-12-26 10:20",
+   "made_at": "2026-12-26 10:43",
+   "base_at": "2026-12-26 10:40",
    "base_status": "below"
   },
   {
@@ -32723,7 +32723,7 @@
    "number_fixed": true,
    "class_known": true,
    "head_count": 16,
-   "updated_at": "2026-12-26 10:24",
+   "updated_at": "2026-12-26 10:44",
    "rules": "2026-12-25",
    "buy": false,
    "no_prev_jra": 0,
@@ -32734,7 +32734,7 @@
     "num": 10,
     "popularity": 1,
     "odds": 4.1,
-    "jockey": "菱田 裕二",
+    "jockey": "菱田",
     "points": 0,
     "items": []
    },
@@ -32745,7 +32745,7 @@
      "num": 3,
      "popularity": 4,
      "odds": 10.3,
-     "jockey": "西村 淳也",
+     "jockey": "西村淳",
      "points": 6,
      "items": [
       "初ダート",
@@ -32760,7 +32760,7 @@
      "num": 6,
      "popularity": 5,
      "odds": 11.2,
-     "jockey": "小崎 綾也",
+     "jockey": "小崎",
      "points": 4,
      "items": [
       "初ダート",
@@ -32773,7 +32773,7 @@
      "num": 4,
      "popularity": 9,
      "odds": 24.0,
-     "jockey": "☆田山 旺佑",
+     "jockey": "☆田山",
      "points": 3,
      "items": [
       "昇級2〜3戦目（前走昇級で大敗）",
@@ -32786,7 +32786,7 @@
      "num": 7,
      "popularity": 13,
      "odds": 42.1,
-     "jockey": "幸 英明",
+     "jockey": "幸",
      "points": 3,
      "items": [
       "距離400m以上の変更",
@@ -33776,8 +33776,8 @@
      }
     }
    ],
-   "made_at": "2026-12-26 10:24",
-   "base_at": "2026-12-26 10:20",
+   "made_at": "2026-12-26 10:43",
+   "base_at": "2026-12-26 10:40",
    "base_status": "below"
   },
   {
@@ -33797,7 +33797,7 @@
    "number_fixed": true,
    "class_known": true,
    "head_count": 10,
-   "updated_at": "2026-12-26 10:24",
+   "updated_at": "2026-12-26 10:44",
    "rules": "2026-12-25",
    "buy": false,
    "no_prev_jra": 0,
@@ -33808,7 +33808,7 @@
     "num": 1,
     "popularity": 3,
     "odds": 7.2,
-    "jockey": "池添 謙一",
+    "jockey": "池添",
     "points": 0,
     "items": []
    },
@@ -33819,7 +33819,7 @@
      "num": 5,
      "popularity": 5,
      "odds": 14.8,
-     "jockey": "西村 淳也",
+     "jockey": "西村淳",
      "points": 3,
      "items": [
       "好走した競馬場へ",
@@ -33833,7 +33833,7 @@
      "num": 8,
      "popularity": 8,
      "odds": 18.7,
-     "jockey": "Ｍ．デムーロ",
+     "jockey": "Ｍデムーロ",
      "points": 3,
      "items": [
       "好走した競馬場へ",
@@ -33847,7 +33847,7 @@
      "num": 9,
      "popularity": 10,
      "odds": 45.0,
-     "jockey": "▲河原田 菜々",
+     "jockey": "▲河原田",
      "points": 3,
      "items": [
       "昇級2〜3戦目（前走昇級で大敗）",
@@ -33860,7 +33860,7 @@
      "num": 3,
      "popularity": 9,
      "odds": 21.0,
-     "jockey": "☆田山 旺佑",
+     "jockey": "☆田山",
      "points": 2,
      "items": [
       "上位騎手・好走騎手へ乗替",
@@ -34487,8 +34487,8 @@
      }
     }
    ],
-   "made_at": "2026-12-26 10:24",
-   "base_at": "2026-12-26 10:20",
+   "made_at": "2026-12-26 10:43",
+   "base_at": "2026-12-26 10:40",
    "base_status": "below"
   },
   {
@@ -34496,7 +34496,7 @@
    "race_date": "2026-12-27",
    "venue": "09",
    "race_number": 9,
-   "race_name": "フォーチュンカップ",
+   "race_name": "フォーチュンC",
    "grade": "",
    "surface": "芝",
    "distance": 1600,
@@ -34508,7 +34508,7 @@
    "number_fixed": true,
    "class_known": true,
    "head_count": 14,
-   "updated_at": "2026-12-26 10:24",
+   "updated_at": "2026-12-26 10:44",
    "rules": "2026-12-25",
    "buy": false,
    "no_prev_jra": 0,
@@ -34519,7 +34519,7 @@
     "num": 9,
     "popularity": 1,
     "odds": 3.6,
-    "jockey": "西村 淳也",
+    "jockey": "西村淳",
     "points": 1,
     "items": [
      "斤量2kg以上増"
@@ -34532,7 +34532,7 @@
      "num": 2,
      "popularity": 6,
      "odds": 13.1,
-     "jockey": "吉村 誠之助",
+     "jockey": "吉村",
      "points": 4,
      "items": [
       "有利な枠",
@@ -34547,7 +34547,7 @@
      "num": 4,
      "popularity": 3,
      "odds": 6.4,
-     "jockey": "丸山 元気",
+     "jockey": "丸山",
      "points": 3,
      "items": [
       "休み明け2〜3戦目",
@@ -34561,7 +34561,7 @@
      "num": 12,
      "popularity": 12,
      "odds": 53.3,
-     "jockey": "斎藤 新",
+     "jockey": "斎藤",
      "points": 4,
      "items": [
       "昇級2〜3戦目（前走昇級で大敗）",
@@ -34575,7 +34575,7 @@
      "num": 6,
      "popularity": 9,
      "odds": 17.2,
-     "jockey": "高杉 吏麒",
+     "jockey": "高杉",
      "points": 3,
      "items": [
       "好走した競馬場へ",
@@ -35438,8 +35438,8 @@
      }
     }
    ],
-   "made_at": "2026-12-26 10:24",
-   "base_at": "2026-12-26 10:20",
+   "made_at": "2026-12-26 10:43",
+   "base_at": "2026-12-26 10:40",
    "base_status": "listed"
   },
   {
@@ -35447,7 +35447,7 @@
    "race_date": "2026-12-27",
    "venue": "09",
    "race_number": 10,
-   "race_name": "サンクフルステークス",
+   "race_name": "サンクフルS",
    "grade": "",
    "surface": "芝",
    "distance": 2000,
@@ -35459,7 +35459,7 @@
    "number_fixed": true,
    "class_known": true,
    "head_count": 12,
-   "updated_at": "2026-12-26 10:24",
+   "updated_at": "2026-12-26 10:44",
    "rules": "2026-12-25",
    "buy": false,
    "no_prev_jra": 0,
@@ -35470,7 +35470,7 @@
     "num": 12,
     "popularity": 2,
     "odds": 4.6,
-    "jockey": "坂井 瑠星",
+    "jockey": "坂井",
     "points": 1,
     "items": [
      "不利な枠"
@@ -35483,7 +35483,7 @@
      "num": 9,
      "popularity": 4,
      "odds": 7.9,
-     "jockey": "池添 謙一",
+     "jockey": "池添",
      "points": 3,
      "items": [
       "格上・重賞からの戻り"
@@ -35495,7 +35495,7 @@
      "num": 6,
      "popularity": 7,
      "odds": 10.2,
-     "jockey": "浜中 俊",
+     "jockey": "浜中",
      "points": 3,
      "items": [
       "昇級2〜3戦目（前走昇級で大敗）",
@@ -35508,7 +35508,7 @@
      "num": 10,
      "popularity": 10,
      "odds": 73.0,
-     "jockey": "小沢 大仁",
+     "jockey": "小沢",
      "points": 2,
      "items": [
       "前走馬体重±10kgで敗退",
@@ -35521,7 +35521,7 @@
      "num": 4,
      "popularity": 11,
      "odds": 98.3,
-     "jockey": "菱田 裕二",
+     "jockey": "菱田",
      "points": 2,
      "items": [
       "前走馬体重±10kgで敗退",
@@ -36262,8 +36262,8 @@
      }
     }
    ],
-   "made_at": "2026-12-26 10:24",
-   "base_at": "2026-12-26 10:20",
+   "made_at": "2026-12-26 10:43",
+   "base_at": "2026-12-26 10:40",
    "base_status": "below"
   },
   {
@@ -36283,7 +36283,7 @@
    "number_fixed": true,
    "class_known": true,
    "head_count": 15,
-   "updated_at": "2026-12-26 10:24",
+   "updated_at": "2026-12-26 10:44",
    "rules": "2026-12-25",
    "buy": true,
    "no_prev_jra": 0,
@@ -36294,7 +36294,7 @@
     "num": 11,
     "popularity": 4,
     "odds": 7.3,
-    "jockey": "西村 淳也",
+    "jockey": "西村淳",
     "points": 1,
     "items": [
      "5ヶ月以上の休み明け"
@@ -36307,7 +36307,7 @@
      "num": 5,
      "popularity": 3,
      "odds": 7.1,
-     "jockey": "鮫島 克駿",
+     "jockey": "鮫島駿",
      "points": 6,
      "items": [
       "初ダート",
@@ -36320,7 +36320,7 @@
      "num": 12,
      "popularity": 15,
      "odds": 69.4,
-     "jockey": "富田 暁",
+     "jockey": "富田",
      "points": 8,
      "items": [
       "初ダート",
@@ -36336,7 +36336,7 @@
      "num": 14,
      "popularity": 10,
      "odds": 25.0,
-     "jockey": "菱田 裕二",
+     "jockey": "菱田",
      "points": 6,
      "items": [
       "初ブリンカー",
@@ -36351,7 +36351,7 @@
      "num": 9,
      "popularity": 11,
      "odds": 31.3,
-     "jockey": "斎藤 新",
+     "jockey": "斎藤",
      "points": 5,
      "items": [
       "昇級2〜3戦目（前走昇級で大敗）",
@@ -37287,8 +37287,8 @@
      }
     }
    ],
-   "made_at": "2026-12-26 10:24",
-   "base_at": "2026-12-26 10:20",
+   "made_at": "2026-12-26 10:43",
+   "base_at": "2026-12-26 10:40",
    "base_status": "listed"
   },
   {
@@ -37308,7 +37308,7 @@
    "number_fixed": true,
    "class_known": true,
    "head_count": 12,
-   "updated_at": "2026-12-26 10:24",
+   "updated_at": "2026-12-26 10:44",
    "rules": "2026-12-25",
    "buy": false,
    "no_prev_jra": 0,
@@ -37319,7 +37319,7 @@
     "num": 4,
     "popularity": 3,
     "odds": 6.9,
-    "jockey": "幸 英明",
+    "jockey": "幸",
     "points": 0,
     "items": []
    },
@@ -37330,7 +37330,7 @@
      "num": 10,
      "popularity": 6,
      "odds": 15.1,
-     "jockey": "富田 暁",
+     "jockey": "富田",
      "points": 6,
      "items": [
       "初ブリンカー",
@@ -37344,7 +37344,7 @@
      "num": 1,
      "popularity": 9,
      "odds": 25.1,
-     "jockey": "西村 淳也",
+     "jockey": "西村淳",
      "points": 3,
      "items": [
       "有利な枠",
@@ -37358,7 +37358,7 @@
      "num": 7,
      "popularity": 11,
      "odds": 33.0,
-     "jockey": "丸山 元気",
+     "jockey": "丸山",
      "points": 3,
      "items": [
       "上位騎手・好走騎手へ乗替",
@@ -37372,7 +37372,7 @@
      "num": 12,
      "popularity": 8,
      "odds": 24.8,
-     "jockey": "鮫島 克駿",
+     "jockey": "鮫島駿",
      "points": 2,
      "items": [
       "前走馬体重±10kgで敗退",
@@ -38104,8 +38104,8 @@
      }
     }
    ],
-   "made_at": "2026-12-26 10:24",
-   "base_at": "2026-12-26 10:20",
+   "made_at": "2026-12-26 10:43",
+   "base_at": "2026-12-26 10:40",
    "base_status": "below"
   }
  ]
