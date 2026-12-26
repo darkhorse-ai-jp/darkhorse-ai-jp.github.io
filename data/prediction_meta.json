@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26 10:00",
+  "generated_at": "2026-12-26 10:20",
   "target_dates": [
     "2026-12-26",
     "2026-12-27"
@@ -16,7 +16,7 @@
       "cut_by_top": 0,
       "listed_before_numbers": 0,
       "kept_odds": 0,
-      "generated_at": "2026-12-26 10:00"
+      "generated_at": "2026-12-26 10:20"
     },
     "2026-12-27": {
       "total": 24,
@@ -26,9 +26,9 @@
       "pending": 0,
       "failed": 0,
       "cut_by_top": 0,
-      "listed_before_numbers": 5,
+      "listed_before_numbers": 0,
       "kept_odds": 1,
-      "generated_at": "2026-12-26 10:00"
+      "generated_at": "2026-12-26 10:20"
     }
   },
   "total": 48,
@@ -38,6 +38,6 @@
   "pending": 0,
   "failed": 0,
   "cut_by_top": 0,
-  "listed_before_numbers": 5,
+  "listed_before_numbers": 0,
   "kept_odds": 1
 }
