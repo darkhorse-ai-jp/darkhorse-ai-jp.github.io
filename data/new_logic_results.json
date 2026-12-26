@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-21 19:08",
+ "generated_at": "2026-12-26 18:30",
  "since": "2026-12-19",
  "total": {
-  "races": 26,
+  "races": 27,
   "hits": 0,
-  "bet": 46800,
+  "bet": 48600,
   "ret": 0,
   "roi": 0.0,
-  "pending": 0,
+  "pending": 3,
   "no_numbers": 0
  },
  "races": [
@@ -1284,6 +1284,175 @@
     10,
     2
    ]
+  },
+  {
+   "race_id": "202606050707",
+   "race_date": "2026-12-26",
+   "venue": "06",
+   "race_number": 7,
+   "race_name": "3歳以上1勝クラス",
+   "prob": 56.2,
+   "post_time": "13:20",
+   "horses": [
+    {
+     "role": "axis",
+     "num": 10,
+     "name": "ゴンファロニエーレ"
+    },
+    {
+     "role": "mid",
+     "num": 5,
+     "name": "マジックファイヤー"
+    },
+    {
+     "role": "mid",
+     "num": 15,
+     "name": "ポッドクロス"
+    },
+    {
+     "role": "big",
+     "num": 8,
+     "name": "サトノマティーニ"
+    },
+    {
+     "role": "big",
+     "num": 14,
+     "name": "タイキアロハ"
+    }
+   ],
+   "points": 6,
+   "bet_per_point": 300,
+   "number_fixed": true,
+   "status": "settled",
+   "hit": false,
+   "bet": 1800,
+   "ret": 0,
+   "refund_points": 0,
+   "top3": [
+    4,
+    17,
+    16
+   ]
+  },
+  {
+   "race_id": "202606050811",
+   "race_date": "2026-12-27",
+   "venue": "06",
+   "race_number": 11,
+   "race_name": "有馬記念",
+   "prob": 51.5,
+   "post_time": "15:40",
+   "horses": [
+    {
+     "role": "axis",
+     "num": 1,
+     "name": "クロワデュノール"
+    },
+    {
+     "role": "mid",
+     "num": 8,
+     "name": "メイショウタバル"
+    },
+    {
+     "role": "mid",
+     "num": 13,
+     "name": "ロブチェン"
+    },
+    {
+     "role": "big",
+     "num": 5,
+     "name": "ファミリータイム"
+    },
+    {
+     "role": "big",
+     "num": 15,
+     "name": "バステール"
+    }
+   ],
+   "points": 6,
+   "bet_per_point": 300,
+   "number_fixed": true,
+   "status": "pending"
+  },
+  {
+   "race_id": "202609050801",
+   "race_date": "2026-12-27",
+   "venue": "09",
+   "race_number": 1,
+   "race_name": "2歳未勝利",
+   "prob": 52.8,
+   "post_time": "09:35",
+   "horses": [
+    {
+     "role": "axis",
+     "num": 2,
+     "name": "ソウカイファンキー"
+    },
+    {
+     "role": "mid",
+     "num": 10,
+     "name": "タイドビート"
+    },
+    {
+     "role": "mid",
+     "num": 4,
+     "name": "コトテーラー"
+    },
+    {
+     "role": "big",
+     "num": 11,
+     "name": "ゲームイズマイン"
+    },
+    {
+     "role": "big",
+     "num": 16,
+     "name": "ブラックパンツァー"
+    }
+   ],
+   "points": 6,
+   "bet_per_point": 300,
+   "number_fixed": true,
+   "status": "pending"
+  },
+  {
+   "race_id": "202609050811",
+   "race_date": "2026-12-27",
+   "venue": "09",
+   "race_number": 11,
+   "race_name": "ギャラクシーS",
+   "prob": 56.8,
+   "post_time": "15:15",
+   "horses": [
+    {
+     "role": "axis",
+     "num": 11,
+     "name": "エストレヤデベレン"
+    },
+    {
+     "role": "mid",
+     "num": 5,
+     "name": "トウカイマシェリ"
+    },
+    {
+     "role": "big",
+     "num": 12,
+     "name": "メイショウシンタケ"
+    },
+    {
+     "role": "big",
+     "num": 14,
+     "name": "アドマイヤデイトナ"
+    },
+    {
+     "role": "big",
+     "num": 9,
+     "name": "ドンレパルス"
+    }
+   ],
+   "points": 6,
+   "bet_per_point": 300,
+   "number_fixed": true,
+   "status": "pending"
   }
  ]
 }

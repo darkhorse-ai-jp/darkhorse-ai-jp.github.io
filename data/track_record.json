@@ -2472,6 +2472,304 @@
    14,
    1
   ],
-  "status": "pending"
+  "status": "settled",
+  "hit": false,
+  "bet": 1800,
+  "payout": 0,
+  "refund_points": 0,
+  "result": [
+   [
+    "8-10-11",
+    45930
+   ]
+  ]
+ },
+ {
+  "race_id": "202609050704",
+  "race_date": "2026-12-26",
+  "venue": "09",
+  "race_number": 4,
+  "race_name": "2歳未勝利",
+  "post_time": "11:15",
+  "prob": 51.4,
+  "buy_str": "軸6 ／ 中穴10・1 ／ 穴7・3・13",
+  "bet_per_point": 300,
+  "bet_amount": 1800,
+  "predicted_at": "2026-12-26 10:00",
+  "axis": [
+   6
+  ],
+  "mid": [
+   10,
+   1
+  ],
+  "upset": [
+   7,
+   3,
+   13
+  ],
+  "status": "settled",
+  "hit": false,
+  "bet": 1800,
+  "payout": 0,
+  "refund_points": 0,
+  "result": [
+   [
+    "6-8-10",
+    1020
+   ]
+  ]
+ },
+ {
+  "race_id": "202609050707",
+  "race_date": "2026-12-26",
+  "venue": "09",
+  "race_number": 7,
+  "race_name": "3歳以上2勝クラス",
+  "post_time": "13:05",
+  "prob": 55.4,
+  "buy_str": "軸4 ／ 中穴13・3 ／ 穴10・9・8",
+  "bet_per_point": 300,
+  "bet_amount": 1800,
+  "predicted_at": "2026-12-26 10:00",
+  "axis": [
+   4
+  ],
+  "mid": [
+   13,
+   3
+  ],
+  "upset": [
+   10,
+   9,
+   8
+  ],
+  "status": "settled",
+  "hit": true,
+  "bet": 1800,
+  "payout": 4140,
+  "refund_points": 0,
+  "result": [
+   [
+    "4-10-13",
+    1380
+   ]
+  ]
+ },
+ {
+  "race_id": "202606050707",
+  "race_date": "2026-12-26",
+  "venue": "06",
+  "race_number": 7,
+  "race_name": "3歳以上1勝クラス",
+  "post_time": "13:20",
+  "prob": 68.0,
+  "buy_str": "軸10 ／ 中穴15・5 ／ 穴9・3・11",
+  "bet_per_point": 300,
+  "bet_amount": 1800,
+  "predicted_at": "2026-12-26 10:00",
+  "axis": [
+   10
+  ],
+  "mid": [
+   15,
+   5
+  ],
+  "upset": [
+   9,
+   3,
+   11
+  ],
+  "status": "settled",
+  "hit": false,
+  "bet": 1800,
+  "payout": 0,
+  "refund_points": 0,
+  "result": [
+   [
+    "4-16-17",
+    252080
+   ]
+  ]
+ },
+ {
+  "race_id": "202606050708",
+  "race_date": "2026-12-26",
+  "venue": "06",
+  "race_number": 8,
+  "race_name": "3歳以上1勝クラス",
+  "post_time": "13:50",
+  "prob": 57.4,
+  "buy_str": "軸3 ／ 中穴2・14 ／ 穴5・7・11",
+  "bet_per_point": 300,
+  "bet_amount": 1800,
+  "predicted_at": "2026-12-26 10:00",
+  "axis": [
+   3
+  ],
+  "mid": [
+   2,
+   14
+  ],
+  "upset": [
+   5,
+   7,
+   11
+  ],
+  "status": "settled",
+  "hit": false,
+  "bet": 1800,
+  "payout": 0,
+  "refund_points": 0,
+  "result": [
+   [
+    "3-4-7",
+    10710
+   ]
+  ]
+ },
+ {
+  "race_id": "202609050709",
+  "race_date": "2026-12-26",
+  "venue": "09",
+  "race_number": 9,
+  "race_name": "3歳以上2勝クラス",
+  "post_time": "14:05",
+  "prob": 60.8,
+  "buy_str": "軸14 ／ 中穴15・1 ／ 穴9・7・4",
+  "bet_per_point": 300,
+  "bet_amount": 1800,
+  "predicted_at": "2026-12-26 10:00",
+  "axis": [
+   14
+  ],
+  "mid": [
+   15,
+   1
+  ],
+  "upset": [
+   9,
+   7,
+   4
+  ],
+  "status": "settled",
+  "hit": true,
+  "bet": 1800,
+  "payout": 8010,
+  "refund_points": 0,
+  "result": [
+   [
+    "9-14-15",
+    2670
+   ]
+  ]
+ },
+ {
+  "race_id": "202606050709",
+  "race_date": "2026-12-26",
+  "venue": "06",
+  "race_number": 9,
+  "race_name": "ベストウィッシュC",
+  "post_time": "14:20",
+  "prob": 59.5,
+  "buy_str": "軸8 ／ 中穴1・2 ／ 穴4・14・5",
+  "bet_per_point": 300,
+  "bet_amount": 1800,
+  "predicted_at": "2026-12-26 10:00",
+  "axis": [
+   8
+  ],
+  "mid": [
+   1,
+   2
+  ],
+  "upset": [
+   4,
+   14,
+   5
+  ],
+  "status": "settled",
+  "hit": false,
+  "bet": 1800,
+  "payout": 0,
+  "refund_points": 0,
+  "result": [
+   [
+    "5-8-14",
+    31240
+   ]
+  ]
+ },
+ {
+  "race_id": "202609050712",
+  "race_date": "2026-12-26",
+  "venue": "09",
+  "race_number": 12,
+  "race_name": "3歳以上1勝クラス",
+  "post_time": "16:05",
+  "prob": 61.3,
+  "buy_str": "軸11 ／ 中穴14・7 ／ 穴4・5・13",
+  "bet_per_point": 300,
+  "bet_amount": 1800,
+  "predicted_at": "2026-12-26 10:00",
+  "axis": [
+   11
+  ],
+  "mid": [
+   14,
+   7
+  ],
+  "upset": [
+   4,
+   5,
+   13
+  ],
+  "status": "settled",
+  "hit": false,
+  "bet": 1800,
+  "payout": 0,
+  "refund_points": 0,
+  "result": [
+   [
+    "10-11-13",
+    18360
+   ]
+  ]
+ },
+ {
+  "race_id": "202606050712",
+  "race_date": "2026-12-26",
+  "venue": "06",
+  "race_number": 12,
+  "race_name": "グレイトフルS",
+  "post_time": "16:25",
+  "prob": 56.4,
+  "buy_str": "軸3 ／ 中穴11・16 ／ 穴13・1・12",
+  "bet_per_point": 300,
+  "bet_amount": 1800,
+  "predicted_at": "2026-12-26 10:00",
+  "axis": [
+   3
+  ],
+  "mid": [
+   11,
+   16
+  ],
+  "upset": [
+   13,
+   1,
+   12
+  ],
+  "status": "settled",
+  "hit": false,
+  "bet": 1800,
+  "payout": 0,
+  "refund_points": 0,
+  "result": [
+   [
+    "1-7-13",
+    218100
+   ]
+  ]
  }
 ]
