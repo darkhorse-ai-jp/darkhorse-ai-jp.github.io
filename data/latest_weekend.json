@@ -1,15 +1,16 @@
 {
   "dates": [
-    "2026-12-26"
+    "2026-12-26",
+    "2026-12-27"
   ],
   "threshold": 0.5,
   "bet_per_point": 300,
-  "n_races": 19,
-  "n_over_threshold": 1,
+  "n_races": 38,
+  "n_over_threshold": 4,
   "n_no_ticket": 0,
-  "n_participated": 1,
+  "n_participated": 4,
   "n_hit": 0,
-  "total_bet": 1800,
+  "total_bet": 7200,
   "total_payout": 0,
   "roi": 0.0,
   "races": [
@@ -36,6 +37,84 @@
         {
           "combo": "1-5-6",
           "payout": 3910
+        }
+      ]
+    },
+    {
+      "race_id": "202606050811",
+      "race_date": "2026-12-27",
+      "venue": "06",
+      "race_number": 11,
+      "race_name": "有馬記念",
+      "prob": 50.5,
+      "n_points": 6,
+      "tickets": [
+        "1-8-11",
+        "1-11-16",
+        "1-11-15",
+        "1-8-10",
+        "1-10-16",
+        "1-10-15"
+      ],
+      "hit": false,
+      "bet": 1800,
+      "payout": 0,
+      "result": [
+        {
+          "combo": "1-2-15",
+          "payout": 2900
+        }
+      ]
+    },
+    {
+      "race_id": "202606050812",
+      "race_date": "2026-12-27",
+      "venue": "06",
+      "race_number": 12,
+      "race_name": "ファイナルS",
+      "prob": 51.6,
+      "n_points": 6,
+      "tickets": [
+        "2-8-13",
+        "4-8-13",
+        "5-8-13",
+        "2-3-13",
+        "3-4-13",
+        "3-5-13"
+      ],
+      "hit": false,
+      "bet": 1800,
+      "payout": 0,
+      "result": [
+        {
+          "combo": "11-13-15",
+          "payout": 14010
+        }
+      ]
+    },
+    {
+      "race_id": "202609050809",
+      "race_date": "2026-12-27",
+      "venue": "09",
+      "race_number": 9,
+      "race_name": "フォーチュンC",
+      "prob": 50.1,
+      "n_points": 6,
+      "tickets": [
+        "1-2-10",
+        "2-10-11",
+        "2-8-10",
+        "1-5-10",
+        "5-10-11",
+        "5-8-10"
+      ],
+      "hit": false,
+      "bet": 1800,
+      "payout": 0,
+      "result": [
+        {
+          "combo": "1-10-12",
+          "payout": 21390
         }
       ]
     }

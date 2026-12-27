@@ -1,16 +1,16 @@
 {
-  "total_races": 14651,
+  "total_races": 14670,
   "upset_rate": 31.9,
-  "eval_races": 3570,
+  "eval_races": 3589,
   "train_end_date": "2025-10-18",
   "model_auc": 0.7172,
-  "backtest_roi": 103.9,
-  "hit_rate": 8.9,
-  "max_drawdown": 13.0,
+  "backtest_roi": 103.1,
+  "hit_rate": 8.8,
+  "max_drawdown": 12.9,
   "best_threshold": 0.5,
-  "participated_races": 394,
+  "participated_races": 397,
   "n_hit": 35,
-  "total_bet": 709200,
+  "total_bet": 714600,
   "total_payout": 736620,
   "train_period": "2022年01月〜2025年10月",
   "test_period": "2025年10月〜2026年12月",
@@ -19,10 +19,10 @@
     "2023-08",
     "2023-09"
   ],
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-27",
   "threshold_decided_on": "2026-12-03",
-  "all_period_roi": 87.0,
-  "all_period_races": 14651,
+  "all_period_roi": 86.8,
+  "all_period_races": 14670,
   "feature_importance_upset": [
     [
       "head_count",
@@ -105,17 +105,17 @@
   ],
   "hit_payout_median_per100": 6270,
   "roi_ci90": [
-    73.9,
-    133.8
+    74.1,
+    132.8
   ],
-  "roi_without_top": 97.7,
+  "roi_without_top": 96.9,
   "since_decision": {
     "decided_on": "2026-12-03",
-    "n_races": 19,
+    "n_races": 22,
     "n_hit": 1,
-    "total_bet": 34200,
+    "total_bet": 39600,
     "total_payout": 43980,
-    "roi": 128.6
+    "roi": 111.1
   },
   "roi_halves": [
     {
@@ -129,10 +129,10 @@
     {
       "label": "後半",
       "from": "2026-05-02",
-      "to": "2026-12-26",
-      "n": 207,
+      "to": "2026-12-27",
+      "n": 210,
       "hits": 19,
-      "roi": 114.4
+      "roi": 112.8
     }
   ],
   "data_split": {
@@ -148,30 +148,30 @@
     },
     "valid_second": {
       "from": "2026-05-02",
-      "to": "2026-12-26",
-      "n_races": 1970
+      "to": "2026-12-27",
+      "n_races": 1989
     },
     "split": "2026-05-01"
   },
   "track_record": {
-    "n_races": 77,
+    "n_races": 86,
     "n_hit": 7,
-    "total_bet": 138600,
+    "total_bet": 154800,
     "total_payout": 84030,
-    "roi": 60.6,
+    "roi": 54.3,
     "n_pending": 0,
     "n_no_numbers": 0,
     "first_date": "2026-12-05",
-    "last_date": "2026-12-26",
-    "n_days": 7,
+    "last_date": "2026-12-27",
+    "n_days": 8,
     "n_weeks": 4,
     "n_noted": 1
   },
   "logic_facts": {
     "from": "2022-01-05",
-    "to": "2026-12-26",
-    "n_races": 14615,
-    "n_upset": 4656,
+    "to": "2026-12-27",
+    "n_races": 14634,
+    "n_upset": 4666,
     "fav12_any_all": 85.1,
     "fav12_any_upset": 61.8,
     "fav12_both_all": 32.0,
@@ -210,7 +210,7 @@
     "top3_by_popularity": [
       [
         1,
-        34.4,
+        34.5,
         79.7
       ],
       [
@@ -221,7 +221,7 @@
       [
         3,
         27.6,
-        47.7
+        47.6
       ],
       [
         4,
@@ -230,13 +230,13 @@
       ],
       [
         5,
-        27.4,
+        27.5,
         26.2
       ],
       [
         6,
-        24.7,
-        19.8
+        24.8,
+        19.9
       ],
       [
         7,
@@ -250,7 +250,7 @@
       ],
       [
         9,
-        20.6,
+        20.5,
         4.4
       ],
       [
@@ -273,12 +273,12 @@
   },
   "upset_check": {
     "threshold": 50,
-    "n_all": 3570,
-    "rate_all": 31.8,
-    "n_listed": 394,
-    "rate_listed": 60.4,
-    "n_other": 3176,
-    "rate_other": 28.3,
+    "n_all": 3589,
+    "rate_all": 31.9,
+    "n_listed": 397,
+    "rate_listed": 60.5,
+    "n_other": 3192,
+    "rate_other": 28.4,
     "bins": [
       {
         "lo": 0,
@@ -290,30 +290,30 @@
       {
         "lo": 20,
         "hi": 30,
-        "n": 974,
+        "n": 979,
         "predicted": 25.2,
-        "actual": 22.2
+        "actual": 22.3
       },
       {
         "lo": 30,
         "hi": 40,
-        "n": 933,
+        "n": 939,
         "predicted": 34.9,
         "actual": 33.9
       },
       {
         "lo": 40,
         "hi": 50,
-        "n": 654,
+        "n": 659,
         "predicted": 44.6,
-        "actual": 47.9
+        "actual": 48.1
       },
       {
         "lo": 50,
         "hi": 60,
-        "n": 317,
+        "n": 320,
         "predicted": 54.1,
-        "actual": 56.5
+        "actual": 56.6
       },
       {
         "lo": 60,
