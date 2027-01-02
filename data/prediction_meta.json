@@ -1,8 +1,10 @@
 {
-  "generated_at": "2027-01-02 10:40",
+  "generated_at": "2027-01-03 00:14",
   "target_dates": [
     "2027-01-02",
-    "2027-01-03"
+    "2027-01-03",
+    "2027-01-04",
+    "2027-01-05"
   ],
   "threshold": 0.5,
   "by_date": {
@@ -29,15 +31,39 @@
       "listed_before_numbers": 0,
       "kept_odds": 0,
       "generated_at": "2027-01-02 10:40"
+    },
+    "2027-01-04": {
+      "total": 24,
+      "excluded": 5,
+      "below_threshold": 12,
+      "listed": 7,
+      "pending": 0,
+      "failed": 0,
+      "cut_by_top": 0,
+      "listed_before_numbers": 7,
+      "kept_odds": 0,
+      "generated_at": "2027-01-03 00:14"
+    },
+    "2027-01-05": {
+      "total": 24,
+      "excluded": 3,
+      "below_threshold": 11,
+      "listed": 10,
+      "pending": 0,
+      "failed": 0,
+      "cut_by_top": 0,
+      "listed_before_numbers": 10,
+      "kept_odds": 0,
+      "generated_at": "2027-01-03 00:14"
     }
   },
-  "total": 0,
-  "excluded": 0,
-  "below_threshold": 0,
-  "listed": 0,
+  "total": 48,
+  "excluded": 8,
+  "below_threshold": 23,
+  "listed": 17,
   "pending": 0,
   "failed": 0,
   "cut_by_top": 0,
-  "listed_before_numbers": 0,
+  "listed_before_numbers": 17,
   "kept_odds": 0
 }
